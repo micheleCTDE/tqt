@@ -60,14 +60,14 @@ int main( int argc, char * argv[] )
     bool binary = false;
 #endif
     TQStringList images;
-    const char *error = 0;
-    const char* fileName = 0;
-    const char* className = 0;
-    const char* headerFile = 0;
+    const char *error = nullptr;
+    const char* fileName = nullptr;
+    const char* className = nullptr;
+    const char* headerFile = nullptr;
     TQCString outputFile;
     TQCString image_tmpfile;
-    const char* projectName = 0;
-    const char* trmacro = 0;
+    const char* projectName = nullptr;
+    const char* trmacro = nullptr;
     bool nofwd = false;
     bool fix = false;
     TQCString pchFile;
@@ -81,7 +81,7 @@ int main( int argc, char * argv[] )
     if (pluginPaths.count())
 	TQApplication::setLibraryPaths(pluginPaths);
 
-    for ( int n = 1; n < argc && error == 0; n++ ) {
+    for ( int n = 1; n < argc && !error; n++ ) {
 	TQCString arg = argv[n];
 	if ( arg[0] == '-' ) {			// option
 	    TQCString opt = &arg[1];

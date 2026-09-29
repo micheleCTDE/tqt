@@ -58,8 +58,8 @@
 #include <math.h>
 
 // paintevent magic to provide Windows semantics on X11
-static TQRegion* paintEventClipRegion = 0;
-static TQPaintDevice* paintEventDevice = 0;
+static TQRegion* paintEventClipRegion = nullptr;
+static TQPaintDevice* paintEventDevice = nullptr;
 
 void tqt_set_paintevent_clipping( TQPaintDevice* dev, const TQRegion& region)
 {
@@ -73,8 +73,8 @@ void tqt_set_paintevent_clipping( TQPaintDevice* dev, const TQRegion& region)
 void tqt_clear_paintevent_clipping()
 {
     delete paintEventClipRegion;
-    paintEventClipRegion = 0;
-    paintEventDevice = 0;
+    paintEventClipRegion = nullptr;
+    paintEventDevice = nullptr;
 }
 
 class TQWFlagWidget : public TQWidget
@@ -170,7 +170,7 @@ static inline void x11ClearClipRegion(Display *dpy, GC gc, GC gc2, TQt::HANDLE d
 
 #ifndef TQT_NO_XFTFREETYPE
     if (draw) {
-	XftDrawSetClip((XftDraw *) draw, None);
+	XftDrawSetClip((XftDraw *) draw, nullptr);
     }
 #else
     Q_UNUSED(draw);
@@ -316,7 +316,7 @@ static GC alloc_gc( Display *dpy, int scrn, Drawable hd, bool monochrome=false,
     privateGC = true;                           // will be slower
 #endif
     if ( privateGC ) {
-        GC gc = XCreateGC( dpy, hd, 0, 0 );
+        GC gc = XCreateGC( dpy, hd, 0, nullptr );
         XSetGraphicsExposures( dpy, gc, False );
         return gc;
     }
@@ -326,7 +326,7 @@ static GC alloc_gc( Display *dpy, int scrn, Drawable hd, bool monochrome=false,
         init_gc_array();
     while ( i-- ) {
         if ( !p->gc ) {                         // create GC (once)
-            p->gc = XCreateGC( dpy, hd, 0, 0 );
+            p->gc = XCreateGC( dpy, hd, 0, nullptr );
             p->scrn = scrn;
             XSetGraphicsExposures( dpy, p->gc, False );
             p->in_use = false;
@@ -341,7 +341,7 @@ static GC alloc_gc( Display *dpy, int scrn, Drawable hd, bool monochrome=false,
 #if defined(QT_CHECK_NULL)
     tqWarning( "TQPainter: Internal error; no available GC" );
 #endif
-    GC gc = XCreateGC( dpy, hd, 0, 0 );
+    GC gc = XCreateGC( dpy, hd, 0, nullptr );
     XSetGraphicsExposures( dpy, gc, False );
     return gc;
 }
@@ -352,7 +352,7 @@ static void free_gc( Display *dpy, GC gc, bool privateGC = false )
     privateGC = true;                           // will be slower
 #endif
     if ( privateGC ) {
-        Q_ASSERT( dpy != 0 );
+        Q_ASSERT( dpy );
         XFreeGC( dpy, gc );
         return;
     }
@@ -473,7 +473,7 @@ static bool obtain_gc( void **ref, GC *gc, uint pix, Display *dpy, int scrn,
 
     int   k = (pix % gc_cache_size) * 4;
     TQGCC *g = gc_cache[k];
-    TQGCC *prev = 0;
+    TQGCC *prev = nullptr;
 
 #define NOMATCH (g->gc && (g->pix != pix || g->scrn != scrn || \
                  (g->clip_serial > 0 && g->clip_serial != painter_clip_serial)))
@@ -504,7 +504,7 @@ static bool obtain_gc( void **ref, GC *gc, uint pix, Display *dpy, int scrn,
 #if defined(GC_CACHE_STAT)
                         g_numfaults++;
 #endif
-                        *ref = 0;
+                        *ref = nullptr;
                         return false;
                     }
                 }
@@ -590,23 +590,23 @@ void TQPainter::destroy()
 
 void TQPainter::init()
 {
-    d = 0;
+    d = nullptr;
     flags = IsStartingUp;
     bg_col = white;                             // default background color
     bg_mode = TransparentMode;                  // default background mode
     rop = CopyROP;                                // default ROP
     tabstops = 0;                               // default tabbing
-    tabarray = 0;
+    tabarray = nullptr;
     tabarraylen = 0;
-    ps_stack = 0;
-    wm_stack = 0;
-    gc = gc_brush = 0;
-    pdev = 0;
-    dpy  = 0;
+    ps_stack = nullptr;
+    wm_stack = nullptr;
+    gc = gc_brush = nullptr;
+    pdev = nullptr;
+    dpy  = nullptr;
     txop = txinv = 0;
-    penRef = brushRef = 0;
+    penRef = brushRef = nullptr;
     clip_serial = 0;
-    pfont = 0;
+    pfont = nullptr;
     block_ext = false;
 }
 
@@ -698,7 +698,7 @@ void TQPainter::updatePen()
         if ( gc ) {
             if ( penRef ) {
                 release_gc( penRef );
-                penRef = 0;
+                penRef = nullptr;
                 gc = alloc_gc( dpy, scrn, hd, testf(MonoDev) );
             } else {
                 internclipok = true;
@@ -711,13 +711,13 @@ void TQPainter::updatePen()
     if ( !internclipok ) {
         if ( pdev == paintEventDevice && paintEventClipRegion ) {
             if ( penRef &&((TQGCC*)penRef)->clip_serial < gc_cache_clip_serial ) {
-		x11SetClipRegion( dpy, gc, 0, rendhd, *paintEventClipRegion );
+		x11SetClipRegion( dpy, gc, nullptr, rendhd, *paintEventClipRegion );
                 ((TQGCC*)penRef)->clip_serial = gc_cache_clip_serial;
             } else if ( !penRef ) {
-		x11SetClipRegion( dpy, gc, 0, rendhd, *paintEventClipRegion );
+		x11SetClipRegion( dpy, gc, nullptr, rendhd, *paintEventClipRegion );
             }
         } else if (penRef && ((TQGCC*)penRef)->clip_serial ) {
-            x11ClearClipRegion(dpy, gc, 0, rendhd);
+            x11ClearClipRegion(dpy, gc, nullptr, rendhd);
             ((TQGCC*)penRef)->clip_serial = 0;
         }
     }
@@ -905,7 +905,7 @@ void TQPainter::updateBrush()
         if ( gc_brush ) {
             if ( brushRef ) {
                 release_gc( brushRef );
-                brushRef = 0;
+                brushRef = nullptr;
                 gc_brush = alloc_gc( dpy, scrn, hd, testf(MonoDev) );
             } else {
                 internclipok = true;
@@ -918,13 +918,13 @@ void TQPainter::updateBrush()
     if ( !internclipok ) {
         if ( pdev == paintEventDevice && paintEventClipRegion ) {
             if ( brushRef &&((TQGCC*)brushRef)->clip_serial < gc_cache_clip_serial ) {
-		x11SetClipRegion( dpy, gc_brush, 0, rendhd, *paintEventClipRegion );
+		x11SetClipRegion( dpy, gc_brush, nullptr, rendhd, *paintEventClipRegion );
                 ((TQGCC*)brushRef)->clip_serial = gc_cache_clip_serial;
             } else if ( !brushRef ){
-		x11SetClipRegion( dpy, gc_brush, 0, rendhd, *paintEventClipRegion );
+		x11SetClipRegion( dpy, gc_brush, nullptr, rendhd, *paintEventClipRegion );
             }
         } else if (brushRef && ((TQGCC*)brushRef)->clip_serial ) {
-            x11ClearClipRegion(dpy, gc_brush, 0, rendhd);
+            x11ClearClipRegion(dpy, gc_brush, nullptr, rendhd);
             ((TQGCC*)brushRef)->clip_serial = 0;
         }
     }
@@ -932,7 +932,7 @@ void TQPainter::updateBrush()
     if ( obtained )
         return;
 
-    const uchar *pat = 0;                             // pattern
+    const uchar *pat = nullptr;                             // pattern
     int d = 0;                                  // defalt pattern size: d*d
     int s  = FillSolid;
     if ( bs >= Dense1Pattern && bs <= DiagCrossPattern ) {
@@ -1017,7 +1017,7 @@ bool TQPainter::begin( const TQPaintDevice *pd, bool unclipped )
 #endif
         return false;
     }
-    if ( pd == 0 ) {
+    if ( !pd ) {
 #if defined(QT_CHECK_NULL)
         tqWarning( "TQPainter::begin: Paint device cannot be null" );
 #endif
@@ -1026,7 +1026,7 @@ bool TQPainter::begin( const TQPaintDevice *pd, bool unclipped )
 
     TQPixmap::x11SetDefaultScreen( pd->x11Screen() );
 
-    const TQWidget *copyFrom = 0;
+    const TQWidget *copyFrom = nullptr;
     pdev = redirect( (TQPaintDevice*)pd );
     if ( pdev ) {				    // redirected paint device?
 	if ( pd->devType() == TQInternal::Widget )
@@ -1060,13 +1060,13 @@ bool TQPainter::begin( const TQPaintDevice *pd, bool unclipped )
     rendhd = pdev->rendhd;
 
     if ( testf(ExtDev) ) {                      // external device
-        if ( !pdev->cmd( TQPaintDevice::PdcBegin, this, 0 ) ) {
+        if ( !pdev->cmd( TQPaintDevice::PdcBegin, this, nullptr ) ) {
             // could not begin painting
             if ( reinit )
                 clearf( IsActive | DirtyFont );
             else
                 flags = IsStartingUp;
-            pdev = 0;
+            pdev = nullptr;
             return false;
         }
         if ( tabstops )                         // update tabstops for device
@@ -1206,43 +1206,43 @@ bool TQPainter::end()                            // end painting
     if ( gc_brush ) {                           // restore brush gc
         if ( brushRef ) {
             release_gc( brushRef );
-            brushRef = 0;
+            brushRef = nullptr;
         } else {
             free_gc( dpy, gc_brush, testf(UsePrivateCx) );
         }
-        gc_brush = 0;
+        gc_brush = nullptr;
 
     }
     if ( gc ) {                                 // restore pen gc
         if ( penRef ) {
             release_gc( penRef );
-            penRef = 0;
+            penRef = nullptr;
         } else {
             free_gc( dpy, gc, testf(UsePrivateCx) );
         }
-        gc = 0;
+        gc = nullptr;
     }
 
     if ( testf(ExtDev) )
-        pdev->cmd( TQPaintDevice::PdcEnd, this, 0 );
+        pdev->cmd( TQPaintDevice::PdcEnd, this, nullptr );
 
 #ifndef TQT_NO_XFTFREETYPE
     if (rendhd) {
         // reset clipping/subwindow mode on our render picture
-        XftDrawSetClip((XftDraw *) rendhd, None);
+        XftDrawSetClip((XftDraw *) rendhd, nullptr);
         XftDrawSetSubwindowMode((XftDraw *) rendhd, ClipByChildren);
     }
 #endif // TQT_NO_XFTFREETYPE
 
     if ( pfont ) {
 	delete pfont;
-	pfont = 0;
+	pfont = nullptr;
     }
 
     flags = 0;
     pdev->painters--;
-    pdev = 0;
-    dpy  = 0;
+    pdev = nullptr;
+    dpy  = nullptr;
     return true;
 }
 
@@ -1279,7 +1279,7 @@ void TQPainter::flush(const TQRegion &rgn, CoordinateMode m)
 void TQPainter::flush()
 {
     if ( testf(ExtDev) ) {
-        pdev->cmd( TQPaintDevice::PdcFlush, this, 0 );
+        pdev->cmd( TQPaintDevice::PdcFlush, this, nullptr );
         return;
     }
 
@@ -2680,9 +2680,9 @@ void TQPainter::drawPixmap( int x, int y, const TQPixmap &pixmap,
             XSetFillStyle( dpy, gc, FillSolid );
             if ( !selfmask ) {
                 if ( pdev == paintEventDevice && paintEventClipRegion ) {
-                    x11SetClipRegion( dpy, gc, 0, rendhd, *paintEventClipRegion );
+                    x11SetClipRegion( dpy, gc, nullptr, rendhd, *paintEventClipRegion );
 		} else {
-                    x11ClearClipRegion(dpy, gc, 0, rendhd);
+                    x11ClearClipRegion(dpy, gc, nullptr, rendhd);
 		}
             }
         } else {
@@ -2846,7 +2846,7 @@ void TQPainter::drawTiledPixmap( int x, int y, int w, int h,
     */
     TQBitmap *mask = (TQBitmap *)pixmap.mask();
     if ( !testf(ExtDev) && txop <= TxTranslate && pixmap.depth() > 1 &&
-         mask == 0 ) {
+         !mask ) {
         if ( txop == TxTranslate )
             map( x, y, &x, &y );
 
@@ -3121,7 +3121,7 @@ void TQPainter::drawText( int x, int y, const TQString &str, int pos, int len, T
 
 	drawTextItem( x, y - ascent, ti, textFlags );
     }
-    layout.d = 0;
+    layout.d = nullptr;
 }
 
 
@@ -3155,7 +3155,7 @@ void TQPainter::drawTextItem( int x,  int y, const TQTextItem &ti, int textFlags
 
     engine->shape( ti.item );
     TQFontEngine *fe = si->fontEngine;
-    assert( fe != 0 );
+    assert( fe );
 
     x += si->x;
     y += si->y;

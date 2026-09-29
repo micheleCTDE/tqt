@@ -20,7 +20,7 @@
 
 
 ListBoxDemo::ListBoxDemo()
-    : TQWidget( 0, 0 )
+    : TQWidget( nullptr, nullptr )
 {
     TQGridLayout * g = new TQGridLayout( this, 2, 2, 6 );
 
@@ -35,7 +35,7 @@ ListBoxDemo::ListBoxDemo()
     g->addLayout( v, 1, 0 );
 
     TQRadioButton * b;
-    bg = new TQButtonGroup( 0 );
+    bg = new TQButtonGroup( nullptr );
 
     b = new TQRadioButton( "Fixed number of columns,\n"
                           "as many rows as needed.",

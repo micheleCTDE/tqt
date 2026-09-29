@@ -20,7 +20,7 @@ class MyRichText : public TQVBox
     TQ_OBJECT
 
 public:
-    MyRichText( TQWidget *parent = 0, const char *name = 0 );
+    MyRichText( TQWidget *parent = nullptr, const char *name = nullptr );
 
 protected:
     TQTextView *view;

@@ -81,9 +81,9 @@ class TQ_EXPORT TQLineEdit : public TQFrame
     TQ_PROPERTY( bool acceptableInput READ hasAcceptableInput )
 
 public:
-    TQLineEdit( TQWidget* parent, const char* name=0 );
-    TQLineEdit( const TQString &, TQWidget* parent, const char* name=0 );
-    TQLineEdit( const TQString &, const TQString &, TQWidget* parent, const char* name=0 );
+    TQLineEdit( TQWidget* parent, const char* name=nullptr );
+    TQLineEdit( const TQString &, TQWidget* parent, const char* name=nullptr );
+    TQLineEdit( const TQString &, const TQString &, TQWidget* parent, const char* name=nullptr );
     ~TQLineEdit();
 
     TQString text() const;

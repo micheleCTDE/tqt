@@ -41,7 +41,7 @@ class XFormControl : public TQVBox, public ModeNames
 {
     TQ_OBJECT
 public:
-    XFormControl( const TQFont &initialFont, TQWidget *parent=0, const char *name=0 );
+    XFormControl( const TQFont &initialFont, TQWidget *parent=nullptr, const char *name=nullptr );
    ~XFormControl() {}
 
     TQWMatrix matrix();
@@ -85,7 +85,7 @@ class ShowXForm : public TQWidget, public ModeNames
 {
     TQ_OBJECT
 public:
-    ShowXForm( const TQFont &f, TQWidget *parent=0, const char *name=0 );
+    ShowXForm( const TQFont &f, TQWidget *parent=nullptr, const char *name=nullptr );
    ~ShowXForm() {}
     void showIt();			// (Re)displays text or pixmap
 
@@ -436,7 +436,7 @@ class XFormCenter : public TQHBox, public ModeNames
 {
     TQ_OBJECT
 public:
-    XFormCenter( TQWidget *parent=0, const char *name=0 );
+    XFormCenter( TQWidget *parent=nullptr, const char *name=nullptr );
 public slots:
     void setFont( const TQFont &f ) { sx->setFont( f ); }
     void newMode( int );

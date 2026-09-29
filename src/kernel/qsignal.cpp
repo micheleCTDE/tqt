@@ -163,7 +163,7 @@ bool TQSignal::connect( const TQObject *receiver, const char *member )
 bool TQSignal::disconnect( const TQObject *receiver, const char *member )
 {
     if (!member)
-	return TQObject::disconnect( (TQObject *)this, 0, receiver, member);
+	return TQObject::disconnect( (TQObject *)this, nullptr, receiver, member);
 #ifndef TQT_NO_VARIANT
     if ( intSignature( member ) )
 #endif

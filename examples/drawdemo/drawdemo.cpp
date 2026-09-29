@@ -59,7 +59,7 @@ void drawColorWheel( TQPainter *p )
 
 void drawFonts( TQPainter *p )
 {
-    static const char *fonts[] = { "Helvetica", "Courier", "Times", 0 };
+    static const char *fonts[] = { "Helvetica", "Courier", "Times", nullptr };
     static int	 sizes[] = { 10, 12, 18, 24, 36, 0 };
     int f = 0;
     int y = 0;
@@ -124,7 +124,7 @@ DrawThing ourDrawFunctions[] = {
     { drawColorWheel,	"Draw color wheel" },
     { drawFonts,	"Draw fonts" },
     { drawShapes,	"Draw shapes" },
-    { 0,		0 } };
+    { nullptr,		nullptr } };
 
 
 
@@ -174,7 +174,7 @@ DrawView::DrawView()
     // Find out the longest function description.
     // Here we make use of the last "0,0"-entry in the 
     // ourDrawFunctions-array.
-    for ( i=0; (n=ourDrawFunctions[i].name) != 0; i++ ) {
+    for ( i=0; (n=ourDrawFunctions[i].name); i++ ) {
         int w = fm.width( n );
         maxwidth = TQMAX(w,maxwidth); // TQMAX is a macro defined in ntqglobal.h
                                      // and returns the biggest of to values.
@@ -184,7 +184,7 @@ DrawView::DrawView()
 
     maxwidth = maxwidth + 30;			// allow 30 pixels for radiobuttons
 
-    for ( i=0; (n=ourDrawFunctions[i].name) != 0; i++ ) {
+    for ( i=0; (n=ourDrawFunctions[i].name); i++ ) {
         TQRadioButton *rb = new TQRadioButton( n, bgroup );
         rb->setGeometry( 10, i*30+10, maxwidth, 30 );
 

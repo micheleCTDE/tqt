@@ -65,7 +65,7 @@ TQRESULT LanguageInterfaceImpl::queryInterface( const TQUuid &uuid, TQUnknownInt
     if ( parent )
 	return parent->queryInterface( uuid, iface );
 
-    *iface = 0;
+    *iface = nullptr;
     if ( uuid == IID_QUnknown )
 	*iface = (TQUnknownInterface*)this;
     else if ( uuid == IID_Language )
@@ -120,7 +120,7 @@ TQStringList LanguageInterfaceImpl::definitions() const
 
 TQStringList LanguageInterfaceImpl::definitionEntries( const TQString &definition, TQUnknownInterface *designerIface ) const
 {
-    DesignerInterface *iface = 0;
+    DesignerInterface *iface = nullptr;
     designerIface->queryInterface( IID_Designer, (TQUnknownInterface**) &iface );
     if ( !iface )
 	return TQStringList();
@@ -143,7 +143,7 @@ TQStringList LanguageInterfaceImpl::definitionEntries( const TQString &definitio
 
 void LanguageInterfaceImpl::setDefinitionEntries( const TQString &definition, const TQStringList &entries, TQUnknownInterface *designerIface )
 {
-    DesignerInterface *iface = 0;
+    DesignerInterface *iface = nullptr;
     designerIface->queryInterface( IID_Designer, (TQUnknownInterface**) &iface );
     if ( !iface )
 	return;
@@ -211,7 +211,7 @@ void LanguageInterfaceImpl::sourceProjectKeys( TQStringList &keys ) const
 {
 public:
     CheckObject() {}
-    bool checkConnectArgs( const char *signal, const char *member ) { return TQObject::checkConnectArgs( signal, 0, member ); }
+    bool checkConnectArgs( const char *signal, const char *member ) { return TQObject::checkConnectArgs( signal, nullptr, member ); }
 
 };
 

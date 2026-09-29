@@ -26,7 +26,7 @@ class FileItem : public TQListViewItem
 {
 public:
     FileItem( TQListViewItem *parent, const TQString &s1, const TQString &s2 )
-	: TQListViewItem( parent, s1, s2 ), pix( 0 ) {}
+	: TQListViewItem( parent, s1, s2 ), pix( nullptr ) {}
 
     const TQPixmap *pixmap( int i ) const;
 #if !defined(Q_NO_USING_KEYWORD)
@@ -44,7 +44,7 @@ class Directory : public TQListViewItem
 public:
     Directory( TQListView * parent, const TQString& filename );
     Directory( Directory * parent, const TQString& filename, const TQString &col2 )
-	: TQListViewItem( parent, filename, col2 ), pix( 0 ) {}
+	: TQListViewItem( parent, filename, col2 ), pix( nullptr ) {}
     Directory( Directory * parent, const TQString& filename );
 
     TQString text( int column ) const;
@@ -74,7 +74,7 @@ class DirectoryView : public TQListView
     TQ_OBJECT
 
 public:
-    DirectoryView( TQWidget *parent = 0, const char *name = 0, bool sdo = false );
+    DirectoryView( TQWidget *parent = nullptr, const char *name = nullptr, bool sdo = false );
     bool showDirsOnly() { return dirsOnly; }
 
 public slots:

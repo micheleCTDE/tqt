@@ -33,8 +33,8 @@
 
 void FindDialog::init()
 {
-    editor = 0;
-    formWindow = 0;
+    editor = nullptr;
+    formWindow = nullptr;
 }
 
 void FindDialog::destroy()

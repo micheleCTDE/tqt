@@ -27,7 +27,7 @@ class ServerInfo : public ServerInfoBase
 {
     TQ_OBJECT
 public:
-    ServerInfo( TQ_UINT16 port = infoPort, TQWidget *parent = 0, const char *name = 0 );
+    ServerInfo( TQ_UINT16 port = infoPort, TQWidget *parent = nullptr, const char *name = nullptr );
 
 private slots:
     void newConnect();
@@ -38,7 +38,7 @@ class SimpleServer : public TQServerSocket
 {
     TQ_OBJECT
 public:
-    SimpleServer( TQ_UINT16 port = infoPort, TQObject* parent = 0, const char *name = 0 );
+    SimpleServer( TQ_UINT16 port = infoPort, TQObject* parent = nullptr, const char *name = nullptr );
     void newConnection( int socket );
 
 signals:
@@ -53,7 +53,7 @@ class ClientSocket : public TQSocket
 {
     TQ_OBJECT
 public:
-    ClientSocket( int sock, InfoData *i, TQObject *parent = 0, const char *name = 0 );
+    ClientSocket( int sock, InfoData *i, TQObject *parent = nullptr, const char *name = nullptr );
 
 private slots:
     void readClient();

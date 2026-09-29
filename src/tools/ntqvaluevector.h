@@ -59,7 +59,7 @@ public:
     typedef T* pointer;
 
     TQValueVectorPrivate()
-	: start( 0 ), finish( 0 ), end( 0 )
+	: start( nullptr ), finish( nullptr ), end( nullptr )
     {
     }
 
@@ -103,9 +103,9 @@ public:
     void clear()
     {
 	delete[] start;
-	start = 0;
-	finish = 0;
-	end = 0;
+	start = nullptr;
+	finish = nullptr;
+	end = nullptr;
     }
 
 
@@ -135,9 +135,9 @@ TQValueVectorPrivate<T>::TQValueVectorPrivate( const TQValueVectorPrivate<T>& x 
 	tqCopy( x.start, x.finish, start );
 #endif
     } else {
-	start = 0;
-	finish = 0;
-	end = 0;
+	start = nullptr;
+	finish = nullptr;
+	end = nullptr;
     }
 }
 
@@ -149,9 +149,9 @@ TQValueVectorPrivate<T>::TQValueVectorPrivate( size_t size )
 	finish = start + size;
 	end = start + size;
     } else {
-	start = 0;
-	finish = 0;
-	end = 0;
+	start = nullptr;
+	finish = nullptr;
+	end = nullptr;
     }
 }
 
@@ -342,7 +342,7 @@ public:
 	return sh->finish;
     }
 
-    reference at( size_type i, bool* ok = 0 )
+    reference at( size_type i, bool* ok = nullptr )
     {
 	detach();
 	if ( ok )
@@ -350,7 +350,7 @@ public:
 	return *( begin() + i );
     }
 
-    const_reference at( size_type i, bool* ok = 0 ) const
+    const_reference at( size_type i, bool* ok = nullptr ) const
     {
 	if ( ok )
 	    *ok = ( i < size() );

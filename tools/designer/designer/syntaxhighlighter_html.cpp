@@ -39,7 +39,7 @@
 
 
 SyntaxHighlighter_HTML::SyntaxHighlighter_HTML()
-    : TQTextPreProcessor(), lastFormat( 0 ), lastFormatId( -1 )
+    : TQTextPreProcessor(), lastFormat( nullptr ), lastFormatId( -1 )
 {
     TQFont f( tqApp->font() );
 

@@ -42,9 +42,9 @@ class AsciiValidator: public TQValidator
 {
     TQ_OBJECT
 public:
-    AsciiValidator( TQObject * parent, const char *name = 0 );
-    AsciiValidator( bool funcName, TQObject * parent, const char *name = 0 );
-    AsciiValidator( const TQString &allow, TQObject * parent, const char *name = 0 );
+    AsciiValidator( TQObject * parent, const char *name = nullptr );
+    AsciiValidator( bool funcName, TQObject * parent, const char *name = nullptr );
+    AsciiValidator( const TQString &allow, TQObject * parent, const char *name = nullptr );
     ~AsciiValidator();
 
     TQValidator::State validate( TQString &, int & ) const;

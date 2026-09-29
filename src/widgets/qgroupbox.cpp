@@ -99,8 +99,8 @@ class TQGroupBoxPrivate
 {
 public:
     TQGroupBoxPrivate():
-	spacer( 0 ),
-	checkbox( 0 ) {}
+	spacer( nullptr ),
+	checkbox( nullptr ) {}
 
     TQSpacerItem *spacer;
     TQCheckBox *checkbox;
@@ -189,10 +189,10 @@ void TQGroupBox::init()
     align = AlignAuto;
     setFrameStyle( TQFrame::GroupBoxPanel | TQFrame::Sunken );
 #ifndef TQT_NO_ACCEL
-    accel = 0;
+    accel = nullptr;
 #endif
-    vbox = 0;
-    grid = 0;
+    vbox = nullptr;
+    grid = nullptr;
     d = new TQGroupBoxPrivate();
     lenvisible = 0;
     nCols = nRows = 0;
@@ -248,7 +248,7 @@ void TQGroupBox::setTitle( const TQString &title )
 #ifndef TQT_NO_ACCEL
     if ( accel )
 	delete accel;
-    accel = 0;
+    accel = nullptr;
     int s = TQAccel::shortcutKey( title );
     if ( s ) {
 	accel = new TQAccel( this, "automatic focus-change accelerator" );
@@ -368,7 +368,7 @@ void TQGroupBox::paintEvent( TQPaintEvent *event )
 	    va |= NoAccel;
 	}
 	style().drawItem( &paint, r, ShowPrefix | AlignHCenter | va, colorGroup(),
-			  isEnabled(), 0, str, -1, ownPalette() ? 0 : &pen );
+			  isEnabled(), nullptr, str, -1, ownPalette() ? nullptr : &pen );
 	paint.setClipRegion( event->region().subtract( r ) ); // clip everything but title
 #ifndef TQT_NO_CHECKBOX
     } else if ( d->checkbox ) {
@@ -533,8 +533,8 @@ void TQGroupBox::setColumnLayout(int strips, Orientation direction)
     if ( layout() )
 	delete layout();
 
-    vbox = 0;
-    grid = 0;
+    vbox = nullptr;
+    grid = nullptr;
 
     if ( strips < 0 ) // if 0, we create the vbox but not the grid. See below.
 	return;
@@ -578,7 +578,7 @@ void TQGroupBox::setColumnLayout(int strips, Orientation direction)
     if ( children() ) {
 	TQObjectListIt it( *children() );
 	TQWidget *w;
-	while( (w=(TQWidget *)it.current()) != 0 ) {
+	while( (w=(TQWidget *)it.current()) ) {
 	    ++it;
 	    if ( w->isWidgetType()
 #ifndef TQT_NO_CHECKBOX
@@ -667,8 +667,8 @@ void TQGroupBox::fixFocus()
 {
     TQFocusData * fd = focusData();
     TQWidget * orig = fd->home();
-    TQWidget * best = 0;
-    TQWidget * candidate = 0;
+    TQWidget * best = nullptr;
+    TQWidget * candidate = nullptr;
     TQWidget * w = orig;
     do {
 	TQWidget * p = w;
@@ -836,7 +836,7 @@ void TQGroupBox::setFlat( bool b )
 #ifndef TQT_NO_CHECKBOX
 void TQGroupBox::setCheckable( bool b )
 {
-    if ( (d->checkbox != 0) == b )
+    if ( (!!d->checkbox) == b )
 	return;
 
     if ( b ) {
@@ -856,7 +856,7 @@ void TQGroupBox::setCheckable( bool b )
     } else {
 	setChildrenEnabled( true );
 	delete d->checkbox;
-	d->checkbox = 0;
+	d->checkbox = nullptr;
     }
     calculateFrame();
     setTextSpacer();
@@ -867,7 +867,7 @@ void TQGroupBox::setCheckable( bool b )
 bool TQGroupBox::isCheckable() const
 {
 #ifndef TQT_NO_CHECKBOX
-    return ( d->checkbox != 0 );
+    return ( d->checkbox );
 #else
     return false;
 #endif

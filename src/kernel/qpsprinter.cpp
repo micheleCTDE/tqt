@@ -1131,7 +1131,7 @@ static const struct {
     { 0xFB35, "afii57723" },  // HEBREW LETTER VAV WITH DAGESH
     { 0xFB4B, "afii57700" },  // HEBREW LETTER VAV WITH HOLAM
     // end of stuff from glyphlist.txt
-    { 0xFFFF, 0 }
+    { 0xFFFF, nullptr }
 };
 
 // ---------------------------------------------------------------------
@@ -1271,19 +1271,19 @@ static const psfont Utopia [] = { // ###
 };
 
 static const psfont * const SansSerifReplacements[] = {
-    Helvetica, 0
+    Helvetica, nullptr
         };
 static const psfont * const SerifReplacements[] = {
-    Times, 0
+    Times, nullptr
         };
 static const psfont * const FixedReplacements[] = {
-    Courier, 0
+    Courier, nullptr
         };
 static const psfont * const TahomaReplacements[] = {
-    Verdana, AvantGarde, Helvetica, 0
+    Verdana, AvantGarde, Helvetica, nullptr
         };
 static const psfont * const VerdanaReplacements[] = {
-    Tahoma, AvantGarde, Helvetica, 0
+    Tahoma, AvantGarde, Helvetica, nullptr
         };
 
 static const struct {
@@ -1299,12 +1299,12 @@ static const struct {
     { "charter", Charter, SansSerifReplacements },
     { "bitstreamcharter", Charter, SansSerifReplacements },
         { "bitstreamcyberbit", Times, SerifReplacements }, // ###
-    { "courier", Courier, 0 },
-    { "couriernew", Courier, 0 },
-    { "fixed", Courier, 0 },
+    { "courier", Courier, nullptr },
+    { "couriernew", Courier, nullptr },
+    { "fixed", Courier, nullptr },
     { "garamond", Garamond, SerifReplacements },
     { "gillsans", GillSans, SansSerifReplacements },
-    { "helvetica", Helvetica, 0 },
+    { "helvetica", Helvetica, nullptr },
     { "letter", Letter, FixedReplacements },
     { "lucida", LucidaSans, SansSerifReplacements },
     { "lucidasans", LucidaSans, SansSerifReplacements },
@@ -1314,14 +1314,14 @@ static const struct {
     { "luciduxserif", LucidaBright, SerifReplacements },
     { "luciduxmono", LucidaSansTT, FixedReplacements },
     { "palatino", Palatino, SerifReplacements },
-    { "symbol", Symbol, 0 },
+    { "symbol", Symbol, nullptr },
     { "tahoma", Tahoma, TahomaReplacements },
-    { "terminal", Courier, 0 },
-    { "times", Times, 0 },
-    { "timesnewroman", Times, 0 },
+    { "terminal", Courier, nullptr },
+    { "times", Times, nullptr },
+    { "timesnewroman", Times, nullptr },
     { "verdana", Verdana, VerdanaReplacements },
     { "utopia", Utopia, SerifReplacements },
-    { 0, 0, 0 }
+    { nullptr, nullptr, nullptr }
 };
 
 
@@ -1443,7 +1443,7 @@ public:
                            const TQString &text, TQPSPrinterPrivate *d, TQPainter *paint);
     virtual unsigned short mapUnicode( unsigned short unicode );
     void downloadMapping( TQTextStream &s, bool global );
-    TQString glyphName( unsigned short glyphindex, bool *glyphSet = 0 );
+    TQString glyphName( unsigned short glyphindex, bool *glyphSet = nullptr );
     virtual void restore();
 
     virtual unsigned short unicode_for_glyph(int glyphindex) { return glyphindex; }
@@ -1492,7 +1492,7 @@ static int getPsFontType( const TQFontEngine *fe )
     return type;
 }
 
-static int addPsFontNameExtension( const TQFontEngine *fe, TQString &ps, const psfont *psf = 0 )
+static int addPsFontNameExtension( const TQFontEngine *fe, TQString &ps, const psfont *psf = nullptr )
 {
     int type = getPsFontType( fe );
 
@@ -1517,7 +1517,7 @@ static int addPsFontNameExtension( const TQFontEngine *fe, TQString &ps, const p
     return type;
 }
 
-static TQString makePSFontName( const TQFontEngine *fe, int *listpos = 0, int *ftype = 0 )
+static TQString makePSFontName( const TQFontEngine *fe, int *listpos = nullptr, int *ftype = nullptr )
 {
   TQString ps;
   int i;
@@ -2877,7 +2877,7 @@ BYTE* TQPSPrinterFontTTF::getTable(const char* name)
         ptr += 16;
     }
 
-    return 0;
+    return nullptr;
 }
 
 void TQPSPrinterFontTTF::uni2glyphSetup()
@@ -4248,7 +4248,7 @@ class TQPSPrinterFontAsian
   : public TQPSPrinterFontPrivate {
 public:
       TQPSPrinterFontAsian()
-	  : TQPSPrinterFontPrivate(), codec( 0 ) {}
+	  : TQPSPrinterFontPrivate(), codec( nullptr ) {}
       void download(TQTextStream& s, bool global);
       TQString defineFont( TQTextStream &stream, const TQString &ps, const TQFont &f, const TQString &key,
                           TQPSPrinterPrivate *d );
@@ -4485,10 +4485,10 @@ static const psfont WadaMinAdobe [] = {
 
 
 static const psfont * const Japanese1Replacements[] = {
-    Japanese1, Japanese1a, WadaMin, WadaGo, WadaMinAdobe, WadaGoAdobe, 0
+    Japanese1, Japanese1a, WadaMin, WadaGo, WadaMinAdobe, WadaGoAdobe, nullptr
 };
 static const psfont * const Japanese2Replacements[] = {
-    Japanese2, Japanese2a, WadaMin, WadaGo, WadaMinAdobe, WadaGoAdobe, 0
+    Japanese2, Japanese2a, WadaMin, WadaGo, WadaMinAdobe, WadaGoAdobe, nullptr
 };
 
 class TQPSPrinterFontJapanese
@@ -4588,7 +4588,7 @@ static const psfont BaekmukGulim [] = {
 
 static const psfont * const KoreanReplacements[] = {
     BaekmukGulim, SMGothic, Munhwa, MunhwaGothic, MKai, MunhwaGungSeo,
-    MunhwaGungSeoHeulim, MunhwaHoonMin, Helvetica, 0
+    MunhwaGungSeoHeulim, MunhwaHoonMin, Helvetica, nullptr
 };
 
 class TQPSPrinterFontKorean
@@ -4709,7 +4709,7 @@ static const psfont MOEKai [] = {
 
 static const psfont * const TraditionalReplacements[] = {
     MOESung, SongB5, ShanHeiSun, MingB5, MSung, FangSongB5, KaiB5, ZenKai, HeiB5,
-    LinGothic, YenRound, MOEKai, Helvetica, 0
+    LinGothic, YenRound, MOEKai, Helvetica, nullptr
 	};
 
 #if 0 // ### these are never used?
@@ -4829,7 +4829,7 @@ static const psfont GBZenKai [] = {
 
 static const psfont * const SimplifiedReplacements[] = {
     SongGBK2K, FangSongGBK2K, KaiGBK2K, HeiGBK2K,
-    Simplified, MSungGBK, FangSong, BousungEG, GBZenKai, Helvetica, 0
+    Simplified, MSungGBK, FangSong, BousungEG, GBZenKai, Helvetica, nullptr
 	};
 #if 0
 static const psfont * const SongGBK2KReplacements[] = {
@@ -4837,13 +4837,13 @@ static const psfont * const SongGBK2KReplacements[] = {
 	};
 #endif
 static const psfont * const FangSongGBK2KReplacements[] = {
-    FangSongGBK2K, FangSong, Courier, 0
+    FangSongGBK2K, FangSong, Courier, nullptr
 	};
 static const psfont * const KaiGBK2KReplacements[] = {
-    KaiGBK2K, GBZenKai, Times, 0
+    KaiGBK2K, GBZenKai, Times, nullptr
 	};
 static const psfont * const HeiGBK2KReplacements[] = {
-    HeiGBK2K, LucidaSans, 0
+    HeiGBK2K, LucidaSans, nullptr
 	};
 
 class TQPSPrinterFontSimplifiedChinese
@@ -4908,7 +4908,7 @@ TQPSPrinterFont::~TQPSPrinterFont()
 
 
 TQPSPrinterFont::TQPSPrinterFont(const TQFont &f, int script, TQPSPrinterPrivate *priv)
-    : p(0)
+    : p(nullptr)
 {
     TQString fontfilename;
     TQString fontname;
@@ -4926,7 +4926,7 @@ TQPSPrinterFont::TQPSPrinterFont(const TQFont &f, int script, TQPSPrinterPrivate
 #ifndef TQT_NO_XFTFREETYPE
     if ( tqt_has_xft && engine && engine->type() == TQFontEngine::Xft ) {
         XftPattern *pattern = static_cast<TQFontEngineXft *>( engine )->pattern();
-        char *filename = 0;
+        char *filename = nullptr;
         XftPatternGetString (pattern, XFT_FILE, 0, &filename);
         //tqDebug("filename for font is '%s'", filename);
         if ( filename ) {
@@ -5143,10 +5143,10 @@ TQPSPrinterFont::TQPSPrinterFont(const TQFont &f, int script, TQPSPrinterPrivate
 
 
 TQPSPrinterPrivate::TQPSPrinterPrivate( TQPrinter *prt, int filedes )
-    : buffer( 0 ), outDevice( 0 ), fd( filedes ), pageBuffer( 0 ), fonts(27, false), fontBuffer(0), savedImage( 0 ),
+    : buffer( nullptr ), outDevice( nullptr ), fd( filedes ), pageBuffer( nullptr ), fonts(27, false), fontBuffer(nullptr), savedImage( nullptr ),
       dirtypen( false ), dirtybrush( false ), dirtyBkColor( false ), bkMode( TQt::TransparentMode ), dirtyBkMode( false ),
 #ifndef TQT_NO_TEXTCODEC
-      currentFontCodec( 0 ),
+      currentFontCodec( nullptr ),
 #endif
       fm( TQFont() ), textY( 0 )
 {
@@ -5154,7 +5154,7 @@ TQPSPrinterPrivate::TQPSPrinterPrivate( TQPrinter *prt, int filedes )
     headerFontNames.setAutoDelete( true );
     pageFontNames.setAutoDelete( true );
     fonts.setAutoDelete( true );
-    currentFontFile = 0;
+    currentFontFile = nullptr;
     scale = 1.;
     scriptUsed = -1;
 
@@ -5276,7 +5276,7 @@ void TQPSPrinterPrivate::setFont( const TQFont & fnt, int script )
         fontsUsed += ps;
 
 #ifndef TQT_NO_TEXTCODEC
-    TQTextCodec * codec = 0;
+    TQTextCodec * codec = nullptr;
 // ###
 // #ifndef TQT_NO_TEXTCODEC
 //     i = 0;
@@ -6032,10 +6032,10 @@ void TQPSPrinterPrivate::emitHeader( bool finished )
                           buffer->buffer().size() );
 
     delete buffer;
-    buffer = 0;
+    buffer = nullptr;
     fontStream.unsetDevice();
     delete fontBuffer;
-    fontBuffer = 0;
+    fontBuffer = nullptr;
 }
 
 
@@ -6055,7 +6055,7 @@ void TQPSPrinterPrivate::resetDrawingTools( TQPainter *paint )
 
     //currentUsed = currentSet;
     //setFont( currentSet );
-    currentFontFile = 0;
+    currentFontFile = nullptr;
 
     TQBrush b = paint->brush();
     if ( b != defaultBrush ) {
@@ -6146,7 +6146,7 @@ void TQPSPrinterPrivate::initPage(TQPainter *paint)
     pageStream.setEncoding( TQTextStream::Latin1 );
     pageStream.setDevice( pageBuffer );
     delete savedImage;
-    savedImage = 0;
+    savedImage = nullptr;
     textY = 0;
     dirtyClipping   = true;
     firstClipOnPage = true;
@@ -6161,7 +6161,7 @@ void TQPSPrinterPrivate::flushPage( bool last )
 {
     if ( last && !pageBuffer )
 	return;
-    bool pageFonts = ( buffer == 0 );
+    bool pageFonts = ( !buffer );
     if ( buffer &&
 //         ( last || pagesInBuffer++ > -1 ||
 //           ( pagesInBuffer > 4 && buffer->size() > 262144 ) ) )
@@ -6221,10 +6221,10 @@ TQPSPrinter::~TQPSPrinter()
 
 static void ignoreSigPipe(bool b)
 {
-    static struct sigaction *users_sigpipe_handler = 0;
+    static struct sigaction *users_sigpipe_handler = nullptr;
 
     if (b) {
-	if (users_sigpipe_handler != 0)
+	if (users_sigpipe_handler)
     	    return; // already ignoring sigpipe
 
 	users_sigpipe_handler = new struct sigaction;
@@ -6235,18 +6235,18 @@ static void ignoreSigPipe(bool b)
 
 	if (sigaction(SIGPIPE, &tmp_sigpipe_handler, users_sigpipe_handler) == -1) {
     	    delete users_sigpipe_handler;
-	    users_sigpipe_handler = 0;
+	    users_sigpipe_handler = nullptr;
 	}
     }
     else {
-	if (users_sigpipe_handler == 0)
+	if (!users_sigpipe_handler)
     	    return; // not ignoring sigpipe
 
-	if (sigaction(SIGPIPE, users_sigpipe_handler, 0) == -1)
+	if (sigaction(SIGPIPE, users_sigpipe_handler, nullptr) == -1)
 	    tqWarning("TQPSPrinter: could not restore SIGPIPE handler");
 
 	delete users_sigpipe_handler;
-	users_sigpipe_handler = 0;
+	users_sigpipe_handler = nullptr;
     }
 }
 
@@ -6278,7 +6278,7 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
     }
 
     if ( c == PdcEnd ) {                        // painting done
-        bool pageCountAtEnd = (d->buffer != 0);
+        bool pageCountAtEnd = (d->buffer);
 
     	// we're writing to lp/lpr through a pipe, we don't want to crash with SIGPIPE
 	// if lp/lpr dies
@@ -6298,7 +6298,7 @@ bool TQPSPrinter::cmd( int c , TQPainter *paint, TQPDevCmdParam *p )
             ::close( d->fd );
         d->fd = -1;
         delete d->outDevice;
-        d->outDevice = 0;
+        d->outDevice = nullptr;
     }
 
     if ( c >= PdcDrawFirst && c <= PdcDrawLast ) {

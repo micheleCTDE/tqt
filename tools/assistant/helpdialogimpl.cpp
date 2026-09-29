@@ -353,7 +353,7 @@ void HelpDialog::loadIndexFile()
     processEvents();
 
     listIndex->clear();
-    HelpNavigationListItem *lastItem = 0;
+    HelpNavigationListItem *lastItem = nullptr;
     TQString lastKeyword = TQString::null;
     TQValueList<IndexKeyword>::ConstIterator it = lst.begin();
     for ( ; it != lst.end(); ++it ) {
@@ -812,7 +812,7 @@ void HelpDialog::insertContents()
     for ( ; lstIt.current(); ++lstIt ) {
 	HelpNavigationContentsItem *newEntry;
 
-	HelpNavigationContentsItem *contentEntry = 0;
+	HelpNavigationContentsItem *contentEntry = nullptr;
 	TQPtrStack<HelpNavigationContentsItem> stack;
 	stack.clear();
 	int depth = 0;

@@ -18,7 +18,7 @@ class TQSlider;
 class FontRowTable : public TQFrame {
     TQ_OBJECT
 public:
-    FontRowTable( TQWidget* parent=0, const char* name=0 );
+    FontRowTable( TQWidget* parent=nullptr, const char* name=nullptr );
 
     TQSize sizeHint() const;
 
@@ -41,7 +41,7 @@ private:
 class FontDisplayer : public TQMainWindow {
     TQ_OBJECT
 public:
-    FontDisplayer( TQWidget* parent=0, const char* name=0 );
+    FontDisplayer( TQWidget* parent=nullptr, const char* name=nullptr );
 };
 
 #endif

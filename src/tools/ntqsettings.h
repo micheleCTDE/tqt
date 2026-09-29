@@ -85,42 +85,42 @@ public:
     TQStringList subkeyList(const TQString &) const;
 
     //### remove non const versions in 4.0
-    TQStringList readListEntry( const TQString &, bool * = 0 );
-    TQStringList readListEntry( const TQString &, const TQChar& sep, bool * = 0 );
-    TQString	readEntry( const TQString &, const TQString &def = TQString::null, bool * = 0 );
-    int		readNumEntry( const TQString &, int def = 0, bool * = 0 );
-    double	readDoubleEntry( const TQString &, double def = 0, bool * = 0 );
-    bool	readBoolEntry( const TQString &, bool def = false, bool * = 0 );
+    TQStringList readListEntry( const TQString &, bool * = nullptr );
+    TQStringList readListEntry( const TQString &, const TQChar& sep, bool * = nullptr );
+    TQString	readEntry( const TQString &, const TQString &def = TQString::null, bool * = nullptr );
+    int		readNumEntry( const TQString &, int def = 0, bool * = nullptr );
+    double	readDoubleEntry( const TQString &, double def = 0, bool * = nullptr );
+    bool	readBoolEntry( const TQString &, bool def = false, bool * = nullptr );
 
     //### make those non-inlined in 4.0
-    TQStringList readListEntry( const TQString &key, bool *ok = 0 ) const
+    TQStringList readListEntry( const TQString &key, bool *ok = nullptr ) const
     {
 	TQSettings *that = (TQSettings*)this;
 	return that->readListEntry( key, ok );
     }
-    TQStringList readListEntry( const TQString &key, const TQChar& sep, bool *ok = 0 ) const
+    TQStringList readListEntry( const TQString &key, const TQChar& sep, bool *ok = nullptr ) const
     {
 	TQSettings *that = (TQSettings*)this;
 	return that->readListEntry( key, sep, ok );
     }
     TQString	readEntry( const TQString &key, const TQString &def = TQString::null,
-			   bool *ok = 0 ) const
+			   bool *ok = nullptr ) const
     {
 	TQSettings *that = (TQSettings*)this;
 	return that->readEntry( key, def, ok );
     }
-    int		readNumEntry( const TQString &key, int def = 0, bool *ok = 0 ) const
+    int		readNumEntry( const TQString &key, int def = 0, bool *ok = nullptr ) const
     {
 	TQSettings *that = (TQSettings*)this;
 	return that->readNumEntry( key, def, ok );
     }
 
-    double	readDoubleEntry( const TQString &key, double def = 0, bool *ok = 0 ) const
+    double	readDoubleEntry( const TQString &key, double def = 0, bool *ok = nullptr ) const
     {
 	TQSettings *that = (TQSettings*)this;
 	return that->readDoubleEntry( key, def, ok );
     }
-    bool	readBoolEntry( const TQString &key, bool def = false, bool *ok = 0 ) const
+    bool	readBoolEntry( const TQString &key, bool def = false, bool *ok = nullptr ) const
     {
 	TQSettings *that = (TQSettings*)this;
 	return that->readBoolEntry( key, def, ok );

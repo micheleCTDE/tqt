@@ -733,7 +733,7 @@ TQ_LONG TQSocketDevice::waitForMore( int msecs, bool *timeout ) const
     tv.tv_sec = msecs / 1000;
     tv.tv_usec = (msecs % 1000) * 1000;
 
-    int rv = select( fd+1, &fds, 0, 0, msecs < 0 ? 0 : &tv );
+    int rv = select( fd+1, &fds, nullptr, nullptr, msecs < 0 ? nullptr : &tv );
 
     if ( rv < 0 )
 	return -1;
@@ -759,7 +759,7 @@ TQ_LONG TQSocketDevice::waitForMore( int msecs, bool *timeout ) const
 TQ_LONG TQSocketDevice::readBlock( char *data, TQ_ULONG maxlen )
 {
 #if defined(QT_CHECK_NULL)
-    if ( data == 0 && maxlen != 0 ) {
+    if ( !data && maxlen != 0 ) {
 	tqWarning( "TQSocketDevice::readBlock: Null pointer error" );
     }
 #endif
@@ -849,7 +849,7 @@ TQ_LONG TQSocketDevice::readBlock( char *data, TQ_ULONG maxlen )
 */
 TQ_LONG TQSocketDevice::writeBlock( const char *data, TQ_ULONG len )
 {
-    if ( data == 0 && len != 0 ) {
+    if ( !data && len != 0 ) {
 #if defined(QT_CHECK_NULL) || defined(TQSOCKETDEVICE_DEBUG)
 	tqWarning( "TQSocketDevice::writeBlock: Null pointer error" );
 #endif
@@ -944,7 +944,7 @@ TQ_LONG TQSocketDevice::writeBlock( const char * data, TQ_ULONG len,
 	return -1; // for now - later we can do t/tcp
     }
 
-    if ( data == 0 && len != 0 ) {
+    if ( !data && len != 0 ) {
 #if defined(QT_CHECK_NULL) || defined(TQSOCKETDEVICE_DEBUG)
 	tqWarning( "TQSocketDevice::sendBlock: Null pointer error" );
 #endif

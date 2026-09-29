@@ -51,7 +51,7 @@ class TQ_EXPORT TQVBox : public TQHBox
 {
     TQ_OBJECT
 public:
-    TQVBox( TQWidget* parent=0, const char* name=0, WFlags f=0 );
+    TQVBox( TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0 );
 
 private:	// Disabled copy constructor and operator=
 #if defined(TQ_DISABLE_COPY)

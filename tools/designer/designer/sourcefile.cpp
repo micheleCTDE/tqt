@@ -45,11 +45,11 @@
 #include <stdlib.h>
 
 SourceFile::SourceFile( const TQString &fn, bool temp, Project *p )
-    : filename( fn ), ed( 0 ), fileNameTemp( temp ),
-      timeStamp( 0, p->makeAbsolute( fn ) ), pro( p ), pkg( false )
+    : filename( fn ), ed( nullptr ), fileNameTemp( temp ),
+      timeStamp( nullptr, p->makeAbsolute( fn ) ), pro( p ), pkg( false )
       , accepted( true )
 {
-    iface = 0;
+    iface = nullptr;
     
     if ( !temp )
 	accepted = checkFileName( true );

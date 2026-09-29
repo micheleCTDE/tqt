@@ -342,7 +342,7 @@
 class TQComboBoxPopup : public TQPopupMenu
 {
 public:
-    TQComboBoxPopup( TQWidget *parent=0, const char *name=0 )
+    TQComboBoxPopup( TQWidget *parent=nullptr, const char *name=nullptr )
 	: TQPopupMenu( parent, name )
     {
     }
@@ -382,7 +382,7 @@ void TQComboBoxPopupItem::paint( TQPainter* p, const TQColorGroup&, bool,
 class TQComboBoxData
 {
 public:
-    TQComboBoxData( TQComboBox *cb ): ed( 0 ), usingLBox( false ), pop( 0 ), lBox( 0 ), combo( cb )
+    TQComboBoxData( TQComboBox *cb ): ed( nullptr ), usingLBox( false ), pop( nullptr ), lBox( nullptr ), combo( cb )
     {
 	duplicatesEnabled = true;
 	cb->setSizePolicy( TQSizePolicy( TQSizePolicy::Minimum, TQSizePolicy::Fixed ) );
@@ -432,7 +432,7 @@ void TQComboBoxData::updateLinedGeometry()
     TQRect r = TQStyle::visualRect( combo->style().querySubControlMetrics(TQStyle::CC_ComboBox, combo,
 								       TQStyle::SC_ComboBoxEditField), combo );
 
-    const TQPixmap *pix = current < combo->count() ? combo->pixmap( current ) : 0;
+    const TQPixmap *pix = current < combo->count() ? combo->pixmap( current ) : nullptr;
     if ( pix && pix->width() < r.width() )
 	r.setLeft( r.left() + pix->width() + 4 );
     if ( r != ed->geometry() )
@@ -528,7 +528,7 @@ TQComboBox::TQComboBox( TQWidget *parent, const char *name )
     } else {
 	setUpListBox();
     }
-    d->ed                    = 0;
+    d->ed                    = nullptr;
     d->current               = 0;
     d->maxCount              = INT_MAX;
     d->sizeLimit	     = 10;
@@ -585,7 +585,7 @@ TQComboBox::TQComboBox( bool rw, TQWidget *parent, const char *name )
 
     setFocusPolicy( StrongFocus );
 
-    d->ed = 0;
+    d->ed = nullptr;
     if ( rw )
 	setUpLineEdit();
     setBackgroundMode( PaletteButton, PaletteBase );
@@ -650,7 +650,7 @@ void TQComboBox::insertStrList( const TQStrList *list, int index )
 {
     if ( !list ) {
 #if defined(QT_CHECK_NULL)
-	Q_ASSERT( list != 0 );
+	Q_ASSERT( list );
 #endif
 	return;
     }
@@ -727,14 +727,14 @@ void TQComboBox::insertStrList( const char **strings, int numStrings, int index)
 {
     if ( !strings ) {
 #if defined(QT_CHECK_NULL)
-	Q_ASSERT( strings != 0 );
+	Q_ASSERT( strings );
 #endif
 	return;
     }
     if ( index < 0 )
 	index = count();
     int i = 0;
-    while ( (numStrings<0 && strings[i]!=0) || i<numStrings ) {
+    while ( (numStrings<0 && strings[i]) || i<numStrings ) {
 	if ( d->usingListBox() )
 	    d->listBox()->insertItem( TQString::fromLatin1(strings[i]), index );
 	else
@@ -968,7 +968,7 @@ TQString TQComboBox::text( int index ) const
 const TQPixmap *TQComboBox::pixmap( int index ) const
 {
     if ( !checkIndex( "pixmap", name(), count(), index ) )
-	return 0;
+	return nullptr;
     if ( d->usingListBox() )
 	return d->listBox()->pixmap( index );
     else
@@ -1625,7 +1625,7 @@ void TQComboBox::popup()
 	lb->raise();
 	bool block = lb->signalsBlocked();
 	lb->blockSignals( true );
-	TQListBoxItem* currentLBItem = 0;
+	TQListBoxItem* currentLBItem = nullptr;
 	if ( editable() && currentText() != text( currentItem() ) )
 	    currentLBItem = lb->findItem( currentText() );
 
@@ -2092,7 +2092,7 @@ void TQComboBox::setValidator( const TQValidator * v )
 
 const TQValidator * TQComboBox::validator() const
 {
-    return d && d->ed ? d->ed->validator() : 0;
+    return d && d->ed ? d->ed->validator() : nullptr;
 }
 
 
@@ -2103,7 +2103,7 @@ const TQValidator * TQComboBox::validator() const
 void TQComboBox::clearValidator()
 {
     if ( d && d->ed )
-	d->ed->setValidator( 0 );
+	d->ed->setValidator( nullptr );
 }
 
 
@@ -2125,7 +2125,7 @@ void TQComboBox::setListBox( TQListBox * newListBox )
 	delete d->listBox();
     } else {
 	delete d->popup();
-        d->setPopupMenu(0, false);
+        d->setPopupMenu(nullptr, false);
     }
 
     newListBox->reparent( this, WType_Popup, TQPoint(0,0), false );
@@ -2155,7 +2155,7 @@ void TQComboBox::setListBox( TQListBox * newListBox )
 
 TQListBox * TQComboBox::listBox() const
 {
-    return d && d->usingListBox() ? d->listBox() : 0;
+    return d && d->usingListBox() ? d->listBox() : nullptr;
 }
 
 /*!
@@ -2232,7 +2232,7 @@ void TQComboBox::styleChange( TQStyle& s )
 
 bool TQComboBox::editable() const
 {
-    return d->ed != 0;
+    return d->ed;
 }
 
 void TQComboBox::setEditable( bool y )
@@ -2248,7 +2248,7 @@ void TQComboBox::setEditable( bool y )
 	    setEditText( currentText() );
     } else {
 	delete d->ed;
-	d->ed = 0;
+	d->ed = nullptr;
     }
 
     setFocusPolicy( StrongFocus );
@@ -2289,7 +2289,7 @@ void TQComboBox::setLineEdit( TQLineEdit *edit )
 {
     if ( !edit ) {
 #if defined(QT_CHECK_NULL)
-	Q_ASSERT( edit != 0 );
+	Q_ASSERT( edit );
 #endif
 	return;
     }

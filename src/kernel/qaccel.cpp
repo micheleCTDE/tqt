@@ -142,7 +142,7 @@
 
 struct TQAccelItem {				// internal accelerator item
     TQAccelItem( const TQKeySequence &k, int i )
-	{ key=k; id=i; enabled=true; signal=0; }
+	{ key=k; id=i; enabled=true; signal=nullptr; }
    ~TQAccelItem()	       { delete signal; }
     int		    id;
     TQKeySequence    key;
@@ -179,7 +179,7 @@ public:
 
 private:
     TQAccelManager():currentState(TQt::NoMatch), clash(-1) { self_ptr = this; }
-    ~TQAccelManager() { self_ptr = 0; }
+    ~TQAccelManager() { self_ptr = nullptr; }
 
     bool correctSubWindow( TQWidget *w, TQAccelPrivate* d );
     SequenceMatch match( TQKeyEvent* e, TQAccelItem* item, TQKeySequence& temp );
@@ -191,7 +191,7 @@ private:
     TQKeySequence intermediate;
     int clash;
 };
-TQAccelManager* TQAccelManager::self_ptr = 0;
+TQAccelManager* TQAccelManager::self_ptr = nullptr;
 
 bool TQ_EXPORT tqt_tryAccelEvent( TQWidget* w, TQKeyEvent*  e){
     return TQAccelManager::self()->tryAccelEvent( w, e );
@@ -393,7 +393,7 @@ bool TQAccelManager::dispatchAccelEvent( TQWidget* w, TQKeyEvent* e )
 {
 #ifndef TQT_NO_STATUSBAR
     // Needs to be declared and used here because of "goto doclash"
-    TQStatusBar* mainStatusBar = 0;
+    TQStatusBar* mainStatusBar = nullptr;
 #endif
 
     // Modifiers can NOT be accelerators...
@@ -403,12 +403,12 @@ bool TQAccelManager::dispatchAccelEvent( TQWidget* w, TQKeyEvent* e )
 
     SequenceMatch result = TQt::NoMatch;
     TQKeySequence tocheck, partial;
-    TQAccelPrivate* accel = 0;
-    TQAccelItem* item = 0;
-    TQAccelPrivate* firstaccel = 0;
-    TQAccelItem* firstitem = 0;
-    TQAccelPrivate* lastaccel = 0;
-    TQAccelItem* lastitem = 0;
+    TQAccelPrivate* accel = nullptr;
+    TQAccelItem* item = nullptr;
+    TQAccelPrivate* firstaccel = nullptr;
+    TQAccelItem* firstitem = nullptr;
+    TQAccelPrivate* lastaccel = nullptr;
+    TQAccelItem* lastitem = nullptr;
     
     TQKeyEvent pe = *e;
     int n = -1;
@@ -460,7 +460,7 @@ bool TQAccelManager::dispatchAccelEvent( TQWidget* w, TQKeyEvent* e )
     } while ( hasShift-- && !matchFound && !identicalDisabled );
 
 #ifndef TQT_NO_STATUSBAR
-    mainStatusBar = (TQStatusBar*) w->topLevelWidget()->child( 0, "TQStatusBar" );
+    mainStatusBar = (TQStatusBar*) w->topLevelWidget()->child( nullptr, "TQStatusBar" );
 #endif
     if ( n < 0 ) { // no match found
 	currentState = partial.count() ? PartialMatch : NoMatch;
@@ -503,7 +503,7 @@ bool TQAccelManager::dispatchAccelEvent( TQWidget* w, TQKeyEvent* e )
  doclash: // found more than one match
 #ifndef TQT_NO_STATUSBAR
     if ( !mainStatusBar ) // if "goto doclash", we need to get statusbar again.
-	mainStatusBar = (TQStatusBar*) w->topLevelWidget()->child( 0, "TQStatusBar" );
+	mainStatusBar = (TQStatusBar*) w->topLevelWidget()->child( nullptr, "TQStatusBar" );
 #endif
 
     TQString message = TQAccel::tr( "Ambiguous \"%1\" not handled" ).arg( (TQString)tocheck );

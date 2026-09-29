@@ -21,7 +21,7 @@ class QT_WIDGET_PLUGIN_EXPORT FileChooser : public TQWidget
     TQ_PROPERTY( TQString fileName READ fileName WRITE setFileName )
 
 public:
-    FileChooser( TQWidget *parent = 0, const char *name = 0);
+    FileChooser( TQWidget *parent = nullptr, const char *name = nullptr);
 
     enum Mode { File, Directory };
 

@@ -44,7 +44,7 @@ ListDnd::ListDnd( TQScrollView * eventSource, const char * name )
     src->installEventFilter( this );
     src->viewport()->installEventFilter( this );
 
-    line = new TQWidget( src->viewport(), 0, TQt::WStyle_NoBorder | WStyle_StaysOnTop );
+    line = new TQWidget( src->viewport(), nullptr, TQt::WStyle_NoBorder | WStyle_StaysOnTop );
     line->setBackgroundColor( TQt::black );
     line->resize( src->viewport()->width(), 2 );
     line->hide();

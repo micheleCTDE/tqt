@@ -1825,7 +1825,7 @@ static bool indic_shape(TQShaperItem *item)
     if (openType)
         openType->selectScript(item->script, indic_features);
 #else
-    TQOpenType *openType = 0;
+    TQOpenType *openType = nullptr;
 #endif
     unsigned short *logClusters = item->log_clusters;
 
@@ -1912,14 +1912,14 @@ static void thaiWordBreaks(const TQChar *string, const int len, TQCharAttributes
 #ifndef TQT_NO_TEXTCODEC
     typedef int (*th_brk_def)(const char*, int[], int);
     static TQTextCodec *thaiCodec = TQTextCodec::codecForMib(2259);
-    static th_brk_def th_brk = 0;
+    static th_brk_def th_brk = nullptr;
 
 #ifndef TQT_NO_LIBRARY
     /* load libthai dynamically */
     if (!th_brk && thaiCodec) {
         th_brk = (th_brk_def)TQLibrary::resolve("thai", "th_brk");
         if (!th_brk)
-            thaiCodec = 0;
+            thaiCodec = nullptr;
     }
 #endif
 
@@ -2143,9 +2143,9 @@ static bool tibetan_shape(TQShaperItem *item)
 #ifndef TQT_NO_XFTFREETYPE
     TQOpenType *openType = item->font->openType();
     if (openType && !openType->supportsScript(item->script))
-        openType = 0;
+        openType = nullptr;
 #else
-    TQOpenType *openType = 0;
+    TQOpenType *openType = nullptr;
 #endif
     unsigned short *logClusters = item->log_clusters;
 
@@ -2775,9 +2775,9 @@ static bool khmer_shape(TQShaperItem *item)
 #ifndef TQT_NO_XFTFREETYPE
     TQOpenType *openType = item->font->openType();
     if (openType && !openType->supportsScript(item->script))
-        openType = 0;
+        openType = nullptr;
 #else
-    TQOpenType *openType = 0;
+    TQOpenType *openType = nullptr;
 #endif
     unsigned short *logClusters = item->log_clusters;
 
@@ -3285,9 +3285,9 @@ static bool myanmar_shape(TQShaperItem *item)
 #ifndef TQT_NO_XFTFREETYPE
     TQOpenType *openType = item->font->openType();
     if (openType && !openType->supportsScript(item->script))
-        openType = 0;
+        openType = nullptr;
 #else
-    TQOpenType *openType = 0;
+    TQOpenType *openType = nullptr;
 #endif
     unsigned short *logClusters = item->log_clusters;
 
@@ -3563,11 +3563,11 @@ static bool hangul_shape(TQShaperItem *item)
 #ifndef TQT_NO_XFTFREETYPE
         TQOpenType *openType = item->font->openType();
         if (openType && !openType->supportsScript(item->script))
-            openType = 0;
+            openType = nullptr;
         if (openType)
             openType->selectScript(TQFont::Hangul, hangul_features);
 #else
-        TQOpenType *openType = 0;
+        TQOpenType *openType = nullptr;
 #endif
 
         unsigned short *logClusters = item->log_clusters;
@@ -3637,33 +3637,33 @@ static void hangul_attributes(int script, const TQString &text, int from, int le
 
 const q_scriptEngine scriptEngines[] = {
 	// Latin,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Greek,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Cyrillic,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Armenian,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Georgian,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Runic,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Ogham,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// SpacingModifiers,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// CombiningMarks,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 
 	// // Middle Eastern Scripts
 	// Hebrew,
-    { hebrew_shape, 0 },
+    { hebrew_shape, nullptr },
 	// Arabic,
-    { arabic_shape, 0 },
+    { arabic_shape, nullptr },
 	// Syriac,
-    { syriac_shape, 0 },
+    { syriac_shape, nullptr },
 	// Thaana,
-    { thaana_shape, 0 },
+    { thaana_shape, nullptr },
 
 	// // South and Southeast Asian Scripts
 	// Devanagari,
@@ -3689,7 +3689,7 @@ const q_scriptEngine scriptEngines[] = {
 	// Thai,
     { basic_shape, thai_attributes },
 	// Lao,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Tibetan,
     { tibetan_shape, tibetan_attributes },
 	// Myanmar,
@@ -3699,62 +3699,62 @@ const q_scriptEngine scriptEngines[] = {
 
 	// // East Asian Scripts
 	// Han,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Hiragana,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Katakana,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Hangul,
     { hangul_shape, hangul_attributes },
 	// Bopomofo,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Yi,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 
 	// // Additional Scripts
 	// Ethiopic,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Cherokee,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// CanadianAboriginal,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Mongolian,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 
 	// // Symbols
 	// CurrencySymbols,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// LetterlikeSymbols,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// NumberForms,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// MathematicalOperators,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// TechnicalSymbols,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// GeometricSymbols,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// MiscellaneousSymbols,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// EnclosedAndSquare,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 	// Braille,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
 
 	// Unicode,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
     //Tagalog,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
     //Hanunoo,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
     //Buhid,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
     //Tagbanwa,
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
     // KatakanaHalfWidth
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
     // Limbu
-    { basic_shape, 0 },
+    { basic_shape, nullptr },
     // TaiLe
-    { basic_shape, 0 }
+    { basic_shape, nullptr }
 };

@@ -52,11 +52,11 @@ class TQ_EXPORT TQSignal : public TQObject
     TQ_OBJECT
 
 public:
-    TQSignal( TQObject *parent=0, const char *name=0 );
+    TQSignal( TQObject *parent=nullptr, const char *name=nullptr );
     ~TQSignal();
 
     bool	connect( const TQObject *receiver, const char *member );
-    bool	disconnect( const TQObject *receiver, const char *member=0 );
+    bool	disconnect( const TQObject *receiver, const char *member=nullptr );
 
     void	activate();
 

@@ -58,7 +58,7 @@ class TQSqlSelectCursorPrivate;
 class TQM_EXPORT_SQL TQSqlSelectCursor : public TQSqlCursor
 {
 public:
-    TQSqlSelectCursor( const TQString& query = TQString::null, TQSqlDatabase* db = 0 );
+    TQSqlSelectCursor( const TQString& query = TQString::null, TQSqlDatabase* db = nullptr );
     TQSqlSelectCursor( const TQSqlSelectCursor& other );
     ~TQSqlSelectCursor();
     bool exec( const TQString& query );
@@ -76,10 +76,10 @@ protected:
     void clear() {}
     void setGenerated( const TQString&, bool ) {}
     void setGenerated( int, bool ) {}
-    TQSqlRecord*	editBuffer( bool = false ) { return 0; }
-    TQSqlRecord*	primeInsert() { return 0; }
-    TQSqlRecord*	primeUpdate() { return 0; }
-    TQSqlRecord*	primeDelete() { return 0; }
+    TQSqlRecord*	editBuffer( bool = false ) { return nullptr; }
+    TQSqlRecord*	primeInsert() { return nullptr; }
+    TQSqlRecord*	primeUpdate() { return nullptr; }
+    TQSqlRecord*	primeDelete() { return nullptr; }
     int	insert( bool = true ) { return 0; }
     int	update( bool = true ) { return 0; }
     int	del( bool = true ) { return 0; }

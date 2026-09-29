@@ -18,7 +18,7 @@ void CppProjectSettings::reInit( TQUnknownInterface *iface )
     comboDefines->setCurrentItem( 0 );
     comboInclude->setCurrentItem( 0 );
     
-    DesignerInterface *dIface = 0;
+    DesignerInterface *dIface = nullptr;
     iface->queryInterface( IID_Designer, (TQUnknownInterface**)&dIface );
     if ( !dIface )
 	return;
@@ -49,7 +49,7 @@ void CppProjectSettings::reInit( TQUnknownInterface *iface )
 
 void CppProjectSettings::save( TQUnknownInterface *iface )
 {
-    DesignerInterface *dIface = 0;
+    DesignerInterface *dIface = nullptr;
     iface->queryInterface( IID_Designer, (TQUnknownInterface**)&dIface );
     if ( !dIface )
 	return;

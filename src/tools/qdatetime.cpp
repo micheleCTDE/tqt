@@ -75,7 +75,7 @@ static const char * const qt_shortMonthNames[] = {
  *****************************************************************************/
 
 // Replaces tokens by their value. See TQDateTime::toString() for a list of valid tokens
-static TQString getFmtString( const TQString& f, const TQTime* dt = 0, const TQDate* dd = 0, bool am_pm = false )
+static TQString getFmtString( const TQString& f, const TQTime* dt = nullptr, const TQDate* dd = nullptr, bool am_pm = false )
 {
     if ( f.isEmpty() )
 	return TQString::null;
@@ -146,7 +146,7 @@ static TQString getFmtString( const TQString& f, const TQTime* dt = 0, const TQD
 }
 
 // Parses the format string and uses getFmtString to get the values for the tokens. Ret
-static TQString fmtDateTime( const TQString& f, const TQTime* dt = 0, const TQDate* dd = 0 )
+static TQString fmtDateTime( const TQString& f, const TQTime* dt = nullptr, const TQDate* dd = nullptr )
 {
     if ( f.isEmpty() ) {
 	return TQString::null;
@@ -486,7 +486,7 @@ int TQDate::weekNumber( int *yearNumber ) const
 	--year;
 	yday += leapYear(year) ? 366 : 365;
     }
-    if (yearNumber != 0)
+    if (yearNumber)
     	*yearNumber = year;
     return w;
 }
@@ -828,7 +828,7 @@ TQString TQDate::toString( TQt::DateFormat f ) const
 */
 TQString TQDate::toString( const TQString& format ) const
 {
-    return fmtDateTime( format, 0, this );
+    return fmtDateTime( format, nullptr, this );
 }
 #endif //TQT_NO_DATESTRING
 
@@ -1475,7 +1475,7 @@ TQString TQTime::toString( TQt::DateFormat f ) const
 */
 TQString TQTime::toString( const TQString& format ) const
 {
-    return fmtDateTime( format, this, 0 );
+    return fmtDateTime( format, this, nullptr );
 }
 #endif //TQT_NO_DATESTRING
 /*!
@@ -1725,7 +1725,7 @@ bool TQTime::currentTime( TQTime *ct, TQt::TimeSpec ts )
 #elif defined(Q_OS_UNIX)
     // posix compliant system
     struct timeval tv;
-    gettimeofday( &tv, 0 );
+    gettimeofday( &tv, nullptr );
     time_t ltime = tv.tv_sec;
     tm *t;
 
@@ -2040,7 +2040,7 @@ void TQDateTime::setTime_t( time_t secsSince1Jan1970UTC )
 void TQDateTime::setTime_t( time_t secsSince1Jan1970UTC, TQt::TimeSpec ts )
 {
     time_t tmp = secsSince1Jan1970UTC;
-    tm *brokenDown = 0;
+    tm *brokenDown = nullptr;
 
 #if defined(Q_OS_UNIX) && defined(TQT_THREAD_SUPPORT) && defined(_POSIX_THREAD_SAFE_FUNCTIONS)
     // posix compliant system

@@ -57,9 +57,9 @@ public:
     TQUrlOperatorPrivate()
     {
 	oldOps.setAutoDelete( false );
-	networkProtocol = 0;
+	networkProtocol = nullptr;
 	nameFilter = "*";
-	currPut = 0;
+	currPut = nullptr;
     }
 
     ~TQUrlOperatorPrivate()
@@ -328,10 +328,10 @@ TQUrlOperator::TQUrlOperator( const TQUrlOperator& url )
     d = new TQUrlOperatorPrivate;
     *d = *url.d;
 
-    d->networkProtocol = 0;
+    d->networkProtocol = nullptr;
     getNetworkProtocol();
     d->nameFilter = "*";
-    d->currPut = 0;
+    d->currPut = nullptr;
 }
 
 /*!
@@ -351,9 +351,9 @@ TQUrlOperator::TQUrlOperator( const TQUrlOperator& url, const TQString& relUrl, 
     if ( relUrl == "." )
 	*d = *url.d;
 
-    d->networkProtocol = 0;
+    d->networkProtocol = nullptr;
     getNetworkProtocol();
-    d->currPut = 0;
+    d->currPut = nullptr;
 }
 
 /*!
@@ -421,7 +421,7 @@ const TQNetworkOperation *TQUrlOperator::startOperation( TQNetworkOperation *op 
     op->setErrorCode( (int)TQNetworkProtocol::ErrUnsupported );
     emit finished( op );
     deleteOperation( op );
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -447,7 +447,7 @@ const TQNetworkOperation *TQUrlOperator::startOperation( TQNetworkOperation *op 
 const TQNetworkOperation *TQUrlOperator::listChildren()
 {
     if ( !checkValid() )
-	return 0;
+	return nullptr;
 
     TQNetworkOperation *res = new TQNetworkOperation( TQNetworkProtocol::OpListChildren, TQString::null, TQString::null, TQString::null );
     return startOperation( res );
@@ -476,7 +476,7 @@ const TQNetworkOperation *TQUrlOperator::listChildren()
 const TQNetworkOperation *TQUrlOperator::mkdir( const TQString &dirname )
 {
     if ( !checkValid() )
-	return 0;
+	return nullptr;
 
     TQNetworkOperation *res = new TQNetworkOperation( TQNetworkProtocol::OpMkDir, dirname, TQString::null, TQString::null );
     return startOperation( res );
@@ -504,7 +504,7 @@ const TQNetworkOperation *TQUrlOperator::mkdir( const TQString &dirname )
 const TQNetworkOperation *TQUrlOperator::remove( const TQString &filename )
 {
     if ( !checkValid() )
-	return 0;
+	return nullptr;
 
     TQNetworkOperation *res = new TQNetworkOperation( TQNetworkProtocol::OpRemove, filename, TQString::null, TQString::null );
     return startOperation( res );
@@ -532,7 +532,7 @@ const TQNetworkOperation *TQUrlOperator::remove( const TQString &filename )
 const TQNetworkOperation *TQUrlOperator::rename( const TQString &oldname, const TQString &newname )
 {
     if ( !checkValid() )
-	return 0;
+	return nullptr;
 
     TQNetworkOperation *res = new TQNetworkOperation( TQNetworkProtocol::OpRename, oldname, newname, TQString::null );
     return startOperation( res );
@@ -781,7 +781,7 @@ const TQNetworkOperation *TQUrlOperator::get( const TQString &location )
 	u = TQUrl( *this, location );
 
     if ( !u.isValid() )
-	return 0;
+	return nullptr;
 
     if ( !d->networkProtocol ) {
 	setProtocol( u.protocol() );
@@ -838,7 +838,7 @@ const TQNetworkOperation *TQUrlOperator::put( const TQByteArray &data, const TQS
 	u = TQUrl( *this, location );
 
     if ( !u.isValid() )
-	return 0;
+	return nullptr;
 
     if ( !d->networkProtocol ) {
 	setProtocol( u.protocol() );
@@ -929,7 +929,7 @@ void TQUrlOperator::getNetworkProtocol()
     delete d->networkProtocol;
     TQNetworkProtocol *p = TQNetworkProtocol::getNetworkProtocol( protocol() );
     if ( !p ) {
-	d->networkProtocol = 0;
+	d->networkProtocol = nullptr;
 	return;
     }
 
@@ -947,7 +947,7 @@ void TQUrlOperator::deleteNetworkProtocol()
 {
     if (d->networkProtocol) {
         d->networkProtocol->deleteLater();
-        d->networkProtocol = 0;
+        d->networkProtocol = nullptr;
     }
 }
 
@@ -1011,7 +1011,7 @@ TQUrlOperator& TQUrlOperator::operator=( const TQUrlOperator &url )
     d->getOpGetProtMap = getOpGetProtMap;
     d->getOpRemoveOpMap = getOpRemoveOpMap;
 
-    d->networkProtocol = 0;
+    d->networkProtocol = nullptr;
     getNetworkProtocol();
     return *this;
 }
@@ -1168,7 +1168,7 @@ void TQUrlOperator::stop()
     if ( d->currPut ) {
 	d->currPut->stop();
 	delete (TQNetworkProtocol *) d->currPut;
-	d->currPut = 0;
+	d->currPut = nullptr;
     }
     d->waitingCopies.clear();
     if ( d->networkProtocol )

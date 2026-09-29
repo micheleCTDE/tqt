@@ -100,7 +100,7 @@ class TQValueListIterator
     /**
      * Functions
      */
-    TQValueListIterator() : node( 0 ) {}
+    TQValueListIterator() : node( nullptr ) {}
     TQValueListIterator( NodePtr p ) : node( p ) {}
     TQValueListIterator( const TQValueListIterator<T>& it ) : node( it.node ) {}
 
@@ -176,7 +176,7 @@ class TQValueListConstIterator
     /**
      * Functions
      */
-    TQValueListConstIterator() : node( 0 ) {}
+    TQValueListConstIterator() : node( nullptr ) {}
     TQValueListConstIterator( NodePtr p ) : node( p ) {}
     TQValueListConstIterator( const TQValueListConstIterator<T>& it ) : node( it.node ) {}
     TQValueListConstIterator( const TQValueListIterator<T>& it ) : node( it.node ) {}

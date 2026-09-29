@@ -24,7 +24,7 @@ class MovieScreen : public TQFrame {
     TQSize sh;
 
 public:
-    MovieScreen(const char* fname, TQMovie m, TQWidget* p=0, const char* name=0, WFlags f=0) :
+    MovieScreen(const char* fname, TQMovie m, TQWidget* p=nullptr, const char* name=nullptr, WFlags f=0) :
         TQFrame(p, name, f),
 	sh(100,100)
     {
@@ -82,7 +82,7 @@ protected:
 
         // The on-screen display
 
-        const char* message = 0;
+        const char* message = nullptr;
 
         if (movie.paused()) {
             message = "PAUSED";
@@ -197,7 +197,7 @@ private slots:
 class MoviePlayer : public TQVBox {
     MovieScreen* movie;
 public:
-    MoviePlayer(const char* fname, TQMovie m, TQWidget* p=0, const char* name=0, WFlags f=0) :
+    MoviePlayer(const char* fname, TQMovie m, TQWidget* p=nullptr, const char* name=nullptr, WFlags f=0) :
 	TQVBox(p,name,f)
     {
 	movie = new MovieScreen(fname, m, this);
@@ -244,7 +244,7 @@ MovieStarter::MovieStarter(const char *dir)
 void MovieStarter::startMovie(const TQString& filename)
 {
     if ( filename ) // Start a new movie - have it delete when closed.
-	(new MoviePlayer( filename, TQMovie(filename), 0, 0,
+	(new MoviePlayer( filename, TQMovie(filename), nullptr, nullptr,
 			       WDestructiveClose))->show();
 }
 
@@ -270,10 +270,10 @@ int main(int argc, char **argv)
 	    if ( TQString(argv[arg]) == "-i" )
 		gui = !gui;
 	    else if ( gui )
-		(void)new MoviePlayer(argv[arg], TQMovie(argv[arg]), 0, 0,
+		(void)new MoviePlayer(argv[arg], TQMovie(argv[arg]), nullptr, nullptr,
 				      TQt::WDestructiveClose);
 	    else
-		(void)new MovieScreen(argv[arg], TQMovie(argv[arg]), 0, 0,
+		(void)new MovieScreen(argv[arg], TQMovie(argv[arg]), nullptr, nullptr,
 				      TQt::WDestructiveClose);
 	}
         TQObject::connect(tqApp, TQ_SIGNAL(lastWindowClosed()), tqApp, TQ_SLOT(quit()));

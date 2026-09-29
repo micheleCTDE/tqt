@@ -38,7 +38,7 @@
 PreferenceInterfaceImpl::PreferenceInterfaceImpl( TQUnknownInterface *outer )
     : parent( outer ),
       ref( 0 ),
-      cppEditorSyntax( 0 )
+      cppEditorSyntax( nullptr )
 {
 }
 
@@ -67,7 +67,7 @@ TQRESULT PreferenceInterfaceImpl::queryInterface( const TQUuid &uuid, TQUnknownI
     if ( parent )
 	return parent->queryInterface( uuid, iface );
 
-    *iface = 0;
+    *iface = nullptr;
     if ( uuid == IID_QUnknown )
 	*iface = (TQUnknownInterface*)this;
     else if ( uuid == IID_Preference )
@@ -82,11 +82,11 @@ TQRESULT PreferenceInterfaceImpl::queryInterface( const TQUuid &uuid, TQUnknownI
 PreferenceInterface::Preference *PreferenceInterfaceImpl::preference()
 {
     if ( !cppEditorSyntax ) {
-	cppEditorSyntax = new PreferencesBase( 0, "cppeditor_syntax" );
+	cppEditorSyntax = new PreferencesBase( nullptr, "cppeditor_syntax" );
 	( (PreferencesBase*)cppEditorSyntax )->setPath( "/Trolltech/CppEditor/" );
 	cppEditorSyntax->hide();
     }
-    Preference *pf = 0;
+    Preference *pf = nullptr;
     pf = new Preference;
     pf->tab = cppEditorSyntax;
     pf->title = "C++ Editor";

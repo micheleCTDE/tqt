@@ -79,7 +79,7 @@ bool TQUType_TQVariant::canConvertTo( TQUObject * /*o*/, TQUType * /*t*/ )
 
 bool TQUType_TQVariant::convertFrom( TQUObject *o, TQUType *t )
 {
-    TQVariant *var = 0;
+    TQVariant *var = nullptr;
     if ( isEqual( o->type, &static_QUType_TQString ) )
 	var = new TQVariant( static_QUType_TQString.get( o ) );
     else if ( isEqual( o->type, &static_QUType_int ) )
@@ -107,7 +107,7 @@ bool TQUType_TQVariant::convertTo( TQUObject * /*o*/, TQUType * /*t*/ )
 void TQUType_TQVariant::clear( TQUObject *o )
 {
     delete (TQVariant*)o->payload.ptr;
-    o->payload.ptr = 0;
+    o->payload.ptr = nullptr;
 }
 
 int TQUType_TQVariant::serializeTo( TQUObject *, TQUBuffer * )

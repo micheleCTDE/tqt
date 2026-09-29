@@ -79,8 +79,8 @@ public:
     static TQPluginManager<TQStyleFactoryInterface> *manager;
 };
 
-static TQStyleFactoryPrivate *instance = 0;
-TQPluginManager<TQStyleFactoryInterface> *TQStyleFactoryPrivate::manager = 0;
+static TQStyleFactoryPrivate *instance = nullptr;
+TQPluginManager<TQStyleFactoryInterface> *TQStyleFactoryPrivate::manager = nullptr;
 
 TQStyleFactoryPrivate::TQStyleFactoryPrivate()
 : TQObject( tqApp )
@@ -91,9 +91,9 @@ TQStyleFactoryPrivate::TQStyleFactoryPrivate()
 TQStyleFactoryPrivate::~TQStyleFactoryPrivate()
 {
     delete manager;
-    manager = 0;
+    manager = nullptr;
 
-    instance = 0;
+    instance = nullptr;
 }
 
 #endif //TQT_NO_COMPONENT
@@ -122,7 +122,7 @@ TQStyleFactoryPrivate::~TQStyleFactoryPrivate()
 */
 TQStyle *TQStyleFactory::create( const TQString& key )
 {
-    TQStyle *ret = 0;
+    TQStyle *ret = nullptr;
     TQString style = key.lower();
 #ifndef TQT_NO_STYLE_WINDOWS
     if ( style == "windows" )

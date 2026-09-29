@@ -102,8 +102,8 @@ extern const char* tqt_xdnd_atom_to_str( Atom );
 
 static int clipboard_timeout = 5000; // 5s timeout on clipboard operations
 
-static TQWidget * owner = 0;
-static TQWidget *requestor = 0;
+static TQWidget * owner = nullptr;
+static TQWidget *requestor = nullptr;
 static bool inSelectionMode_obsolete = false; // ### remove 4.0
 static bool timer_event_clear = false;
 static int timer_id = 0;
@@ -122,15 +122,15 @@ static int capture_event_type = -1;
 static XEvent captured_event;
 
 class TQClipboardWatcher; // forward decl
-static TQClipboardWatcher *selection_watcher = 0;
-static TQClipboardWatcher *clipboard_watcher = 0;
+static TQClipboardWatcher *selection_watcher = nullptr;
+static TQClipboardWatcher *clipboard_watcher = nullptr;
 
 static void cleanup()
 {
     delete owner;
     delete requestor;
-    owner = 0;
-    requestor = 0;
+    owner = nullptr;
+    requestor = nullptr;
 }
 
 static
@@ -138,8 +138,8 @@ void setupOwner()
 {
     if ( owner )
 	return;
-    owner = new TQWidget( 0, "internal clipboard owner" );
-    requestor = new TQWidget(0, "internal clipboard requestor");
+    owner = new TQWidget( nullptr, "internal clipboard owner" );
+    requestor = new TQWidget(nullptr, "internal clipboard requestor");
     tqAddPostRoutine( cleanup );
 }
 
@@ -208,7 +208,7 @@ public:
 
 TQClipboardData::TQClipboardData()
 {
-    src = 0;
+    src = nullptr;
     timestamp = CurrentTime;
     tindex=0;
 }
@@ -220,23 +220,23 @@ void TQClipboardData::clear(bool destruct)
 {
     if(destruct)
 	delete src;
-    src = 0;
+    src = nullptr;
     timestamp = CurrentTime;
 }
 
 
-static TQClipboardData *internalCbData = 0;
-static TQClipboardData *internalSelData = 0;
+static TQClipboardData *internalCbData = nullptr;
+static TQClipboardData *internalSelData = nullptr;
 
 static void cleanupClipboardData()
 {
     delete internalCbData;
-    internalCbData = 0;
+    internalCbData = nullptr;
 }
 
 static TQClipboardData *clipboardData()
 {
-    if ( internalCbData == 0 ) {
+    if ( !internalCbData ) {
 	internalCbData = new TQClipboardData;
 	TQ_CHECK_PTR( internalCbData );
 	tqAddPostRoutine( cleanupClipboardData );
@@ -253,12 +253,12 @@ void tqt_clipboard_cleanup_mime_source(TQMimeSource *src)
 static void cleanupSelectionData()
 {
     delete internalSelData;
-    internalSelData = 0;
+    internalSelData = nullptr;
 }
 
 static TQClipboardData *selectionData()
 {
-    if (internalSelData == 0) {
+    if (!internalSelData) {
 	internalSelData = new TQClipboardData;
 	TQ_CHECK_PTR(internalSelData);
 	tqAddPostRoutine(cleanupSelectionData);
@@ -283,8 +283,8 @@ public:
 };
 
 typedef TQMap<Window,TQClipboardINCRTransaction*> TransactionMap;
-static TransactionMap *transactions = 0;
-static QX11EventFilter prev_x11_event_filter = 0;
+static TransactionMap *transactions = nullptr;
+static QX11EventFilter prev_x11_event_filter = nullptr;
 static int incr_timer_id = 0;
 
 static int tqt_xclb_transation_event_handler(XEvent *event)
@@ -340,7 +340,7 @@ TQClipboardINCRTransaction::~TQClipboardINCRTransaction(void)
     if (transactions->isEmpty()) {
 	VTQDEBUG("TQClipboard: no more INCR transations");
 	delete transactions;
-	transactions = 0;
+	transactions = nullptr;
 	(void)tqt_set_x11_event_filter(prev_x11_event_filter);
 
 	if (incr_timer_id != 0) {
@@ -387,7 +387,7 @@ int TQClipboardINCRTransaction::x11Event(XEvent *event)
 
 
 void TQClipboard::clear( Mode mode )
-{ setData(0, mode); }
+{ setData(nullptr, mode); }
 
 
 /*!
@@ -536,7 +536,7 @@ bool tqt_xclb_wait_for_event( Display *dpy, Window win, int type, XEvent *event,
 
         // process other clipboard events, since someone is probably requesting data from us
         XEvent e;
-        if (XCheckIfEvent(dpy, &e, checkForClipboardEvents, 0))
+        if (XCheckIfEvent(dpy, &e, checkForClipboardEvents, nullptr))
             tqApp->x11ProcessEvent(&e);
 
 	now = TQTime::currentTime();
@@ -552,7 +552,7 @@ bool tqt_xclb_wait_for_event( Display *dpy, Window win, int type, XEvent *event,
 	struct timeval usleep_tv;
 	usleep_tv.tv_sec = 0;
 	usleep_tv.tv_usec = 50000;
-	select(0, 0, 0, 0, &usleep_tv);
+	select(0, nullptr, nullptr, nullptr, &usleep_tv);
     } while ( started.msecsTo(now) < timeout );
 
     return false;
@@ -657,7 +657,7 @@ bool tqt_xclb_read_property( Display *dpy, Window win, Atom property,
  	    textprop.nitems = length;
  	    textprop.value = (unsigned char *) buffer->data();
 
- 	    char **list_ret = 0;
+ 	    char **list_ret = nullptr;
  	    int count;
 	    if ( XmbTextPropertyToTextList( dpy, &textprop, &list_ret,
 					    &count ) == Success &&
@@ -718,7 +718,7 @@ TQByteArray tqt_xclb_read_incremental_property( Display *dpy, Window win,
 	     event.xproperty.state != PropertyNewValue )
 	    continue;
 	if ( tqt_xclb_read_property(dpy, win, property, true, &tmp_buf,
-				   &length,0, 0, false) ) {
+				   &length,nullptr, nullptr, false) ) {
 	    if ( length == 0 ) {		// no more data, we're done
 		if ( nullterm ) {
 		    buf.resize( offset+1 );
@@ -746,7 +746,7 @@ TQByteArray tqt_xclb_read_incremental_property( Display *dpy, Window win,
     // timed out ... create a new requestor window, otherwise the requestor
     // could consider next request to be still part of this timed out request
     delete requestor;
-    requestor = new TQWidget( 0, "internal clipboard requestor" );
+    requestor = new TQWidget( nullptr, "internal clipboard requestor" );
 
     return TQByteArray();
 }
@@ -848,7 +848,7 @@ static Atom send_string_selection(TQClipboardData *d, Atom target, Window window
     }
 
     Atom xtarget = None;
-    const char *fmt = 0;
+    const char *fmt = nullptr;
     if (target == XA_STRING
 	|| (target == xa_text && TQTextCodec::codecForLocale()->mibEnum() == 4)) {
 	// the ICCCM states that STRING is latin1 plus newline and tab
@@ -1142,7 +1142,7 @@ bool TQClipboard::event( TQEvent *e )
 	    static Atom xa_multiple = *tqt_xdnd_str_to_atom("MULTIPLE");
 	    static Atom xa_timestamp = *tqt_xdnd_str_to_atom("TIMESTAMP");
 
-	    struct AtomPair { Atom target; Atom property; } *multi = 0;
+	    struct AtomPair { Atom target; Atom property; } *multi = nullptr;
 	    Atom multi_type = None;
 	    int multi_format = 0;
 	    int nmulti = 0;
@@ -1153,7 +1153,7 @@ bool TQClipboard::event( TQEvent *e )
 		TQByteArray multi_data;
 		if (req->property == None
 		    || !tqt_xclb_read_property(dpy, req->requestor, req->property,
-					      false, &multi_data, 0, &multi_type, &multi_format, 0)
+					      false, &multi_data, nullptr, &multi_type, &multi_format, 0)
 		    || multi_format != 32) {
 		    // MULTIPLE property not formatted correctly
 		    XSendEvent(dpy, req->requestor, False, NoEventMask, &event);
@@ -1273,9 +1273,9 @@ TQClipboardWatcher::TQClipboardWatcher( TQClipboard::Mode mode )
 TQClipboardWatcher::~TQClipboardWatcher()
 {
     if( selection_watcher == this )
-        selection_watcher = 0;
+        selection_watcher = nullptr;
     if( clipboard_watcher == this )
-        clipboard_watcher = 0;
+        clipboard_watcher = nullptr;
 }
 
 bool TQClipboardWatcher::empty() const
@@ -1296,7 +1296,7 @@ bool TQClipboardWatcher::empty() const
 const char* TQClipboardWatcher::format( int n ) const
 {
     if ( empty() )
-	return 0;
+	return nullptr;
 
     if (! formatList.count()) {
 	// get the list of targets from the current clipboard owner - we do this
@@ -1358,7 +1358,7 @@ const char* TQClipboardWatcher::format( int n ) const
 	return formatList[n];
     if (n == 0)
 	return "text/plain";
-    return 0;
+    return nullptr;
 }
 
 TQByteArray TQClipboardWatcher::encodedData( const char* fmt ) const
@@ -1391,7 +1391,7 @@ TQByteArray TQClipboardWatcher::encodedData( const char* fmt ) const
 		return TQByteArray( 0 );
 	    XGetGeometry(dpy,xpm, &r,&x,&y,&w,&h,&bw,&d);
 	    TQImageIO iio;
-	    GC gc = XCreateGC( dpy, xpm, 0, 0 );
+	    GC gc = XCreateGC( dpy, xpm, 0, nullptr );
 	    if ( d == 1 ) {
 		TQBitmap qbm(w,h);
 		XCopyArea(dpy,xpm,qbm.handle(),gc,0,0,w,h,0,0);
@@ -1449,7 +1449,7 @@ TQByteArray TQClipboardWatcher::getDataInFormat(Atom fmtatom) const
     XSelectInput(dpy, win, PropertyChangeMask);
 
     if ( tqt_xclb_read_property(dpy,win,tqt_selection_property,true,
-			       &buf,0,&type,0,false) ) {
+			       &buf,nullptr,&type,nullptr,false) ) {
 	if ( type == tqt_x_incr ) {
 	    int nbytes = buf.size() >= 4 ? *((int*)buf.data()) : 0;
 	    buf = tqt_xclb_read_incremental_property( dpy, win,
@@ -1477,7 +1477,7 @@ TQMimeSource* TQClipboard::data( Mode mode ) const
 #ifdef QT_CHECK_RANGE
 	tqWarning( "TQClipboard::data: invalid mode '%d'", mode );
 #endif // QT_CHECK_RANGE
-	return 0;
+	return nullptr;
     }
 
     if ( ! d->source() && ! timer_event_clear ) {

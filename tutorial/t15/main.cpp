@@ -70,7 +70,7 @@ int main( int argc, char **argv )
 
 	tqDebug( "[MainObject]    thread: %p event loop: %p", TQThread::currentThreadObject(), TQApplication::eventLoop() );
 
-	TQPushButton hello( "Exit", 0 );
+	TQPushButton hello( "Exit", nullptr );
 	hello.resize( 100, 30 );
 
 	MainObject mainobject;

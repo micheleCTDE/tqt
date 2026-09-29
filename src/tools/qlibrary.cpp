@@ -62,7 +62,7 @@
 #endif
 
 TQLibraryPrivate::TQLibraryPrivate( TQLibrary *lib )
-    : pHnd( 0 ), library( lib )
+    : pHnd( nullptr ), library( lib )
 {
 }
 
@@ -229,7 +229,7 @@ void *TQLibrary::resolve( const char* symb )
     if ( !d->pHnd )
 	load();
     if ( !d->pHnd )
-	return 0;
+	return nullptr;
 
     void *address = d->resolveSymbol( symb );
 
@@ -282,7 +282,7 @@ void *TQLibrary::resolve( const TQString &filename, const char *symb )
 */
 bool TQLibrary::isLoaded() const
 {
-    return d->pHnd != 0;
+    return d->pHnd != nullptr;
 }
 
 /*!
@@ -349,7 +349,7 @@ bool TQLibrary::unload()
 # if defined(QT_DEBUG_COMPONENT) && QT_DEBUG_COMPONENT == 2
     tqWarning( "%s has been unloaded", (const char*) TQFile::encodeName(library()) );
 # endif
-    d->pHnd = 0;
+    d->pHnd = nullptr;
 #endif
     return true;
 }

@@ -608,7 +608,7 @@ class EnumBox : public TQComboBox
     TQ_OBJECT
 
 public:
-    EnumBox( TQWidget *parent, const char *name = 0 );
+    EnumBox( TQWidget *parent, const char *name = nullptr );
     ~EnumBox() {}
     void setText( const TQString &text );
     void insertEnums( TQValueList<EnumItem> lst );

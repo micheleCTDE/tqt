@@ -131,7 +131,7 @@ class TQ_EXPORT TQSpinWidget : public TQWidget
 {
     TQ_OBJECT
 public:
-    TQSpinWidget( TQWidget* parent=0, const char* name=0 );
+    TQSpinWidget( TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQSpinWidget();
 
     void 	setEditWidget( TQWidget * widget );

@@ -56,7 +56,7 @@ public:
 
     enum UihState { None, Ok, Deleted };
 
-    FormFile( const TQString &fn, bool temp, Project *p, const char *name = 0 );
+    FormFile( const TQString &fn, bool temp, Project *p, const char *name = nullptr );
     ~FormFile();
 
     void setFormWindow( FormWindow *f );

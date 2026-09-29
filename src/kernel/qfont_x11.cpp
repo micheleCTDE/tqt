@@ -143,7 +143,7 @@ static TQCString tqt_fixXLFD( const TQCString &xlfd )
 }
 
 typedef TQMap<TQFont::Script,TQString> FallbackMap;
-static FallbackMap *fallbackMap = 0;
+static FallbackMap *fallbackMap = nullptr;
 static TQSingleCleanupHandler<FallbackMap> tqt_fallback_font_family_cleanup;
 
 static void ensure_fallback_map()
@@ -260,11 +260,11 @@ void TQFont::initialize()
 
     // get some sample text based on the users locale. we use this to determine the
     // default script for the font system
-    TQCString oldlctime = setlocale(LC_TIME, 0);
+    TQCString oldlctime = setlocale(LC_TIME, nullptr);
     TQCString lctime = setlocale(LC_TIME, "");
 
-    time_t ttmp = time(0);
-    struct tm *tt = 0;
+    time_t ttmp = time(nullptr);
+    struct tm *tt = nullptr;
     char samp[64];
     TQString sample;
 
@@ -277,7 +277,7 @@ void TQFont::initialize()
 	tt = localtime( &ttmp );
 #endif // TQT_THREAD_SUPPORT && _POSIX_THREAD_SAFE_FUNCTIONS
 
-	if ( tt != 0 && strftime( samp, 64, "%A%B", tt ) > 0 )
+	if ( tt && strftime( samp, 64, "%A%B", tt ) > 0 )
 	    if ( codec )
 		sample = codec->toUnicode( samp );
     }
@@ -312,7 +312,7 @@ void TQFont::cleanup()
 {
     // delete the global font cache
     delete TQFontCache::instance;
-    TQFontCache::instance = 0;
+    TQFontCache::instance = nullptr;
 }
 
 /*!
@@ -378,7 +378,7 @@ void TQFontPrivate::load( TQFont::Script script )
     if ( engineData->engines[script] ) return;
 
     // load the font
-    TQFontEngine *engine = 0;
+    TQFontEngine *engine = nullptr;
     //    double scale = 1.0; // ### TODO: fix the scale calculations
 
     // list of families to try
@@ -408,7 +408,7 @@ void TQFontPrivate::load( TQFont::Script script )
 		break;
 
 	    if ( ! req.family.isEmpty() )
-		engine = 0;
+		engine = nullptr;
 
 	    continue;
 	}
@@ -424,7 +424,7 @@ void TQFontPrivate::load( TQFont::Script script )
 */
 bool TQFont::dirty() const
 {
-    return d->engineData == 0;
+    return !d->engineData;
 }
 
 /*!
@@ -435,7 +435,7 @@ TQt::HANDLE TQFont::handle() const
 {
     TQFontEngine *engine = d->engineForScript( TQFontPrivate::defaultScript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
     switch ( engine->type() ) {
@@ -468,7 +468,7 @@ TQString TQFont::rawName() const
 {
     TQFontEngine *engine = d->engineForScript( TQFontPrivate::defaultScript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
     return TQString::fromLatin1( engine->name() );
@@ -578,7 +578,7 @@ static const char * const tryFonts[] = {
     "8x13",
     "9x15",
     "fixed",
-    0
+    nullptr
 };
 
 // Returns true if the font exists, false otherwise
@@ -660,7 +660,7 @@ int TQFontMetrics::width( TQChar ch ) const
 
     TQFontEngine *engine = d->engineForScript( script );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
     glyph_t glyphs[8];
@@ -714,7 +714,7 @@ int TQFontMetrics::charWidth( const TQString &str, int pos ) const
     } else {
 	TQFontEngine *engine = d->engineForScript( script );
 #ifdef QT_CHECK_STATE
-	Q_ASSERT( engine != 0 );
+	Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
 	glyph_t glyphs[8];

@@ -73,7 +73,7 @@ bool TQLibraryPrivate::loadLibrary()
     if ( !pHnd )
 	tqWarning( "%s", DL_PREFIX(dlerror)() );
 #endif
-    return pHnd != 0;
+    return pHnd != nullptr;
 }
 
 bool TQLibraryPrivate::freeLibrary()
@@ -88,14 +88,14 @@ bool TQLibraryPrivate::freeLibrary()
 	return false;
     }
 
-    pHnd = 0;
+    pHnd = nullptr;
     return true;
 }
 
 void* TQLibraryPrivate::resolveSymbol( const char* symbol )
 {
     if ( !pHnd )
-	return 0;
+	return nullptr;
 
 #if defined(QT_AOUT_UNDERSCORE)
     // older a.out systems add an underscore in front of symbols

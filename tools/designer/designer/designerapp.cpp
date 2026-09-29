@@ -46,7 +46,7 @@
 #include <process.h>
 #endif
 
-static TQSplashScreen *splash = 0;
+static TQSplashScreen *splash = nullptr;
 
 void set_splash_status( const TQString &txt )
 {
@@ -98,8 +98,8 @@ void DesignerApplication::closeSplash()
     splash->hide();
 }
 
-static TQString *settings_key = 0;
-static TQString *old_settings_key = 0;
+static TQString *settings_key = nullptr;
+static TQString *old_settings_key = nullptr;
 
 TQ_EXPORT TQString DesignerApplication::settingsKey()
 {
@@ -155,7 +155,7 @@ bool DesignerApplication::winEventFilter( MSG *msg )
 	    if ( arg[0] != '-' ) {
 		TQObjectList* l = MainWindow::self->queryList( "FormWindow" );
 		FormWindow* fw = (FormWindow*) l->first();
-		FormWindow* totop = 0;
+		FormWindow* totop = nullptr;
 		bool haveit = false;
 		while ( fw ) {
 		    haveit = haveit || fw->fileName() == arg;

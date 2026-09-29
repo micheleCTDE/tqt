@@ -99,7 +99,7 @@ bool TsHandler::startElement( const TQString& /* namespaceURI */,
 		    base = 16;
 		    value = value.mid( 1 );
 		}
-		int n = value.toUInt( 0, base );
+		int n = value.toUInt( nullptr, base );
 		if ( n != 0 )
 		    accum += TQChar( n );
 	    }
@@ -192,7 +192,7 @@ bool TsHandler::fatalError( const TQXmlParseException& exception )
 	msg.sprintf( "Parse error at line %d, column %d (%s).",
 		     exception.lineNumber(), exception.columnNumber(),
 		     exception.message().latin1() );
-	if ( tqApp == 0 )
+	if ( !tqApp )
 	    fprintf( stderr, "XML error: %s\n", msg.latin1() );
 	else
 	    TQMessageBox::information( tqApp->mainWidget(),
@@ -275,7 +275,7 @@ MetaTranslatorMessage::MetaTranslatorMessage( const char *context,
       non-Latin-1) characters in .ui files.
     */
     if ( utf8 ) {
-	if ( sourceText != 0 ) {
+	if ( sourceText ) {
 	    int i = 0;
 	    while ( sourceText[i] != '\0' ) {
 		if ( (uchar) sourceText[i] >= 0x80 ) {
@@ -285,7 +285,7 @@ MetaTranslatorMessage::MetaTranslatorMessage( const char *context,
 		i++;
 	    }
 	}
-	if ( !utfeight && comment != 0 ) {
+	if ( !utfeight && comment ) {
 	    int i = 0;
 	    while ( comment[i] != '\0' ) {
 		if ( (uchar) comment[i] >= 0x80 ) {
@@ -351,7 +351,7 @@ void MetaTranslator::clear()
 {
     mm.clear();
     codecName = "ISO-8859-1";
-    codec = 0;
+    codec = nullptr;
 }
 
 bool MetaTranslator::load( const TQString& filename )
@@ -370,8 +370,8 @@ bool MetaTranslator::load( const TQString& filename )
     reader.setErrorHandler( hand );
 
     bool ok = reader.parse( in );
-    reader.setContentHandler( 0 );
-    reader.setErrorHandler( 0 );
+    reader.setContentHandler( nullptr );
+    reader.setErrorHandler( nullptr );
     delete hand;
     f.close();
     return ok;
@@ -454,7 +454,7 @@ bool MetaTranslator::save( const TQString& filename ) const
 bool MetaTranslator::release( const TQString& filename, bool verbose,
 			      TQTranslator::SaveMode mode ) const
 {
-    TQTranslator tor( 0 );
+    TQTranslator tor( nullptr );
     int finished = 0;
     int unfinished = 0;
     int untranslated = 0;
@@ -559,15 +559,15 @@ void MetaTranslator::setCodec( const char *name )
 
     codecName = name;
     codec = TQTextCodec::codecForName( name );
-    if ( codec == 0 || codec->mibEnum() == latin1 )
-	codec = 0;
+    if ( !codec || codec->mibEnum() == latin1 )
+	codec = nullptr;
 }
 
 TQString MetaTranslator::toUnicode( const char *str, bool utf8 ) const
 {
     if ( utf8 )
 	return TQString::fromUtf8( str );
-    else if ( codec == 0 )
+    else if ( !codec )
 	return TQString( str );
     else
 	return codec->toUnicode( str );

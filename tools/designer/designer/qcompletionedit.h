@@ -47,7 +47,7 @@ class TQCompletionEdit : public TQLineEdit
     TQ_PROPERTY( bool caseSensitive READ isCaseSensitive WRITE setCaseSensitive )
 
 public:
-    TQCompletionEdit( TQWidget *parent = 0, const char *name = 0 );
+    TQCompletionEdit( TQWidget *parent = nullptr, const char *name = nullptr );
 
     bool autoAdd() const;
     TQStringList completionList() const;

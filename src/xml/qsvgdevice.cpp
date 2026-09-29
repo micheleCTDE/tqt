@@ -110,8 +110,8 @@ enum ElementType {
 };
 
 typedef TQMap<TQString,ElementType> TQSvgTypeMap;
-static TQSvgTypeMap *qSvgTypeMap=0; // element types
-static TQMap<TQString,TQString> *qSvgColMap=0; // recognized color keyword names
+static TQSvgTypeMap *qSvgTypeMap=nullptr; // element types
+static TQMap<TQString,TQString> *qSvgColMap=nullptr; // recognized color keyword names
 
 /*!
     \class TQSvgDevice qsvgdevice.h
@@ -138,7 +138,7 @@ static TQMap<TQString,TQString> *qSvgColMap=0; // recognized color keyword names
 
 TQSvgDevice::TQSvgDevice()
     : TQPaintDevice( TQInternal::ExternalDevice ),
-      pt( 0 )
+      pt( nullptr )
 {
     d = new TQSvgDevicePrivate;
     d->currentClip = 0;
@@ -151,8 +151,8 @@ TQSvgDevice::TQSvgDevice()
 
 TQSvgDevice::~TQSvgDevice()
 {
-    delete qSvgTypeMap; qSvgTypeMap = 0;	// static
-    delete qSvgColMap; qSvgColMap = 0;
+    delete qSvgTypeMap; qSvgTypeMap = nullptr;	// static
+    delete qSvgColMap; qSvgColMap = nullptr;
     delete d;
 }
 
@@ -207,8 +207,8 @@ bool TQSvgDevice::play( TQPainter *painter )
 		   ? attr.namedItem( "width" ).nodeValue() : TQString( "100%" );
     TQString hstr = attr.contains( "height" )
 		   ? attr.namedItem( "height" ).nodeValue() : TQString( "100%" );
-    double width = parseLen( wstr, 0, true );
-    double height = parseLen( hstr, 0, false );
+    double width = parseLen( wstr, nullptr, true );
+    double height = parseLen( hstr, nullptr, false );
     // SVG doesn't respect x and y. But we want a proper bounding rect.
     brect.setWidth( int(width) - x );
     brect.setHeight( int(height) - y );
@@ -257,7 +257,7 @@ bool TQSvgDevice::play( TQPainter *painter )
         { "text",     TextElement     },
         { "tspan",    TSpanElement    },
 	{ "title",    TitleElement    },
-	{ 0,          InvalidElement  }
+	{ nullptr,          InvalidElement  }
     };
     // initialize only once
     if ( !qSvgTypeMap ) {
@@ -1064,7 +1064,7 @@ TQColor TQSvgDevice::parseColor( const TQString &col )
 	{ "teal",    "#008080" },
 	{ "aqua",    "#00ffff" },
 	// ### the latest spec has more
-	{ 0,         0         }
+	{ nullptr,         nullptr         }
     };
 
     // initialize color map on first use

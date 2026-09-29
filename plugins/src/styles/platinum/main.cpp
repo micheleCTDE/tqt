@@ -27,7 +27,7 @@ TQStyle* PlatinumStyle::create( const TQString& s )
     if ( s.lower() == "platinum" )
         return new TQPlatinumStyle();
 
-    return 0;
+    return nullptr;
 }
 
 

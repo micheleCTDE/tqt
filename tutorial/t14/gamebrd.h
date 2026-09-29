@@ -22,7 +22,7 @@ class GameBoard : public TQWidget
 {
     TQ_OBJECT
 public:
-    GameBoard( TQWidget *parent=0, const char *name=0 );
+    GameBoard( TQWidget *parent=nullptr, const char *name=nullptr );
 
 protected slots:
     void  fire();

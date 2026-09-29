@@ -146,11 +146,11 @@ TQStatusBar::TQStatusBar( TQWidget * parent, const char *name )
 {
     d = new TQStatusBarPrivate;
     d->items.setAutoDelete( true );
-    d->box = 0;
-    d->timer = 0;
+    d->box = nullptr;
+    d->timer = nullptr;
 
 #ifndef TQT_NO_SIZEGRIP
-    d->resizer = 0;
+    d->resizer = nullptr;
     setSizeGripEnabled(true); // causes reformat()
 #else
     reformat();
@@ -165,7 +165,7 @@ TQStatusBar::TQStatusBar( TQWidget * parent, const char *name )
 TQStatusBar::~TQStatusBar()
 {
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 
@@ -275,7 +275,7 @@ void TQStatusBar::setSizeGripEnabled(bool enabled)
 	    d->resizer = new TQSizeGrip( this, "TQStatusBar::resizer" );
 	} else {
 	    delete d->resizer;
-	    d->resizer = 0;
+	    d->resizer = nullptr;
 	}
 	reformat();
 	if ( d->resizer && isVisible() )
@@ -358,7 +358,7 @@ void TQStatusBar::message( const TQString &message )
     d->tempItem = message;
     if ( d->timer ) {
 	delete d->timer;
-	d->timer = 0;
+	d->timer = nullptr;
     }
     hideOrShow();
 }
@@ -383,7 +383,7 @@ void TQStatusBar::message( const TQString &message, int ms )
 	d->timer->start( ms );
     } else if ( d->timer ) {
 	delete d->timer;
-	d->timer = 0;
+	d->timer = nullptr;
     }
 
     hideOrShow();
@@ -402,7 +402,7 @@ void TQStatusBar::clear()
 	return;
     if ( d->timer ) {
 	delete d->timer;
-	d->timer = 0;
+	d->timer = nullptr;
     }
     d->tempItem = TQString::null;
     hideOrShow();

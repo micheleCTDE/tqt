@@ -265,9 +265,9 @@ class TQM_EXPORT_TABLE TQTable : public TQScrollView
     friend class TQTableItem;
 
 public:
-    TQTable( TQWidget* parent=0, const char* name=0 );
+    TQTable( TQWidget* parent=nullptr, const char* name=nullptr );
     TQTable( int numRows, int numCols,
-            TQWidget* parent=0, const char* name=0 );
+            TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQTable();
 
     TQHeader *horizontalHeader() const;

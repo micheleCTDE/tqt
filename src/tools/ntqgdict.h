@@ -127,10 +127,10 @@ protected:
 
     TQGDict     &operator=( const TQGDict & );
 
-    bool	remove_string( const TQString &key, TQPtrCollection::Item item=0 );
-    bool	remove_ascii( const char *key, TQPtrCollection::Item item=0 );
-    bool	remove_int( long key, TQPtrCollection::Item item=0 );
-    bool	remove_ptr( void *key, TQPtrCollection::Item item=0 );
+    bool	remove_string( const TQString &key, TQPtrCollection::Item item=nullptr );
+    bool	remove_ascii( const char *key, TQPtrCollection::Item item=nullptr );
+    bool	remove_int( long key, TQPtrCollection::Item item=nullptr );
+    bool	remove_ptr( void *key, TQPtrCollection::Item item=nullptr );
     TQPtrCollection::Item take_string( const TQString &key );
     TQPtrCollection::Item take_ascii( const char *key );
     TQPtrCollection::Item take_int( long key );
@@ -158,10 +158,10 @@ private:
     TQGDItList  *iterators;
     void	   unlink_common( int, TQBaseBucket *, TQBaseBucket * );
     TQStringBucket *unlink_string( const TQString &,
-				  TQPtrCollection::Item item = 0 );
-    TQAsciiBucket  *unlink_ascii( const char *, TQPtrCollection::Item item = 0 );
-    TQIntBucket    *unlink_int( long, TQPtrCollection::Item item = 0 );
-    TQPtrBucket    *unlink_ptr( void *, TQPtrCollection::Item item = 0 );
+				  TQPtrCollection::Item item = nullptr );
+    TQAsciiBucket  *unlink_ascii( const char *, TQPtrCollection::Item item = nullptr );
+    TQIntBucket    *unlink_int( long, TQPtrCollection::Item item = nullptr );
+    TQPtrBucket    *unlink_ptr( void *, TQPtrCollection::Item item = nullptr );
     void	init( uint, KeyType, bool, bool );
     friend class TQGDictIterator;
 };
@@ -198,7 +198,7 @@ private:
 
 inline TQPtrCollection::Item TQGDictIterator::get() const
 {
-    return curNode ? curNode->getData() : 0;
+    return curNode ? curNode->getData() : nullptr;
 }
 
 inline TQString TQGDictIterator::getKeyString() const
@@ -208,7 +208,7 @@ inline TQString TQGDictIterator::getKeyString() const
 
 inline const char *TQGDictIterator::getKeyAscii() const
 {
-    return curNode ? ((TQAsciiBucket*)curNode)->getKey() : 0;
+    return curNode ? ((TQAsciiBucket*)curNode)->getKey() : nullptr;
 }
 
 inline long TQGDictIterator::getKeyInt() const
@@ -218,7 +218,7 @@ inline long TQGDictIterator::getKeyInt() const
 
 inline void *TQGDictIterator::getKeyPtr() const
 {
-    return curNode ? ((TQPtrBucket*)curNode)->getKey() : 0;
+    return curNode ? ((TQPtrBucket*)curNode)->getKey() : nullptr;
 }
 
 

@@ -44,7 +44,7 @@ class TQLabel;
 class Info : public TQTextBrowser {
     TQ_OBJECT
 public:
-    Info( TQWidget* parent, const char* name=0 );
+    Info( TQWidget* parent, const char* name=nullptr );
 
 signals:
     void idClicked(const TQString& name);

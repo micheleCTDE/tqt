@@ -17,7 +17,7 @@ class LifeWidget : public TQFrame
 {
     TQ_OBJECT
 public:
-    LifeWidget( int s = 10, TQWidget *parent = 0, const char *name = 0 );
+    LifeWidget( int s = 10, TQWidget *parent = nullptr, const char *name = nullptr );
 
     void	setPoint( int i, int j );
 

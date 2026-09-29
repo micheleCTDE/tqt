@@ -95,7 +95,7 @@ inline static void qSafeXDestroyImage( XImage *x )
 {
     if ( x->data ) {
 	free( x->data );
-	x->data = 0;
+	x->data = nullptr;
     }
     XDestroyImage( x );
 }
@@ -109,7 +109,7 @@ inline static void qSafeXDestroyImage( XImage *x )
 
 static bool	       xshminit = false;
 static XShmSegmentInfo xshminfo;
-static XImage	      *xshmimg = 0;
+static XImage	      *xshmimg = nullptr;
 static Pixmap	       xshmpm  = 0;
 
 static void tqt_cleanup_mitshm()
@@ -224,17 +224,17 @@ static XImage* tqt_XShmCreateImage( Display* dpy, Visual* visual, unsigned int d
         return nullptr;
     }
     shminfo->readOnly = False;
-    shminfo->shmaddr = (char*)shmat( shminfo->shmid, 0, 0 );
+    shminfo->shmaddr = (char*)shmat( shminfo->shmid, nullptr, 0 );
     if( shminfo->shmaddr == (char*)-1 ) {
         XDestroyImage( xi );
-        shmctl( shminfo->shmid, IPC_RMID, 0 );
+        shmctl( shminfo->shmid, IPC_RMID, nullptr );
         return nullptr;
     }
     xi->data = shminfo->shmaddr;
 #ifndef QT_MITSHM_RMID_IGNORES_REFCOUNT
     // mark as deleted to automatically free the memory in case
     // of a crash (but this doesn't work e.g. on Solaris)
-    shmctl( shminfo->shmid, IPC_RMID, 0 );
+    shmctl( shminfo->shmid, IPC_RMID, nullptr );
 #endif
     if( shm_inited == 1 ) { // first time
         XErrorHandler old_h = XSetErrorHandler( tqt_mitshm_errorhandler );
@@ -270,7 +270,7 @@ static XImage* tqt_XShmGetImage( const TQPixmap* pix, int format,
     XShmSegmentInfo* shminfo )
 {
     XImage* xi = tqt_XShmCreateImage( pix->x11Display(), (Visual*)pix->x11Visual(),
-        pix->depth(), format, 0, 0, pix->width(), pix->height(), 32, 0, shminfo );
+        pix->depth(), format, 0, nullptr, pix->width(), pix->height(), 32, 0, shminfo );
     if( !xi )
         return nullptr;
     if( XShmGetImage( pix->x11Display(), pix->handle(), xi, 0, 0, AllPlanes ) == False ) {
@@ -331,9 +331,9 @@ static uint n_bits( uint v )
     return i;
 }
 
-static uint *red_scale_table   = 0;
-static uint *green_scale_table = 0;
-static uint *blue_scale_table  = 0;
+static uint *red_scale_table   = nullptr;
+static uint *green_scale_table = nullptr;
+static uint *blue_scale_table  = nullptr;
 
 static void cleanup_scale_tables()
 {
@@ -504,7 +504,7 @@ TQPixmap::TQPixmap( int w, int h, const uchar *bits, bool isXbitmap)
     data->d = 1;
     uchar *flipped_bits;
     if ( isXbitmap ) {
-	flipped_bits = 0;
+	flipped_bits = nullptr;
     } else {					// not X bitmap -> flip bits
 	flipped_bits = flip_bits( bits, ((w+7)/8)*h );
 	bits = flipped_bits;
@@ -553,11 +553,11 @@ void TQPixmap::detach()
     // reset cached data
     if ( data->ximage ) {
         qSafeXDestroyImage( (XImage*)data->ximage );
-        data->ximage = 0;
+        data->ximage = nullptr;
     }
     if ( data->maskgc ) {
         XFreeGC( x11Display(), (GC)data->maskgc );
-        data->maskgc = 0;
+        data->maskgc = nullptr;
     }
 }
 
@@ -619,7 +619,7 @@ void TQPixmap::setOptimization( Optimization optimization )
 	    defOptim : optimization;
     if ( data->optim == MemoryOptim && data->ximage ) {
 	qSafeXDestroyImage( (XImage*)data->ximage );
-	data->ximage = 0;
+	data->ximage = nullptr;
     }
 }
 
@@ -757,7 +757,7 @@ TQImage TQPixmap::convertToImage() const
         else
 #endif
         qSafeXDestroyImage( xi );
-	((TQPixmap*)this)->data->ximage = 0;
+	((TQPixmap*)this)->data->ximage = nullptr;
 	return image;
     }
 
@@ -842,7 +842,7 @@ TQImage TQPixmap::convertToImage() const
 	    bppc++;
 
 	for ( int y=0; y<h; y++ ) {
-	    uchar* asrc = alf || msk ? alpha.scanLine( y ) : 0;
+	    uchar* asrc = alf || msk ? alpha.scanLine( y ) : nullptr;
 	    dst = (TQRgb *)image.scanLine( y );
 	    src = (uchar *)xi->data + xi->bytes_per_line*y;
 	    for ( int x=0; x<w; x++ ) {
@@ -942,7 +942,7 @@ TQImage TQPixmap::convertToImage() const
         else
 #endif
 	qSafeXDestroyImage( xi );
-	((TQPixmap*)this)->data->ximage = 0;
+	((TQPixmap*)this)->data->ximage = nullptr;
 	return image;
     }
 
@@ -1054,12 +1054,12 @@ TQImage TQPixmap::convertToImage() const
         else
 #endif
 	qSafeXDestroyImage( xi );
-	((TQPixmap*)this)->data->ximage = 0;
+	((TQPixmap*)this)->data->ximage = nullptr;
     } else {					// keep ximage data
 #ifdef QT_MITSHM_CONVERSIONS
         if( mitshm_ximage ) { // copy the XImage?
             tqt_XShmDestroyImage( xi, &shminfo );
-            xi = 0;
+            xi = nullptr;
         }
 #endif
 	((TQPixmap*)this)->data->ximage = xi;
@@ -1111,11 +1111,11 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 
     // get rid of the mask
     delete data->mask;
-    data->mask = 0;
+    data->mask = nullptr;
 
     // get rid of alpha pixmap
     delete data->alphapm;
-    data->alphapm = 0;
+    data->alphapm = nullptr;
 
     // must be monochrome
     if ( force_mono ) {
@@ -1207,7 +1207,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 	    }
 	} else {
 	    bits = (char *)image.bits();
-	    tmp_bits = 0;
+	    tmp_bits = nullptr;
 	}
 	hd = (HANDLE)XCreateBitmapFromData( x11Display(),
 					    RootWindow(x11Display(), x11Screen() ),
@@ -1232,10 +1232,10 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 
     Display *dpy   = x11Display();
     Visual *visual = (Visual *)x11Visual();
-    XImage *xi	   = 0;
+    XImage *xi	   = nullptr;
     bool    trucol = (visual->c_class == TrueColor || visual->c_class == DirectColor);
     int	    nbytes = image.numBytes();
-    uchar  *newbits= 0;
+    uchar  *newbits= nullptr;
 #ifdef QT_MITSHM_CONVERSIONS
     int newbits_size = 0;
     bool mitshm_ximage = false;
@@ -1270,14 +1270,14 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 	}
 
 #ifdef QT_MITSHM_CONVERSIONS
-	xi = tqt_XShmCreateImage( dpy, visual, dd, ZPixmap, 0, 0, w, h, 32, 0, &shminfo );
+	xi = tqt_XShmCreateImage( dpy, visual, dd, ZPixmap, 0, nullptr, w, h, 32, 0, &shminfo );
 	if( xi ) {
 	    mitshm_ximage = true;
 	    newbits = (uchar*)xi->data;
 	}
 	else
 #endif
-	xi = XCreateImage( dpy, visual, dd, ZPixmap, 0, 0, w, h, 32, 0 );
+	xi = XCreateImage( dpy, visual, dd, ZPixmap, 0, nullptr, w, h, 32, 0 );
         if (!xi)
             return false;
 	if( !newbits )
@@ -1729,12 +1729,12 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 
     if ( !xi ) {				// X image not created
 #ifdef QT_MITSHM_CONVERSIONS
-        xi = tqt_XShmCreateImage( dpy, visual, dd, ZPixmap, 0, 0, w, h, 32, 0, &shminfo );
+        xi = tqt_XShmCreateImage( dpy, visual, dd, ZPixmap, 0, nullptr, w, h, 32, 0, &shminfo );
         if( xi )
             mitshm_ximage = true;
         else
 #endif
-	xi = XCreateImage( dpy, visual, dd, ZPixmap, 0, 0, w, h, 32, 0 );
+	xi = XCreateImage( dpy, visual, dd, ZPixmap, 0, nullptr, w, h, 32, 0 );
 	if ( xi->bits_per_pixel == 16 ) {	// convert 8 bpp ==> 16 bpp
 	    ushort *p2;
 	    int	    p2inc = xi->bytes_per_line/sizeof(ushort);
@@ -1855,13 +1855,13 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
 
 #ifdef QT_MITSHM_CONVERSIONS
 	    axi = tqt_XShmCreateImage( x11Display(), (Visual*)x11Visual(),
-		    8, ZPixmap, 0, 0, w, h, 8, 0, &ashminfo );
+		    8, ZPixmap, 0, nullptr, w, h, 8, 0, &ashminfo );
 	    if( axi )
 		mitshm_aximage = true;
 	    else
 #endif
 		axi = XCreateImage(x11Display(), (Visual *) x11Visual(),
-				       8, ZPixmap, 0, 0, w, h, 8, 0);
+				       8, ZPixmap, 0, nullptr, w, h, 8, 0);
 
 	    if (axi) {
 		if( !axi->data ) {
@@ -1894,7 +1894,7 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
                     }
                 }
 
-                GC gc = XCreateGC(x11Display(), data->alphapm->hd, 0, 0);
+                GC gc = XCreateGC(x11Display(), data->alphapm->hd, 0, nullptr);
  #ifdef QT_MITSHM_CONVERSIONS
 		if( mitshm_aximage )
 		    XShmPutImage( dpy, data->alphapm->hd, gc, axi, 0, 0, 0, 0, w, h, False );
@@ -1919,12 +1919,12 @@ bool TQPixmap::convertFromImage( const TQImage &img, int conversion_flags )
         else
 #endif
      qSafeXDestroyImage( xi );
-     data->ximage = 0;
+     data->ximage = nullptr;
     } else {      // keep ximage that we created
 #ifdef QT_MITSHM_CONVERSIONS
         if( mitshm_ximage ) { // copy the XImage?
             tqt_XShmDestroyImage( xi, &shminfo );
-            xi = 0;
+            xi = nullptr;
         }
 #endif
      data->ximage = xi;
@@ -2195,7 +2195,7 @@ TQPixmap TQPixmap::xForm( const TQWMatrix &matrix ) const
 
     if ( data->optim == NoOptim ) {		// throw away ximage
 	qSafeXDestroyImage( xi );
-	data->ximage = 0;
+	data->ximage = nullptr;
     } else {					// keep ximage that we fetched
 	data->ximage = xi;
     }
@@ -2234,7 +2234,7 @@ TQPixmap TQPixmap::xForm( const TQWMatrix &matrix ) const
 
 #ifndef TQT_NO_XFTFREETYPE
 	if ( tqt_use_xrender && tqt_has_xft && data->alphapm ) { // xform the alpha channel
-	    XImage *axi = 0;
+	    XImage *axi = nullptr;
 	    if ((axi = XGetImage(x11Display(), data->alphapm->handle(),
 				 0, 0, ws, hs, AllPlanes, ZPixmap))) {
 		sbpl = axi->bytes_per_line;
@@ -2274,7 +2274,7 @@ TQPixmap TQPixmap::xForm( const TQWMatrix &matrix ) const
 
 		    if (axi2) {
 			// the data is deleted by qSafeXDestroyImage
-			GC gc = XCreateGC(x11Display(), pm.data->alphapm->hd, 0, 0);
+			GC gc = XCreateGC(x11Display(), pm.data->alphapm->hd, 0, nullptr);
 			XPutImage(dpy, pm.data->alphapm->hd, gc, axi2, 0, 0, 0, 0, w, h);
 			XFreeGC(x11Display(), gc);
 			qSafeXDestroyImage(axi2);
@@ -2362,7 +2362,7 @@ bool TQPixmap::hasAlpha() const
 */
 bool TQPixmap::hasAlphaChannel() const
 {
-    return data->alphapm != 0;
+    return data->alphapm;
 }
 
 /*!
@@ -2390,8 +2390,8 @@ TQ_EXPORT void copyBlt( TQPixmap *dst, int dx, int dy,
 {
     if ( ! dst || ! src || sw == 0 || sh == 0 || dst->depth() != src->depth() ) {
 #ifdef QT_CHECK_NULL
-	Q_ASSERT( dst != 0 );
-	Q_ASSERT( src != 0 );
+	Q_ASSERT( dst );
+	Q_ASSERT( src );
 #endif
 	return;
     }
@@ -2457,7 +2457,7 @@ TQ_EXPORT void copyBlt( TQPixmap *dst, int dx, int dy,
 					     dst->data->alphapm->hd, 8 );
     }
 
-    GC gc = XCreateGC(dst->x11Display(), dst->data->alphapm->hd, 0, 0);
+    GC gc = XCreateGC(dst->x11Display(), dst->data->alphapm->hd, 0, nullptr);
 
     if ( do_init ) {
 	// the alphapm was just created, make it fully opaque

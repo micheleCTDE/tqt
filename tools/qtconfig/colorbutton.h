@@ -42,8 +42,8 @@ class ColorButton : public TQButton
     TQ_OBJECT
 
 public:
-    ColorButton(TQWidget *, const char * = 0);
-    ColorButton(const TQColor &, TQWidget *, const char * = 0);
+    ColorButton(TQWidget *, const char * = nullptr);
+    ColorButton(const TQColor &, TQWidget *, const char * = nullptr);
 
     const TQColor &color() const { return col; }
 

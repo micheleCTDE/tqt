@@ -125,46 +125,46 @@ void MainWindowWizardBase::accept()
 
     getPixmap( "document-new", pix );
 
-    TQAction *fileNewAction = dfw->createAction( tr( "New" ), pix, tr( "&New" ), CTRL + Key_N, 0, "fileNewAction" );
+    TQAction *fileNewAction = dfw->createAction( tr( "New" ), pix, tr( "&New" ), CTRL + Key_N, nullptr, "fileNewAction" );
     actions.insert( tr( "New" ), fileNewAction );
     getPixmap( "document-open", pix );
-    TQAction *fileOpenAction = dfw->createAction( tr( "Open" ), pix, tr( "&Open..." ), CTRL + Key_O, 0, "fileOpenAction" );
+    TQAction *fileOpenAction = dfw->createAction( tr( "Open" ), pix, tr( "&Open..." ), CTRL + Key_O, nullptr, "fileOpenAction" );
     actions.insert( tr( "Open" ), fileOpenAction );
     getPixmap( "document-save", pix );
-    TQAction *fileSaveAction = dfw->createAction( tr( "Save" ), pix, tr( "&Save" ), CTRL + Key_S, 0, "fileSaveAction" );
+    TQAction *fileSaveAction = dfw->createAction( tr( "Save" ), pix, tr( "&Save" ), CTRL + Key_S, nullptr, "fileSaveAction" );
     actions.insert( tr( "Save" ), fileSaveAction );
-    TQAction *fileSaveAsAction = dfw->createAction( tr( "Save As" ), TQIconSet(), tr( "Save &As..." ), 0, 0, "fileSaveAsAction" );
+    TQAction *fileSaveAsAction = dfw->createAction( tr( "Save As" ), TQIconSet(), tr( "Save &As..." ), 0, nullptr, "fileSaveAsAction" );
     actions.insert( tr( "Save As" ), fileSaveAsAction );
     getPixmap( "print", pix );
-    TQAction *filePrintAction = dfw->createAction( tr( "Print" ), pix, tr( "&Print..." ), CTRL + Key_P, 0, "filePrintAction" );
+    TQAction *filePrintAction = dfw->createAction( tr( "Print" ), pix, tr( "&Print..." ), CTRL + Key_P, nullptr, "filePrintAction" );
     actions.insert( tr( "Print" ), filePrintAction );
-    TQAction *fileExitAction = dfw->createAction( tr( "Exit" ), TQIconSet(), tr( "E&xit" ), 0, 0, "fileExitAction" );
+    TQAction *fileExitAction = dfw->createAction( tr( "Exit" ), TQIconSet(), tr( "E&xit" ), 0, nullptr, "fileExitAction" );
     actions.insert( tr( "Exit" ), fileExitAction );
 
     getPixmap( "undo", pix );
-    TQAction *editUndoAction = dfw->createAction( tr( "Undo" ), pix, tr( "&Undo" ), CTRL + Key_Z, 0, "editUndoAction" );
+    TQAction *editUndoAction = dfw->createAction( tr( "Undo" ), pix, tr( "&Undo" ), CTRL + Key_Z, nullptr, "editUndoAction" );
     actions.insert( tr( "Undo" ), editUndoAction );
     getPixmap( "redo", pix );
-    TQAction *editRedoAction = dfw->createAction( tr( "Redo" ), pix, tr( "&Redo" ), CTRL + Key_Y, 0, "editRedoAction" );
+    TQAction *editRedoAction = dfw->createAction( tr( "Redo" ), pix, tr( "&Redo" ), CTRL + Key_Y, nullptr, "editRedoAction" );
     actions.insert( tr( "Redo" ), editRedoAction );
     getPixmap( "edit-cut", pix );
-    TQAction *editCutAction = dfw->createAction( tr( "Cut" ), pix, tr( "Cu&t" ), CTRL + Key_X, 0, "editCutAction" );
+    TQAction *editCutAction = dfw->createAction( tr( "Cut" ), pix, tr( "Cu&t" ), CTRL + Key_X, nullptr, "editCutAction" );
     actions.insert( tr( "Cut" ), editCutAction );
     getPixmap( "edit-copy", pix );
-    TQAction *editCopyAction = dfw->createAction( tr( "Copy" ), pix, tr( "&Copy" ), CTRL + Key_C, 0, "editCopyAction" );
+    TQAction *editCopyAction = dfw->createAction( tr( "Copy" ), pix, tr( "&Copy" ), CTRL + Key_C, nullptr, "editCopyAction" );
     actions.insert( tr( "Copy" ), editCopyAction );
     getPixmap( "edit-paste", pix );
-    TQAction *editPasteAction = dfw->createAction( tr( "Paste" ), pix, tr( "&Paste" ), CTRL + Key_V, 0, "editPasteAction" );
+    TQAction *editPasteAction = dfw->createAction( tr( "Paste" ), pix, tr( "&Paste" ), CTRL + Key_V, nullptr, "editPasteAction" );
     actions.insert( tr( "Paste" ), editPasteAction );
     getPixmap( "searchfind", pix );
-    TQAction *editFindAction = dfw->createAction( tr( "Find" ), pix, tr( "&Find..." ), CTRL + Key_F, 0, "editFindAction" );
+    TQAction *editFindAction = dfw->createAction( tr( "Find" ), pix, tr( "&Find..." ), CTRL + Key_F, nullptr, "editFindAction" );
     actions.insert( tr( "Find" ), editFindAction );
 
-    TQAction *helpAboutAction = dfw->createAction( tr( "About" ), TQIconSet(), tr( "&About" ), 0, 0, "helpAboutAction" );
+    TQAction *helpAboutAction = dfw->createAction( tr( "About" ), TQIconSet(), tr( "&About" ), 0, nullptr, "helpAboutAction" );
     actions.insert( tr( "About" ), helpAboutAction );
-    TQAction *helpContentsAction = dfw->createAction( tr( "Contents" ), TQIconSet(), tr( "&Contents..." ), 0, 0, "helpContentsAction" );
+    TQAction *helpContentsAction = dfw->createAction( tr( "Contents" ), TQIconSet(), tr( "&Contents..." ), 0, nullptr, "helpContentsAction" );
     actions.insert( tr( "Contents" ), helpContentsAction );
-    TQAction *helpIndexAction = dfw->createAction( tr( "Index" ), TQIconSet(), tr( "&Index..." ), 0, 0, "helpIndexAction" );
+    TQAction *helpIndexAction = dfw->createAction( tr( "Index" ), TQIconSet(), tr( "&Index..." ), 0, nullptr, "helpIndexAction" );
     actions.insert( tr( "Index" ), helpIndexAction );
 
     if ( checkFileMenu->isChecked() ) {
@@ -312,7 +312,7 @@ void MainWindowWizardBase::pageSelected( const TQString & )
 
 void MainWindowWizardBase::setAppInterface( TQUnknownInterface * iface, DesignerFormWindow * fw, TQWidget * w )
 {
-    DesignerInterface *d = 0;
+    DesignerInterface *d = nullptr;
     iface->queryInterface(  IID_Designer, (TQUnknownInterface**)&d );
     dIface = d;
     dfw = fw;

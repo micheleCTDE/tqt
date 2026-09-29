@@ -109,9 +109,9 @@ TQMenuDataData::TQMenuDataData()
  *****************************************************************************/
 
 TQMenuItem::TQMenuItem()
-    :ident( -1 ), iconset_data( 0 ), pixmap_data( 0 ), popup_menu( 0 ),
-     widget_item( 0 ), signal_data( 0 ), is_separator( false ), is_enabled( true ),
-     is_checked( false ), is_dirty( true ), is_visible( true ), d( 0)
+    :ident( -1 ), iconset_data( nullptr ), pixmap_data( nullptr ), popup_menu( nullptr ),
+     widget_item( nullptr ), signal_data( nullptr ), is_separator( false ), is_enabled( true ),
+     is_checked( false ), is_dirty( true ), is_visible( true ), d( nullptr)
 {}
 
 TQMenuItem::~TQMenuItem()
@@ -138,7 +138,7 @@ TQMenuItemData* TQMenuItem::extra()
 
 TQCustomMenuItem *TQMenuItem::custom() const
 {
-    if ( !d ) return 0;
+    if ( !d ) return nullptr;
     return d->custom_item;
 }
 
@@ -160,7 +160,7 @@ TQMenuData::TQMenuData()
     mitems = new TQMenuItemList;			// create list of menu items
     TQ_CHECK_PTR( mitems );
     mitems->setAutoDelete( true );
-    parentMenu = 0;				// assume top level
+    parentMenu = nullptr;				// assume top level
     isPopupMenu = false;
     isMenuBar = false;
     mouseBtDn = false;
@@ -263,15 +263,15 @@ int TQMenuData::insertAny( const TQString *text, const TQPixmap *pixmap,
     TQMenuItem *mi = new TQMenuItem;
     TQ_CHECK_PTR( mi );
     mi->ident = id;
-    if ( widget != 0 ) {
+    if ( widget ) {
 	mi->widget_item = widget;
 	mi->is_separator = !widget->isFocusEnabled();
-    } else if ( custom != 0 ) {
+    } else if ( custom ) {
 	mi->extra()->custom_item = custom;
 	mi->is_separator = custom->isSeparator();
 	if ( iconset && !iconset->isNull() )
 	    mi->iconset_data = new TQIconSet( *iconset );
-    } else if ( text == 0 && pixmap == 0 && popup == 0 ) {
+    } else if ( !text && !pixmap && !popup ) {
 	mi->is_separator = true;		// separator
     } else {
 #ifndef Q_OS_TEMP
@@ -331,7 +331,7 @@ void TQMenuData::removePopup( TQPopupMenu *popup )
     int index = 0;
     TQMenuItem *mi = findPopup( popup, &index );
     if ( mi ) {
-	mi->popup_menu = 0;
+	mi->popup_menu = nullptr;
 	removeItemAt( index );
     }
 }
@@ -422,7 +422,7 @@ int TQMenuData::insertItem( const TQString &text,
 			   const TQObject *receiver, const char* member,
 			   const TQKeySequence& accel, int id, int index )
 {
-    int actualID = insertAny( &text, 0, 0, 0, id, index );
+    int actualID = insertAny( &text, nullptr, nullptr, nullptr, id, index );
     connectItem( actualID, receiver, member );
 #ifndef TQT_NO_ACCEL
     if ( accel )
@@ -450,7 +450,7 @@ int TQMenuData::insertItem( const TQIconSet& icon,
 			   const TQObject *receiver, const char* member,
 			   const TQKeySequence& accel, int id, int index )
 {
-    int actualID = insertAny( &text, 0, 0, &icon, id, index );
+    int actualID = insertAny( &text, nullptr, nullptr, &icon, id, index );
     connectItem( actualID, receiver, member );
 #ifndef TQT_NO_ACCEL
     if ( accel )
@@ -479,7 +479,7 @@ int TQMenuData::insertItem( const TQPixmap &pixmap,
 			   const TQObject *receiver, const char* member,
 			   const TQKeySequence& accel, int id, int index )
 {
-    int actualID = insertAny( 0, &pixmap, 0, 0, id, index );
+    int actualID = insertAny( nullptr, &pixmap, nullptr, nullptr, id, index );
     connectItem( actualID, receiver, member );
 #ifndef TQT_NO_ACCEL
     if ( accel )
@@ -512,7 +512,7 @@ int TQMenuData::insertItem( const TQIconSet& icon,
 			   const TQObject *receiver, const char* member,
 			   const TQKeySequence& accel, int id, int index )
 {
-    int actualID = insertAny( 0, &pixmap, 0, &icon, id, index );
+    int actualID = insertAny( nullptr, &pixmap, nullptr, &icon, id, index );
     connectItem( actualID, receiver, member );
 #ifndef TQT_NO_ACCEL
     if ( accel )
@@ -536,7 +536,7 @@ int TQMenuData::insertItem( const TQIconSet& icon,
 
 int TQMenuData::insertItem( const TQString &text, int id, int index )
 {
-    return insertAny( &text, 0, 0, 0, id, index );
+    return insertAny( &text, nullptr, nullptr, nullptr, id, index );
 }
 
 /*!
@@ -554,7 +554,7 @@ int TQMenuData::insertItem( const TQString &text, int id, int index )
 int TQMenuData::insertItem( const TQIconSet& icon,
 			   const TQString &text, int id, int index )
 {
-    return insertAny( &text, 0, 0, &icon, id, index );
+    return insertAny( &text, nullptr, nullptr, &icon, id, index );
 }
 
 /*!
@@ -575,7 +575,7 @@ int TQMenuData::insertItem( const TQIconSet& icon,
 int TQMenuData::insertItem( const TQString &text, TQPopupMenu *popup,
 			   int id, int index )
 {
-    return insertAny( &text, 0, popup, 0, id, index );
+    return insertAny( &text, nullptr, popup, nullptr, id, index );
 }
 
 /*!
@@ -598,7 +598,7 @@ int TQMenuData::insertItem( const TQIconSet& icon,
 			   const TQString &text, TQPopupMenu *popup,
 			   int id, int index )
 {
-    return insertAny( &text, 0, popup, &icon, id, index );
+    return insertAny( &text, nullptr, popup, &icon, id, index );
 }
 
 /*!
@@ -617,7 +617,7 @@ int TQMenuData::insertItem( const TQIconSet& icon,
 
 int TQMenuData::insertItem( const TQPixmap &pixmap, int id, int index )
 {
-    return insertAny( 0, &pixmap, 0, 0, id, index );
+    return insertAny( nullptr, &pixmap, nullptr, nullptr, id, index );
 }
 
 /*!
@@ -635,7 +635,7 @@ int TQMenuData::insertItem( const TQPixmap &pixmap, int id, int index )
 int TQMenuData::insertItem( const TQIconSet& icon,
 			   const TQPixmap &pixmap, int id, int index )
 {
-    return insertAny( 0, &pixmap, 0, &icon, id, index );
+    return insertAny( nullptr, &pixmap, nullptr, &icon, id, index );
 }
 
 
@@ -657,7 +657,7 @@ int TQMenuData::insertItem( const TQIconSet& icon,
 int TQMenuData::insertItem( const TQPixmap &pixmap, TQPopupMenu *popup,
 			   int id, int index )
 {
-    return insertAny( 0, &pixmap, popup, 0, id, index );
+    return insertAny( nullptr, &pixmap, popup, nullptr, id, index );
 }
 
 
@@ -681,7 +681,7 @@ int TQMenuData::insertItem( const TQIconSet& icon,
 			   const TQPixmap &pixmap, TQPopupMenu *popup,
 			   int id, int index )
 {
-    return insertAny( 0, &pixmap, popup, &icon, id, index );
+    return insertAny( nullptr, &pixmap, popup, &icon, id, index );
 }
 
 
@@ -727,7 +727,7 @@ int TQMenuData::insertItem( const TQIconSet& icon,
 */
 int TQMenuData::insertItem( TQWidget* widget, int id, int index )
 {
-    return insertAny( 0, 0, 0, 0, id, index, widget );
+    return insertAny( nullptr, nullptr, nullptr, nullptr, id, index, widget );
 }
 
 
@@ -748,7 +748,7 @@ int TQMenuData::insertItem( TQWidget* widget, int id, int index )
 */
 int TQMenuData::insertItem( TQCustomMenuItem* custom, int id, int index )
 {
-    return insertAny( 0, 0, 0, 0, id, index, 0, custom );
+    return insertAny( nullptr, nullptr, nullptr, nullptr, id, index, nullptr, custom );
 }
 
 /*!
@@ -768,7 +768,7 @@ int TQMenuData::insertItem( TQCustomMenuItem* custom, int id, int index )
 */
 int TQMenuData::insertItem( const TQIconSet& icon, TQCustomMenuItem* custom, int id, int index )
 {
-    return insertAny( 0, 0, 0, &icon, id, index, 0, custom );
+    return insertAny( nullptr, nullptr, nullptr, &icon, id, index, nullptr, custom );
 }
 
 
@@ -785,7 +785,7 @@ int TQMenuData::insertItem( const TQIconSet& icon, TQCustomMenuItem* custom, int
 */
 int TQMenuData::insertSeparator( int index )
 {
-    return insertAny( 0, 0, 0, 0, -1, index );
+    return insertAny( nullptr, nullptr, nullptr, nullptr, -1, index );
 }
 
 /*!
@@ -943,7 +943,7 @@ void TQMenuData::setAccel( const TQKeySequence& key, int id )
 TQIconSet* TQMenuData::iconSet( int id ) const
 {
     TQMenuItem *mi = findItem( id );
-    return mi ? mi->iconSet() : 0;
+    return mi ? mi->iconSet() : nullptr;
 }
 
 /*!
@@ -969,7 +969,7 @@ TQString TQMenuData::text( int id ) const
 TQPixmap *TQMenuData::pixmap( int id ) const
 {
     TQMenuItem *mi = findItem( id );
-    return mi ? mi->pixmap() : 0;
+    return mi ? mi->pixmap() : nullptr;
 }
 
 /*!
@@ -1016,7 +1016,7 @@ void TQMenuData::changeItem( int id, const TQString &text )
 	    return;
 	if ( mi->pixmap_data ) {		// delete pixmap
 	    delete mi->pixmap_data;
-	    mi->pixmap_data = 0;
+	    mi->pixmap_data = nullptr;
 	}
 	mi->text_data = text;
 #ifndef TQT_NO_ACCEL
@@ -1042,7 +1042,7 @@ void TQMenuData::changeItem( int id, const TQPixmap &pixmap )
     TQMenuItem *mi = findItem( id, &parent );
     if ( mi ) {					// item found
 	TQPixmap *i = mi->pixmap_data;
-	bool fast_refresh = i != 0 &&
+	bool fast_refresh = i &&
 	    i->width() == pixmap.width() &&
 	    i->height() == pixmap.height() &&
 	    !mi->text();
@@ -1051,7 +1051,7 @@ void TQMenuData::changeItem( int id, const TQPixmap &pixmap )
 	if ( !pixmap.isNull() )
 	    mi->pixmap_data = new TQPixmap( pixmap );
 	else
-	    mi->pixmap_data = 0;
+	    mi->pixmap_data = nullptr;
 	delete i; // old mi->pixmap_data, could be &pixmap
 	if ( fast_refresh )
 	    parent->updateItem( id );
@@ -1104,11 +1104,11 @@ void TQMenuData::changeItemIconSet( int id, const TQIconSet &icon )
     TQMenuItem *mi = findItem( id, &parent );
     if ( mi ) {					// item found
 	TQIconSet *i = mi->iconset_data;
-	bool fast_refresh = i != 0;
+	bool fast_refresh = i;
 	if ( !icon.isNull() )
 	    mi->iconset_data = new TQIconSet( icon );
 	else
-	    mi->iconset_data = 0;
+	    mi->iconset_data = nullptr;
 	delete i; // old mi->iconset_data, could be &icon
 	if ( fast_refresh )
 	    parent->updateItem( id );
@@ -1244,7 +1244,7 @@ void TQMenuData::setItemVisible( int id, bool visible )
 
 TQMenuItem *TQMenuData::findItem( int id ) const
 {
-    return findItem( id, 0 );
+    return findItem( id, nullptr );
 }
 
 
@@ -1269,7 +1269,7 @@ TQMenuItem * TQMenuData::findItem( int id, TQMenuData ** parent ) const
 	*parent = (TQMenuData *)this;		// ###
 
     if ( id == -1 )				// bad identifier
-	return 0;
+	return nullptr;
     TQMenuItemListIt it( *mitems );
     TQMenuItem *mi;
     while ( (mi=it.current()) ) {		// search this menu
@@ -1293,7 +1293,7 @@ TQMenuItem * TQMenuData::findItem( int id, TQMenuData ** parent ) const
 	}
 #endif
     }
-    return 0;					// not found
+    return nullptr;					// not found
 }
 
 /*!

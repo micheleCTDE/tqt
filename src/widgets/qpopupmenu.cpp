@@ -92,21 +92,21 @@ static const int gtkArrowVMargin	= 0;	// arrow vertical margin
 #endif
 
 // used for internal communication
-static TQPopupMenu * syncMenu = 0;
+static TQPopupMenu * syncMenu = nullptr;
 static int syncMenuId = 0;
 
 // Used to detect motion prior to mouse-release
 static int motion;
 
 // used to provide ONE single-shot timer
-static TQTimer * singleSingleShot = 0;
+static TQTimer * singleSingleShot = nullptr;
 
 static bool supressAboutToShow = false;
 
 static void cleanup()
 {
     delete singleSingleShot;
-    singleSingleShot = 0;
+    singleSingleShot = nullptr;
 }
 
 static void popupSubMenuLater( int msec, TQPopupMenu * receiver ) {
@@ -125,7 +125,7 @@ static bool preventAnimation = false;
 
 #ifndef TQT_NO_WHATSTHIS
 extern void qWhatsThisBDH();
-static TQMenuItem* whatsThisItem = 0;
+static TQMenuItem* whatsThisItem = nullptr;
 #endif
 
 /*!
@@ -262,7 +262,7 @@ public:
     TQPoint ignoremousepos;
 };
 
-static TQPopupMenu* active_popup_menu = 0;
+static TQPopupMenu* active_popup_menu = nullptr;
 
 /*!
     Constructs a popup menu called \a name with parent \a parent.
@@ -278,11 +278,11 @@ TQPopupMenu::TQPopupMenu( TQWidget *parent, const char *name )
     d = new TQPopupMenuPrivate;
     d->scroll.scrollableSize = d->scroll.topScrollableIndex = 0;
     d->scroll.scrollable = TQPopupMenuPrivate::Scroll::ScrollNone;
-    d->scroll.scrolltimer = 0;
+    d->scroll.scrolltimer = nullptr;
     d->hasmouse = 0;
     isPopupMenu	  = true;
 #ifndef TQT_NO_ACCEL
-    autoaccel	  = 0;
+    autoaccel	  = nullptr;
     accelDisabled = false;
 #endif
     popupActive	  = -1;
@@ -316,14 +316,14 @@ TQPopupMenu::~TQPopupMenu()
 {
     if ( syncMenu == this && tqApp ) {
 	tqApp->exit_loop();
-	syncMenu = 0;
+	syncMenu = nullptr;
     }
 
     if(d->scroll.scrolltimer)
 	delete d->scroll.scrolltimer;
 
     if ( isVisible() ) {
-        parentMenu = 0;
+        parentMenu = nullptr;
         hidePopups();
     }
 
@@ -391,7 +391,7 @@ void TQPopupMenu::performDelayedContentsChanged()
     // if performDelayedStateChanged() will be called too,
     // it will call updateAccel() too, no need to do it twice
     if( !pendingDelayedStateChanges )
-        updateAccel( 0 );
+        updateAccel( nullptr );
 #endif
     if ( isVisible() ) {
 	if ( tornOff )
@@ -425,7 +425,7 @@ void TQPopupMenu::performDelayedStateChanged()
     pendingDelayedStateChanges = 0;
     // here the part that can be delayed
 #ifndef TQT_NO_ACCEL
-    updateAccel( 0 ); // ### when we have a good solution for the accel vs. focus widget problem, remove that. That is only a workaround
+    updateAccel( nullptr ); // ### when we have a good solution for the accel vs. focus widget problem, remove that. That is only a workaround
     // if you remove this, see performDelayedContentsChanged()
 #endif
     update();
@@ -749,7 +749,7 @@ void TQPopupMenu::accelActivated( int id )
 
 void TQPopupMenu::accelDestroyed()		// accel about to be deleted
 {
-    autoaccel = 0;				// don't delete it twice!
+    autoaccel = nullptr;				// don't delete it twice!
 }
 #endif //TQT_NO_ACCEL
 
@@ -833,7 +833,7 @@ void TQPopupMenu::hideAllPopups()
 #ifndef TQT_NO_WHATSTHIS
     if (whatsThisItem) {
 	qWhatsThisBDH();
-	whatsThisItem = 0;
+	whatsThisItem = nullptr;
     }
 #endif
 
@@ -1070,7 +1070,7 @@ TQSize TQPopupMenu::updateSize(bool force_update, bool do_resize)
 
     if(badSize || force_update) {
 #ifndef TQT_NO_ACCEL
-	updateAccel( 0 );
+	updateAccel( nullptr );
 #endif
 	int height = 0;
 	int max_width = 0, max_height = 0;
@@ -1091,7 +1091,7 @@ TQSize TQPopupMenu::updateSize(bool force_update, bool do_resize)
 	    }
 	    if ( mi->custom() )
 		mi->custom()->setFont( font() );
-	    if ( mi->iconSet() != 0)
+	    if ( mi->iconSet())
 		maxPMWidth = TQMAX( maxPMWidth,
 				   mi->iconSet()->pixmap( TQIconSet::Small, TQIconSet::Normal ).width() + 4 );
 	}
@@ -1262,7 +1262,7 @@ void TQPopupMenu::updateAccel( TQWidget *parent )
 
     if ( parent ) {
 	delete autoaccel;
-	autoaccel = 0;
+	autoaccel = nullptr;
     } else if ( !autoaccel ) {
 	// we have no parent. Rather than ignoring any accelerators we try to find this popup's main window
 	if ( tornOff ) {
@@ -1277,7 +1277,7 @@ void TQPopupMenu::updateAccel( TQWidget *parent )
 	}
     }
 
-    if ( parent == 0 && autoaccel == 0 )
+    if ( !parent && !autoaccel )
  	return;
 
     if ( autoaccel )				// build it from scratch
@@ -1406,7 +1406,7 @@ void TQPopupMenu::hide()
 {
     if ( syncMenu == this && tqApp ) {
 	tqApp->exit_loop();
-	syncMenu = 0;
+	syncMenu = nullptr;
     }
 
     if ( !isVisible() ) {
@@ -1429,7 +1429,7 @@ void TQPopupMenu::hide()
     if( top->isMenuBar )
         x11SetWindowType( X11WindowTypePopup ); // reset
 #endif
-    parentMenu = 0;
+    parentMenu = nullptr;
     hidePopups();
     TQWidget::hide();
 }
@@ -1464,7 +1464,7 @@ int TQPopupMenu::itemHeight( TQMenuItem *mi ) const
     else                     // text height
         h = fm.height();
 
-    if ( !mi->isSeparator() && mi->iconSet() != 0 )
+    if ( !mi->isSeparator() && mi->iconSet() )
         h = TQMAX(h, mi->iconSet()->pixmap( TQIconSet::Small,
 					   TQIconSet::Normal ).height());
     if ( mi->custom() )
@@ -1512,7 +1512,7 @@ void TQPopupMenu::drawItem( TQPainter* p, int tab_, TQMenuItem* mi,
 void TQPopupMenu::drawContents( TQPainter* p )
 {
     TQMenuItemListIt it(*mitems);
-    TQMenuItem *mi = 0;
+    TQMenuItem *mi = nullptr;
     int row = 0;
     int x = contentsRect().x();
     int y = contentsRect().y();
@@ -1738,7 +1738,7 @@ void TQPopupMenu::mouseReleaseEvent( TQMouseEvent *e )
 		actSig( mi->id(), b );
 		if ( signal && !b )
 		    signal->activate();
-		active_popup_menu = 0;
+		active_popup_menu = nullptr;
 	    }
 	}
     }
@@ -1877,7 +1877,7 @@ void TQPopupMenu::keyPressEvent( TQKeyEvent *e )
       - }
     */
 
-    TQMenuItem  *mi = 0;
+    TQMenuItem  *mi = nullptr;
     TQPopupMenu *popup;
     int dy = 0;
     bool ok_key = true;
@@ -2002,7 +2002,7 @@ void TQPopupMenu::keyPressEvent( TQKeyEvent *e )
 		    actSig( mi->id(), b );
 		    if ( signal && !b )
 			signal->activate();
-		    active_popup_menu = 0;
+		    active_popup_menu = nullptr;
 		}
 	    }
 	}
@@ -2030,12 +2030,12 @@ void TQPopupMenu::keyPressEvent( TQKeyEvent *e )
 	TQChar c = e->text()[0].upper();
 
 	TQMenuItemListIt it(*mitems);
-	TQMenuItem* first = 0;
-	TQMenuItem* currentSelected = 0;
-	TQMenuItem* firstAfterCurrent = 0;
+	TQMenuItem* first = nullptr;
+	TQMenuItem* currentSelected = nullptr;
+	TQMenuItem* firstAfterCurrent = nullptr;
 
 	TQMenuItem *m;
-	mi = 0;
+	mi = nullptr;
 	int indx = 0;
 	int clashCount = 0;
 	while ( (m=it.current()) ) {
@@ -2087,7 +2087,7 @@ void TQPopupMenu::keyPressEvent( TQKeyEvent *e )
 		    actSig( mi->id(), b );
 		    if ( signal && !b  )
 			signal->activate();
-		    active_popup_menu = 0;
+		    active_popup_menu = nullptr;
 		}
 	    }
 	} else if ( clashCount > 1 ) { // Clashes, highlight next...
@@ -2341,7 +2341,7 @@ void TQPopupMenu::subMenuTimer() {
     if ( popup->isVisible() )
 	return;
 
-    Q_ASSERT( popup->parentMenu == 0 );
+    Q_ASSERT( !popup->parentMenu );
     popup->parentMenu = this;			// set parent menu
 
     emit popup->aboutToShow();
@@ -2823,7 +2823,7 @@ void TQPopupMenu::activateItemAt( int index )
 		    actSig( mi->id(), b );
 		    if ( signal && !b )
 			signal->activate();
-		    active_popup_menu = 0;
+		    active_popup_menu = nullptr;
 		}
 	    }
 	}
@@ -2901,7 +2901,7 @@ int TQPopupMenu::menuItemHeight( TQMenuItem *mi, TQFontMetrics fm )
     else                     // text height
         h = fm.height();
 
-    if ( !mi->isSeparator() && mi->iconSet() != 0 )
+    if ( !mi->isSeparator() && mi->iconSet() )
         h = TQMAX(h, mi->iconSet()->pixmap( TQIconSet::Small,
 					   TQIconSet::Normal ).height());
     if ( mi->custom() )

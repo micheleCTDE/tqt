@@ -628,7 +628,7 @@ TQ_LONG TQFile::writeBlock( const char *p, TQ_ULONG len )
 	return 0;
 
 #if defined(QT_CHECK_NULL)
-    if ( p == 0 && len != 0 )
+    if ( !p && len != 0 )
 	tqWarning( "TQFile::writeBlock: Null pointer error" );
 #endif
 #if defined(QT_CHECK_STATE)

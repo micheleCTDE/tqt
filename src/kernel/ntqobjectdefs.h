@@ -50,8 +50,8 @@
 # ifndef TQT_NO_TEXTCODEC
 // full set of tr functions
 #  define TQT_TR_FUNCTIONS \
-    static TQString tr( const char *, const char * = 0 ); \
-    static TQString trUtf8( const char *, const char * = 0 );
+    static TQString tr( const char *, const char * = nullptr ); \
+    static TQString trUtf8( const char *, const char * = nullptr );
 # else
 // no TQTextCodec, no utf8
 #  define TQT_TR_FUNCTIONS \

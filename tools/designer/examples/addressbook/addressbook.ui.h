@@ -15,7 +15,7 @@
 
 void AddressBook::fileNew()
 {
-    AddressDetails dia( this, 0, true );
+    AddressDetails dia( this, nullptr, true );
     connect( &dia, TQ_SIGNAL( newAddress( const TQString &,
 				       const TQString &,
 				       const TQString &,
@@ -117,7 +117,7 @@ void AddressBook::fileExit()
 
 void AddressBook::editFind()
 {
-    SearchDialog dia( this, 0, true );
+    SearchDialog dia( this, nullptr, true );
     connect( &dia, TQ_SIGNAL( searchAddress( const TQString & ) ),
 	     this, TQ_SLOT( searchAddress( const TQString & ) ) );
     dia.exec();

@@ -24,7 +24,7 @@ class GLBox : public GLControlWidget
 
 public:
 
-    GLBox( TQWidget* parent = 0, const char* name = 0, WFlags f = 0 );
+    GLBox( TQWidget* parent = nullptr, const char* name = nullptr, WFlags f = 0 );
     ~GLBox();
 
 protected:

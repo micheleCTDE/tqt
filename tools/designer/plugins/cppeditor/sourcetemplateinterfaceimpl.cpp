@@ -44,7 +44,7 @@ SourceTemplateInterfaceImpl::SourceTemplateInterfaceImpl()
 
 TQRESULT SourceTemplateInterfaceImpl::queryInterface( const TQUuid &uuid, TQUnknownInterface **iface )
 {
-    *iface = 0;
+    *iface = nullptr;
     if ( uuid == IID_QUnknown )
 	*iface = (TQUnknownInterface*)this;
     else if ( uuid == IID_QFeatureList )
@@ -88,10 +88,10 @@ SourceTemplateInterface::Source SourceTemplateInterfaceImpl::create( const TQStr
     SourceTemplateInterface::Source src;
     src.type = SourceTemplateInterface::Source::Invalid;
     if ( templ == "C++ Main-File (main.cpp)" ) {
-	CppMainFile dia( 0, 0, true );
+	CppMainFile dia( nullptr, nullptr, true );
 	dia.setup( appIface );
 	if ( dia.exec() == TQDialog::Accepted ) {
-	    DesignerInterface *dIface = 0;
+	    DesignerInterface *dIface = nullptr;
 	    appIface->queryInterface( IID_Designer, (TQUnknownInterface**)&dIface );
 	    if ( dIface ) {
 		src.type = SourceTemplateInterface::Source::FileName;

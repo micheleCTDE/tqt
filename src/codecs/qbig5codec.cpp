@@ -728,7 +728,7 @@ int TQBig5Codec::heuristicNameMatch(const char* hint) const
     const char *p;
     if (zh) {
 	p = strchr(hint, '.');
-        if (p == 0)
+        if (!p)
 	    return score;
         p++;
     } else {
@@ -975,7 +975,7 @@ int TQBig5hkscsCodec::heuristicNameMatch(const char* hint) const
     const char *p;
     if (zh) {
 	p = strchr(hint, '.');
-        if (p == 0)
+        if (!p)
 	    return score;
         p++;
     } else {

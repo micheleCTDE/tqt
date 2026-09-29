@@ -556,7 +556,7 @@ TQVariant::TQVariant( const TQCString& val )
 TQVariant::TQVariant( const char* val )
 {
     d = new Private;
-    if ( val == 0 )
+    if ( !val )
 	return;
     d->typ = CString;
     d->value.ptr = new TQCString( val );
@@ -992,7 +992,7 @@ void TQVariant::clear()
 static const int ntypes = 35;
 static const char* const type_map[ntypes] =
 {
-    0,
+    nullptr,
     "TQMap<TQString,TQVariant>",
     "TQValueList<TQVariant>",
     "TQString",
@@ -1037,7 +1037,7 @@ static const char* const type_map[ntypes] =
 const char* TQVariant::typeToName( Type typ )
 {
     if ( typ >= ntypes )
-	return 0;
+	return nullptr;
     return type_map[typ];
 }
 

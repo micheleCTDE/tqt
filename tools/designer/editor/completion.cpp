@@ -65,12 +65,12 @@ public:
     CompletionItem( TQListBox *lb, const TQString &txt, const TQString &t, const TQString &p,
 		    const TQString &pre, const TQString &p2 )
 	: TQListBoxItem( lb ), type( t ), postfix( p ), prefix( pre ), postfix2( p2 ),
-	  parag( 0 ), lastState( false ) { setText( txt ); }
+	  parag( nullptr ), lastState( false ) { setText( txt ); }
     ~CompletionItem() { delete parag; }
     void paint( TQPainter *painter ) {
 	if ( lastState != isSelected() ) {
 	    delete parag;
-	    parag = 0;
+	    parag = nullptr;
 	}
 	lastState = isSelected();
 	if ( !parag )
@@ -103,7 +103,7 @@ void CompletionItem::setupParagraph() {
 	TQTextFormatter *formatter;
 	formatter = new TQTextFormatterBreakWords;
 	formatter->setWrapEnabled( false );
-	parag = new TQTextParagraph( 0 );
+	parag = new TQTextParagraph( nullptr );
 	parag->setTabStops( listBox()->fontMetrics().width( "propertyXXXX" ) );
 	parag->pseudoDocument()->pFormatter = formatter;
 	parag->insert( 0, " " + type + ( type.isEmpty() ? " " : "\t" ) + prefix +
@@ -137,8 +137,8 @@ void CompletionItem::setupParagraph() {
 EditorCompletion::EditorCompletion( Editor *e )
 {
     enabled = true;
-    lastDoc = 0;
-    completionPopup = new TQVBox( e->topLevelWidget(), 0, WType_Popup );
+    lastDoc = nullptr;
+    completionPopup = new TQVBox( e->topLevelWidget(), nullptr, WType_Popup );
     completionPopup->setFrameStyle( TQFrame::Box | TQFrame::Plain );
     completionPopup->setLineWidth( 1 );
     functionLabel = new ArgHintWidget( e->topLevelWidget(), "editor_function_lbl" );

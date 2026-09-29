@@ -90,7 +90,7 @@ class TQ_EXPORT TQIconDrag : public TQDragObject
 {
     TQ_OBJECT
 public:
-    TQIconDrag( TQWidget * dragSource, const char* name = 0 );
+    TQIconDrag( TQWidget * dragSource, const char* name = nullptr );
     virtual ~TQIconDrag();
 
     void append( const TQIconDragItem &item, const TQRect &pr, const TQRect &tr );
@@ -224,9 +224,9 @@ protected:
     TQString tempText() const;
 
 private:
-    void init( TQIconViewItem *after = 0
+    void init( TQIconViewItem *after = nullptr
 #ifndef TQT_NO_PICTURE
-	       , TQPicture *pic = 0
+	       , TQPicture *pic = nullptr
 #endif
 	       );
 #ifndef TQT_NO_TEXTEDIT
@@ -310,10 +310,10 @@ public:
 	Right
     };
 
-    TQIconView( TQWidget* parent=0, const char* name=0, WFlags f = 0 );
+    TQIconView( TQWidget* parent=nullptr, const char* name=nullptr, WFlags f = 0 );
     virtual ~TQIconView();
 
-    virtual void insertItem( TQIconViewItem *item, TQIconViewItem *after = 0L );
+    virtual void insertItem( TQIconViewItem *item, TQIconViewItem *after = nullptr );
     virtual void takeItem( TQIconViewItem *item );
 
     int index( const TQIconViewItem *item ) const;
@@ -461,7 +461,7 @@ protected:
     virtual void insertInGrid( TQIconViewItem *item );
     virtual void drawBackground( TQPainter *p, const TQRect &r );
 
-    void emitSelectionChanged( TQIconViewItem * i = 0 );
+    void emitSelectionChanged( TQIconViewItem * i = nullptr );
     void emitRenamed( TQIconViewItem *item );
 
     TQIconViewItem *makeRowLayout( TQIconViewItem *begin, int &y, bool &changed );

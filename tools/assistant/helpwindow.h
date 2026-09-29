@@ -45,7 +45,7 @@ class HelpWindow : public TQTextBrowser
 {
     TQ_OBJECT
 public:
-    HelpWindow( MainWindow *m, TQWidget *parent = 0, const char *name = 0 );
+    HelpWindow( MainWindow *m, TQWidget *parent = nullptr, const char *name = nullptr );
     void setSource( const TQString &name );
     TQPopupMenu *createPopupMenu( const TQPoint& pos );
     void blockScrolling( bool b );

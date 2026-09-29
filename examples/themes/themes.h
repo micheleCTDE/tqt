@@ -20,7 +20,7 @@ class Themes: public TQMainWindow
     TQ_OBJECT
 
 public:
-    Themes( TQWidget *parent = 0, const char *name = 0, WFlags f = WType_TopLevel );
+    Themes( TQWidget *parent = nullptr, const char *name = nullptr, WFlags f = WType_TopLevel );
 
 protected:
     TQTabWidget *tabwidget;

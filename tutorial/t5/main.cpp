@@ -15,7 +15,7 @@
 class MyWidget : public TQVBox
 {
 public:
-    MyWidget( TQWidget *parent=0, const char *name=0 );
+    MyWidget( TQWidget *parent=nullptr, const char *name=nullptr );
 };
 
 

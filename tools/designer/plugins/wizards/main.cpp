@@ -106,12 +106,12 @@ void StandardTemplateWizardInterface::setup( const TQString &templ, TQWidget *wi
 	 templ == "TQDataView" ||
 	 templ == "TQDataBrowser" ||
 	 templ == "TQDataTable" ) {
-	SqlFormWizard wizard( aIface, widget, tqApp->mainWidget(), fw, 0, true );
+	SqlFormWizard wizard( aIface, widget, tqApp->mainWidget(), fw, nullptr, true );
 	wizard.exec();
     }
 #endif
     if ( templ == "TQMainWindow" ) {
-	MainWindowWizardBase wizard( tqApp->mainWidget(), 0, true );
+	MainWindowWizardBase wizard( tqApp->mainWidget(), nullptr, true );
 	wizard.setAppInterface( aIface, fw, widget );
 	wizard.exec();
     }
@@ -120,7 +120,7 @@ void StandardTemplateWizardInterface::setup( const TQString &templ, TQWidget *wi
 
 TQRESULT StandardTemplateWizardInterface::queryInterface( const TQUuid& uuid, TQUnknownInterface** iface )
 {
-    *iface = 0;
+    *iface = nullptr;
     if ( uuid == IID_QUnknown )
 	*iface = (TQUnknownInterface*)(TemplateWizardInterface*) this;
     else if ( uuid == IID_QFeatureList )

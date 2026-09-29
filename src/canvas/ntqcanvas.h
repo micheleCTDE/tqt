@@ -220,7 +220,7 @@ class TQM_EXPORT_CANVAS TQCanvas : public TQObject
 {
     TQ_OBJECT
 public:
-    TQCanvas( TQObject* parent = 0, const char* name = 0 );
+    TQCanvas( TQObject* parent = nullptr, const char* name = nullptr );
     TQCanvas(int w, int h);
     TQCanvas( TQPixmap p, int h, int v, int tilewidth, int tileheight );
 
@@ -295,7 +295,7 @@ public:
     // These are for TQCanvasView to call
     virtual void addView(TQCanvasView*);
     virtual void removeView(TQCanvasView*);
-    void drawCanvasArea(const TQRect&, TQPainter* p=0, bool double_buffer=true);
+    void drawCanvasArea(const TQRect&, TQPainter* p=nullptr, bool double_buffer=true);
     void drawViewArea( TQCanvasView* view, TQPainter* p, const TQRect& r, bool dbuf );
 
     // These are for TQCanvasItem to call
@@ -366,8 +366,8 @@ class TQM_EXPORT_CANVAS TQCanvasView : public TQScrollView
     TQ_OBJECT
 public:
 
-    TQCanvasView(TQWidget* parent=0, const char* name=0, WFlags f=0);
-    TQCanvasView(TQCanvas* viewing, TQWidget* parent=0, const char* name=0, WFlags f=0);
+    TQCanvasView(TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0);
+    TQCanvasView(TQCanvas* viewing, TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0);
     ~TQCanvasView();
 
     TQCanvas* canvas() const
@@ -457,7 +457,7 @@ public:
     bool isValid() const;
 
     TQCanvasPixmap* image(int i) const
-	{ return img ? img[i] : 0; }
+	{ return img ? img[i] : nullptr; }
     void setImage(int i, TQCanvasPixmap* p);
     uint count() const
 	{ return (uint)framecount; }

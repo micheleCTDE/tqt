@@ -19,7 +19,7 @@ class TQTetrixBoard : public TQFrame, public GenericTetrix
 {
     TQ_OBJECT
 public:
-    TQTetrixBoard( TQWidget *parent=0, const char *name=0 );
+    TQTetrixBoard( TQWidget *parent=nullptr, const char *name=nullptr );
 
     void      gameOver();
     void      startGame(int gameType = 0,int fillRandomLines = 0);

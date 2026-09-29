@@ -78,8 +78,8 @@ public:
     void setWidget( FormWindow *w );
     TQWidget *widget() const;
 
-    bool load( FormFile *ff, Project *defProject = 0 );
-    bool load( FormFile *ff, TQIODevice*, Project *defProject = 0 );
+    bool load( FormFile *ff, Project *defProject = nullptr );
+    bool load( FormFile *ff, TQIODevice*, Project *defProject = nullptr );
     TQString copy();
 
     bool save( const TQString& filename, bool formCodeOnly = false);
@@ -117,9 +117,9 @@ private:
     void saveMenuBar( TQMainWindow *mw, TQTextStream &ts, int indent );
     void savePopupMenu( PopupMenuEditor *pm, TQMainWindow *mw, TQTextStream &ts, int indent );
 
-    TQObject *createObject( const TQDomElement &e, TQWidget *parent, TQLayout* layout = 0 );
+    TQObject *createObject( const TQDomElement &e, TQWidget *parent, TQLayout* layout = nullptr );
     TQWidget *createSpacer( const TQDomElement &e, TQWidget *parent, TQLayout *layout, TQt::Orientation o );
-    void createItem( const TQDomElement &e, TQWidget *widget, TQListViewItem *i = 0 );
+    void createItem( const TQDomElement &e, TQWidget *widget, TQListViewItem *i = nullptr );
     void createColumn( const TQDomElement &e, TQWidget *widget );
     void setObjectProperty( TQObject* widget, const TQString &prop, const TQDomElement &e);
     TQString saveInCollection( const TQImage &img );

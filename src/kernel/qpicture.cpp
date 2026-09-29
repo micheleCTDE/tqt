@@ -609,7 +609,7 @@ bool TQPicture::exec( TQPainter *painter, TQDataStream &s, int nrecords )
 	    case PdcSetTabArray:
 		s >> i_16;
 		if ( i_16 == 0 ) {
-		    painter->setTabArray( 0 );
+		    painter->setTabArray( nullptr );
 		} else {
 		    int *ta = new int[i_16];
 		    TQ_CHECK_PTR( ta );

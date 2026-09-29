@@ -15,7 +15,7 @@ int main( int argc, char **argv )
 {
     TQApplication app( argc, argv );
 
-    TQTranslator translator( 0 );
+    TQTranslator translator( nullptr );
     translator.load( TQString("tt2_") + TQTextCodec::locale(), "." );
     app.installTranslator( &translator );
 

@@ -70,7 +70,7 @@ public:
 	highlighter->d->currentParagraph = p->paragId();
 	p->setEndState( highlighter->highlightParagraph( text, endState ) );
 	highlighter->d->currentParagraph = -1;
-	highlighter->para = 0;
+	highlighter->para = nullptr;
 
 	p->setFirstPreProcess( false );
 	TQTextParagraph *op = p;
@@ -85,7 +85,7 @@ public:
 	    }
 	}
     }
-    TQTextFormat *format( int ) { return 0; }
+    TQTextFormat *format( int ) { return nullptr; }
 
 private:
     TQSyntaxHighlighter *highlighter;

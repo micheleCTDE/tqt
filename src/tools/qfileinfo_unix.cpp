@@ -347,7 +347,7 @@ void TQFileInfo::doStat() const
     int r = ::stat( TQFile::encodeName(fn), b );
     if ( r != 0 && !that->symLink ) {
 	delete that->fic;
-	that->fic = 0;
+	that->fic = nullptr;
     }
 }
 

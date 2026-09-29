@@ -66,9 +66,9 @@ class TQ_EXPORT TQDial: public TQWidget, public TQRangeControl
     TQ_PROPERTY( int value READ value WRITE setValue )
 	
 public:
-    TQDial( TQWidget* parent=0, const char* name=0, WFlags f = 0 );
+    TQDial( TQWidget* parent=nullptr, const char* name=nullptr, WFlags f = 0 );
     TQDial( int minValue, int maxValue, int pageStep, int value,
-	   TQWidget* parent=0, const char* name=0 );
+	   TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQDial();
 
     bool tracking() const;
@@ -128,7 +128,7 @@ protected:
     void valueChange();
     void rangeChange();
 
-    virtual void repaintScreen( const TQRect *cr = 0 );
+    virtual void repaintScreen( const TQRect *cr = nullptr );
 
 private:
     TQDialPrivate * d;

@@ -61,7 +61,7 @@ TQSqlDriver* TQODBCDriverPlugin::create( const TQString &name )
 	TQODBCDriver* driver = new TQODBCDriver();
 	return driver;
     }
-    return 0;
+    return nullptr;
 }
 
 TQStringList TQODBCDriverPlugin::keys() const

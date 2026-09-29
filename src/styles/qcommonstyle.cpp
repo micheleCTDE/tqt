@@ -100,20 +100,20 @@
 // the active painter, if any... this is used as an optimzation to
 // avoid creating a painter if we have an active one (since
 // TQStyle::itemRect() needs a painter to operate correctly
-static TQPainter *activePainter = 0;
+static TQPainter *activePainter = nullptr;
 
 /*!
     Constructs a TQCommonStyle.
 */
 TQCommonStyle::TQCommonStyle() : TQStyle()
 {
-    activePainter = 0;
+    activePainter = nullptr;
 }
 
 /*! \reimp */
 TQCommonStyle::~TQCommonStyle()
 {
-    activePainter = 0;
+    activePainter = nullptr;
 }
 
 
@@ -167,7 +167,7 @@ static TQString TQWidget_static_string("TQWidget");
 static TQStyleControlElementData* TQStyleControlElementData_null = nullptr;
 static void tqt_style_control_element_data_null_cleanup() {
     delete TQStyleControlElementData_null;
-    TQStyleControlElementData_null =0;
+    TQStyleControlElementData_null =nullptr;
 }
 
 #include <ntqmetaobject.h>
@@ -401,8 +401,8 @@ const TQStyleControlElementData &populateControlElementDataFromWidget(const TQWi
 			if (ceDataPrivate->isTQPushButton) {
 				const TQPushButton *button = static_cast<const TQPushButton*>(widget);
 				if (button) {
-					TQIconSet* iconSet = 0;
-					const TQPixmap* fgPixmap = 0;
+					TQIconSet* iconSet = nullptr;
+					const TQPixmap* fgPixmap = nullptr;
 					iconSet = button->iconSet();
 					fgPixmap = button->pixmap();
 					if (iconSet) {
@@ -419,7 +419,7 @@ const TQStyleControlElementData &populateControlElementDataFromWidget(const TQWi
 			if (ceDataPrivate->isTQToolButton) {
 				const TQToolButton *button = static_cast<const TQToolButton*>(widget);
 				if (button) {
-					const TQPixmap* fgPixmap = 0;
+					const TQPixmap* fgPixmap = nullptr;
 					ceData.iconSet = button->iconSet();
 					fgPixmap = button->pixmap();
 					if (fgPixmap) {
@@ -433,7 +433,7 @@ const TQStyleControlElementData &populateControlElementDataFromWidget(const TQWi
 			if (ceDataPrivate->isTQCheckBox) {
 				const TQCheckBox *button = static_cast<const TQCheckBox*>(widget);
 				if (button) {
-					const TQPixmap* fgPixmap = 0;
+					const TQPixmap* fgPixmap = nullptr;
 					fgPixmap = button->pixmap();
 					if (fgPixmap) {
 						ceData.fgPixmap = *fgPixmap;
@@ -443,7 +443,7 @@ const TQStyleControlElementData &populateControlElementDataFromWidget(const TQWi
 			if (ceDataPrivate->isTQRadioButton) {
 				const TQRadioButton *button = static_cast<const TQRadioButton*>(widget);
 				if (button) {
-					const TQPixmap* fgPixmap = 0;
+					const TQPixmap* fgPixmap = nullptr;
 					fgPixmap = button->pixmap();
 					if (fgPixmap) {
 						ceData.fgPixmap = *fgPixmap;
@@ -454,7 +454,7 @@ const TQStyleControlElementData &populateControlElementDataFromWidget(const TQWi
 				const TQButton *button = static_cast<const TQButton*>(widget);
 				if (button) {
 					ceData.text = button->text();
-					const TQPixmap* paletteBgPixmap = 0;
+					const TQPixmap* paletteBgPixmap = nullptr;
 					paletteBgPixmap = button->paletteBackgroundPixmap();
 					if (paletteBgPixmap) {
 						ceData.paletteBgPixmap = *paletteBgPixmap;
@@ -539,7 +539,7 @@ const TQStyleControlElementData &populateControlElementDataFromWidget(const TQWi
 				const TQHeader *header = static_cast<const TQHeader*>(widget);
 				if (header) {
 					int section = opt.headerSection();
-					TQIconSet* iconSet = 0;
+					TQIconSet* iconSet = nullptr;
 					iconSet = header->iconSet(section);
 					ceData.textLabel = header->label(section);
 					if (iconSet) {
@@ -963,7 +963,7 @@ void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
 	break;
 
     case PE_StatusBarSection:
-	qDrawShadeRect( p, r, cg, true, 1, 0, 0 );
+	qDrawShadeRect( p, r, cg, true, 1, 0, nullptr );
 	break;
 
     case PE_ButtonCommand:
@@ -982,7 +982,7 @@ void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
 	break;
 
     case PE_FocusRect: {
-	const TQColor *bg = 0;
+	const TQColor *bg = nullptr;
 
 	if (!opt.isDefault())
 	    bg = &opt.color();
@@ -1010,7 +1010,7 @@ void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
     case PE_SpinWidgetPlus:
     case PE_SpinWidgetMinus: {
 	p->save();
-	int fw = pixelMetric( PM_DefaultFrameWidth, ceData, elementFlags, 0 );
+	int fw = pixelMetric( PM_DefaultFrameWidth, ceData, elementFlags, nullptr );
 	TQRect br;
 	br.setRect( r.x() + fw, r.y() + fw, r.width() - fw*2,
 		    r.height() - fw*2 );
@@ -1041,7 +1041,7 @@ void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
 
     case PE_SpinWidgetUp:
     case PE_SpinWidgetDown: {
-	int fw = pixelMetric( PM_DefaultFrameWidth, ceData, elementFlags, 0 );
+	int fw = pixelMetric( PM_DefaultFrameWidth, ceData, elementFlags, nullptr );
 	TQRect br;
 	br.setRect( r.x() + fw, r.y() + fw, r.width() - fw*2,
 		    r.height() - fw*2 );
@@ -1121,17 +1121,17 @@ void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
 	    int x = r.width() / 3;
 	    if ( r.height() > 4 ) {
 		qDrawShadePanel( p, x, 2, 3, r.height() - 4,
-				 cg, highlight, 1, 0 );
+				 cg, highlight, 1, nullptr );
 		qDrawShadePanel( p, x+3, 2, 3, r.height() - 4,
-				 cg, highlight, 1, 0 );
+				 cg, highlight, 1, nullptr );
 	    }
 	} else {
 	    if ( r.width() > 4 ) {
 		int y = r.height() / 3;
 		qDrawShadePanel( p, 2, y, r.width() - 4, 3,
-				 cg, highlight, 1, 0 );
+				 cg, highlight, 1, nullptr );
 		qDrawShadePanel( p, 2, y+3, r.width() - 4, 3,
-				 cg, highlight, 1, 0 );
+				 cg, highlight, 1, nullptr );
 	    }
 	}
 	p->restore();
@@ -1285,7 +1285,7 @@ void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
 	break;
     }
 
-    activePainter = 0;
+    activePainter = nullptr;
 }
 
 void qt_style_erase_region(TQPainter* p, const TQRegion& region, const TQStyleControlElementData &ceData) {
@@ -1374,7 +1374,7 @@ void TQCommonStyle::drawControl( ControlElement element,
 	    }
 
 	    int tf=AlignVCenter | ShowPrefix;
-	    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, 0, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, 0, widget)) && (!acceleratorsShown())))
+	    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) && (!acceleratorsShown())))
 		tf |= NoAccel;
 
 #ifndef TQT_NO_ICONSET
@@ -1427,7 +1427,7 @@ void TQCommonStyle::drawControl( ControlElement element,
 	{
 #ifndef TQT_NO_CHECKBOX
 	    int alignment = TQApplication::reverseLayout() ? AlignRight : AlignLeft;
-	    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, 0, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, 0, widget)) && (!acceleratorsShown())))
+	    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) && (!acceleratorsShown())))
 		alignment |= NoAccel;
 
 	    drawItem(p, r, alignment | AlignVCenter | ShowPrefix, cg,
@@ -1449,7 +1449,7 @@ void TQCommonStyle::drawControl( ControlElement element,
 	{
 #ifndef TQT_NO_RADIOBUTTON
 	    int alignment = TQApplication::reverseLayout() ? AlignRight : AlignLeft;
-	    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, 0, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, 0, widget)) && (!acceleratorsShown())))
+	    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) && (!acceleratorsShown())))
 		alignment |= NoAccel;
 	    drawItem(p, r, alignment | AlignVCenter | ShowPrefix, cg,
 		     flags & Style_Enabled, (ceData.fgPixmap.isNull())?nullptr:&ceData.fgPixmap, ceData.text);
@@ -1516,10 +1516,10 @@ void TQCommonStyle::drawControl( ControlElement element,
 			      pixelMetric( TQStyle::PM_DefaultFrameWidth, ceData, elementFlags, widget ) );
 
 	    int alignment = AlignCenter | ShowPrefix;
-	    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, 0, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, 0, widget)) && (!acceleratorsShown())))
+	    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) && (!acceleratorsShown())))
 		alignment |= NoAccel;
 	    drawItem( p, tr, alignment, cg,
-		      flags & Style_Enabled, 0, t->text() );
+		      flags & Style_Enabled, nullptr, t->text() );
 
 	    if ( (flags & Style_HasFocus) && !t->text().isEmpty() )
 		drawPrimitive( PE_FocusRect, p, ceData, elementFlags, r, cg );
@@ -1631,11 +1631,11 @@ void TQCommonStyle::drawControl( ControlElement element,
     case CE_ProgressBarLabel:
 	{
 	    TQColor penColor = cg.highlightedText();
-	    TQColor *pcolor = 0;
+	    TQColor *pcolor = nullptr;
 	    if ( (elementFlags & CEF_CenterIndicator) && !(elementFlags & CEF_IndicatorFollowsStyle) &&
 		 ceData.currentStep*2 >= ceData.totalSteps )
 		pcolor = &penColor;
-	    drawItem(p, r, AlignCenter | SingleLine, cg, flags & Style_Enabled, 0,
+	    drawItem(p, r, AlignCenter | SingleLine, cg, flags & Style_Enabled, nullptr,
 		     ceData.progressText, -1, pcolor );
 	}
 	break;
@@ -1649,7 +1649,7 @@ void TQCommonStyle::drawControl( ControlElement element,
 
 	    TQMenuItem *mi = opt.menuItem();
 	    int alignment = AlignCenter|ShowPrefix|DontClip|SingleLine;
-	    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, 0, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, 0, widget)) && (!acceleratorsShown())))
+	    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) && (!acceleratorsShown())))
 		alignment |= NoAccel;
 	    drawItem( p, r, alignment, cg,
 		      flags & Style_Enabled, mi->pixmap(), mi->text(), -1,
@@ -1691,12 +1691,12 @@ void TQCommonStyle::drawControl( ControlElement element,
 		    ! ceData.text.isNull() &&
 		    ! (elementFlags & CEF_UsesTextLabel)) {
 		    int alignment = AlignCenter | ShowPrefix;
-		    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, 0, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, 0, widget)) && (!acceleratorsShown())))
+		    if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) && (!acceleratorsShown())))
 			alignment |= NoAccel;
 
 		    rect.moveBy(shiftX, shiftY);
 		    drawItem(p, rect, alignment, cg,
-			     flags & Style_Enabled, 0, ceData.text,
+			     flags & Style_Enabled, nullptr, ceData.text,
 			     ceData.text.length(), &btext);
 		} else {
 		    TQPixmap pm;
@@ -1718,7 +1718,7 @@ void TQCommonStyle::drawControl( ControlElement element,
 			p->setFont( ceData.font );
 			TQRect pr = rect, tr = rect;
 			int alignment = ShowPrefix;
-			if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, 0, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, 0, widget)) && (!acceleratorsShown())))
+			if ((!styleHint(SH_UnderlineAccelerator, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) || ((styleHint(SH_HideUnderlineAcceleratorWhenAltUp, ceData, elementFlags, TQStyleOption::Default, nullptr, widget)) && (!acceleratorsShown())))
 			    alignment |= NoAccel;
 
 			if ( ceData.toolButtonTextPosition == TQToolButton::Under ) {
@@ -1739,7 +1739,7 @@ void TQCommonStyle::drawControl( ControlElement element,
 
 			tr.moveBy(shiftX, shiftY);
 			drawItem( p, tr, alignment, cg,
-				  flags & Style_Enabled, 0, ceData.textLabel,
+				  flags & Style_Enabled, nullptr, ceData.textLabel,
 				  ceData.textLabel.length(), &btext);
 		    } else {
 			rect.moveBy(shiftX, shiftY);
@@ -1777,14 +1777,14 @@ void TQCommonStyle::drawControl( ControlElement element,
 
             if (rect.isValid())
                 drawItem ( p, rect, AlignVCenter, cg, flags & Style_Enabled,
-                           0, ceData.textLabel, -1, &(cg.buttonText()) );
+                           nullptr, ceData.textLabel, -1, &(cg.buttonText()) );
 	}
 #endif // TQT_NO_HEADER
     default:
 	break;
     }
 
-    activePainter = 0;
+    activePainter = nullptr;
 }
 
 /*! \reimp */
@@ -1822,7 +1822,7 @@ void TQCommonStyle::drawControlMask( ControlElement control,
 	break;
     }
 
-    activePainter = 0;
+    activePainter = nullptr;
 }
 
 /*! \reimp */
@@ -1965,7 +1965,7 @@ TQRect TQCommonStyle::subRect(SubRect r, const TQStyleControlElementData &ceData
 	    TQRect cr = subRect(SR_CheckBoxContents, ceData, elementFlags, widget);
 
 	    // don't create a painter if we have an active one
-	    TQPainter *p = 0;
+	    TQPainter *p = nullptr;
 	    if (! activePainter)
 		p = new TQPainter(widget);
 	    rect = itemRect((activePainter ? activePainter : p),
@@ -2009,7 +2009,7 @@ TQRect TQCommonStyle::subRect(SubRect r, const TQStyleControlElementData &ceData
 	    TQRect cr = subRect(SR_RadioButtonContents, ceData, elementFlags, widget);
 
 	    // don't create a painter if we have an active one
-	    TQPainter *p = 0;
+	    TQPainter *p = nullptr;
 	    if (! activePainter)
 		p = new TQPainter(widget);
 	    rect = itemRect((activePainter ? activePainter : p),
@@ -2551,7 +2551,7 @@ void TQCommonStyle::drawComplexControl( ComplexControl control,
 	break;
     }
 
-    activePainter = 0;
+    activePainter = nullptr;
 }
 
 /*! \reimp */
@@ -3245,7 +3245,7 @@ TQSize TQCommonStyle::sizeFromContents(ContentsType contents,
 		else
 		    h = TQMAX(h, TQFontMetrics(ceData.font).height() + 8);
 
-		if (mi->iconSet() != 0)
+		if (mi->iconSet())
 		    h = TQMAX(h, mi->iconSet()->pixmap(TQIconSet::Small,
 						      TQIconSet::Normal).height() + 4);
 	    }

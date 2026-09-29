@@ -10,7 +10,7 @@
 class MoveMe : public TQWidget
 {
 public:
-    MoveMe( TQWidget *parent=0, const char *name=0, WFlags f = 0)
+    MoveMe( TQWidget *parent=nullptr, const char *name=nullptr, WFlags f = 0)
 	:TQWidget(parent,name, f) {}
 
 protected:
@@ -57,7 +57,7 @@ int main( int argc, char **argv )
 	    bm = img.createHeuristicMask();
 	    p.setMask( bm );
 	}
-    MoveMe w(0,0,TQt::WStyle_Customize|TQt::WStyle_NoBorder);
+    MoveMe w(nullptr,nullptr,TQt::WStyle_Customize|TQt::WStyle_NoBorder);
     w.setBackgroundPixmap( p );
     w.setFixedSize( p.size() );
     if ( p.mask() )

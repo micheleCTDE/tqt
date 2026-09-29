@@ -51,7 +51,7 @@ public:
     TQConnection( const TQObject *, int, const char *memberName, int memberType );
    ~TQConnection() {}
 
-    bool     isConnected() const { return obj != 0; }
+    bool     isConnected() const { return obj; }
 
     TQObject *object() const  { return obj; }	// get object/member pointer
     int  member() const  { return mbr; }

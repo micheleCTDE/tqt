@@ -165,7 +165,7 @@ void ListViews::initFolders()
     for ( unsigned int i = 1; i < 20; i++ ) {
 	TQString str;
 	str = TQString( "Folder %1" ).arg( i );
-	Folder *f = new Folder( 0, str );
+	Folder *f = new Folder( nullptr, str );
 	for ( unsigned int j = 1; j < 5; j++ ) {
 	    TQString str2;
 	    str2 = TQString( "Sub Folder %1" ).arg( j );

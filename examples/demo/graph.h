@@ -19,7 +19,7 @@ class GraphWidget : public TQWidget
 {
     TQ_OBJECT
 public:
-    GraphWidget( TQWidget *parent=0, const char *name=0 );
+    GraphWidget( TQWidget *parent=nullptr, const char *name=nullptr );
     ~GraphWidget();
 
 private slots:

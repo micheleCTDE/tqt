@@ -57,7 +57,7 @@ template<class type> class TQDict;
 class TQ_EXPORT TQErrorMessage: public TQDialog {
     TQ_OBJECT
 public:
-    TQErrorMessage( TQWidget* parent, const char* name=0 );
+    TQErrorMessage( TQWidget* parent, const char* name=nullptr );
     ~TQErrorMessage();
 
     static TQErrorMessage * qtHandler();

@@ -152,10 +152,10 @@ typedef void (*VFPTR)();
 typedef TQValueList<VFPTR> TQVFuncList;
 void tqt_install_preselect_handler( VFPTR );
 void tqt_remove_preselect_handler( VFPTR );
-static TQVFuncList *tqt_preselect_handler = 0;
+static TQVFuncList *tqt_preselect_handler = nullptr;
 void tqt_install_postselect_handler( VFPTR );
 void tqt_remove_postselect_handler( VFPTR );
-static TQVFuncList *tqt_postselect_handler = 0;
+static TQVFuncList *tqt_postselect_handler = nullptr;
 
 void tqt_install_preselect_handler( VFPTR handler )
 {
@@ -405,7 +405,7 @@ bool TQEventLoop::gsourcePrepare(GSource *gs, int * timeout)
 
 	// return the maximum time we can wait for an event.
 	static timeval zerotm;
-	timeval *tm = 0;
+	timeval *tm = nullptr;
 	if ( ! ( flags & ExcludeTimers ) ) {
 		if (TQApplication::isGuiThread()) {
 			tm = tqt_wait_timer();				// wait for TQt timers

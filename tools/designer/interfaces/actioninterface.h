@@ -67,7 +67,7 @@ public:
       In the implementation return the TQAction object for the action
       \a name.
     */
-    virtual TQAction* create( const TQString &name, TQObject* parent = 0 ) = 0;
+    virtual TQAction* create( const TQString &name, TQObject* parent = nullptr ) = 0;
 
     /*! In the implementation of the interface return the name of the
       group of the action \a name.

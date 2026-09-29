@@ -279,7 +279,7 @@ const TQRect& TQCanvasClusterizer::operator[](int i)
 
 class TQM_EXPORT_CANVAS TQCanvasItemPtr {
 public:
-    TQCanvasItemPtr() : ptr(0) { }
+    TQCanvasItemPtr() : ptr(nullptr) { }
     TQCanvasItemPtr( TQCanvasItem* p ) : ptr(p) { }
 
     bool operator<=(const TQCanvasItemPtr& that) const
@@ -345,7 +345,7 @@ void TQCanvasItemList::sort()
 */
 void TQCanvasItemList::drawUnique( TQPainter& painter )
 {
-    TQCanvasItem* prev=0;
+    TQCanvasItem* prev=nullptr;
     for (Iterator it=fromLast(); it!=end(); --it) {
 	TQCanvasItem *g=*it;
 	if (g!=prev) {
@@ -608,9 +608,9 @@ void TQCanvas::init(int w, int h, int chunksze, int mxclusters)
     chwidth=(w+chunksize-1)/chunksize;
     chheight=(h+chunksize-1)/chunksize;
     chunks=new TQCanvasChunk[chwidth*chheight];
-    update_timer = 0;
+    update_timer = nullptr;
     bgcolor = white;
-    grid = 0;
+    grid = nullptr;
     htiles = 0;
     vtiles = 0;
     dblbuf = true;
@@ -670,8 +670,8 @@ TQCanvas::TQCanvas( TQPixmap p,
 
 void qt_unview(TQCanvas* c)
 {
-    for (TQCanvasView* view=c->d->viewList.first(); view != 0; view=c->d->viewList.next()) {
-	view->viewing = 0;
+    for (TQCanvasView* view=c->d->viewList.first(); view; view=c->d->viewList.next()) {
+	view->viewing = nullptr;
     }
 }
 
@@ -752,7 +752,7 @@ void TQCanvas::resize(int w, int h)
     delete [] chunks;
     chunks=newchunks;
 
-    for (item=hidden.first(); item != 0; item=hidden.next()) {
+    for (item=hidden.first(); item; item=hidden.next()) {
 	item->show();
     }
 
@@ -828,7 +828,7 @@ void TQCanvas::retune(int chunksze, int mxclusters)
 	delete [] chunks;
 	chunks=newchunks;
 
-	for (TQCanvasItem* item=hidden.first(); item != 0; item=hidden.next()) {
+	for (TQCanvasItem* item=hidden.first(); item; item=hidden.next()) {
 	    item->show();
 	}
     }
@@ -1159,7 +1159,7 @@ void TQCanvas::update()
 
     TQPtrListIterator<TQCanvasView> it(d->viewList);
     TQCanvasView* view;
-    while( (view=it.current()) != 0 ) {
+    while( (view=it.current()) ) {
 	++it;
 #ifndef TQT_NO_TRANSFORMATIONS
 	TQWMatrix wm = view->worldMatrix();
@@ -1191,7 +1191,7 @@ void TQCanvas::update()
 	drawChanges(clusterizer[i]);
 
 #ifndef TQT_NO_TRANSFORMATIONS
-    for ( TQRect* r=doneareas.first(); r != 0; r=doneareas.next() )
+    for ( TQRect* r=doneareas.first(); r; r=doneareas.next() )
 	setUnchanged(*r);
 #endif
 }
@@ -1596,7 +1596,7 @@ void TQCanvas::setBackgroundColor( const TQColor& c )
     if ( bgcolor != c ) {
 	bgcolor = c;
 	TQCanvasView* view=d->viewList.first();
-	while ( view != 0 ) {
+	while ( view ) {
 	    /* XXX this doesn't look right. Shouldn't this
 	       be more like setBackgroundPixmap? : Ian */
 	    view->viewport()->setEraseColor( bgcolor );
@@ -1627,7 +1627,7 @@ void TQCanvas::setBackgroundPixmap( const TQPixmap& p )
 {
     setTiles(p, 1, 1, p.width(), p.height());
     TQCanvasView* view = d->viewList.first();
-    while ( view != 0 ) {
+    while ( view ) {
 	view->updateContents();
 	view = d->viewList.next();
     }
@@ -1757,7 +1757,7 @@ void TQCanvas::setTiles( TQPixmap p,
 	tilew = tilewidth;
 	tileh = tileheight;
     } else {
-	grid = 0;
+	grid = nullptr;
     }
     if ( h + v > 10 ) {
 	int s = scm(tilewidth,tileheight);
@@ -1949,7 +1949,7 @@ TQCanvasItem::TQCanvasItem(TQCanvas* canvas) :
     ena=0;
     act=0;
 
-    ext = 0;
+    ext = nullptr;
     if (cnv) cnv->addItem(this);
 }
 
@@ -2352,7 +2352,7 @@ bool qt_testCollision(const TQCanvasSprite* s1, const TQCanvasSprite* s2)
 	t=x1; x1=x2; x2=t;
 	t=y1; x1=y2; y2=t;
 	s2image = s1image;
-	s1image = 0;
+	s1image = nullptr;
     }
 
     // s2image != 0
@@ -2540,7 +2540,7 @@ static bool collision_double_dispatch( const TQCanvasSprite* s1,
 */
 bool TQCanvasSprite::collidesWith( const TQCanvasItem* i ) const
 {
-    return i->collidesWith(this,0,0,0,0);
+    return i->collidesWith(this,nullptr,nullptr,nullptr,nullptr);
 }
 
 /*!
@@ -2555,7 +2555,7 @@ bool TQCanvasSprite::collidesWith( const TQCanvasSprite* s,
 				  const TQCanvasEllipse* e,
 				  const TQCanvasText* t ) const
 {
-    return collision_double_dispatch(s,p,r,e,t,this,0,0,0,0);
+    return collision_double_dispatch(s,p,r,e,t,this,nullptr,nullptr,nullptr,nullptr);
 }
 
 /*!
@@ -2563,7 +2563,7 @@ bool TQCanvasSprite::collidesWith( const TQCanvasSprite* s,
 */
 bool TQCanvasPolygonalItem::collidesWith( const TQCanvasItem* i ) const
 {
-    return i->collidesWith(0,this,0,0,0);
+    return i->collidesWith(nullptr,this,nullptr,nullptr,nullptr);
 }
 
 bool TQCanvasPolygonalItem::collidesWith(  const TQCanvasSprite* s,
@@ -2572,7 +2572,7 @@ bool TQCanvasPolygonalItem::collidesWith(  const TQCanvasSprite* s,
 				 const TQCanvasEllipse* e,
 				 const TQCanvasText* t ) const
 {
-    return collision_double_dispatch(s,p,r,e,t,0,this,0,0,0);
+    return collision_double_dispatch(s,p,r,e,t,nullptr,this,nullptr,nullptr,nullptr);
 }
 
 /*!
@@ -2580,7 +2580,7 @@ bool TQCanvasPolygonalItem::collidesWith(  const TQCanvasSprite* s,
 */
 bool TQCanvasRectangle::collidesWith( const TQCanvasItem* i ) const
 {
-    return i->collidesWith(0,this,this,0,0);
+    return i->collidesWith(nullptr,this,this,nullptr,nullptr);
 }
 
 bool TQCanvasRectangle::collidesWith(  const TQCanvasSprite* s,
@@ -2589,7 +2589,7 @@ bool TQCanvasRectangle::collidesWith(  const TQCanvasSprite* s,
 				 const TQCanvasEllipse* e,
 				 const TQCanvasText* t ) const
 {
-    return collision_double_dispatch(s,p,r,e,t,0,this,this,0,0);
+    return collision_double_dispatch(s,p,r,e,t,nullptr,this,this,nullptr,nullptr);
 }
 
 
@@ -2598,7 +2598,7 @@ bool TQCanvasRectangle::collidesWith(  const TQCanvasSprite* s,
 */
 bool TQCanvasEllipse::collidesWith( const TQCanvasItem* i ) const
 {
-    return i->collidesWith(0,this,0,this,0);
+    return i->collidesWith(nullptr,this,nullptr,this,nullptr);
 }
 
 bool TQCanvasEllipse::collidesWith(  const TQCanvasSprite* s,
@@ -2607,7 +2607,7 @@ bool TQCanvasEllipse::collidesWith(  const TQCanvasSprite* s,
 				 const TQCanvasEllipse* e,
 				 const TQCanvasText* t ) const
 {
-    return collision_double_dispatch(s,p,r,e,t,0,this,0,this,0);
+    return collision_double_dispatch(s,p,r,e,t,nullptr,this,nullptr,this,nullptr);
 }
 
 /*!
@@ -2615,7 +2615,7 @@ bool TQCanvasEllipse::collidesWith(  const TQCanvasSprite* s,
 */
 bool TQCanvasText::collidesWith( const TQCanvasItem* i ) const
 {
-    return i->collidesWith(0,0,0,0,this);
+    return i->collidesWith(nullptr,nullptr,nullptr,nullptr,this);
 }
 
 bool TQCanvasText::collidesWith(  const TQCanvasSprite* s,
@@ -2624,7 +2624,7 @@ bool TQCanvasText::collidesWith(  const TQCanvasSprite* s,
 				 const TQCanvasEllipse* e,
 				 const TQCanvasText* t ) const
 {
-    return collision_double_dispatch(s,p,r,e,t,0,0,0,0,this);
+    return collision_double_dispatch(s,p,r,e,t,nullptr,nullptr,nullptr,nullptr,this);
 }
 
 /*!
@@ -2882,7 +2882,7 @@ void TQCanvasPixmap::init(const TQImage& image)
 	collision_mask = new TQImage(i);
     } else
 #endif
-	collision_mask = 0;
+	collision_mask = nullptr;
 }
 
 void TQCanvasPixmap::init(const TQPixmap& pixmap, int hx, int hy)
@@ -2894,7 +2894,7 @@ void TQCanvasPixmap::init(const TQPixmap& pixmap, int hx, int hy)
 	TQImage i = mask()->convertToImage();
 	collision_mask = new TQImage(i);
     } else
-	collision_mask = 0;
+	collision_mask = nullptr;
 }
 
 /*!
@@ -2967,7 +2967,7 @@ TQCanvasPixmap::~TQCanvasPixmap()
     TQCanvasPixmapArray.
 */
 TQCanvasPixmapArray::TQCanvasPixmapArray()
-: framecount( 0 ), img( 0 )
+: framecount( 0 ), img( nullptr )
 {
 }
 
@@ -2994,7 +2994,7 @@ TQCanvasPixmapArray::TQCanvasPixmapArray()
 
 TQCanvasPixmapArray::TQCanvasPixmapArray( const TQString& datafilenamepattern,
 					int fc )
-: framecount( 0 ), img( 0 )
+: framecount( 0 ), img( nullptr )
 {
     readPixmaps(datafilenamepattern,fc);
 }
@@ -3015,7 +3015,7 @@ TQCanvasPixmapArray::TQCanvasPixmapArray(TQPtrList<TQPixmap> list, TQPtrList<TQP
     if (list.count() != hotspots.count()) {
 	tqWarning("TQCanvasPixmapArray: lists have different lengths");
 	reset();
-	img = 0;
+	img = nullptr;
     } else {
 	list.first();
 	hotspots.first();
@@ -3043,7 +3043,7 @@ TQCanvasPixmapArray::TQCanvasPixmapArray(TQValueList<TQPixmap> list, TQPointArra
     if (have_hotspots && list.count() != hotspots.count()) {
 	tqWarning("TQCanvasPixmapArray: lists have different lengths");
 	reset();
-	img = 0;
+	img = nullptr;
     } else {
 	TQValueList<TQPixmap>::iterator it;
 	it = list.begin();
@@ -3068,7 +3068,7 @@ void TQCanvasPixmapArray::reset()
     for (int i=0; i<framecount; i++)
 	delete img[i];
     delete [] img;
-    img = 0;
+    img = nullptr;
     framecount = 0;
 }
 
@@ -3175,7 +3175,7 @@ bool TQCanvasPixmapArray::readPixmaps( const TQString& datafilenamepattern,
 */
 bool TQCanvasPixmapArray::operator!()
 {
-    return img==0;
+    return !img;
 }
 
 /*!
@@ -3184,7 +3184,7 @@ bool TQCanvasPixmapArray::operator!()
 */
 bool TQCanvasPixmapArray::isValid() const
 {
-    return (img != 0);
+    return (img);
 }
 
 /*!
@@ -3533,8 +3533,8 @@ TQCanvasView::TQCanvasView(TQWidget* parent, const char* name, WFlags f) :
     TQScrollView(parent,name,f|WResizeNoErase|WStaticContents)
 {
     d = new TQCanvasViewData;
-    viewing = 0;
-    setCanvas(0);
+    viewing = nullptr;
+    setCanvas(nullptr);
     connect(this,TQ_SIGNAL(contentsMoving(int,int)),this,TQ_SLOT(cMoving(int,int)));
 }
 
@@ -3548,7 +3548,7 @@ TQCanvasView::TQCanvasView(TQCanvas* canvas, TQWidget* parent, const char* name,
     TQScrollView(parent,name,f|WResizeNoErase|WStaticContents)
 {
     d = new TQCanvasViewData;
-    viewing = 0;
+    viewing = nullptr;
     setCanvas(canvas);
 
     connect(this,TQ_SIGNAL(contentsMoving(int,int)),this,TQ_SLOT(cMoving(int,int)));
@@ -3560,8 +3560,8 @@ TQCanvasView::TQCanvasView(TQCanvas* canvas, TQWidget* parent, const char* name,
 TQCanvasView::~TQCanvasView()
 {
     delete d;
-    d = 0;
-    setCanvas(0);
+    d = nullptr;
+    setCanvas(nullptr);
 }
 
 /*!
@@ -3791,7 +3791,7 @@ TQSize TQCanvasView::sizeHint() const
 */
 static const TQPen& defaultPolygonPen()
 {
-    static TQPen* dp=0;
+    static TQPen* dp=nullptr;
     if ( !dp )
 	dp = new TQPen;
     return *dp;
@@ -3799,7 +3799,7 @@ static const TQPen& defaultPolygonPen()
 
 static const TQBrush& defaultPolygonBrush()
 {
-    static TQBrush* db=0;
+    static TQBrush* db=nullptr;
     if ( !db )
 	db = new TQBrush;
     return *db;
@@ -3892,8 +3892,8 @@ TQPointArray TQCanvasPolygonalItem::areaPointsAdvanced() const
 
 //#define TQCANVAS_POLYGONS_DEBUG
 #ifdef TQCANVAS_POLYGONS_DEBUG
-static TQWidget* dbg_wid=0;
-static TQPainter* dbg_ptr=0;
+static TQWidget* dbg_wid=nullptr;
+static TQPainter* dbg_ptr=nullptr;
 #endif
 
 class TQPolygonalProcessor {

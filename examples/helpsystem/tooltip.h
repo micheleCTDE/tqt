@@ -19,7 +19,7 @@ class TQHeader;
 class HeaderToolTip : public TQToolTip
 {
 public:
-    HeaderToolTip( TQHeader *header, TQToolTipGroup *group = 0 );
+    HeaderToolTip( TQHeader *header, TQToolTipGroup *group = nullptr );
     
 protected:
     void maybeTip ( const TQPoint &p );
@@ -28,7 +28,7 @@ protected:
 class TableToolTip : public TQToolTip
 {
 public:
-    TableToolTip( TQTable* table, TQToolTipGroup *group = 0  );
+    TableToolTip( TQTable* table, TQToolTipGroup *group = nullptr  );
     
 protected:
     void maybeTip( const TQPoint &p );

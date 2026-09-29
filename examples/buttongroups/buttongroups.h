@@ -20,7 +20,7 @@ class ButtonsGroups : public TQWidget
     TQ_OBJECT
 
 public:
-    ButtonsGroups( TQWidget *parent = 0, const char *name = 0 );
+    ButtonsGroups( TQWidget *parent = nullptr, const char *name = nullptr );
 
 protected:
     TQCheckBox *state;

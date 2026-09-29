@@ -39,12 +39,12 @@ uint BorderLayoutIterator::count() const
 
 TQLayoutItem *BorderLayoutIterator::current()
 {
-    return idx < (int)count() ? list->at( idx )->item : 0;
+    return idx < (int)count() ? list->at( idx )->item : nullptr;
 }
 
 BorderLayout::BorderLayoutStruct *BorderLayoutIterator::currentStruct()
 {
-    return idx < (int)count() ? list->at( idx ) : 0;
+    return idx < (int)count() ? list->at( idx ) : nullptr;
 }
 
 void BorderLayoutIterator::toFirst()
@@ -61,8 +61,8 @@ TQLayoutItem *BorderLayoutIterator::next()
 TQLayoutItem *BorderLayoutIterator::takeCurrent()
 {
     BorderLayout::BorderLayoutStruct *b
-	= idx < int( list->count() ) ? list->take(  idx  ) : 0;
-    TQLayoutItem *item =  b ? b->item : 0;
+	= idx < int( list->count() ) ? list->take(  idx  ) : nullptr;
+    TQLayoutItem *item =  b ? b->item : nullptr;
     delete b;
     return item;
 }
@@ -135,8 +135,8 @@ void BorderLayout::doLayout( const TQRect &rct, bool /*testonly*/ )
 
     BorderLayoutIterator it( &list );
     BorderLayoutStruct *o;
-    BorderLayoutStruct *center = 0;
-    while ( ( o = it.currentStruct() ) != 0 ) {
+    BorderLayoutStruct *center = nullptr;
+    while ( ( o = it.currentStruct() ) ) {
 	++it;
 
 	if ( o->pos == North ) {
@@ -157,7 +157,7 @@ void BorderLayout::doLayout( const TQRect &rct, bool /*testonly*/ )
     h = rct.height() - nh - sh;
 
     it.toFirst();
-    while ( ( o = it.currentStruct() ) != 0 ) {
+    while ( ( o = it.currentStruct() ) ) {
 	++it;
 
 	if ( o->pos == West ) {
@@ -187,7 +187,7 @@ void BorderLayout::calcSize( SizeType st )
 
     BorderLayoutIterator it( &list );
     BorderLayoutStruct *o;
-    while ( ( o = it.currentStruct() ) != 0 ) {
+    while ( ( o = it.currentStruct() ) ) {
 	++it;
 	if ( o->pos == North ||
 	     o->pos == South ) {

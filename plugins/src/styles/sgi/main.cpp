@@ -27,7 +27,7 @@ TQStyle* SGIStyle::create( const TQString& s )
     if ( s.lower() == "sgi" )
         return new TQSGIStyle();
 
-    return 0;
+    return nullptr;
 }
 
 TQ_EXPORT_PLUGIN( SGIStyle )

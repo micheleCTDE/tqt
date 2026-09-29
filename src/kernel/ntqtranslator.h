@@ -106,16 +106,16 @@ class TQ_EXPORT TQTranslator: public TQObject
 {
     TQ_OBJECT
 public:
-    TQTranslator( TQObject * parent = 0, const char * name = 0 );
+    TQTranslator( TQObject * parent = nullptr, const char * name = nullptr );
     ~TQTranslator();
 
 #ifndef TQT_NO_COMPAT
-    TQString find( const char *context, const char *sourceText, const char * comment = 0 ) const {
+    TQString find( const char *context, const char *sourceText, const char * comment = nullptr ) const {
 	return findMessage( context, sourceText, comment ).translation();
     }
 #endif
     virtual TQTranslatorMessage findMessage( const char *, const char *,
-					    const char * = 0 ) const;
+					    const char * = nullptr ) const;
 
     bool load( const TQString & filename,
 	       const TQString & directory = TQString::null,
@@ -141,7 +141,7 @@ public:
     void remove( const char *context, const char *sourceText ) {
 	remove( TQTranslatorMessage(context, sourceText, "") );
     }
-    bool contains( const char *, const char *, const char * comment = 0 ) const;
+    bool contains( const char *, const char *, const char * comment = nullptr ) const;
 
     void squeeze( SaveMode = Everything );
     void unsqueeze();

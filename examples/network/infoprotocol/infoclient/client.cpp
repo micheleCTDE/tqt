@@ -20,7 +20,7 @@
 
 
 ClientInfo::ClientInfo( TQWidget *parent, const char *name ) :
-    ClientInfoBase( parent, name ), socket( 0 )
+    ClientInfoBase( parent, name ), socket( nullptr )
 {
     edHost->setText( "localhost" );
     edPort->setText( TQString::number( (uint)infoPort ) );

@@ -152,7 +152,7 @@ public:
     TQAction *action;
 
     struct MenuItem {
-	MenuItem():popup(0),id(0){}
+	MenuItem():popup(nullptr),id(0){}
 	TQPopupMenu* popup;
 	int id;
     };
@@ -160,7 +160,7 @@ public:
     // in dropdown/exclusive actiongroups. The actiongroup
     // will clean this up
     struct ComboItem {
-	ComboItem():combo(0), id(0) {}
+	ComboItem():combo(nullptr), id(0) {}
 	TQComboBox *combo;
 	int id;
     };
@@ -177,16 +177,16 @@ public:
 };
 
 TQActionPrivate::TQActionPrivate(TQAction *act)
-    : iconset( 0 ),
+    : iconset( nullptr ),
 #ifndef TQT_NO_ACCEL
-      key( 0 ), accel( 0 ), accelid( 0 ),
+      key( 0 ), accel( nullptr ), accelid( 0 ),
 #endif
       enabled( true ), visible( true ), toggleaction( false ), on( false ),
       forceDisabled( false ), forceInvisible( false ),
 #ifndef TQT_NO_TOOLTIP
-      tipGroup( 0 ),
+      tipGroup( nullptr ),
 #endif
-      d_group( 0 ), action(act)
+      d_group( nullptr ), action(act)
 {
     menuitems.setAutoDelete( true );
     comboitems.setAutoDelete( true );
@@ -221,7 +221,7 @@ TQActionPrivate::~TQActionPrivate()
 	TQComboBox* combo = ci->combo;
 	combo->clear();
 	TQActionGroup *group = ::tqt_cast<TQActionGroup*>(action->parent());
-	TQObjectList *siblings = group ? group->queryList("TQAction") : 0;
+	TQObjectList *siblings = group ? group->queryList("TQAction") : nullptr;
 	if (siblings) {
 	    TQObjectListIt it(*siblings);
 	    while (it.current()) {
@@ -257,7 +257,7 @@ public:
     TQAction* separatorAction;
 
     struct MenuItem {
-	MenuItem():popup(0),id(0){}
+	MenuItem():popup(nullptr),id(0){}
 	TQPopupMenu* popup;
 	int id;
     };
@@ -601,7 +601,7 @@ void TQAction::setIconSet( const TQIconSet& icon )
     if ( !icon.isNull() )
 	d->iconset = new TQIconSet( icon );
     else
-	d->iconset = 0;
+	d->iconset = nullptr;
     delete i;
     d->update( TQActionPrivate::Icons );
 }
@@ -768,7 +768,7 @@ void TQAction::setAccel( const TQKeySequence& key )
 
     d->key = key;
     delete d->accel;
-    d->accel = 0;
+    d->accel = nullptr;
 
     if ( !(int)key ) {
 	d->update();
@@ -1106,7 +1106,7 @@ void TQAction::showStatusText( const TQString& text )
 {
 #ifndef TQT_NO_STATUSBAR
     // find out whether we are clearing the status bar by the popup that actually set the text
-    static TQPopupMenu *lastmenu = 0;
+    static TQPopupMenu *lastmenu = nullptr;
     TQObject *s = (TQObject*)sender();
     if ( s ) {
 	TQPopupMenu *menu = (TQPopupMenu*)s->tqt_cast( "TQPopupMenu" );
@@ -1115,16 +1115,16 @@ void TQAction::showStatusText( const TQString& text )
 	else if ( menu && text.isEmpty() ) {
 	    if ( lastmenu && menu != lastmenu )
 		return;
-	    lastmenu = 0;
+	    lastmenu = nullptr;
 	}
     }
 
     TQObject* par = parent();
-    TQObject* lpar = 0;
-    TQStatusBar *bar = 0;
+    TQObject* lpar = nullptr;
+    TQStatusBar *bar = nullptr;
     while ( par && !bar ) {
 	lpar = par;
-	bar = (TQStatusBar*)par->child( 0, "TQStatusBar", false );
+	bar = (TQStatusBar*)par->child( nullptr, "TQStatusBar", false );
 	par = par->parent();
     }
     if ( !bar && lpar ) {
@@ -1444,8 +1444,8 @@ TQActionGroup::TQActionGroup( TQObject* parent, const char* name )
     d = new TQActionGroupPrivate;
     d->exclusive = true;
     d->dropdown = false;
-    d->selected = 0;
-    d->separatorAction = 0;
+    d->selected = nullptr;
+    d->separatorAction = nullptr;
     TQAction::d->d_group = d;
 
     connect( this, TQ_SIGNAL(selected(TQAction*)), TQ_SLOT(internalToggle(TQAction*)) );
@@ -1465,8 +1465,8 @@ TQActionGroup::TQActionGroup( TQObject* parent, const char* name, bool exclusive
     d = new TQActionGroupPrivate;
     d->exclusive = exclusive;
     d->dropdown = false;
-    d->selected = 0;
-    d->separatorAction = 0;
+    d->selected = nullptr;
+    d->separatorAction = nullptr;
     TQAction::d->d_group = d;
 
     connect( this, TQ_SIGNAL(selected(TQAction*)), TQ_SLOT(internalToggle(TQAction*)) );
@@ -1620,7 +1620,7 @@ void TQActionGroup::add( TQAction* action )
 void TQActionGroup::addSeparator()
 {
     if ( !d->separatorAction )
-	d->separatorAction = new TQAction( 0, "qt_separator_action" );
+	d->separatorAction = new TQAction( nullptr, "qt_separator_action" );
     d->actions.append( d->separatorAction );
 }
 
@@ -1856,7 +1856,7 @@ void TQActionGroup::childDestroyed()
 {
     d->actions.removeRef( (TQAction*) sender() );
     if ( d->selected == sender() )
-	d->selected = 0;
+	d->selected = nullptr;
 }
 
 /*! \reimp
@@ -2001,7 +2001,7 @@ void TQActionGroup::childEvent( TQChildEvent *e )
 */
 void TQActionGroup::internalComboBoxActivated( int index )
 {
-    TQAction *a = 0;
+    TQAction *a = nullptr;
     for ( int i = 0; i <= index && i < (int)d->actions.count(); ++i ) {
 	a = d->actions.at( i );
 	if ( a && !qstrcmp( a->name(), "qt_separator_action" ) )
@@ -2034,7 +2034,7 @@ void TQActionGroup::internalComboBoxActivated( int index )
 */
 void TQActionGroup::internalComboBoxHighlighted( int index )
 {
-    TQAction *a = 0;
+    TQAction *a = nullptr;
     for ( int i = 0; i <= index && i < (int)d->actions.count(); ++i ) {
 	a = d->actions.at( i );
 	if ( a && !qstrcmp( a->name(), "qt_separator_action" ) )

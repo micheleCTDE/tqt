@@ -278,7 +278,7 @@ int TQGb18030Codec::heuristicNameMatch(const char* hint) const
     const char *p;
     if ( zh ) {
     	p = strchr(hint, '.');
-        if ( p == 0 )
+        if ( !p )
       	    return score;
         p++;
     } else {
@@ -489,7 +489,7 @@ int TQGbkCodec::heuristicNameMatch(const char* hint) const
     const char *p;
     if ( zh ) {
     	p = strchr(hint, '.');
-        if ( p == 0 )
+        if ( !p )
       	    return score;
         p++;
     } else {
@@ -683,7 +683,7 @@ int TQGb2312Codec::heuristicNameMatch(const char* hint) const
     const char *p;
     if ( zh ) {
     	p = strchr(hint, '.');
-        if ( p == 0 )
+        if ( !p )
       	    return score;
         p++;
     } else {

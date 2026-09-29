@@ -90,6 +90,6 @@ extern int tqt_ncols_option;
 
 
 extern void tqt_dispatchEnterLeave( TQWidget*, TQWidget* );
-extern bool tqt_tryModalHelper( TQWidget *, TQWidget ** = 0 );
+extern bool tqt_tryModalHelper( TQWidget *, TQWidget ** = nullptr );
 
 #endif

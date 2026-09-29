@@ -51,7 +51,7 @@ public:
     TQFont font;
     int cachedWidth;
     bool cachedWidthWithPainter;
-    void adjustSize(TQPainter *p = 0);
+    void adjustSize(TQPainter *p = nullptr);
 };
 
 // Pull this private function in from qglobal.cpp
@@ -140,7 +140,7 @@ TQSimpleRichText::TQSimpleRichText( const TQString& text, const TQFont& fnt,
     d->cachedWidth = -1;
     d->cachedWidthWithPainter = false;
     d->font = fnt;
-    d->doc = new TQTextDocument( 0 );
+    d->doc = new TQTextDocument( nullptr );
     d->doc->setTextFormat( TQt::RichText );
     d->doc->setLeftMargin( 0 );
     d->doc->setRightMargin( 0 );
@@ -186,7 +186,7 @@ TQSimpleRichText::TQSimpleRichText( const TQString& text, const TQFont& fnt,
     d->cachedWidth = -1;
     d->cachedWidthWithPainter = false;
     d->font = fnt;
-    d->doc = new TQTextDocument( 0 );
+    d->doc = new TQTextDocument( nullptr );
     d->doc->setTextFormat( TQt::RichText );
     d->doc->setFormatter( new TQTextFormatterBreakWords );
     d->doc->setStyleSheet( (TQStyleSheet*)sheet );
@@ -225,7 +225,7 @@ void TQSimpleRichText::setWidth( int w )
     d->doc->formatter()->setAllowBreakInWords( d->doc->isPageBreakEnabled() );
     d->cachedWidth = w;
     d->cachedWidthWithPainter = false;
-    d->doc->doLayout( 0, w );
+    d->doc->doLayout( nullptr, w );
 }
 
 /*!

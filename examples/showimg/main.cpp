@@ -36,14 +36,14 @@ int main( int argc, char **argv )
     if ( argc <= 1 ) {
 	// Create a window which looks after its own existence.
 	ImageViewer *w =
-	    new ImageViewer(0, "new window", TQt::WDestructiveClose | TQt::WResizeNoErase );
+	    new ImageViewer(nullptr, "new window", TQt::WDestructiveClose | TQt::WResizeNoErase );
 	w->setCaption("TQt Example - Image Viewer");
 	w->show();
     } else {
 	for ( int i=1; i<argc; i++ ) {
 	    // Create a window which looks after its own existence.
 	    ImageViewer *w =
-		new ImageViewer(0, argv[i], TQt::WDestructiveClose | TQt::WResizeNoErase );
+		new ImageViewer(nullptr, argv[i], TQt::WDestructiveClose | TQt::WResizeNoErase );
 	    w->setCaption("TQt Example - Image Viewer");
 	    w->loadImage( argv[i] );
 	    w->show();

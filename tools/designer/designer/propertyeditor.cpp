@@ -92,14 +92,14 @@
 
 #include <limits.h>
 
-static TQFontDatabase *fontDataBase = 0;
+static TQFontDatabase *fontDataBase = nullptr;
 TQString assistantPath();
 
 #ifdef TQ_WS_MAC
 #include <ntqwindowsstyle.h>
 static void setupStyle(TQWidget *w)
 {
-    static TQStyle *windowsStyle = 0;
+    static TQStyle *windowsStyle = nullptr;
     if(!windowsStyle)
 	windowsStyle = new TQWindowsStyle;
     w->setStyle(windowsStyle);
@@ -111,7 +111,7 @@ static void setupStyle(TQWidget *w)
 static void cleanupFontDatabase()
 {
     delete fontDataBase;
-    fontDataBase = 0;
+    fontDataBase = nullptr;
 }
 
 static TQStringList getFontList()
@@ -179,14 +179,14 @@ PropertyItem::PropertyItem( PropertyList *l, PropertyItem *after, PropertyItem *
     setText( 0, propertyName );
     changed = false;
     setText( 1, "" );
-    resetButton = 0;
+    resetButton = nullptr;
 }
 
 PropertyItem::~PropertyItem()
 {
     if ( resetButton )
 	delete resetButton->parentWidget();
-    resetButton = 0;
+    resetButton = nullptr;
 }
 
 void PropertyItem::toggle()
@@ -574,8 +574,8 @@ PropertyTextItem::PropertyTextItem( PropertyList *l, PropertyItem *after, Proper
     : PropertyItem( l, after, prop, propName ), withComment( comment ),
       hasMultiLines( multiLine ), asciiOnly( ascii ), accel( a )
 {
-    lin = 0;
-    box = 0;
+    lin = nullptr;
+    box = nullptr;
 }
 
 TQLineEdit *PropertyTextItem::lined()
@@ -589,7 +589,7 @@ TQLineEdit *PropertyTextItem::lined()
 	box->hide();
     }
 
-    lin = 0;
+    lin = nullptr;
     if ( hasMultiLines )
 	lin = new TQLineEdit( box );
     else
@@ -632,9 +632,9 @@ TQLineEdit *PropertyTextItem::lined()
 PropertyTextItem::~PropertyTextItem()
 {
     delete (TQLineEdit*)lin;
-    lin = 0;
+    lin = nullptr;
     delete (TQHBox*)box;
-    box = 0;
+    box = nullptr;
 }
 
 void PropertyTextItem::setChanged( bool b, bool updateDb )
@@ -772,7 +772,7 @@ PropertyDoubleItem::PropertyDoubleItem( PropertyList *l, PropertyItem *after, Pr
 				    const TQString &propName )
     : PropertyItem( l, after, prop, propName )
 {
-    lin = 0;
+    lin = nullptr;
 }
 
 TQLineEdit *PropertyDoubleItem::lined()
@@ -793,7 +793,7 @@ TQLineEdit *PropertyDoubleItem::lined()
 PropertyDoubleItem::~PropertyDoubleItem()
 {
     delete (TQLineEdit*)lin;
-    lin = 0;
+    lin = nullptr;
 }
 
 void PropertyDoubleItem::showEditor()
@@ -852,7 +852,7 @@ void PropertyDoubleItem::setValue()
 PropertyDateItem::PropertyDateItem( PropertyList *l, PropertyItem *after, PropertyItem *prop, const TQString &propName )
     : PropertyItem( l, after, prop, propName )
 {
-    lin = 0;
+    lin = nullptr;
 }
 
 TQDateEdit *PropertyDateItem::lined()
@@ -872,7 +872,7 @@ TQDateEdit *PropertyDateItem::lined()
 PropertyDateItem::~PropertyDateItem()
 {
     delete (TQDateEdit*)lin;
-    lin = 0;
+    lin = nullptr;
 }
 
 void PropertyDateItem::showEditor()
@@ -927,7 +927,7 @@ void PropertyDateItem::setValue()
 PropertyTimeItem::PropertyTimeItem( PropertyList *l, PropertyItem *after, PropertyItem *prop, const TQString &propName )
     : PropertyItem( l, after, prop, propName )
 {
-    lin = 0;
+    lin = nullptr;
 }
 
 TQTimeEdit *PropertyTimeItem::lined()
@@ -947,7 +947,7 @@ TQTimeEdit *PropertyTimeItem::lined()
 PropertyTimeItem::~PropertyTimeItem()
 {
     delete (TQTimeEdit*)lin;
-    lin = 0;
+    lin = nullptr;
 }
 
 void PropertyTimeItem::showEditor()
@@ -1002,7 +1002,7 @@ void PropertyTimeItem::setValue()
 PropertyDateTimeItem::PropertyDateTimeItem( PropertyList *l, PropertyItem *after, PropertyItem *prop, const TQString &propName )
     : PropertyItem( l, after, prop, propName )
 {
-    lin = 0;
+    lin = nullptr;
 }
 
 TQDateTimeEdit *PropertyDateTimeItem::lined()
@@ -1022,7 +1022,7 @@ TQDateTimeEdit *PropertyDateTimeItem::lined()
 PropertyDateTimeItem::~PropertyDateTimeItem()
 {
     delete (TQDateTimeEdit*)lin;
-    lin = 0;
+    lin = nullptr;
 }
 
 void PropertyDateTimeItem::showEditor()
@@ -1077,7 +1077,7 @@ void PropertyDateTimeItem::setValue()
 PropertyBoolItem::PropertyBoolItem( PropertyList *l, PropertyItem *after, PropertyItem *prop, const TQString &propName )
     : PropertyItem( l, after, prop, propName )
 {
-    comb = 0;
+    comb = nullptr;
 }
 
 TQComboBox *PropertyBoolItem::combo()
@@ -1097,7 +1097,7 @@ TQComboBox *PropertyBoolItem::combo()
 PropertyBoolItem::~PropertyBoolItem()
 {
     delete (TQComboBox*)comb;
-    comb = 0;
+    comb = nullptr;
 }
 
 void PropertyBoolItem::toggle()
@@ -1168,7 +1168,7 @@ PropertyIntItem::PropertyIntItem( PropertyList *l, PropertyItem *after, Property
 				  const TQString &propName, bool s )
     : PropertyItem( l, after, prop, propName ), signedValue( s )
 {
-    spinBx = 0;
+    spinBx = nullptr;
 }
 
 TQSpinBox *PropertyIntItem::spinBox()
@@ -1193,7 +1193,7 @@ TQSpinBox *PropertyIntItem::spinBox()
 PropertyIntItem::~PropertyIntItem()
 {
     delete (TQSpinBox*)spinBx;
-    spinBx = 0;
+    spinBx = nullptr;
 }
 
 void PropertyIntItem::showEditor()
@@ -1260,13 +1260,13 @@ PropertyLayoutItem::PropertyLayoutItem( PropertyList *l, PropertyItem *after, Pr
 		  const TQString &propName )
     : PropertyItem( l, after, prop, propName )
 {
-    spinBx = 0;
+    spinBx = nullptr;
 }
 
 PropertyLayoutItem::~PropertyLayoutItem()
 {
     delete (TQSpinBox*)spinBx;
-    spinBx = 0;
+    spinBx = nullptr;
 }
 
 TQSpinBox* PropertyLayoutItem::spinBox()
@@ -1336,7 +1336,7 @@ PropertyListItem::PropertyListItem( PropertyList *l, PropertyItem *after, Proper
 				    const TQString &propName, bool e )
     : PropertyItem( l, after, prop, propName ), editable( e )
 {
-    comb = 0;
+    comb = nullptr;
     oldInt = -1;
 }
 
@@ -1361,7 +1361,7 @@ TQComboBox *PropertyListItem::combo()
 PropertyListItem::~PropertyListItem()
 {
     delete (TQComboBox*)comb;
-    comb = 0;
+    comb = nullptr;
 }
 
 void PropertyListItem::showEditor()
@@ -1482,7 +1482,7 @@ PropertyCoordItem::PropertyCoordItem( PropertyList *l, PropertyItem *after, Prop
 				    const TQString &propName, Type t )
     : PropertyItem( l, after, prop, propName ), typ( t )
 {
-    lin = 0;
+    lin = nullptr;
 
 }
 
@@ -1516,7 +1516,7 @@ void PropertyCoordItem::createChildren()
 
 void PropertyCoordItem::initChildren()
 {
-    PropertyItem *item = 0;
+    PropertyItem *item = nullptr;
     for ( int i = 0; i < childCount(); ++i ) {
 	item = PropertyItem::child( i );
 	if ( item->name() == tr( "x" ) ) {
@@ -1546,7 +1546,7 @@ void PropertyCoordItem::initChildren()
 PropertyCoordItem::~PropertyCoordItem()
 {
     delete (TQLineEdit*)lin;
-    lin = 0;
+    lin = nullptr;
 }
 
 void PropertyCoordItem::showEditor()
@@ -1763,7 +1763,7 @@ void PropertyColorItem::createChildren()
 
 void PropertyColorItem::initChildren()
 {
-    PropertyItem *item = 0;
+    PropertyItem *item = nullptr;
     for ( int i = 0; i < childCount(); ++i ) {
 	item = PropertyItem::child( i );
 	if ( item->name() == tr( "Red" ) )
@@ -1891,7 +1891,7 @@ void PropertyFontItem::createChildren()
 
 void PropertyFontItem::initChildren()
 {
-    PropertyItem *item = 0;
+    PropertyItem *item = nullptr;
     for ( int i = 0; i < childCount(); ++i ) {
 	item = PropertyItem::child( i );
 	if ( item->name() == tr( "Family" ) ) {
@@ -2013,7 +2013,7 @@ void PropertyDatabaseItem::createChildren()
 void PropertyDatabaseItem::initChildren()
 {
 #ifndef TQT_NO_SQL
-    PropertyItem *item = 0;
+    PropertyItem *item = nullptr;
     TQStringList lst = value().toStringList();
     TQString conn, table;
     for ( int i = 0; i < childCount(); ++i ) {
@@ -2148,7 +2148,7 @@ PropertySizePolicyItem::PropertySizePolicyItem( PropertyList *l, PropertyItem *a
 						const TQString &propName )
     : PropertyItem( l, after, prop, propName )
 {
-    lin = 0;
+    lin = nullptr;
 }
 
 TQLineEdit *PropertySizePolicyItem::lined()
@@ -2181,7 +2181,7 @@ void PropertySizePolicyItem::createChildren()
 
 void PropertySizePolicyItem::initChildren()
 {
-    PropertyItem *item = 0;
+    PropertyItem *item = nullptr;
     TQSizePolicy sp = val.toSizePolicy();
     for ( int i = 0; i < childCount(); ++i ) {
 	item = PropertyItem::child( i );
@@ -2346,7 +2346,7 @@ PropertyCursorItem::PropertyCursorItem( PropertyList *l, PropertyItem *after, Pr
 					const TQString &propName )
     : PropertyItem( l, after, prop, propName )
 {
-    comb = 0;
+    comb = nullptr;
 }
 
 TQComboBox *PropertyCursorItem::combo()
@@ -2626,7 +2626,7 @@ void EnumPopup::closeWidget()
 {
     TQPtrListIterator<TQCheckBox> it( checkBoxList );
     int i = 0;
-    while ( it.current() != 0 ) {
+    while ( it.current() ) {
 	itemList[i].selected = (*it)->isChecked();
 	++it;
 	++i;
@@ -2922,7 +2922,7 @@ PropertyList::PropertyList( PropertyEditor *e )
     setVScrollBarMode( AlwaysOn );
     setColumnWidthMode( 1, Manual );
     mousePressed = false;
-    pressItem = 0;
+    pressItem = nullptr;
     theLastEvent = MouseEvent;
     header()->installEventFilter( this );
 }
@@ -3007,7 +3007,7 @@ static TQVariant::Type type_to_variant( const TQString &s )
 #ifndef TQT_NO_SQL
 static bool parent_is_data_aware( TQWidget *w )
 {
-    TQWidget *p = w ? w->parentWidget() : 0;
+    TQWidget *p = w ? w->parentWidget() : nullptr;
     while ( p && !p->isTopLevel() ) {
 	if ( ::tqt_cast<TQDesignerDataBrowser*>(p) || ::tqt_cast<TQDesignerDataView*>(p) )
 	    return true;
@@ -3027,7 +3027,7 @@ void PropertyList::setupProperties()
 	return;
     bool allProperties = !::tqt_cast<Spacer*>(editor->widget());
     TQStrList lst = editor->widget()->metaObject()->propertyNames( allProperties );
-    PropertyItem *item = 0;
+    PropertyItem *item = nullptr;
     TQMap<TQString, bool> unique;
     TQObject *w = editor->widget();
     TQStringList valueSet;
@@ -3157,7 +3157,7 @@ void PropertyList::setupProperties()
 			<< p->valueToKey( AlignHCenter )
 			<< p->valueToKey( AlignRight )
 			<< p->valueToKey( AlignJustify );
-		    item = new PropertyListItem( this, item, 0, "hAlign", false );
+		    item = new PropertyListItem( this, item, nullptr, "hAlign", false );
 		    item->setValue( lst );
 		    setPropertyValue( item );
 		    if ( MetaDataBase::isPropertyChanged( editor->widget(), "hAlign" ) )
@@ -3167,12 +3167,12 @@ void PropertyList::setupProperties()
 			lst << p->valueToKey( AlignTop )
 			    << p->valueToKey( AlignVCenter )
 			    << p->valueToKey( AlignBottom );
-			item = new PropertyListItem( this, item, 0, "vAlign", false );
+			item = new PropertyListItem( this, item, nullptr, "vAlign", false );
 			item->setValue( lst );
 			setPropertyValue( item );
 			if ( MetaDataBase::isPropertyChanged( editor->widget(), "vAlign" ) )
 			    item->setChanged( true, false );
-			item = new PropertyBoolItem( this, item, 0, "wordwrap" );
+			item = new PropertyBoolItem( this, item, nullptr, "wordwrap" );
 			if ( ::tqt_cast<TQGroupBox*>(w) )
 			    item->setVisible( false );
 			setPropertyValue( item );
@@ -3183,11 +3183,11 @@ void PropertyList::setupProperties()
 		    TQStrList lst( p->enumKeys() );
 		    TQStringList l;
 		    TQPtrListIterator<char> it( lst );
-		    while ( it.current() != 0 ) {
+		    while ( it.current() ) {
 			l << TQString(*it);
 			++it;
 		    }
-		    item = new PropertyEnumItem( this, item, 0, p->name() );
+		    item = new PropertyEnumItem( this, item, nullptr, p->name() );
 		    item->setValue( l );
 		    setPropertyValue( item );
 		    if ( MetaDataBase::isPropertyChanged( editor->widget(), p->name() ) )
@@ -3203,7 +3203,7 @@ void PropertyList::setupProperties()
 			continue;
 		    lst << k;
 		}
-		item = new PropertyListItem( this, item, 0, p->name(), false );
+		item = new PropertyListItem( this, item, nullptr, p->name(), false );
 		item->setValue( lst );
 	    } else {
 		TQVariant::Type t = TQVariant::nameToType( p->type() );
@@ -3223,14 +3223,14 @@ void PropertyList::setupProperties()
 
     if ( !::tqt_cast<TQSplitter*>(w) && !::tqt_cast<MenuBarEditor*>(w) && !::tqt_cast<TQDesignerToolBar*>(w) &&
 	 w->isWidgetType() && WidgetFactory::layoutType( (TQWidget*)w ) != WidgetFactory::NoLayout ) {
-	item = new PropertyLayoutItem( this, item, 0, "layoutSpacing" );
+	item = new PropertyLayoutItem( this, item, nullptr, "layoutSpacing" );
 	setPropertyValue( item );
 	if ( MetaDataBase::isPropertyChanged( editor->widget(), "layoutSpacing" )
 	     || MetaDataBase::spacing( editor->widget() ) != -1 )
 	    layoutInitValue( item, true );
 	else
 	    layoutInitValue( item );
-	item = new PropertyLayoutItem( this, item, 0, "layoutMargin" );
+	item = new PropertyLayoutItem( this, item, nullptr, "layoutMargin" );
 	setPropertyValue( item );
 	if ( MetaDataBase::isPropertyChanged( editor->widget(), "layoutMargin" )
 	     || MetaDataBase::margin( editor->widget() ) != -1 )
@@ -3240,7 +3240,7 @@ void PropertyList::setupProperties()
 	TQWidget *widget = (TQWidget*)w;
 	if ( ( !::tqt_cast<TQLayoutWidget*>(widget) &&
 	       widget->parentWidget() && ::tqt_cast<FormWindow*>(widget->parentWidget()) ) ) {
-	    item = new PropertyListItem( this, item, 0, "resizeMode", false );
+	    item = new PropertyListItem( this, item, nullptr, "resizeMode", false );
 	    TQStringList lst;
 	    lst << "Auto" << "FreeResize" << "Minimum" << "Fixed";
 	    item->setValue( lst );
@@ -3256,11 +3256,11 @@ void PropertyList::setupProperties()
 
     if ( !::tqt_cast<Spacer*>(w) && !::tqt_cast<TQLayoutWidget*>(w) &&
 	 !::tqt_cast<MenuBarEditor*>(w) && !::tqt_cast<TQDesignerToolBar*>(w) ) {
-	item = new PropertyTextItem( this, item, 0, "toolTip", true, false );
+	item = new PropertyTextItem( this, item, nullptr, "toolTip", true, false );
 	setPropertyValue( item );
 	if ( MetaDataBase::isPropertyChanged( editor->widget(), "toolTip" ) )
 	    item->setChanged( true, false );
-	item = new PropertyTextItem( this, item, 0, "whatsThis", true, true );
+	item = new PropertyTextItem( this, item, nullptr, "whatsThis", true, true );
 	setPropertyValue( item );
 	if ( MetaDataBase::isPropertyChanged( editor->widget(), "whatsThis" ) )
 	    item->setChanged( true, false );
@@ -3269,7 +3269,7 @@ void PropertyList::setupProperties()
 #ifndef TQT_NO_SQL
     if ( !::tqt_cast<TQDataTable*>(editor->widget()) && !::tqt_cast<TQDataBrowser*>(editor->widget()) &&
 	 !::tqt_cast<TQDataView*>(editor->widget()) && parent_is_data_aware( ::tqt_cast<TQWidget*>(editor->widget()) ) ) {
-	item = new PropertyDatabaseItem( this, item, 0, "database", editor->formWindow()->mainContainer() != w );
+	item = new PropertyDatabaseItem( this, item, nullptr, "database", editor->formWindow()->mainContainer() != w );
 	setPropertyValue( item );
 	if ( MetaDataBase::isPropertyChanged( editor->widget(), "database" ) )
 	    item->setChanged( true, false );
@@ -3277,11 +3277,11 @@ void PropertyList::setupProperties()
 
     if ( ::tqt_cast<TQDataTable*>(editor->widget()) || ::tqt_cast<TQDataBrowser*>(editor->widget()) ||
 	 ::tqt_cast<TQDataView*>(editor->widget()) ) {
-	item = new PropertyDatabaseItem( this, item, 0, "database", false );
+	item = new PropertyDatabaseItem( this, item, nullptr, "database", false );
 	setPropertyValue( item );
 	if ( MetaDataBase::isPropertyChanged( editor->widget(), "database" ) )
 	    item->setChanged( true, false );
-	item = new PropertyBoolItem( this, item, 0, "frameworkCode" );
+	item = new PropertyBoolItem( this, item, nullptr, "frameworkCode" );
 	setPropertyValue( item );
 	if ( MetaDataBase::isPropertyChanged( editor->widget(), "frameworkCode" ) )
 	    item->setChanged( true, false );
@@ -3338,7 +3338,7 @@ void PropertyList::setupCusWidgetProperties( MetaDataBase::CustomWidget *cw,
 bool PropertyList::addPropertyItem( PropertyItem *&item, const TQCString &name, TQVariant::Type t )
 {
     if ( name == "buddy" ) {
-	PropertyListItem *itm = new PropertyListItem( this, item, 0, name, true );
+	PropertyListItem *itm = new PropertyListItem( this, item, nullptr, name, true );
 	TQPtrDict<TQWidget> *widgets = editor->formWindow()->widgets();
 	TQPtrDictIterator<TQWidget> it( *widgets );
 	TQStringList l;
@@ -3358,83 +3358,83 @@ bool PropertyList::addPropertyItem( PropertyItem *&item, const TQCString &name, 
 
     switch ( t ) {
     case TQVariant::String:
-	item = new PropertyTextItem( this, item, 0, name, true,
+	item = new PropertyTextItem( this, item, nullptr, name, true,
 				     ::tqt_cast<TQLabel*>(editor->widget()) ||
 				     ::tqt_cast<TQTextView*>(editor->widget()) ||
 				     ::tqt_cast<TQButton*>(editor->widget()) );
 	break;
     case TQVariant::CString:
-	item = new PropertyTextItem( this, item, 0,
+	item = new PropertyTextItem( this, item, nullptr,
 				     name, name == "name" &&
 				     editor->widget() == editor->formWindow()->mainContainer(),
 				     false, true );
 	break;
     case TQVariant::Bool:
-	item = new PropertyBoolItem( this, item, 0, name );
+	item = new PropertyBoolItem( this, item, nullptr, name );
 	break;
     case TQVariant::Font:
-	item = new PropertyFontItem( this, item, 0, name );
+	item = new PropertyFontItem( this, item, nullptr, name );
 	break;
     case TQVariant::Int:
 	if ( name == "accel" )
-	    item = new PropertyTextItem( this, item, 0, name, false, false, false, true );
+	    item = new PropertyTextItem( this, item, nullptr, name, false, false, false, true );
 	else if ( name == "layoutSpacing" || name == "layoutMargin" )
-	    item = new PropertyLayoutItem( this, item, 0, name );
+	    item = new PropertyLayoutItem( this, item, nullptr, name );
 	else if ( name == "resizeMode" )
-	    item = new PropertyListItem( this, item, 0, name, true );
+	    item = new PropertyListItem( this, item, nullptr, name, true );
 	else
-	    item = new PropertyIntItem( this, item, 0, name, true );
+	    item = new PropertyIntItem( this, item, nullptr, name, true );
 	break;
     case TQVariant::Double:
-	item = new PropertyDoubleItem( this, item, 0, name );
+	item = new PropertyDoubleItem( this, item, nullptr, name );
 	break;
     case TQVariant::KeySequence:
-	item = new PropertyKeysequenceItem( this, item, 0, name );
+	item = new PropertyKeysequenceItem( this, item, nullptr, name );
 	break;
     case TQVariant::UInt:
-	item = new PropertyIntItem( this, item, 0, name, false );
+	item = new PropertyIntItem( this, item, nullptr, name, false );
 	break;
     case TQVariant::StringList:
-	item = new PropertyListItem( this, item, 0, name, true );
+	item = new PropertyListItem( this, item, nullptr, name, true );
 	break;
     case TQVariant::Rect:
-	item = new PropertyCoordItem( this, item, 0, name, PropertyCoordItem::Rect );
+	item = new PropertyCoordItem( this, item, nullptr, name, PropertyCoordItem::Rect );
 	break;
     case TQVariant::Point:
-	item = new PropertyCoordItem( this, item, 0, name, PropertyCoordItem::Point );
+	item = new PropertyCoordItem( this, item, nullptr, name, PropertyCoordItem::Point );
 	break;
     case TQVariant::Size:
-	item = new PropertyCoordItem( this, item, 0, name, PropertyCoordItem::Size );
+	item = new PropertyCoordItem( this, item, nullptr, name, PropertyCoordItem::Size );
 	break;
     case TQVariant::Color:
-	item = new PropertyColorItem( this, item, 0, name, true );
+	item = new PropertyColorItem( this, item, nullptr, name, true );
 	break;
     case TQVariant::Pixmap:
-	item = new PropertyPixmapItem( this, item, 0, name, PropertyPixmapItem::Pixmap );
+	item = new PropertyPixmapItem( this, item, nullptr, name, PropertyPixmapItem::Pixmap );
 	break;
     case TQVariant::IconSet:
-	item = new PropertyPixmapItem( this, item, 0, name, PropertyPixmapItem::IconSet );
+	item = new PropertyPixmapItem( this, item, nullptr, name, PropertyPixmapItem::IconSet );
 	break;
     case TQVariant::Image:
-	item = new PropertyPixmapItem( this, item, 0, name, PropertyPixmapItem::Image );
+	item = new PropertyPixmapItem( this, item, nullptr, name, PropertyPixmapItem::Image );
 	break;
     case TQVariant::SizePolicy:
-	item = new PropertySizePolicyItem( this, item, 0, name );
+	item = new PropertySizePolicyItem( this, item, nullptr, name );
 	break;
     case TQVariant::Palette:
-	item = new PropertyPaletteItem( this, item, 0, name );
+	item = new PropertyPaletteItem( this, item, nullptr, name );
 	break;
     case TQVariant::Cursor:
-	item = new PropertyCursorItem( this, item, 0, name );
+	item = new PropertyCursorItem( this, item, nullptr, name );
 	break;
     case TQVariant::Date:
-	item = new PropertyDateItem( this, item, 0, name );
+	item = new PropertyDateItem( this, item, nullptr, name );
 	break;
     case TQVariant::Time:
-	item = new PropertyTimeItem( this, item, 0, name );
+	item = new PropertyTimeItem( this, item, nullptr, name );
 	break;
     case TQVariant::DateTime:
-	item = new PropertyDateTimeItem( this, item, 0, name );
+	item = new PropertyDateTimeItem( this, item, nullptr, name );
 	break;
     default:
 	return false;
@@ -3610,7 +3610,7 @@ bool PropertyList::eventFilter( TQObject *o, TQEvent *e )
     } else if ( o == header() ) {
 	if ( e->type() == TQEvent::ContextMenu ) {
 	    ((TQContextMenuEvent *)e)->accept();
-	    TQPopupMenu menu( 0 );
+	    TQPopupMenu menu( nullptr );
 	    menu.setCheckable( true );
 	    const int cat_id = 1;
 	    const int alpha_id = 2;
@@ -3954,7 +3954,7 @@ void EventList::setup()
 	eventItem->setOpen( true );
 	TQValueList<MetaDataBase::Connection> conns =
 	    MetaDataBase::connections( formWindow, editor->widget(), formWindow->mainContainer() );
-	HierarchyItem *item = 0;
+	HierarchyItem *item = nullptr;
 	for ( TQValueList<MetaDataBase::Connection>::Iterator cit = conns.begin();
 	      cit != conns.end(); ++cit ) {
 	    TQString s = it.current();
@@ -4042,7 +4042,7 @@ void EventList::showRMBMenu( TQListViewItem *i, const TQPoint &pos )
 void EventList::renamed( TQListViewItem *i )
 {
     if ( newItem == i )
-	newItem = 0;
+	newItem = nullptr;
     if ( !i->parent() )
 	return;
     TQListViewItem *itm = i->parent()->firstChild();
@@ -4110,12 +4110,12 @@ void EventList::save( TQListViewItem *p )
 */
 
 PropertyEditor::PropertyEditor( TQWidget *parent )
-    : TQTabWidget( parent, 0, WStyle_Customize | WStyle_NormalBorder | WStyle_Title |
+    : TQTabWidget( parent, nullptr, WStyle_Customize | WStyle_NormalBorder | WStyle_Title |
 		  WStyle_StaysOnTop | WStyle_Tool |WStyle_MinMax | WStyle_SysMenu )
 {
     setCaption( tr( "Property Editor" ) );
-    wid = 0;
-    formwindow = 0;
+    wid = nullptr;
+    formwindow = nullptr;
     listview = new PropertyList( this );
     addTab( listview, tr( "P&roperties" ) );
     eList = new EventList( this, formWindow(), this );
@@ -4154,8 +4154,8 @@ void PropertyEditor::setWidget( TQObject *w, FormWindow *fw )
     if ( !w || !fw ) {
 	setCaption( tr( "Property Editor" ) );
 	clear();
-	wid = 0;
-	formwindow = 0;
+	wid = nullptr;
+	formwindow = nullptr;
 	return;
     }
 
@@ -4209,8 +4209,8 @@ void PropertyEditor::emitWidgetChanged()
 void PropertyEditor::closed( FormWindow *w )
 {
     if ( w == formwindow ) {
-	formwindow = 0;
-	wid = 0;
+	formwindow = nullptr;
+	wid = nullptr;
 	clear();
     }
 }
@@ -4259,7 +4259,7 @@ TQString PropertyEditor::classOfCurrentProperty() const
 TQMetaObject* PropertyEditor::metaObjectOfCurrentProperty() const
 {
     if ( !wid )
-	return 0;
+	return nullptr;
     return wid->metaObject();
 }
 

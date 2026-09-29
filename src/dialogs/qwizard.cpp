@@ -147,10 +147,10 @@ public:
     Page * page( const TQWidget * w )
     {
 	if ( !w )
-	    return 0;
+	    return nullptr;
 	int i = pages.count();
 	while( --i >= 0 && pages.at( i ) && pages.at( i )->w != w ) { }
-	return i >= 0 ? pages.at( i ) : 0;
+	return i >= 0 ? pages.at( i ) : nullptr;
     }
 
 };
@@ -166,7 +166,7 @@ TQWizard::TQWizard( TQWidget *parent, const char *name, bool modal,
     : TQDialog( parent, name, modal, f )
 {
     d = new TQWizardPrivate();
-    d->current = 0; // not quite true, but...
+    d->current = nullptr; // not quite true, but...
     d->ws = new TQWidgetStack( this, "qt_widgetstack" );
     d->pages.setAutoDelete( true );
     d->title = new TQLabel( this, "title label" );
@@ -180,9 +180,9 @@ TQWizard::TQWizard( TQWidget *parent, const char *name, bool modal,
 
     d->ws->installEventFilter( this );
 
-    d->v = 0;
-    d->hbar1 = 0;
-    d->hbar2 = 0;
+    d->v = nullptr;
+    d->hbar1 = nullptr;
+    d->hbar2 = nullptr;
 
     d->cancelButton->setText( tr( "&Cancel" ) );
     d->backButton->setText( tr( "< &Back" ) );
@@ -235,7 +235,7 @@ void TQWizard::show()
 	if ( pageCount() > 0 )
 	    showPage( d->pages.at( 0 )->w );
 	else
-	    showPage( 0 );
+	    showPage( nullptr );
     }
 
     TQDialog::show();
@@ -909,7 +909,7 @@ void TQWizard::removePage( TQWidget * page )
 TQWidget* TQWizard::page( int index ) const
 {
     if ( index >= pageCount() || index < 0 )
-      return 0;
+      return nullptr;
 
     return d->pages.at( index )->w;
 }

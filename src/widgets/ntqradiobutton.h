@@ -54,8 +54,8 @@ class TQ_EXPORT TQRadioButton : public TQButton
     TQ_OVERRIDE( bool autoMask DESIGNABLE true SCRIPTABLE true )
 
 public:
-    TQRadioButton( TQWidget *parent, const char* name=0 );
-    TQRadioButton( const TQString &text, TQWidget *parent, const char* name=0 );
+    TQRadioButton( TQWidget *parent, const char* name=nullptr );
+    TQRadioButton( const TQString &text, TQWidget *parent, const char* name=nullptr );
 
     bool    isChecked() const;
 

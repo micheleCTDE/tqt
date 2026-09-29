@@ -54,7 +54,7 @@
 #ifndef TQT_NO_COMPONENT
 
 
-static TQPluginManager<TQInputContextFactoryInterface> *manager = 0;
+static TQPluginManager<TQInputContextFactoryInterface> *manager = nullptr;
 static TQSingleCleanupHandler< TQPluginManager<TQInputContextFactoryInterface> > cleanup_manager;
 
 static void create_manager()
@@ -65,7 +65,7 @@ static void create_manager()
 #ifdef TQT_THREAD_SUPPORT
     // protect manager creation
     TQMutexLocker locker( tqt_global_mutexpool ?
-			 tqt_global_mutexpool->get( &manager ) : 0);
+			 tqt_global_mutexpool->get( &manager ) : nullptr);
 
     // we check the manager pointer again to make sure that another thread
     // has not created the manager before us.
@@ -90,7 +90,7 @@ static void create_manager()
 */
 TQInputContext *TQInputContextFactory::create( const TQString& key, TQWidget *widget )
 {
-    TQInputContext *ret = 0;
+    TQInputContext *ret = nullptr;
     TQString inputcontext = key;
 #ifndef TQT_NO_COMPONENT
     // make sure the manager is created

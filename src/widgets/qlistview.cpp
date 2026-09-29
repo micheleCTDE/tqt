@@ -82,7 +82,7 @@ struct TQListViewItemIteratorPrivate
     uint flags;
 };
 
-static TQPtrDict<TQListViewItemIteratorPrivate> *qt_iteratorprivate_dict = 0;
+static TQPtrDict<TQListViewItemIteratorPrivate> *qt_iteratorprivate_dict = nullptr;
 
 struct TQListViewPrivate
 {
@@ -157,7 +157,7 @@ struct TQListViewPrivate
 
     class ItemColumnInfo {
     public:
-	ItemColumnInfo(): pm( 0 ), next( 0 ), truncated( false ), dirty( false ), allow_rename( false ), width( 0 ) {}
+	ItemColumnInfo(): pm( nullptr ), next( nullptr ), truncated( false ), dirty( false ), allow_rename( false ), width( 0 ) {}
 	~ItemColumnInfo() { delete pm; delete next; }
 	TQString text, tmpText;
 	TQPixmap * pm;
@@ -170,7 +170,7 @@ struct TQListViewPrivate
 
     class ViewColumnInfo {
     public:
-	ViewColumnInfo(): align(TQt::AlignAuto), sortable(true), next( 0 ) {}
+	ViewColumnInfo(): align(TQt::AlignAuto), sortable(true), next( nullptr ) {}
 	~ViewColumnInfo() { delete next; }
 	int align;
 	bool sortable;
@@ -321,7 +321,7 @@ static int indexOfItem( TQListViewItem *item )
     if ( !TQAccessible::isActive() )
 	return 0;
 
-    static TQListViewItem *lastItem = 0;
+    static TQListViewItem *lastItem = nullptr;
     static int lastIndex = 0;
 
     if ( !item || !item->listView() )
@@ -740,10 +740,10 @@ void TQListViewItem::init()
     open = false;
 
     nChildren = 0;
-    parentItem = 0;
-    siblingItem = childItem = 0;
+    parentItem = nullptr;
+    siblingItem = childItem = nullptr;
 
-    columns = 0;
+    columns = nullptr;
 
     selected = 0;
 
@@ -756,7 +756,7 @@ void TQListViewItem::init()
     allow_drag = false;
     allow_drop = false;
     visible = true;
-    renameBox = 0;
+    renameBox = nullptr;
     enabled = true;
     mlenabled = false;
 }
@@ -961,7 +961,7 @@ void TQListViewItem::removeRenameBox()
     const bool resetFocus = lv->viewport()->focusProxy() == renameBox;
     const bool renameBoxHadFocus = renameBox->hasFocus();
     delete renameBox;
-    renameBox = 0;
+    renameBox = nullptr;
     if ( resetFocus )
 	lv->viewport()->setFocusProxy( lv );
     if (renameBoxHadFocus)
@@ -1015,14 +1015,14 @@ TQListViewItem::~TQListViewItem()
 {
     if ( renameBox ) {
 	delete renameBox;
-	renameBox = 0;
+	renameBox = nullptr;
     }
 
     TQListView *lv = listView();
 
     if ( lv ) {
 	if ( lv->d->oldFocusItem == this )
-	    lv->d->oldFocusItem = 0;
+	    lv->d->oldFocusItem = nullptr;
 	if ( lv->d->iterators ) {
 	    TQListViewItemIterator *i = lv->d->iterators->first();
 	    while ( i ) {
@@ -1036,9 +1036,9 @@ TQListViewItem::~TQListViewItem()
     if ( parentItem )
 	parentItem->takeItem( this );
     TQListViewItem * i = childItem;
-    childItem = 0;
+    childItem = nullptr;
     while ( i ) {
-	i->parentItem = 0;
+	i->parentItem = nullptr;
 	TQListViewItem * n = i->siblingItem;
 	delete i;
 	i = n;
@@ -1257,7 +1257,7 @@ void TQListViewItem::takeItem( TQListViewItem * item )
     bool emit_changed = false;
     if ( lv && !lv->d->clearing ) {
 	if ( lv->d->oldFocusItem == this )
-	    lv->d->oldFocusItem = 0;
+	    lv->d->oldFocusItem = nullptr;
 
 	if ( lv->d->iterators ) {
 	    TQListViewItemIterator *i = lv->d->iterators->first();
@@ -1272,13 +1272,13 @@ void TQListViewItem::takeItem( TQListViewItem * item )
 
 	if ( lv->d && lv->d->drawables ) {
 	    delete lv->d->drawables;
-	    lv->d->drawables = 0;
+	    lv->d->drawables = nullptr;
 	}
 
 	if ( lv->d->dirtyItems ) {
 	    if ( item->childItem ) {
 		delete lv->d->dirtyItems;
-		lv->d->dirtyItems = 0;
+		lv->d->dirtyItems = nullptr;
 		lv->d->dirtyItemTimer->stop();
 		lv->triggerUpdate();
 	    } else {
@@ -1302,7 +1302,7 @@ void TQListViewItem::takeItem( TQListViewItem * item )
 		else if ( item->itemAbove() )
 		    lv->d->focusItem = item->itemAbove();
 		else
-		    lv->d->focusItem = 0;
+		    lv->d->focusItem = nullptr;
 		emit_changed = true;
 	    }
 	}
@@ -1319,19 +1319,19 @@ void TQListViewItem::takeItem( TQListViewItem * item )
         while (ptr && ptr != item)
             ptr = ptr->parentItem;
 	if (ptr == item)
-	    lv->d->startDragItem = 0;
+	    lv->d->startDragItem = nullptr;
 
         ptr = lv->d->pressedItem;
         while (ptr && ptr != item)
             ptr = ptr->parentItem;
 	if (ptr == item)
-	    lv->d->pressedItem = 0;
+	    lv->d->pressedItem = nullptr;
 
         ptr = lv->d->highlighted;
         while (ptr && ptr != item)
             ptr = ptr->parentItem;
 	if (ptr == item)
-	    lv->d->highlighted = 0;
+	    lv->d->highlighted = nullptr;
     }
 
     nChildren--;
@@ -1342,8 +1342,8 @@ void TQListViewItem::takeItem( TQListViewItem * item )
 
     if ( nextChild && item == *nextChild )
 	*nextChild = (*nextChild)->siblingItem;
-    item->parentItem = 0;
-    item->siblingItem = 0;
+    item->parentItem = nullptr;
+    item->siblingItem = nullptr;
     item->ownHeight = 0;
     item->maybeTotalHeight = -1;
     item->configured = false;
@@ -1435,7 +1435,7 @@ void TQListViewItem::sortChildItems( int column, bool ascending )
     const int nColumns = ( listView() ? listView()->columns() : 0 );
 
     // only sort if the item have more than one child.
-    if ( column > nColumns || childItem == 0 || (childItem->siblingItem == 0 && childItem->childItem == 0))
+    if ( column > nColumns || !childItem || (!childItem->siblingItem && !childItem->childItem))
 	return;
 
     // make an array for qHeapSort()
@@ -1461,12 +1461,12 @@ void TQListViewItem::sortChildItems( int column, bool ascending )
     if ( ascending ) {
 	for( i = 0; i < nChildren - 1; i++ )
 	    siblings[i].item->siblingItem = siblings[i+1].item;
-	siblings[nChildren-1].item->siblingItem = 0;
+	siblings[nChildren-1].item->siblingItem = nullptr;
 	childItem = siblings[0].item;
     } else {
 	for( i = nChildren - 1; i > 0; i-- )
 	    siblings[i].item->siblingItem = siblings[i-1].item;
-	siblings[0].item->siblingItem = 0;
+	siblings[0].item->siblingItem = nullptr;
 	childItem = siblings[nChildren-1].item;
     }
     for ( i = 0; i < nChildren; i++ ) {
@@ -1569,7 +1569,7 @@ void TQListViewItem::setOpen( bool o )
 	    }
 	    l->configured = true;
 	    l->setup();
-	    l = (l == this) ? 0 : l->siblingItem;
+	    l = (l == this) ? nullptr : l->siblingItem;
 	    if ( !l && !s.isEmpty() )
 		l = s.pop();
 	}
@@ -1833,7 +1833,7 @@ int TQListViewItem::totalHeight() const
 	return that->ownHeight;
 
     TQListViewItem * child = that->childItem;
-    while ( child != 0 ) {
+    while ( child ) {
 	that->maybeTotalHeight += child->totalHeight();
 	child = child->siblingItem;
     }
@@ -1961,7 +1961,7 @@ void TQListViewItem::setPixmap( int column, const TQPixmap & pm )
 
     if ( pm.isNull() ) {
 	delete l->pm;
-	l->pm = 0;
+	l->pm = nullptr;
     } else {
 	if ( l->pm )
 	    *(l->pm) = pm;
@@ -2006,7 +2006,7 @@ const TQPixmap * TQListViewItem::pixmap( int column ) const
 	column--;
     }
 
-    return (l && l->pm) ? l->pm : 0;
+    return (l && l->pm) ? l->pm : nullptr;
 }
 
 
@@ -2059,7 +2059,7 @@ void TQListViewItem::paintCell( TQPainter * p, const TQColorGroup & cg,
     TQString t = text( column );
 
     if ( columns ) {
-	TQListViewPrivate::ItemColumnInfo *ci = 0;
+	TQListViewPrivate::ItemColumnInfo *ci = nullptr;
 	// try until we have a column info....
 	while ( !ci ) {
 	    ci = (TQListViewPrivate::ItemColumnInfo*)columns;
@@ -2068,7 +2068,7 @@ void TQListViewItem::paintCell( TQPainter * p, const TQColorGroup & cg,
 
 	    if ( !ci ) {
 		setText( column, t );
-		ci = 0;
+		ci = nullptr;
 	    }
 	}
 
@@ -2636,17 +2636,17 @@ TQListView::TQListView( TQWidget * parent, const char *name, WFlags f )
 void TQListView::init()
 {
     d = new TQListViewPrivate;
-    d->vci = 0;
+    d->vci = nullptr;
     d->timer = new TQTimer( this );
     d->levelWidth = 20;
-    d->r = 0;
+    d->r = nullptr;
     d->rootIsExpandable = 0;
     d->h = new TQHeader( this, "list view header" );
     d->h->installEventFilter( this );
-    d->focusItem = 0;
-    d->oldFocusItem = 0;
-    d->drawables = 0;
-    d->dirtyItems = 0;
+    d->focusItem = nullptr;
+    d->oldFocusItem = nullptr;
+    d->drawables = nullptr;
+    d->dirtyItems = nullptr;
     d->dirtyItemTimer = new TQTimer( this );
     d->visibleTimer = new TQTimer( this );
     d->renameTimer = new TQTimer( this );
@@ -2661,19 +2661,19 @@ void TQListView::init()
     d->buttonDown = false;
     d->ignoreDoubleClick = false;
     d->column.setAutoDelete( true );
-    d->iterators = 0;
-    d->scrollTimer = 0;
+    d->iterators = nullptr;
+    d->scrollTimer = nullptr;
     d->sortIndicator = false;
     d->clearing = false;
     d->minLeftBearing = fontMetrics().minLeftBearing();
     d->minRightBearing = fontMetrics().minRightBearing();
     d->ellipsisWidth = fontMetrics().width( "..." ) * 2;
-    d->highlighted = 0;
-    d->pressedItem = 0;
-    d->selectAnchor = 0;
+    d->highlighted = nullptr;
+    d->pressedItem = nullptr;
+    d->selectAnchor = nullptr;
     d->select = true;
     d->useDoubleBuffer = false;
-    d->startDragItem = 0;
+    d->startDragItem = nullptr;
     d->toolTips = true;
 #ifndef TQT_NO_TOOLTIP
     d->toolTip = new TQListViewToolTip( viewport(), this );
@@ -2816,28 +2816,28 @@ TQListView::~TQListView()
     if ( d->iterators ) {
 	TQListViewItemIterator *i = d->iterators->first();
 	while ( i ) {
-	    i->listView = 0;
+	    i->listView = nullptr;
 	    i = d->iterators->next();
 	}
 	delete d->iterators;
-	d->iterators = 0;
+	d->iterators = nullptr;
     }
 
-    d->focusItem = 0;
+    d->focusItem = nullptr;
     delete d->r;
-    d->r = 0;
+    d->r = nullptr;
     delete d->dirtyItems;
-    d->dirtyItems = 0;
+    d->dirtyItems = nullptr;
     delete d->drawables;
-    d->drawables = 0;
+    d->drawables = nullptr;
     delete d->vci;
-    d->vci = 0;
+    d->vci = nullptr;
 #ifndef TQT_NO_TOOLTIP
     delete d->toolTip;
-    d->toolTip = 0;
+    d->toolTip = nullptr;
 #endif
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 
@@ -2868,7 +2868,7 @@ void TQListView::drawContentsOffset( TQPainter * p, int ox, int oy,
 	TQRect br( cx - ox, cy - oy, cw, ch );
 	TQPtrDictIterator<void> it( *(d->dirtyItems) );
 	TQListViewItem * i;
-	while( (i = (TQListViewItem *)(it.currentKey())) != 0 ) {
+	while( (i = (TQListViewItem *)(it.currentKey())) ) {
 	    ++it;
 	    TQRect ir = itemRect( i ).intersect( viewport()->rect() );
 	    if ( ir.isEmpty() || br.contains( ir ) )
@@ -2881,7 +2881,7 @@ void TQListView::drawContentsOffset( TQPainter * p, int ox, int oy,
 	} else {
 	    // we're painting all items that need to be painted
 	    delete d->dirtyItems;
-	    d->dirtyItems = 0;
+	    d->dirtyItems = nullptr;
 	    d->dirtyItemTimer->stop();
 	}
     }
@@ -2895,7 +2895,7 @@ void TQListView::drawContentsOffset( TQPainter * p, int ox, int oy,
     int tx = -1;
     TQListViewPrivate::DrawableItem * current;
 
-    while ( (current = it.current()) != 0 ) {
+    while ( (current = it.current()) ) {
 	++it;
 	if ( !current->i->isVisible() )
 	    continue;
@@ -3233,7 +3233,7 @@ void TQListView::clear()
     if ( d->iterators ) {
 	TQListViewItemIterator *i = d->iterators->first();
 	while ( i ) {
-	    i->curr = 0;
+	    i->curr = nullptr;
 	    i = d->iterators->next();
 	}
     }
@@ -3241,14 +3241,14 @@ void TQListView::clear()
     if ( d->drawables )
 	d->drawables->clear();
     delete d->dirtyItems;
-    d->dirtyItems = 0;
+    d->dirtyItems = nullptr;
     d->dirtyItemTimer->stop();
 
-    d->focusItem = 0;
-    d->selectAnchor = 0;
-    d->pressedItem = 0;
-    d->highlighted = 0;
-    d->startDragItem = 0;
+    d->focusItem = nullptr;
+    d->selectAnchor = nullptr;
+    d->pressedItem = nullptr;
+    d->highlighted = nullptr;
+    d->startDragItem = nullptr;
 
     // if it's down its downness makes no sense, so undown it
     d->buttonDown = false;
@@ -3262,7 +3262,7 @@ void TQListView::clear()
     }
     resizeContents( d->h->sizeHint().width(), contentsHeight() );
     delete d->r;
-    d->r = 0;
+    d->r = nullptr;
     TQListViewPrivate::Root * r = new TQListViewPrivate::Root( this );
     r->is_root = true;
     d->r = r;
@@ -3355,7 +3355,7 @@ void TQListView::removeColumn( int index )
 	return;
 
     if ( d->vci ) {
-	TQListViewPrivate::ViewColumnInfo *vi = d->vci, *prev = 0, *next = 0;
+	TQListViewPrivate::ViewColumnInfo *vi = d->vci, *prev = nullptr, *next = nullptr;
 	for ( int i = 0; i < index; ++i ) {
 	    if ( vi ) {
 		prev = vi;
@@ -3366,7 +3366,7 @@ void TQListView::removeColumn( int index )
 	    next = vi->next;
 	    if ( prev )
 		prev->next = next;
-	    vi->next = 0;
+	    vi->next = nullptr;
 	    delete vi;
 	    if ( index == 0 )
 		d->vci = next;
@@ -3377,7 +3377,7 @@ void TQListView::removeColumn( int index )
     for ( ; it.current(); ++it ) {
 	TQListViewPrivate::ItemColumnInfo *ci = (TQListViewPrivate::ItemColumnInfo*)it.current()->columns;
 	if ( ci ) {
-	    TQListViewPrivate::ItemColumnInfo *prev = 0, *next = 0;
+	    TQListViewPrivate::ItemColumnInfo *prev = nullptr, *next = nullptr;
 	    for ( int i = 0; i < index; ++i ) {
 		if ( ci ) {
 		    prev = ci;
@@ -3388,7 +3388,7 @@ void TQListView::removeColumn( int index )
 		next = ci->next;
 		if ( prev )
 		    prev->next = next;
-		ci->next = 0;
+		ci->next = nullptr;
 		delete ci;
 		if ( index == 0 )
 		    it.current()->columns = next;
@@ -3625,7 +3625,7 @@ void TQListView::updateContents()
     }
     if ( d->drawables ) {
 	delete d->drawables;
-	d->drawables = 0;
+	d->drawables = nullptr;
     }
     viewport()->setUpdatesEnabled( false );
     updateGeometries();
@@ -3732,7 +3732,7 @@ void TQListView::updateDirtyItems()
     TQRect ir;
     TQPtrDictIterator<void> it( *(d->dirtyItems) );
     TQListViewItem * i;
-    while( (i = (TQListViewItem *)(it.currentKey())) != 0 ) {
+    while( (i = (TQListViewItem *)(it.currentKey())) ) {
 	++it;
 	ir = ir.unite( itemRect(i) );
     }
@@ -3896,7 +3896,7 @@ TQListView * TQListViewItem::listView() const
     while ( c && !c->is_root )
 	c = c->parentItem;
     if ( !c )
-	return 0;
+	return nullptr;
     return ((TQListViewPrivate::Root*)c)->theListView();
 }
 
@@ -3929,7 +3929,7 @@ int TQListViewItem::depth() const
 TQListViewItem * TQListViewItem::itemAbove()
 {
     if ( !parentItem )
-	return 0;
+	return nullptr;
 
     TQListViewItem * c = parentItem;
     if ( c->childItem != this ) {
@@ -3937,7 +3937,7 @@ TQListViewItem * TQListViewItem::itemAbove()
 	while( c && c->siblingItem != this )
 	    c = c->siblingItem;
 	if ( !c )
-	    return 0;
+	    return nullptr;
 	while( c->isOpen() && c->childItem ) {
 	    c = c->childItem;
 	    while( c->siblingItem )
@@ -3966,7 +3966,7 @@ TQListViewItem * TQListViewItem::itemAbove()
 
 TQListViewItem * TQListViewItem::itemBelow()
 {
-    TQListViewItem * c = 0;
+    TQListViewItem * c = nullptr;
     if ( isOpen() && childItem ) {
 	c = childItem;
     } else if ( siblingItem ) {
@@ -4021,7 +4021,7 @@ TQListViewItem* TQListViewItem::firstChild() const
 
 TQListViewItem* TQListViewItem::parent() const
 {
-    if ( !parentItem || parentItem->is_root ) return 0;
+    if ( !parentItem || parentItem->is_root ) return nullptr;
     return parentItem;
 }
 
@@ -4269,7 +4269,7 @@ void TQListView::contentsMousePressEventEx( TQMouseEvent * e )
 	    currentItem()->okRename( currentItem()->renameCol );
     }
 
-    d->startDragItem = 0;
+    d->startDragItem = nullptr;
     d->dragStartPos = e->pos();
     TQPoint vp = contentsToViewport( e->pos() );
 
@@ -4419,7 +4419,7 @@ void TQListView::contentsMousePressEventEx( TQMouseEvent * e )
 
     if ( i && !d->buttonDown &&
 	 vp.x() + contentsX() < itemMargin() + ( i->depth() + ( rootIsDecorated() ? 1 : 0 ) ) * treeStepSize() )
-	i = 0;
+	i = nullptr;
     d->pressedItem = i;
 
     int c = i ? d->h->mapToLogical( d->h->cellAt( vp.x() ) ) : -1;
@@ -4478,7 +4478,7 @@ void TQListView::contentsMouseReleaseEvent( TQMouseEvent * e )
 
 void TQListView::contentsMouseReleaseEventEx( TQMouseEvent * e )
 {
-    d->startDragItem = 0;
+    d->startDragItem = nullptr;
     bool emitClicked = !d->pressedItem || d->buttonDown;
     d->buttonDown = false;
     // delete and disconnect autoscroll timer, if we have one
@@ -4487,7 +4487,7 @@ void TQListView::contentsMouseReleaseEventEx( TQMouseEvent * e )
 		    this, TQ_SLOT(doAutoScroll()) );
 	d->scrollTimer->stop();
 	delete d->scrollTimer;
-	d->scrollTimer = 0;
+	d->scrollTimer = nullptr;
     }
 
     if ( !e )
@@ -4570,11 +4570,11 @@ void TQListView::contentsMouseReleaseEventEx( TQMouseEvent * e )
     int rootColumnPos = d->h->sectionPos( 0 );
     if ( i && vp.x() + contentsX() < rootColumnPos + itemMargin() + ( i->depth() + ( rootIsDecorated() ? 1 : 0 ) ) * treeStepSize()
          && vp.x() + contentsX() > rootColumnPos ) {
-        i = 0;
+        i = nullptr;
     }
     emitClicked = emitClicked && d->pressedItem == i;
-    d->pressedItem = 0;
-    d->highlighted = 0;
+    d->pressedItem = nullptr;
+    d->highlighted = nullptr;
 
     if ( emitClicked ) {
 	if ( !i || ( i && i->isEnabled() ) ) {
@@ -4588,7 +4588,7 @@ void TQListView::contentsMouseReleaseEventEx( TQMouseEvent * e )
 	    if ( !i ) {
  		if ( !(e->state() & ControlButton) )
 		    clearSelection();
-		emit rightButtonClicked( 0, viewport()->mapToGlobal( vp ), -1 );
+		emit rightButtonClicked( nullptr, viewport()->mapToGlobal( vp ), -1 );
 		return;
 	    }
 
@@ -4721,7 +4721,7 @@ void TQListView::contentsMouseMoveEvent( TQMouseEvent * e )
 			this, TQ_SLOT(doAutoScroll()) );
 	    d->scrollTimer->stop();
 	    delete d->scrollTimer;
-	    d->scrollTimer = 0;
+	    d->scrollTimer = nullptr;
 	}
 	// call this to select an item ( using the pos from the event )
 	doAutoScroll( vp );
@@ -4759,7 +4759,7 @@ void TQListView::doAutoScroll( const TQPoint &cursorPos )
     else if ( pos.y() < 0 )
 	g = contentsY();
 
-    TQListViewItem *c = d->focusItem, *old = 0;
+    TQListViewItem *c = d->focusItem, *old = nullptr;
     TQListViewItem *oldCurrent = c;
     if ( down ) {
 	int y = itemRect( d->focusItem ).y() + contentsY();
@@ -4956,14 +4956,14 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 	    if ( i2 )
 		i = i2;
 	    int left = visibleHeight();
-	    while( (i2 = i->itemBelow()) != 0 && left > i2->height() ) {
+	    while( (i2 = i->itemBelow()) && left > i2->height() ) {
 		left -= i2->height();
 		i = i2;
 	    }
 	} else {
 	    if ( !i2 ) {
 		// list is shorter than the view, goto last item
-		while( (i2 = i->itemBelow()) != 0 )
+		while( (i2 = i->itemBelow()) )
 		    i = i2;
 	    } else {
 		i = i2;
@@ -4978,7 +4978,7 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 	    if ( i2 )
 		i = i2;
 	    int left = visibleHeight();
-	    while( (i2 = i->itemAbove()) != 0 && left > i2->height() ) {
+	    while( (i2 = i->itemAbove()) && left > i2->height() ) {
 		left -= i2->height();
 		i = i2;
 	    }
@@ -5090,7 +5090,7 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 			    d->currentPrefixTime = now;
 			    i = keyItem;
 				// nonoptimal double-break...
-			    keyItem = 0;
+			    keyItem = nullptr;
 			    input.truncate( 0 );
 			    tryFirst = false;
 			}
@@ -5179,7 +5179,7 @@ void TQListView::keyPressEvent( TQKeyEvent * e )
 TQListViewItem * TQListView::itemAt( const TQPoint & viewPos ) const
 {
     if ( viewPos.x() > contentsWidth() - contentsX() ) {
-	return 0;
+	return nullptr;
     }
 
     if ( !d->drawables || d->drawables->isEmpty() ) {
@@ -5194,7 +5194,7 @@ TQListViewItem * TQListView::itemAt( const TQPoint & viewPos ) const
 			  ( c->i->parent() && !c->i->parent()->isVisible() ) ) )
 	c = d->drawables->next();
 
-    TQListViewItem *i = (c && c->y <= g) ? c->i : 0;
+    TQListViewItem *i = (c && c->y <= g) ? c->i : nullptr;
     return i;
 }
 
@@ -5445,10 +5445,10 @@ bool TQListView::isSelected( const TQListViewItem * i ) const
 TQListViewItem * TQListView::selectedItem() const
 {
     if ( d->selectionMode != Single )
-	return 0;
+	return nullptr;
     if ( d->focusItem && d->focusItem->isSelected() )
 	return d->focusItem;
-    return 0;
+    return nullptr;
 }
 
 
@@ -5946,7 +5946,7 @@ bool TQListView::allColumnsShowFocus() const
 TQListViewItem * TQListView::firstChild() const
 {
     if ( !d->r )
-	return 0;
+	return nullptr;
 
     d->r->enforceSortOrder();
     return d->r->childItem;
@@ -6005,9 +6005,9 @@ void TQListView::repaintItem( const TQListViewItem * item ) const
 struct TQCheckListItemPrivate
 {
     TQCheckListItemPrivate():
-	exclusive( 0 ),
+	exclusive( nullptr ),
 	currentState( TQCheckListItem::Off ),
-	statesDict( 0 ),
+	statesDict( nullptr ),
 	tristate( false ) {}
 
     TQCheckListItem *exclusive;
@@ -6235,11 +6235,11 @@ TQCheckListItem::~TQCheckListItem()
 	 && d->exclusive && d->exclusive->d
 	 && d->exclusive->d->exclusive == this )
 	d->exclusive->turnOffChild();
-    d->exclusive = 0; // so the children won't try to access us.
+    d->exclusive = nullptr; // so the children won't try to access us.
     if ( d->statesDict )
 	delete d->statesDict;
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 /*!
@@ -6395,7 +6395,7 @@ void TQCheckListItem::setState( ToggleState s, bool update, bool store)
 		d->exclusive->d->exclusive = this;
 	} else {
 	    if ( d->exclusive && d->exclusive->d->exclusive == this )
-		d->exclusive->d->exclusive = 0;
+		d->exclusive->d->exclusive = nullptr;
 	    setCurrentState( Off );
 	}
 	stateChange( state() );
@@ -6613,7 +6613,7 @@ void TQCheckListItem::updateController( bool update , bool store )
     if ( myType != CheckBoxController )
 	return;
 
-    TQCheckListItem *controller = 0;
+    TQCheckListItem *controller = nullptr;
     // checks if this CheckBoxController has another CheckBoxController as parent
     if ( parent() && parent()->rtti() == 1
 	 && ((TQCheckListItem*)parent())->type() == CheckBoxController )
@@ -6910,7 +6910,7 @@ void TQListView::setOpen( TQListViewItem * item, bool open )
 	(open && !item->childCount() && !item->isExpandable()) )
 	return;
 
-    TQListViewItem* nextParent = 0;
+    TQListViewItem* nextParent = nullptr;
     if ( open )
 	nextParent = item->itemBelow();
 
@@ -7130,7 +7130,7 @@ void TQListView::showEvent( TQShowEvent * )
     if ( d->drawables )
 	d->drawables->clear();
     delete d->dirtyItems;
-    d->dirtyItems = 0;
+    d->dirtyItems = nullptr;
     d->dirtyItemTimer->stop();
     d->fullRepaintOnComlumnChange = true;
 
@@ -7157,7 +7157,7 @@ int TQListViewItem::itemPos() const
     }
 
     int a = 0;
-    TQListViewItem * p = 0;
+    TQListViewItem * p = nullptr;
     while( s.count() ) {
 	i = s.pop();
 	if ( p ) {
@@ -7269,7 +7269,7 @@ void TQListView::contentsDragLeaveEvent( TQDragLeaveEvent * )
 	d->focusItem->dragLeft();
 
     setCurrentItem( d->oldFocusItem );
-    d->oldFocusItem = 0;
+    d->oldFocusItem = nullptr;
 }
 
 /*! \reimp */
@@ -7301,7 +7301,7 @@ void TQListView::contentsDropEvent( TQDropEvent *e )
 
 TQDragObject *TQListView::dragObject()
 {
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -7313,7 +7313,7 @@ void TQListView::startDrag()
     if ( !d->startDragItem )
 	return;
 
-    d->startDragItem = 0;
+    d->startDragItem = nullptr;
     d->buttonDown = false;
 
     TQDragObject *drag = dragObject();
@@ -7443,7 +7443,7 @@ bool TQListView::isRenaming() const
 */
 
 TQListViewItemIterator::TQListViewItemIterator()
-    :  curr( 0 ), listView( 0 )
+    :  curr( nullptr ), listView( nullptr )
 {
     init( 0 );
 }
@@ -7454,7 +7454,7 @@ TQListViewItemIterator::TQListViewItemIterator()
 */
 
 TQListViewItemIterator::TQListViewItemIterator( TQListViewItem *item )
-    :  curr( item ), listView( 0 )
+    :  curr( item ), listView( nullptr )
 {
     init( 0 );
 
@@ -7475,7 +7475,7 @@ TQListViewItemIterator::TQListViewItemIterator( TQListViewItem *item )
 */
 
 TQListViewItemIterator::TQListViewItemIterator( TQListViewItem *item, int iteratorFlags )
-    :  curr( item ), listView( 0 )
+    :  curr( item ), listView( nullptr )
 {
     init( iteratorFlags );
 
@@ -7550,7 +7550,7 @@ TQListViewItemIterator &TQListViewItemIterator::operator=( const TQListViewItemI
 	if ( listView->d->iterators->removeRef( this ) ) {
 	    if ( listView->d->iterators->count() == 0 ) {
 		delete listView->d->iterators;
-		listView->d->iterators = 0;
+		listView->d->iterators = nullptr;
 	    }
 	}
     }
@@ -7580,7 +7580,7 @@ TQListViewItemIterator::~TQListViewItemIterator()
 	if ( listView->d->iterators->removeRef( this ) ) {
 	    if ( listView->d->iterators->count() == 0 ) {
 		delete listView->d->iterators;
-		listView->d->iterators = 0;
+		listView->d->iterators = nullptr;
 	    }
 	}
     }
@@ -7590,7 +7590,7 @@ TQListViewItemIterator::~TQListViewItemIterator()
 	qt_iteratorprivate_dict->remove( this );
 	if ( qt_iteratorprivate_dict->isEmpty() ) {
 	    delete qt_iteratorprivate_dict;
-	    qt_iteratorprivate_dict = 0;
+	    qt_iteratorprivate_dict = nullptr;
 	}
     }
 }
@@ -7609,9 +7609,9 @@ TQListViewItemIterator &TQListViewItemIterator::operator++()
 
 	TQListViewItem *item = curr->firstChild();
 	if ( !item ) {
-	    while ( (item = curr->nextSibling()) == 0  ) {
+	    while ( !(item = curr->nextSibling())  ) {
 		curr = curr->parent();
-		if ( curr == 0 )
+		if ( !curr )
 		    break;
 	    }
 	}
@@ -7684,7 +7684,7 @@ TQListViewItemIterator &TQListViewItemIterator::operator--()
 		return *this;
 	    } else {
 		//we are already the first child of the list view, so it's over
-		curr = 0;
+		curr = nullptr;
 		return *this;
 	    }
 	} else
@@ -7758,7 +7758,7 @@ TQListViewItemIterator &TQListViewItemIterator::operator-=( int j )
 
 TQListViewItem* TQListViewItemIterator::operator*()
 {
-    if ( curr != 0 && !matchesFlags( curr ) )
+    if ( curr && !matchesFlags( curr ) )
 	tqWarning( "TQListViewItemIterator::operator*() curr out of sync" );
     return curr;
 }
@@ -7769,7 +7769,7 @@ TQListViewItem* TQListViewItemIterator::operator*()
 
 TQListViewItem *TQListViewItemIterator::current() const
 {
-    if ( curr != 0 && !matchesFlags( curr ) )
+    if ( curr && !matchesFlags( curr ) )
 	tqWarning( "TQListViewItemIterator::current() curr out of sync" );
     return curr;
 }
@@ -7777,7 +7777,7 @@ TQListViewItem *TQListViewItemIterator::current() const
 TQListViewItemIteratorPrivate* TQListViewItemIterator::d() const
 {
     return qt_iteratorprivate_dict ?
-	qt_iteratorprivate_dict->find( (void *)this ) : 0;
+	qt_iteratorprivate_dict->find( (void *)this ) : nullptr;
 }
 
 void TQListViewItemIterator::init( int iteratorFlags )
@@ -7829,7 +7829,7 @@ void TQListViewItemIterator::currentRemoved()
 	      listView->firstChild() != curr )
 	curr = listView->firstChild();
     else
-	curr = 0;
+	curr = nullptr;
 }
 
 /*
@@ -8038,7 +8038,7 @@ bool TQListView::selectRange( TQListViewItem *newItem, TQListViewItem *oldItem, 
     int  anchorPos = anchorItem ? anchorItem->itemPos() : 0,
 	 oldPos    = oldItem ? oldItem->itemPos() : 0,
 	 newPos    = newItem->itemPos();
-    TQListViewItem *top=0, *bottom=0;
+    TQListViewItem *top=nullptr, *bottom=nullptr;
     if ( anchorPos > newPos ) {
 	top = newItem;
 	bottom = anchorItem;
@@ -8090,7 +8090,7 @@ TQListViewItem *TQListView::findItem( const TQString& text, int column,
 				    ComparisonFlags compare ) const
 {
     if (text.isEmpty() && !(compare & ExactMatch))
-	return 0;
+	return nullptr;
 
     if ( compare == CaseSensitive || compare == 0 )
 	compare |= ExactMatch;
@@ -8101,11 +8101,11 @@ TQListViewItem *TQListView::findItem( const TQString& text, int column,
 	comtxt = comtxt.lower();
 
     TQListViewItemIterator it( d->focusItem ? d->focusItem : firstChild() );
-    TQListViewItem *sentinel = 0;
+    TQListViewItem *sentinel = nullptr;
     TQListViewItem *item;
-    TQListViewItem *beginsWithItem = 0;
-    TQListViewItem *endsWithItem = 0;
-    TQListViewItem *containsItem = 0;
+    TQListViewItem *beginsWithItem = nullptr;
+    TQListViewItem *endsWithItem = nullptr;
+    TQListViewItem *containsItem = nullptr;
 
     for ( int pass = 0; pass < 2; pass++ ) {
 	while ( (item = it.current()) != sentinel ) {
@@ -8135,7 +8135,7 @@ TQListViewItem *TQListView::findItem( const TQString& text, int column,
 	return endsWithItem;
     else if ( containsItem )
 	return containsItem;
-    return 0;
+    return nullptr;
 }
 
 /*! \reimp */

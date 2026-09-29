@@ -70,7 +70,7 @@ static const char* sayings[] = {
     "what his grandson will be.</big><br><br>"
     "<center><i>-- Abraham Lincoln</i></center>",
 
-    0
+    nullptr
 };
 
 
@@ -83,7 +83,7 @@ MyRichText::MyRichText( TQWidget *parent, const char *name )
     view->setText( "This is a <b>Test</b> with <i>italic</i> <u>stuff</u>" );
     TQBrush paper;
     paper.setPixmap( TQPixmap( "../richtext/marble.png" ) );
-    if ( paper.pixmap() != 0 )
+    if ( paper.pixmap() )
 	view->setPaper( paper );
     else
 	view->setPaper( white );

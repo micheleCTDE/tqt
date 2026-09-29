@@ -229,7 +229,7 @@ GLInfo::GLInfo()
     TQGLWidget gl((TQWidget *) 0);
     gl.makeCurrent();
     Display *dpy;
-    char *displayName = 0;
+    char *displayName = nullptr;
     int numScreens, scrNum;
 
     dpy = gl.x11Display();

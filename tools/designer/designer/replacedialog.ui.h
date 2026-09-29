@@ -34,16 +34,16 @@
 
 void ReplaceDialog::init()
 {
-    editor = 0;
-    formWindow = 0;
+    editor = nullptr;
+    formWindow = nullptr;
 }
 
 void ReplaceDialog::destroy()
 {
     if ( editor )
 	editor->release();
-    editor = 0;
-    formWindow = 0;
+    editor = nullptr;
+    formWindow = nullptr;
 }
 
 void ReplaceDialog::doReplace()

@@ -116,10 +116,10 @@ private:
     static void setFont( const TQWidget *w, const TQFont & );
     static void setFocusHint( int x, int y, int w, int h, const TQWidget *widget );
     static bool startComposition();
-    static bool endComposition( TQWidget *fw = 0 );
+    static bool endComposition( TQWidget *fw = nullptr );
     static bool composition( LPARAM lparam );
 
-    static void accept( TQWidget *fw = 0 );
+    static void accept( TQWidget *fw = nullptr );
     static void enable( TQWidget *w, bool b );
 #endif
 };

@@ -62,7 +62,7 @@ class TQSqlCursorPrivate;
 class TQM_EXPORT_SQL TQSqlCursor : public TQSqlRecord, public TQSqlQuery
 {
 public:
-    TQSqlCursor( const TQString & name = TQString::null, bool autopopulate = true, TQSqlDatabase* db = 0 );
+    TQSqlCursor( const TQString & name = TQString::null, bool autopopulate = true, TQSqlDatabase* db = nullptr );
     TQSqlCursor( const TQSqlCursor & other );
     TQSqlCursor& operator=( const TQSqlCursor& other );
     ~TQSqlCursor();

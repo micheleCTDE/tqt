@@ -76,7 +76,7 @@ FormItem::FormItem( TQIconView *view, const TQString &text )
 void FormItem::insert( Project *pro )
 {
     TQString n = "Form" + TQString::number( ++forms );
-    FormWindow *fw = 0;
+    FormWindow *fw = nullptr;
     FormFile *ff = new FormFile( FormFile::createUnnamedFileName(), true, pro );
     fw = new FormWindow( ff, MainWindow::self, MainWindow::self->qWorkspace(), n );
     fw->setProject( pro );
@@ -217,7 +217,7 @@ void SourceTemplateItem::insert( Project *pro )
     if ( !siface )
 	return;
     SourceTemplateInterface::Source src = siface->create( text(), MainWindow::self->designerInterface() );
-    SourceFile *f = 0;
+    SourceFile *f = nullptr;
     if ( src.type == SourceTemplateInterface::Source::Invalid )
 	return;
     if ( src.type == SourceTemplateInterface::Source::FileName )
@@ -260,7 +260,7 @@ void NewForm::insertTemplates( TQIconView *tView,
 	    pi->setDragEnabled( false );
 	}
     }
-    TQIconViewItem *cur = 0;
+    TQIconViewItem *cur = nullptr;
     FormItem *fi = new FormItem( tView,tr( "Dialog" ) );
     allItems.append( fi );
     fi->setFormType( FormItem::Dialog );
@@ -305,7 +305,7 @@ void NewForm::insertTemplates( TQIconView *tView,
 	    if ( filist ) {
 		TQFileInfoListIterator it( *filist );
 		TQFileInfo *fi;
-		while ( ( fi = it.current() ) != 0 ) {
+		while ( ( fi = it.current() ) ) {
 		    ++it;
 		    if ( !fi->isFile() || fi->extension() != "ui" )
 			continue;
@@ -370,7 +370,7 @@ NewForm::NewForm( TQIconView *templateView, const TQString &templatePath )
 
 NewForm::NewForm( TQWidget *parent, const TQStringList& projects,
 		  const TQString& currentProject, const TQString &templatePath )
-    : NewFormBase( parent, 0, true )
+    : NewFormBase( parent, nullptr, true )
 {
     connect( helpButton, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
 

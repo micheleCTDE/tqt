@@ -249,7 +249,7 @@ TQDataStream::TQDataStream()
 {
     if ( systemWordSize == 0 )			// get system features
 	tqSysInfo( &systemWordSize, &systemBigEndian );
-    dev	      = 0;				// no device set
+    dev	      = nullptr;				// no device set
     owndev    = false;
     byteorder = BigEndian;			// default byte order
     printable = false;
@@ -361,7 +361,7 @@ void TQDataStream::setDevice(TQIODevice *d )
 
 void TQDataStream::unsetDevice()
 {
-    setDevice( 0 );
+    setDevice( nullptr );
 }
 
 
@@ -810,7 +810,7 @@ TQDataStream &TQDataStream::readBytes( char *&s, uint &l )
     *this >> len;				// first read length spec
     l = (uint)len;
     if ( len == 0 || eof() ) {
-	s = 0;
+	s = nullptr;
 	return *this;
     } else {
 	s = new char[len];			// create char array

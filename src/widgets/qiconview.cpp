@@ -118,10 +118,10 @@ static const char * const unknown_xpm[] = {
     "....................##d#b###....",
     "......................####......"};
 
-static TQPixmap *unknown_icon = 0;
-static TQPixmap *qiv_buffer_pixmap = 0;
+static TQPixmap *unknown_icon = nullptr;
+static TQPixmap *qiv_buffer_pixmap = nullptr;
 #if !defined(TQ_WS_X11)
-static TQPixmap *qiv_selection = 0;
+static TQPixmap *qiv_selection = nullptr;
 #endif
 static bool optimize_layout = false;
 
@@ -368,7 +368,7 @@ class TQIconViewItemLineEdit : public TQTextEdit
     friend class TQIconViewItem;
 
 public:
-    TQIconViewItemLineEdit( const TQString &text, TQWidget *parent, TQIconViewItem *theItem, const char* name=0 );
+    TQIconViewItemLineEdit( const TQString &text, TQWidget *parent, TQIconViewItem *theItem, const char* name=nullptr );
 
 protected:
     void keyPressEvent( TQKeyEvent *e );
@@ -606,7 +606,7 @@ const char* TQIconDrag::format( int i ) const
 {
     if ( i == 0 )
 	return "application/x-qiconlist";
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -826,7 +826,7 @@ TQIconViewItem::TQIconViewItem( TQIconView *parent )
 
 TQIconViewItem::TQIconViewItem( TQIconView *parent, TQIconViewItem *after )
     : view( parent ), itemText(), itemIcon( unknown_icon ),
-      prev( 0 ), next( 0 )
+      prev( nullptr ), next( nullptr )
 {
     init( after );
 }
@@ -839,7 +839,7 @@ TQIconViewItem::TQIconViewItem( TQIconView *parent, TQIconViewItem *after )
 TQIconViewItem::TQIconViewItem( TQIconView *parent, const TQString &text )
     : view( parent ), itemText( text ), itemIcon( unknown_icon )
 {
-    init( 0 );
+    init( nullptr );
 }
 
 /*!
@@ -865,7 +865,7 @@ TQIconViewItem::TQIconViewItem( TQIconView *parent, const TQString &text,
     : view( parent ),
       itemText( text ), itemIcon( new TQPixmap( icon ) )
 {
-    init( 0 );
+    init( nullptr );
 }
 
 
@@ -892,9 +892,9 @@ TQIconViewItem::TQIconViewItem( TQIconView *parent, TQIconViewItem *after,
 #ifndef TQT_NO_PICTURE
 TQIconViewItem::TQIconViewItem( TQIconView *parent, const TQString &text,
 			      const TQPicture &picture )
-    : view( parent ), itemText( text ), itemIcon( 0 )
+    : view( parent ), itemText( text ), itemIcon( nullptr )
 {
-    init( 0, new TQPicture( picture ) );
+    init( nullptr, new TQPicture( picture ) );
 }
 
 /*!
@@ -905,7 +905,7 @@ TQIconViewItem::TQIconViewItem( TQIconView *parent, const TQString &text,
 
 TQIconViewItem::TQIconViewItem( TQIconView *parent, TQIconViewItem *after,
 			      const TQString &text, const TQPicture &picture )
-    : view( parent ), itemText( text ), itemIcon( 0 )
+    : view( parent ), itemText( text ), itemIcon( nullptr )
 {
     init( after, new TQPicture( picture ) );
 }
@@ -923,9 +923,9 @@ void TQIconViewItem::init( TQIconViewItem *after
 			  )
 {
     d = new TQIconViewItemPrivate;
-    d->container1 = 0;
-    d->container2 = 0;
-    prev = next = 0;
+    d->container1 = nullptr;
+    d->container2 = nullptr;
+    prev = next = nullptr;
     allow_rename = false;
     allow_drag = true;
     allow_drop = true;
@@ -933,7 +933,7 @@ void TQIconViewItem::init( TQIconViewItem *after
     selected = false;
     selectable = true;
 #ifndef TQT_NO_TEXTEDIT
-    renameBox = 0;
+    renameBox = nullptr;
 #endif
 #ifndef TQT_NO_PICTURE
     itemPic = pic;
@@ -960,7 +960,7 @@ TQIconViewItem::~TQIconViewItem()
 #endif
     if ( view && !view->d->clearing )
 	view->takeItem( this );
-    view = 0;
+    view = nullptr;
     if ( itemIcon && itemIcon->serialNumber() != unknown_icon->serialNumber() )
 	delete itemIcon;
 #ifndef TQT_NO_PICTURE
@@ -1075,7 +1075,7 @@ void TQIconViewItem::setPixmap( const TQPixmap &icon )
 	return;
 
     if ( itemIcon && itemIcon == unknown_icon )
-	itemIcon = 0;
+	itemIcon = nullptr;
 
     if ( itemIcon )
 	*itemIcon = icon;
@@ -1107,10 +1107,10 @@ void TQIconViewItem::setPicture( const TQPicture &icon )
     // clear assigned pixmap if any
     if ( itemIcon ) {
 	if ( itemIcon == unknown_icon ) {
-	    itemIcon = 0;
+	    itemIcon = nullptr;
 	} else {
 	    delete itemIcon;
-	    itemIcon = 0;
+	    itemIcon = nullptr;
 	}
     }
     if ( itemPic )
@@ -1176,7 +1176,7 @@ void TQIconViewItem::setPixmap( const TQPixmap &icon, bool recalc, bool redraw )
 	return;
 
     if ( itemIcon && itemIcon == unknown_icon )
-	itemIcon = 0;
+	itemIcon = nullptr;
 
     if ( itemIcon )
 	*itemIcon = icon;
@@ -1742,7 +1742,7 @@ void TQIconViewItem::rename()
     view->viewport()->setFocusProxy( renameBox );
     renameBox->setFocus();
     renameBox->show();
-    Q_ASSERT( view->d->renamingItem == 0L );
+    Q_ASSERT( !view->d->renamingItem );
     view->d->renamingItem = this;
 }
 #endif
@@ -1828,13 +1828,13 @@ void TQIconViewItem::removeRenameBox()
     bool resetFocus = view->viewport()->focusProxy() == renameBox;
     renameBox->hide();
     renameBox->deleteLater();
-    renameBox = 0;
+    renameBox = nullptr;
     if ( resetFocus ) {
 	view->viewport()->setFocusProxy( view );
 	view->setFocus();
     }
     Q_ASSERT( view->d->renamingItem == this );
-    view->d->renamingItem = 0L;
+    view->d->renamingItem = nullptr;
 }
 #endif
 
@@ -2720,19 +2720,19 @@ TQIconView::TQIconView( TQWidget *parent, const char *name, WFlags f )
 
     d = new TQIconViewPrivate;
     d->dragging = false;
-    d->firstItem = 0;
-    d->lastItem = 0;
+    d->firstItem = nullptr;
+    d->lastItem = nullptr;
     d->count = 0;
     d->mousePressed = false;
     d->selectionMode = Single;
-    d->currentItem = 0;
-    d->highlightedItem = 0;
-    d->rubber = 0;
+    d->currentItem = nullptr;
+    d->highlightedItem = nullptr;
+    d->rubber = nullptr;
     d->canStartRubber = false;
-    d->backBuffer = 0;
-    d->scrollTimer = 0;
-    d->startDragItem = 0;
-    d->tmpCurrentItem = 0;
+    d->backBuffer = nullptr;
+    d->scrollTimer = nullptr;
+    d->startDragItem = nullptr;
+    d->tmpCurrentItem = nullptr;
     d->rastX = d->rastY = -1;
     d->spacing = 5;
     d->cleared = false;
@@ -2770,14 +2770,14 @@ TQIconView::TQIconView( TQWidget *parent, const char *name, WFlags f )
     d->fm = new TQFontMetrics( font() );
     d->minLeftBearing = d->fm->minLeftBearing();
     d->minRightBearing = d->fm->minRightBearing();
-    d->firstContainer = d->lastContainer = 0;
+    d->firstContainer = d->lastContainer = nullptr;
     d->containerUpdateLocked = false;
     d->firstSizeHint = false;
-    d->selectAnchor = 0;
-    d->renamingItem = 0;
+    d->selectAnchor = nullptr;
+    d->renamingItem = nullptr;
     d->drawActiveSelection = true;
     d->drawDragShapes = false;
-    d->backrubber = 0;    
+    d->backrubber = nullptr;    
 
     connect( d->adjustTimer, TQ_SIGNAL( timeout() ),
 	     this, TQ_SLOT( adjustItems() ) );
@@ -2884,12 +2884,12 @@ TQIconView::~TQIconView()
 	item = tmp;
     }
     delete d->backBuffer;
-    d->backBuffer = 0;
+    d->backBuffer = nullptr;
     delete d->fm;
-    d->fm = 0;
+    d->fm = nullptr;
 #ifndef TQT_NO_TOOLTIP
     delete d->toolTip;
-    d->toolTip = 0;
+    d->toolTip = nullptr;
 #endif
     delete d;
     d = nullptr;
@@ -2920,13 +2920,13 @@ void TQIconView::insertItem( TQIconViewItem *item, TQIconViewItem *after )
 
     if ( !d->firstItem ) {
 	d->firstItem = d->lastItem = item;
-	item->prev = 0;
-	item->next = 0;
+	item->prev = nullptr;
+	item->next = nullptr;
     } else {
 	if ( !after || after == d->lastItem ) {
 	    d->lastItem->next = item;
 	    item->prev = d->lastItem;
-	    item->next = 0;
+	    item->next = nullptr;
 	    d->lastItem = item;
 	} else {
 	    TQIconViewItem *i = d->firstItem;
@@ -3062,8 +3062,8 @@ void TQIconView::takeItem( TQIconViewItem *item )
 	item->d->container1->items.removeRef( item );
     if ( item->d->container2 )
 	item->d->container2->items.removeRef( item );
-    item->d->container2 = 0;
-    item->d->container1 = 0;
+    item->d->container2 = nullptr;
+    item->d->container1 = nullptr;
 
     bool block = signalsBlocked();
     blockSignals( d->clearing );
@@ -3080,7 +3080,7 @@ void TQIconView::takeItem( TQIconViewItem *item )
 	    emit currentChanged( d->currentItem );
 	    repaintItem( d->currentItem );
 	} else {
-	    d->currentItem = 0;
+	    d->currentItem = nullptr;
 	    emit currentChanged( d->currentItem );
 	}
     }
@@ -3092,11 +3092,11 @@ void TQIconView::takeItem( TQIconViewItem *item )
     if ( item == d->firstItem ) {
 	d->firstItem = d->firstItem->next;
 	if ( d->firstItem )
-	    d->firstItem->prev = 0;
+	    d->firstItem->prev = nullptr;
     } else if ( item == d->lastItem ) {
 	d->lastItem = d->lastItem->prev;
 	if ( d->lastItem )
-	    d->lastItem->next = 0;
+	    d->lastItem->next = nullptr;
     } else {
 	TQIconViewItem *i = item;
 	if ( i ) {
@@ -3113,9 +3113,9 @@ void TQIconView::takeItem( TQIconViewItem *item )
     if ( !d->clearing )
 	repaintContents( r.x(), r.y(), r.width(), r.height(), true );
 
-    item->view = 0;
-    item->prev = 0;
-    item->next = 0;
+    item->view = nullptr;
+    item->prev = nullptr;
+    item->next = nullptr;
     d->count--;
 
     blockSignals( block );
@@ -3339,7 +3339,7 @@ void TQIconView::doAutoScroll()
     blockSignals( block );
 
     // static bool drawAll;
-    if ( d->backrubber == 0 ) {
+    if ( !d->backrubber ) {
         d->backrubber = new TQPixmap( viewport()->rect().size() );
         d->backrubber->fill( viewport(), viewport()->rect().topLeft() );
         // drawAll = true;
@@ -3424,7 +3424,7 @@ void TQIconView::doAutoScroll()
 		    this, TQ_SLOT( doAutoScroll() ) );
 	d->scrollTimer->stop();
 	delete d->scrollTimer;
-	d->scrollTimer = 0;
+	d->scrollTimer = nullptr;
     }
 
 }
@@ -3724,7 +3724,7 @@ TQIconView::SelectionMode TQIconView::selectionMode() const
 TQIconViewItem *TQIconView::findItem( const TQPoint &pos ) const
 {
     if ( !d->firstItem )
-	return 0;
+	return nullptr;
 
     TQIconViewPrivate::ItemContainer *c = d->lastContainer;
     for ( ; c; c = c->p ) {
@@ -3736,7 +3736,7 @@ TQIconViewItem *TQIconView::findItem( const TQPoint &pos ) const
 	}
     }
 
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -3751,7 +3751,7 @@ TQIconViewItem *TQIconView::findItem( const TQPoint &pos ) const
 TQIconViewItem *TQIconView::findItem( const TQString &text, ComparisonFlags compare ) const
 {
     if ( !d->firstItem )
-	return 0;
+	return nullptr;
 
     if ( compare == CaseSensitive || compare == 0 )
 	compare |= ExactMatch;
@@ -3767,9 +3767,9 @@ TQIconViewItem *TQIconView::findItem( const TQString &text, ComparisonFlags comp
     else
 	item = d->firstItem;
 
-    TQIconViewItem *beginsWithItem = 0;
-    TQIconViewItem *endsWithItem = 0;
-    TQIconViewItem *containsItem = 0;
+    TQIconViewItem *beginsWithItem = nullptr;
+    TQIconViewItem *endsWithItem = nullptr;
+    TQIconViewItem *containsItem = nullptr;
 
     if ( item ) {
 	for ( ; item; item = item->next ) {
@@ -3815,7 +3815,7 @@ TQIconViewItem *TQIconView::findItem( const TQString &text, ComparisonFlags comp
 	return endsWithItem;
     else if ( containsItem )
 	return containsItem;
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -3989,7 +3989,7 @@ void TQIconView::ensureItemVisible( TQIconViewItem *item )
 TQIconViewItem* TQIconView::findFirstVisibleItem( const TQRect &r ) const
 {
     TQIconViewPrivate::ItemContainer *c = d->firstContainer;
-    TQIconViewItem *i = 0;
+    TQIconViewItem *i = nullptr;
     bool alreadyIntersected = false;
     for ( ; c; c = c->n ) {
 	if ( c->rect.intersects( r ) ) {
@@ -4030,7 +4030,7 @@ TQIconViewItem* TQIconView::findFirstVisibleItem( const TQRect &r ) const
 TQIconViewItem* TQIconView::findLastVisibleItem( const TQRect &r ) const
 {
     TQIconViewPrivate::ItemContainer *c = d->firstContainer;
-    TQIconViewItem *i = 0;
+    TQIconViewItem *i = nullptr;
     bool alreadyIntersected = false;
     for ( ; c; c = c->n ) {
 	if ( c->rect.intersects( r ) ) {
@@ -4073,7 +4073,7 @@ void TQIconView::clear()
     clearSelection();
     blockSignals( block );
     setContentsPos( 0, 0 );
-    d->currentItem = 0;
+    d->currentItem = nullptr;
 
     if ( !d->firstItem ) {
 	d->clearing = false;
@@ -4081,7 +4081,7 @@ void TQIconView::clear()
     }
 
     TQIconViewItem *item = d->firstItem, *tmp;
-    d->firstItem = 0;
+    d->firstItem = nullptr;
     while ( item ) {
 	tmp = item->next;
 	delete item;
@@ -4093,13 +4093,13 @@ void TQIconView::clear()
 	delete c;
 	c = tmpc;
     }
-    d->firstContainer = d->lastContainer = 0;
+    d->firstContainer = d->lastContainer = nullptr;
 
     d->count = 0;
-    d->lastItem = 0;
-    setCurrentItem( 0 );
-    d->highlightedItem = 0;
-    d->tmpCurrentItem = 0;
+    d->lastItem = nullptr;
+    setCurrentItem( nullptr );
+    d->highlightedItem = nullptr;
+    d->tmpCurrentItem = nullptr;
     d->drawDragShapes = false;
 
     resizeContents( 0, 0 );
@@ -4454,19 +4454,19 @@ void TQIconView::contentsMousePressEventEx( TQMouseEvent *e )
     if ( d->rubber ) {
         TQRect r( d->rubber->normalize() );
         delete d->rubber;
-        d->rubber = 0;  
+        d->rubber = nullptr;  
    
         repaintContents( r, false );
         d->dragging = false;
 
 	delete d->backrubber;
-	d->backrubber = 0;
+	d->backrubber = nullptr;
 
 	if ( d->scrollTimer ) {
 	    disconnect( d->scrollTimer, TQ_SIGNAL( timeout() ), this, TQ_SLOT( doAutoScroll() ) );
 	    d->scrollTimer->stop();
 	    delete d->scrollTimer;
-	    d->scrollTimer = 0;
+	    d->scrollTimer = nullptr;
 	}
     }
 
@@ -4490,7 +4490,7 @@ void TQIconView::contentsMousePressEventEx( TQMouseEvent *e )
     if (item && item->dragEnabled())
 	d->startDragItem = item;
     else
-	d->startDragItem = 0;
+	d->startDragItem = nullptr;
 
     if ( e->button() == LeftButton && !( e->state() & ShiftButton ) &&
 	 !( e->state() & ControlButton ) && item && item->isSelected() &&
@@ -4632,7 +4632,7 @@ void TQIconView::contentsMouseReleaseEvent( TQMouseEvent *e )
 
     bool emitClicked = true;
     d->mousePressed = false;
-    d->startDragItem = 0;
+    d->startDragItem = nullptr;
 
     d->canStartRubber = false;
     if ( d->rubber ) {
@@ -4642,13 +4642,13 @@ void TQIconView::contentsMouseReleaseEvent( TQMouseEvent *e )
 	     TQApplication::startDragDistance() )
 	    emitClicked = false;
 	delete d->rubber;
-    	d->rubber = 0;
+    	d->rubber = nullptr;
 	repaintContents(r, false);
 	d->dragging = false;
 	delete d->backrubber;
-	d->backrubber = 0;      
+	d->backrubber = nullptr;      
 	d->currentItem = d->tmpCurrentItem;
-	d->tmpCurrentItem = 0;
+	d->tmpCurrentItem = nullptr;
 	if ( d->currentItem )
 	    repaintItem( d->currentItem );
     }
@@ -4657,7 +4657,7 @@ void TQIconView::contentsMouseReleaseEvent( TQMouseEvent *e )
 	disconnect( d->scrollTimer, TQ_SIGNAL( timeout() ), this, TQ_SLOT( doAutoScroll() ) );
 	d->scrollTimer->stop();
 	delete d->scrollTimer;
-	d->scrollTimer = 0;
+	d->scrollTimer = nullptr;
     }
 
     if ( d->selectionMode == Extended &&
@@ -4673,7 +4673,7 @@ void TQIconView::contentsMouseReleaseEvent( TQMouseEvent *e )
 	}
 	emit selectionChanged();
     }
-    d->pressedItem = 0;
+    d->pressedItem = nullptr;
 
     if ( emitClicked ) {
 	emit mouseButtonClicked( e->button(), item, e->globalPos() );
@@ -4724,7 +4724,7 @@ void TQIconView::contentsMouseMoveEvent( TQMouseEvent *e )
 	if ( d->canStartRubber ) {
 	    d->canStartRubber = false;
 	    d->tmpCurrentItem = d->currentItem;
-	    d->currentItem = 0;
+	    d->currentItem = nullptr;
 	    repaintItem( d->tmpCurrentItem );
 	    delete d->rubber;
 	    d->rubber = new TQRect( d->rubberStartX, d->rubberStartY, 0, 0 );
@@ -4763,7 +4763,7 @@ void TQIconView::contentsDragEnterEvent( TQDragEnterEvent *e )
 {
     d->dragging = true;
     d->drawDragShapes = true;
-    d->tmpCurrentItem = 0;
+    d->tmpCurrentItem = nullptr;
     initDragEnter( e );
     d->oldDragPos = e->pos();
     d->oldDragAcceptAction = false;
@@ -4789,7 +4789,7 @@ void TQIconView::contentsDragMoveEvent( TQDragMoveEvent *e )
     d->dragging = false;
 
     TQIconViewItem *old = d->tmpCurrentItem;
-    d->tmpCurrentItem = 0;
+    d->tmpCurrentItem = nullptr;
 
     TQIconViewItem *item = findItem( e->pos() );
 
@@ -4845,7 +4845,7 @@ void TQIconView::contentsDragLeaveEvent( TQDragLeaveEvent * )
 	d->tmpCurrentItem->dragLeft();
     }
 
-    d->tmpCurrentItem = 0;
+    d->tmpCurrentItem = nullptr;
     d->isIconDrag = false;
     d->iconDragData.clear();
 }
@@ -5046,7 +5046,7 @@ void TQIconView::keyPressEvent( TQKeyEvent *e )
 
 	selectCurrent = false;
 
-	TQIconViewItem *item = 0;
+	TQIconViewItem *item = nullptr;
 	TQIconViewPrivate::ItemContainer *c = d->firstContainer;
 	while ( !item && c ) {
 	    TQPtrList<TQIconViewItem> &list = c->items;
@@ -5091,7 +5091,7 @@ void TQIconView::keyPressEvent( TQKeyEvent *e )
 
 	selectCurrent = false;
 
-	TQIconViewItem *item = 0;
+	TQIconViewItem *item = nullptr;
 	TQIconViewPrivate::ItemContainer *c = d->lastContainer;
 	while ( !item && c ) {
 	    TQPtrList<TQIconViewItem> &list = c->items;
@@ -5569,7 +5569,7 @@ void TQIconView::drawRubber( TQPainter *p )
 TQDragObject *TQIconView::dragObject()
 {
     if ( !d->currentItem )
-	return 0;
+	return nullptr;
 
     TQPoint orig = d->dragStartPos;
 
@@ -5617,9 +5617,9 @@ void TQIconView::startDrag()
     TQPoint orig = d->dragStartPos;
     d->dragStart = TQPoint( orig.x() - d->startDragItem->x(),
 			   orig.y() - d->startDragItem->y() );
-    d->startDragItem = 0;
+    d->startDragItem = nullptr;
     d->mousePressed = false;
-    d->pressedItem = 0;
+    d->pressedItem = nullptr;
     d->pressedSelected = 0;
 
     TQDragObject *drag = dragObject();
@@ -5883,7 +5883,7 @@ TQSize TQIconView::minimumSizeHint() const
 TQIconViewItem* TQIconView::findItemByName( TQIconViewItem *start )
 {
     if ( !start )
-	return 0;
+	return nullptr;
     TQString match = d->currInputString.lower();
     if ( match.length() < 1 )
 	return start;
@@ -5897,7 +5897,7 @@ TQIconViewItem* TQIconView::findItemByName( TQIconViewItem *start )
 	if ( !i )
 	    i = d->firstItem;
     } while ( i != start );
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -5913,7 +5913,7 @@ TQIconViewItem* TQIconView::findItemByName( TQIconViewItem *start )
 
 TQIconViewItem *TQIconView::makeRowLayout( TQIconViewItem *begin, int &y, bool &changed )
 {
-    TQIconViewItem *end = 0;
+    TQIconViewItem *end = nullptr;
 
     // Find the first visible item
     while (begin->next && (begin->isVisible() == false)) {
@@ -6185,8 +6185,8 @@ void TQIconView::sort( bool ascending )
 
     qsort( items, count(), sizeof( TQIconViewPrivate::SortableItem ), cmpIconViewItems );
 
-    TQIconViewItem *prev = 0;
-    item = 0;
+    TQIconViewItem *prev = nullptr;
+    item = nullptr;
     if ( ascending ) {
 	for ( i = 0; i < (int)count(); ++i ) {
 	    item = items[ i ].item;
@@ -6194,7 +6194,7 @@ void TQIconView::sort( bool ascending )
 		item->prev = prev;
 		if ( item->prev )
 		    item->prev->next = item;
-		item->next = 0;
+		item->next = nullptr;
 	    }
 	    if ( i == 0 )
 		d->firstItem = item;
@@ -6209,7 +6209,7 @@ void TQIconView::sort( bool ascending )
 		item->prev = prev;
 		if ( item->prev )
 		    item->prev->next = item;
-		item->next = 0;
+		item->next = nullptr;
 	    }
 	    if ( i == (int)count() - 1 )
 		d->firstItem = item;
@@ -6289,7 +6289,7 @@ void TQIconView::updateItemContainer( TQIconViewItem *item )
 	else
 	    item->d->container1->items.removeRef( item );
     }
-    item->d->container1 = 0;
+    item->d->container1 = nullptr;
     if ( item->d->container2 && d->firstContainer ) {
 	//Special-case to check if we can use removeLast otherwise use removeRef (slower)
 	if (item->d->container2->items.last() == item)
@@ -6297,7 +6297,7 @@ void TQIconView::updateItemContainer( TQIconViewItem *item )
 	else
 	    item->d->container2->items.removeRef( item );
     }
-    item->d->container2 = 0;
+    item->d->container2 = nullptr;
 
     TQIconViewPrivate::ItemContainer *c = d->firstContainer;
     if ( !c ) {
@@ -6360,15 +6360,15 @@ void TQIconView::appendItemContainer()
 	s = TQSize( RECT_EXTENSION, INT_MAX - 1 );
 
     if ( !d->firstContainer ) {
-	d->firstContainer = new TQIconViewPrivate::ItemContainer( 0, 0, TQRect( TQPoint( 0, 0 ), s ) );
+	d->firstContainer = new TQIconViewPrivate::ItemContainer( nullptr, nullptr, TQRect( TQPoint( 0, 0 ), s ) );
 	d->lastContainer = d->firstContainer;
     } else {
 	if ( d->arrangement == LeftToRight )
 	    d->lastContainer = new TQIconViewPrivate::ItemContainer(
-		d->lastContainer, 0, TQRect( d->lastContainer->rect.bottomLeft(), s ) );
+		d->lastContainer, nullptr, TQRect( d->lastContainer->rect.bottomLeft(), s ) );
 	else
 	    d->lastContainer = new TQIconViewPrivate::ItemContainer(
-		d->lastContainer, 0, TQRect( d->lastContainer->rect.topRight(), s ) );
+		d->lastContainer, nullptr, TQRect( d->lastContainer->rect.topRight(), s ) );
     }
 }
 
@@ -6388,7 +6388,7 @@ void TQIconView::rebuildContainers()
 	delete c;
 	c = tmpc;
     }
-    d->firstContainer = d->lastContainer = 0;
+    d->firstContainer = d->lastContainer = nullptr;
 
     TQIconViewItem *item = d->firstItem;
     appendItemContainer();
@@ -6397,7 +6397,7 @@ void TQIconView::rebuildContainers()
         if (item->isVisible()) {
 	    if ( c->rect.contains( item->rect() ) ) {
 	        item->d->container1 = c;
-	        item->d->container2 = 0;
+	        item->d->container2 = nullptr;
 	        c->items.append( item );
 	        item = item->next;
 	    } else if ( c->rect.intersects( item->rect() ) ) {
@@ -6527,7 +6527,7 @@ void TQIconView::handleItemChange( TQIconViewItem *old, bool shift,
 		}
 
 		// finding contained items and selecting them
-		TQIconViewItem *item = 0;
+		TQIconViewItem *item = nullptr;
 		bool changed = false;
 		bool midValid = midRect.isValid();
 		bool topValid = topRect.isValid();

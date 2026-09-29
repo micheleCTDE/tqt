@@ -209,7 +209,7 @@ class TQ_EXPORT TQStyleSheet : public TQObject
 {
     TQ_OBJECT
 public:
-    TQStyleSheet( TQObject *parent=0, const char *name=0 );
+    TQStyleSheet( TQObject *parent=nullptr, const char *name=nullptr );
     virtual ~TQStyleSheet();
 
     static TQStyleSheet* defaultSheet();

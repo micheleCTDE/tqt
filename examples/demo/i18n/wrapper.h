@@ -8,7 +8,7 @@
 class Wrapper : public TQVBox
 {
 public:
-    Wrapper(TQWidget *parent, int i, const char *name = 0)
+    Wrapper(TQWidget *parent, int i, const char *name = nullptr)
 	: TQVBox(parent, name, WDestructiveClose), translator(this), id(i)
     {
     }

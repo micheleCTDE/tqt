@@ -37,7 +37,7 @@ int main( int argc, char **argv )
 
     // Check for existence of overlays
     if ( !TQGLFormat::hasOpenGLOverlays() ) {
-	TQMessageBox::critical( 0, tqApp->argv()[0], 
+	TQMessageBox::critical( nullptr, tqApp->argv()[0], 
 			       "This system does not support OpenGL overlays",
 			       "Exit" );
 	return 1;

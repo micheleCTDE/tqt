@@ -60,7 +60,7 @@ class TQ_EXPORT TQSimpleRichText
 {
 public:
     TQSimpleRichText( const TQString& text, const TQFont& fnt,
-		     const TQString& context = TQString::null, const TQStyleSheet* sheet = 0);
+		     const TQString& context = TQString::null, const TQStyleSheet* sheet = nullptr);
     TQSimpleRichText( const TQString& text, const TQFont& fnt,
 		     const TQString& context,  const TQStyleSheet* sheet,
 		     const TQMimeSourceFactory* factory, int pageBreak = -1,
@@ -76,11 +76,11 @@ public:
     void adjustSize();
 
     void draw( TQPainter* p,  int x, int y, const TQRect& clipRect,
-	       const TQColorGroup& cg, const TQBrush* paper = 0) const;
+	       const TQColorGroup& cg, const TQBrush* paper = nullptr) const;
 
     // obsolete
     void draw( TQPainter* p,  int x, int y, const TQRegion& clipRegion,
-	       const TQColorGroup& cg, const TQBrush* paper = 0) const {
+	       const TQColorGroup& cg, const TQBrush* paper = nullptr) const {
 	draw( p, x, y, clipRegion.boundingRect(), cg, paper );
     }
 

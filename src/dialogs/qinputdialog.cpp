@@ -129,9 +129,9 @@ TQInputDialog::TQInputDialog( const TQString &label, TQWidget* parent,
     : TQDialog( parent, name, modal )
 {
     d = new TQInputDialogPrivate;
-    d->lineEdit = 0;
-    d->spinBox = 0;
-    d->comboBox = 0;
+    d->lineEdit = nullptr;
+    d->spinBox = nullptr;
+    d->comboBox = nullptr;
 
     TQVBoxLayout *vbox = new TQVBoxLayout( this, 6, 6 );
 
@@ -215,7 +215,7 @@ TQComboBox *TQInputDialog::editableComboBox() const
 
 void TQInputDialog::setType( Type t )
 {
-    TQWidget *input = 0;
+    TQWidget *input = nullptr;
     switch ( t ) {
     case LineEdit:
 	input = d->lineEdit;

@@ -71,7 +71,7 @@ static TQWidget *tqt_sizegrip_workspace( TQWidget* w )
 {
     while ( w && !w->inherits("TQWorkspace" ) ) {
 	if ( w->isTopLevel() )
-	    return 0;
+	    return nullptr;
 	w = w->parentWidget();
     }
     return w;

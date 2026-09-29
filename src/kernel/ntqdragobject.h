@@ -57,7 +57,7 @@ class TQImageDragData;
 class TQ_EXPORT TQDragObject: public TQObject, public TQMimeSource {
     TQ_OBJECT
 public:
-    TQDragObject( TQWidget * dragSource = 0, const char * name = 0 );
+    TQDragObject( TQWidget * dragSource = nullptr, const char * name = nullptr );
     virtual ~TQDragObject();
 
 #ifndef TQT_NO_DRAGANDDROP
@@ -98,7 +98,7 @@ class TQ_EXPORT TQStoredDrag: public TQDragObject {
 
 public:
     TQStoredDrag( const char * mimeType,
-		 TQWidget * dragSource = 0, const char * name = 0 );
+		 TQWidget * dragSource = nullptr, const char * name = nullptr );
     ~TQStoredDrag();
 
     virtual void setEncodedData( const TQByteArray & );
@@ -118,8 +118,8 @@ class TQ_EXPORT TQTextDrag: public TQDragObject {
     TQTextDragPrivate* d;
 public:
     TQTextDrag( const TQString &,
-	       TQWidget * dragSource = 0, const char * name = 0 );
-    TQTextDrag( TQWidget * dragSource = 0, const char * name = 0 );
+	       TQWidget * dragSource = nullptr, const char * name = nullptr );
+    TQTextDrag( TQWidget * dragSource = nullptr, const char * name = nullptr );
     ~TQTextDrag();
 
     virtual void setText( const TQString &);
@@ -146,8 +146,8 @@ class TQ_EXPORT TQImageDrag: public TQDragObject {
     TQImageDragData* d;
 
 public:
-    TQImageDrag( TQImage image, TQWidget * dragSource = 0, const char * name = 0 );
-    TQImageDrag( TQWidget * dragSource = 0, const char * name = 0 );
+    TQImageDrag( TQImage image, TQWidget * dragSource = nullptr, const char * name = nullptr );
+    TQImageDrag( TQWidget * dragSource = nullptr, const char * name = nullptr );
     ~TQImageDrag();
 
     virtual void setImage( TQImage image );
@@ -171,8 +171,8 @@ class TQ_EXPORT TQUriDrag: public TQStoredDrag {
     TQ_OBJECT
 
 public:
-    TQUriDrag( TQStrList uris, TQWidget * dragSource = 0, const char * name = 0 );
-    TQUriDrag( TQWidget * dragSource = 0, const char * name = 0 );
+    TQUriDrag( TQStrList uris, TQWidget * dragSource = nullptr, const char * name = nullptr );
+    TQUriDrag( TQWidget * dragSource = nullptr, const char * name = nullptr );
     ~TQUriDrag();
 
     void setFilenames( const TQStringList & fnames ) { setFileNames( fnames ); }
@@ -202,8 +202,8 @@ class TQ_EXPORT TQColorDrag : public TQStoredDrag
     TQColor color;
 
 public:
-    TQColorDrag( const TQColor &col, TQWidget *dragsource = 0, const char *name = 0 );
-    TQColorDrag( TQWidget * dragSource = 0, const char * name = 0 );
+    TQColorDrag( const TQColor &col, TQWidget *dragsource = nullptr, const char *name = nullptr );
+    TQColorDrag( TQWidget * dragSource = nullptr, const char * name = nullptr );
     void setColor( const TQColor &col );
 
     static bool canDecode( TQMimeSource * );

@@ -47,7 +47,7 @@ SizeHandle::SizeHandle( FormWindow *parent, Direction d, WidgetSelection *s )
     active = true;
     setBackgroundMode( active ? PaletteText : PaletteDark );
     setFixedSize( 6, 6 );
-    widget = 0;
+    widget = nullptr;
     dir =d ;
     setMouseTracking( false );
     formWindow = parent;
@@ -288,7 +288,7 @@ void WidgetSelection::setWidget( TQWidget *w, bool updateDict )
 	hide();
 	if ( updateDict )
 	    selectionDict->remove( wid );
-	wid = 0;
+	wid = nullptr;
 	return;
     }
 
@@ -309,7 +309,7 @@ void WidgetSelection::setWidget( TQWidget *w, bool updateDict )
 
 bool WidgetSelection::isUsed() const
 {
-    return wid != 0;
+    return wid;
 }
 
 void WidgetSelection::updateGeometry()

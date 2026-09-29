@@ -515,7 +515,7 @@ static void drawSGIPrefix( TQPainter *p, int x, int y, TQString* miText )
     }
 }
 
-static int get_combo_extra_width( int h, int *return_awh=0 )
+static int get_combo_extra_width( int h, int *return_awh=nullptr )
 {
     int awh;
     if ( h < 8 ) {

@@ -53,7 +53,7 @@ class TQSqlCursorPrivate
 public:
 
     TQSqlCursorPrivate( const TQString& name, TQSqlDatabase* sdb )
-	: lastAt( TQSql::BeforeFirst ), nm( name ), srt( name ), md( 0 ), db( sdb ), q( 0 )
+	: lastAt( TQSql::BeforeFirst ), nm( name ), srt( name ), md( 0 ), db( sdb ), q( nullptr )
     {}
     ~TQSqlCursorPrivate()
     {
@@ -63,7 +63,7 @@ public:
     TQSqlQuery* query()
     {
 	if ( !q )
-	    q = new TQSqlQuery( 0, db );
+	    q = new TQSqlQuery( nullptr, db );
 	return q;
     }
     
@@ -301,7 +301,7 @@ TQSqlCursor::TQSqlCursor( const TQSqlCursor & other )
     d->priIndx = other.d->priIndx;
     d->editBuffer = other.d->editBuffer;
     d->infoBuffer = other.d->infoBuffer;
-    d->q = 0; // do not share queries
+    d->q = nullptr; // do not share queries
     setMode( other.mode() );
 }
 
@@ -331,7 +331,7 @@ TQSqlCursor& TQSqlCursor::operator=( const TQSqlCursor& other )
     d->priIndx = other.d->priIndx;
     d->editBuffer = other.d->editBuffer;
     d->infoBuffer = other.d->infoBuffer;
-    d->q = 0; // do not share queries
+    d->q = nullptr; // do not share queries
     setMode( other.mode() );
     return *this;
 }
@@ -1351,7 +1351,7 @@ int TQSqlCursor::apply( const TQString& q, bool invalidate )
 int TQSqlCursor::applyPrepared( const TQString& q, bool invalidate )
 {
     int ar = 0;
-    TQSqlQuery* sql = 0;
+    TQSqlQuery* sql = nullptr;
     
     if ( invalidate ) {
 	sql = (TQSqlQuery*)this;

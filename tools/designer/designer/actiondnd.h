@@ -78,7 +78,7 @@ class TQDesignerActionGroup : public TQActionGroup
 
 public:
     TQDesignerActionGroup( TQObject *parent )
-	: TQActionGroup( ::tqt_cast<TQActionGroup*>(parent) ? parent : 0 ), wid( 0 ), idx( -1 ) { init(); }
+	: TQActionGroup( ::tqt_cast<TQActionGroup*>(parent) ? parent : nullptr ), wid( nullptr ), idx( -1 ) { init(); }
 
     void init();
 
@@ -113,9 +113,9 @@ class TQDesignerAction : public TQAction
 
 public:
     TQDesignerAction( TQObject *parent )
-	: TQAction( ::tqt_cast<TQActionGroup*>(parent) ? parent : 0 ), wid( 0 ), idx( -1 ), widgetToInsert( 0 ) { init(); }
+	: TQAction( ::tqt_cast<TQActionGroup*>(parent) ? parent : nullptr ), wid( nullptr ), idx( -1 ), widgetToInsert( nullptr ) { init(); }
     TQDesignerAction( TQWidget *w, TQObject *parent )
-	: TQAction( ::tqt_cast<TQActionGroup*>(parent) ? parent : 0 ), wid( 0 ), idx( -1 ), widgetToInsert( w ) { init(); }
+	: TQAction( ::tqt_cast<TQActionGroup*>(parent) ? parent : nullptr ), wid( nullptr ), idx( -1 ), widgetToInsert( w ) { init(); }
 
     void init();
 
@@ -148,7 +148,7 @@ class TQDesignerToolBarSeparator : public TQWidget
     TQ_OBJECT
 
 public:
-    TQDesignerToolBarSeparator( Orientation, TQToolBar *parent, const char* name=0 );
+    TQDesignerToolBarSeparator( Orientation, TQToolBar *parent, const char* name=nullptr );
 
     TQSize sizeHint() const;
     Orientation orientation() const { return orient; }

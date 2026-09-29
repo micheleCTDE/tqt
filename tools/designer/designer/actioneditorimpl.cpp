@@ -51,7 +51,7 @@
 #include <ntqobjectlist.h>
 
 ActionEditor::ActionEditor( TQWidget* parent,  const char* name, WFlags fl )
-    : ActionEditorBase( parent, name, fl ), currentAction( 0 ), formWindow( 0 ),
+    : ActionEditorBase( parent, name, fl ), currentAction( nullptr ), formWindow( nullptr ),
     explicitlyClosed(false)
 {
     listActions->addColumn( tr( "Actions" ) );
@@ -80,7 +80,7 @@ void ActionEditor::closeEvent( TQCloseEvent *e )
 
 void ActionEditor::currentActionChanged( TQListViewItem *i )
 {
-    buttonConnect->setEnabled( i != 0 );
+    buttonConnect->setEnabled( i );
     if ( !i )
 	return;
     currentAction = ( (ActionItem*)i )->action();
@@ -130,14 +130,14 @@ void ActionEditor::deleteAction()
 	return;
 
     TQListViewItemIterator it( listActions );
-    ActionItem *ai = 0;
+    ActionItem *ai = nullptr;
     while ( it.current() ) {
 	ai = (ActionItem*)it.current();
 	if ( ai->action() == currentAction || ai->actionGroup() == currentAction ) {
 	    emit removing( currentAction );
 	    formWindow->actionList().removeRef( currentAction );
 	    delete currentAction;
-	    currentAction = 0;
+	    currentAction = nullptr;
 	    delete it.current();
 	    break;
 	}
@@ -158,7 +158,7 @@ void ActionEditor::newAction()
 	    actionParent = (ActionItem*)actionParent->parent();
     }
 
-    ActionItem *i = 0;
+    ActionItem *i = nullptr;
     if ( actionParent )
 	i = new ActionItem( actionParent );
     else
@@ -194,7 +194,7 @@ void ActionEditor::newActionGroup()
 	    actionParent = (ActionItem*)actionParent->parent();
     }
 
-    ActionItem *i = 0;
+    ActionItem *i = nullptr;
     if ( actionParent )
 	i = new ActionItem( actionParent, true );
     else
@@ -235,7 +235,7 @@ void ActionEditor::setFormWindow( FormWindow *fw )
     } else {
 	setEnabled( true );
 	for ( TQAction *a = formWindow->actionList().first(); a; a = formWindow->actionList().next() ) {
-	    ActionItem *i = 0;
+	    ActionItem *i = nullptr;
 	    if ( ::tqt_cast<TQAction*>(a->parent()) )
 		continue;
 	    i = new ActionItem( listActions, a );

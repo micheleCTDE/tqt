@@ -183,11 +183,11 @@ void PreviewWidget::previewUrl( const TQUrl &u )
 // ****************************************************************************************************
 
 CustomFileDialog::CustomFileDialog()
-    :  TQFileDialog( 0, 0, true )
+    :  TQFileDialog( nullptr, nullptr, true )
 {
     setDir( "/" );
 
-    dirView = new DirectoryView( this, 0, true );
+    dirView = new DirectoryView( this, nullptr, true );
     dirView->addColumn( "" );
     dirView->header()->hide();
     ::Directory *root = new ::Directory( dirView, "/" );
@@ -333,7 +333,7 @@ int main( int argc, char ** argv )
 		    ? "Choose directory..." : "Choose file...";
 
     if ( !custom ) {
-	TQFileDialog fd( TQString::null, filter, 0, 0, true );
+	TQFileDialog fd( TQString::null, filter, nullptr, nullptr, true );
 	fd.setMode( mode );
 	if ( preview ) {
 	    fd.setContentsPreviewEnabled( true );

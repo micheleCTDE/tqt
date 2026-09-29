@@ -68,7 +68,7 @@ void MainWindow::init()
     windows->append( this );
     tabs = new TabbedBrowser( this, "qt_assistant_tabbedbrowser" );
     setCentralWidget( tabs );
-    settingsDia = 0;
+    settingsDia = nullptr;
 
     Config *config = Config::configuration();
 
@@ -176,7 +176,7 @@ void MainWindow::setupGoActions()
 {
     Config *config = Config::configuration();
     TQStringList titles = config->docTitles();
-    TQAction *action = 0;
+    TQAction *action = nullptr;
 
     static bool separatorInserted = false;
 
@@ -200,7 +200,7 @@ void MainWindow::setupGoActions()
 		goMenu->insertSeparator();
 		separatorInserted = true;
 	    }
-	    action = new TQAction( title, TQIconSet( pix ), title, 0, 0 );
+	    action = new TQAction( title, TQIconSet( pix ), title, 0, nullptr );
 	    action->addTo( goMenu );
 	    action->addTo( goActionToolbar );
 	    goActions->append( action );
@@ -243,7 +243,7 @@ void MainWindow::destroy()
     windows->removeRef( this );
     if ( windows->isEmpty() ) {
 	delete windows;
-	windows = 0;
+	windows = nullptr;
     }
     delete goActions;
     delete goActionDocFiles;
@@ -522,7 +522,7 @@ void MainWindow::showSettingsDialog( int page )
     for ( obj = lst->last(); obj; obj = lst->prev() ) {
 	if ( obj->isA( "TQToolBarSeparator" ) ) {
 	    delete obj;
-	    obj = 0;
+	    obj = nullptr;
 	    break;
 	}
     }

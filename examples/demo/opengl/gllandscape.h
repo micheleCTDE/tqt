@@ -8,7 +8,7 @@ class GLLandscape : public TQGLWidget
     TQ_OBJECT
 
 public:
-    GLLandscape( TQWidget * parent = 0, const char * name = 0 );
+    GLLandscape( TQWidget * parent = nullptr, const char * name = nullptr );
     ~GLLandscape();
     
 public slots:

@@ -46,7 +46,7 @@ ActionListView::ActionListView( TQWidget *parent, const char *name )
 }
 
 ActionItem::ActionItem( TQListView *lv, TQAction *ac )
-    : TQListViewItem( lv ), a( 0 ), g( 0 )
+    : TQListViewItem( lv ), a( nullptr ), g( nullptr )
 {
     g = ::tqt_cast<TQDesignerActionGroup*>(ac);
     if ( !g )
@@ -55,7 +55,7 @@ ActionItem::ActionItem( TQListView *lv, TQAction *ac )
 }
 
 ActionItem::ActionItem( TQListViewItem *i, TQAction *ac )
-    : TQListViewItem( i ), a( 0 ), g( 0 )
+    : TQListViewItem( i ), a( nullptr ), g( nullptr )
 {
     g = ::tqt_cast<TQDesignerActionGroup*>(ac);
     if ( !g )
@@ -77,8 +77,8 @@ TQDragObject *ActionListView::dragObject()
 {
     ActionItem *i = (ActionItem*)currentItem();
     if ( !i )
-	return 0;
-    TQStoredDrag *drag = 0;
+	return nullptr;
+    TQStoredDrag *drag = nullptr;
     if ( i->action() ) {
 	drag = new ActionDrag( i->action(), viewport() );
 	drag->setPixmap( i->action()->iconSet().pixmap() );

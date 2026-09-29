@@ -42,7 +42,7 @@
 #include <ntqtimer.h>
 
 EditorInterfaceImpl::EditorInterfaceImpl()
-    : EditorInterface(), viewManager( 0 ), dIface( 0 )
+    : EditorInterface(), viewManager( nullptr ), dIface( nullptr )
 {
     updateTimer = new TQTimer( this );
     connect( updateTimer, TQ_SIGNAL( timeout() ),
@@ -59,7 +59,7 @@ EditorInterfaceImpl::~EditorInterfaceImpl()
 
 TQRESULT EditorInterfaceImpl::queryInterface( const TQUuid &uuid, TQUnknownInterface** iface )
 {
-    *iface = 0;
+    *iface = nullptr;
     if ( uuid == IID_QUnknown )
 	*iface = (TQUnknownInterface*)this;
     else if ( uuid == IID_Editor )
@@ -75,7 +75,7 @@ TQWidget *EditorInterfaceImpl::editor( bool readonly,
 				      TQWidget *parent, TQUnknownInterface *iface )
 {
     if ( !viewManager ) {
-	( (EditorInterfaceImpl*)this )->viewManager = new ViewManager( parent, 0 );
+	( (EditorInterfaceImpl*)this )->viewManager = new ViewManager( parent, nullptr );
 	( (EditorInterfaceImpl*)this )->viewManager->showMarkerWidget( false );
 	if ( iface )
 	    iface->queryInterface( IID_Designer, (TQUnknownInterface**) &dIface );

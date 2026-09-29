@@ -247,7 +247,7 @@ TQHeader::TQHeader( int n,  TQWidget *parent, const char *name )
 TQHeader::~TQHeader()
 {
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 /*! \reimp
@@ -1017,7 +1017,7 @@ TQString TQHeader::label( int section ) const
 TQIconSet *TQHeader::iconSet( int section ) const
 {
     if ( section < 0 || section >= count() )
-	return 0;
+	return nullptr;
     return d->iconsets[ section ];
 }
 
@@ -1094,7 +1094,7 @@ TQSize TQHeader::sectionSizeHint( int section, const TQFontMetrics& fm ) const
 {
     int iw = 0;
     int ih = 0;
-    if ( d->iconsets[section] != 0 ) {
+    if ( d->iconsets[section] ) {
 	TQSize isize = d->iconsets[section]->pixmap( TQIconSet::Small,
 						    TQIconSet::Normal ).size();
 	iw = isize.width() + 2;

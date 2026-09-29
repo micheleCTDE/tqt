@@ -43,7 +43,7 @@
 #include <private/qcom_p.h>
 
 TQGPlugin::TQGPlugin()
-    : _iface( 0 )
+    : _iface( nullptr )
 {
 }
 

@@ -80,7 +80,7 @@ public:
     void setGeometry( const TQRect &r ) { item_->setGeometry( r ); }
     int alignment() const { return item_->alignment(); }
     TQLayoutItem *item() { return item_; }
-    TQLayoutItem *takeItem() { TQLayoutItem *i = item_; item_ = 0; return i; }
+    TQLayoutItem *takeItem() { TQLayoutItem *i = item_; item_ = nullptr; return i; }
 
     int hStretch() { return item_->widget() ?
 			 item_->widget()->sizePolicy().horStretch() : 0; }
@@ -232,10 +232,10 @@ void TQGridLayoutData::init()
 {
     addVertical = false;
     setDirty();
-    multi = 0;
+    multi = nullptr;
     rr = cc = 0;
     nextR = nextC = 0;
-    hfwData = 0;
+    hfwData = nullptr;
     things.setAutoDelete( true );
     hReversed = false;
     vReversed = false;
@@ -303,7 +303,7 @@ bool TQGridLayoutData::findWidget( TQWidget* w, int *row, int *col )
 {
     TQPtrListIterator<TQGridBox> it( things );
     TQGridBox * box;
-    while ( (box = it.current()) != 0 ) {
+    while ( (box = it.current()) ) {
 	++it;
 	if ( box->item()->widget() == w ) {
 	    if ( row )
@@ -316,7 +316,7 @@ bool TQGridLayoutData::findWidget( TQWidget* w, int *row, int *col )
     if ( multi ) {
 	TQPtrListIterator<TQGridMultiBox> it( *multi );
 	TQGridMultiBox * mbox;
-	while ( (mbox = it.current()) != 0 ) {
+	while ( (mbox = it.current()) ) {
 	    ++it;
 	    box = mbox->box();
 	    if ( box->item()->widget() == w ) {
@@ -423,7 +423,7 @@ void TQGridLayoutData::setSize( int r, int c )
 
     if ( hfwData && (int)hfwData->size() < r ) {
 	delete hfwData;
-	hfwData = 0;
+	hfwData = nullptr;
 	hfw_width = -1;
     }
     rr = r;
@@ -525,7 +525,7 @@ void TQGridLayoutData::addData( TQGridBox *box, bool r, bool c )
 		     box->expanding() & TQSizePolicy::Vertically );
     }
     if ( box->isEmpty() ) {
-	if ( box->item()->widget() != 0 ) {
+	if ( box->item()->widget() ) {
 	    /*
 	      Hidden widgets should behave exactly the same as if
 	      there were no widgets at all in the cell. We could have
@@ -626,7 +626,7 @@ void TQGridLayoutData::setupLayoutData( int spacing )
 
     TQPtrListIterator<TQGridBox> it( things );
     TQGridBox * box;
-    while ( (box = it.current()) != 0 ) {
+    while ( (box = it.current()) ) {
 	++it;
 	addData( box );
 	has_hfw = has_hfw || box->item()->hasHeightForWidth();
@@ -635,7 +635,7 @@ void TQGridLayoutData::setupLayoutData( int spacing )
     if ( multi ) {
 	TQPtrListIterator<TQGridMultiBox> it( *multi );
 	TQGridMultiBox * mbox;
-	while ( (mbox = it.current()) != 0 ) {
+	while ( (mbox = it.current()) ) {
 	    ++it;
 	    TQGridBox *box = mbox->box();
 	    int r1 = box->row;
@@ -708,14 +708,14 @@ void TQGridLayoutData::setupHfwLayoutData( int spacing )
     }
     TQPtrListIterator<TQGridBox> it( things );
     TQGridBox * box;
-    while ( (box=it.current()) != 0 ) {
+    while ( (box=it.current()) ) {
 	++it;
 	addHfwData( box, colData[box->col].size );
     }
     if ( multi ) {
 	TQPtrListIterator<TQGridMultiBox> it( *multi );
 	TQGridMultiBox * mbox;
-	while ( (mbox=it.current()) != 0 ) {
+	while ( (mbox=it.current()) ) {
 	    ++it;
 	    TQGridBox *box = mbox->box();
 	    int r1 = box->row;
@@ -771,7 +771,7 @@ void TQGridLayoutData::distribute( TQRect r, int spacing )
 
     TQPtrListIterator<TQGridBox> it( things );
     TQGridBox * box;
-    while ( (box=it.current()) != 0 ) {
+    while ( (box=it.current()) ) {
 	++it;
 	int x = colData[box->col].pos;
 	int y = rData[box->row].pos;
@@ -786,7 +786,7 @@ void TQGridLayoutData::distribute( TQRect r, int spacing )
     if ( multi ) {
 	TQPtrListIterator<TQGridMultiBox> it( *multi );
 	TQGridMultiBox * mbox;
-	while ( (mbox=it.current()) != 0 ) {
+	while ( (mbox=it.current()) ) {
 	    ++it;
 	    TQGridBox *box = mbox->box();
 	    int r2 = mbox->torow;
@@ -834,11 +834,11 @@ public:
     TQLayoutItem *current() {
 	if ( multi ) {
 	    if ( !data->multi || idx >= (int)data->multi->count() )
-		return 0;
+		return nullptr;
 	    return data->multi->at( idx )->box()->item();
 	} else {
 	    if ( idx >= (int)data->things.count() )
-		return 0;
+		return nullptr;
 	    return data->things.at( idx )->item();
 	}
     }
@@ -855,16 +855,16 @@ public:
 	return current();
     }
     TQLayoutItem *takeCurrent() {
-	TQLayoutItem *item = 0;
+	TQLayoutItem *item = nullptr;
 	if ( multi ) {
 	     if ( !data->multi || idx >= (int)data->multi->count() )
-		return 0;
+		return nullptr;
 	    TQGridMultiBox *b = data->multi->take( idx );
 	    item = b->takeItem();
 	    delete b;
 	} else {
 	    if ( idx >= (int)data->things.count() )
-		return 0;
+		return nullptr;
 	    TQGridBox *b = data->things.take( idx );
 	    item = b->takeItem();
 	    delete b;
@@ -1560,13 +1560,13 @@ struct TQBoxLayoutItem
 class TQBoxLayoutData
 {
 public:
-    TQBoxLayoutData() : geomArray( 0 ), hfwWidth( -1 ), dirty( true )
+    TQBoxLayoutData() : geomArray( nullptr ), hfwWidth( -1 ), dirty( true )
     { list.setAutoDelete( true ); }
 
     ~TQBoxLayoutData() { delete geomArray; }
     void setDirty() {
 	delete geomArray;
-	geomArray = 0;
+	geomArray = nullptr;
 	hfwWidth = -1;
 	hfwHeight = -1;
 	dirty = true;
@@ -1591,7 +1591,7 @@ public:
     TQBoxLayoutIterator( TQBoxLayoutData *d ) : data( d ), idx( 0 ) {}
     TQLayoutItem *current() {
 	if ( idx >= int(data->list.count()) )
-	    return 0;
+	    return nullptr;
 	return data->list.at(idx)->item;
     }
     TQLayoutItem *next() {
@@ -1599,12 +1599,12 @@ public:
 	return current();
     }
     TQLayoutItem *takeCurrent() {
-	TQLayoutItem *item = 0;
+	TQLayoutItem *item = nullptr;
 
 	TQBoxLayoutItem *b = data->list.take( idx );
 	if ( b ) {
 	    item = b->item;
-	    b->item = 0;
+	    b->item = nullptr;
 	    delete b;
 	}
 	data->setDirty();
@@ -2213,7 +2213,7 @@ bool TQBoxLayout::setStretchFactor( TQWidget *w, int stretch )
 {
     TQPtrListIterator<TQBoxLayoutItem> it( data->list );
     TQBoxLayoutItem *box;
-    while ( (box=it.current()) != 0 ) {
+    while ( (box=it.current()) ) {
 	++it;
 	if ( box->item->widget() == w ) {
 	    box->stretch = stretch;
@@ -2235,7 +2235,7 @@ bool TQBoxLayout::setStretchFactor( TQLayout *l, int stretch )
 {
     TQPtrListIterator<TQBoxLayoutItem> it( data->list );
     TQBoxLayoutItem *box;
-    while ( (box=it.current()) != 0 ) {
+    while ( (box=it.current()) ) {
 	++it;
 	if ( box->item->layout() == l ) {
 	    box->stretch = stretch;
@@ -2260,7 +2260,7 @@ void TQBoxLayout::setDirection( Direction direction )
 	//#### or even a TQSpacerItem::flip()
 	TQPtrListIterator<TQBoxLayoutItem> it( data->list );
 	TQBoxLayoutItem *box;
-	while ( (box=it.current()) != 0 ) {
+	while ( (box=it.current()) ) {
 	    ++it;
 	    if ( box->magic ) {
 		TQSpacerItem *sp = box->item->spacerItem();
@@ -2408,7 +2408,7 @@ void TQBoxLayout::calcHfw( int w )
 	TQPtrListIterator<TQBoxLayoutItem> it( data->list );
 	TQBoxLayoutItem *box;
 	bool first = true;
-	while ( (box = it.current()) != 0 ) {
+	while ( (box = it.current()) ) {
 	    ++it;
 	    bool empty = box->item->isEmpty();
 	    h += box->hfw( w );

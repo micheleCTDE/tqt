@@ -12,8 +12,8 @@ const int bounce_rtti = 1234;
 
 // We use a global variable to save memory - all the brushes and pens in
 // the mesh are shared.
-static TQBrush *tb = 0;
-static TQPen *tp = 0;
+static TQBrush *tb = nullptr;
+static TQPen *tp = nullptr;
 
 class EdgeItem;
 class NodeItem;
@@ -188,7 +188,7 @@ void NodeItem::calcForce() {
 
 class FigureEditor : public TQCanvasView {
 public:
-    FigureEditor( GraphWidgetPrivate *g, TQWidget* parent=0, const char* name=0, WFlags f=0);
+    FigureEditor( GraphWidgetPrivate *g, TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0);
 
     TQSize sizeHint() const;
 
@@ -418,7 +418,7 @@ void FigureEditor::initialize()
 
     TQMemArray<NodeItem*> lastRow(cols);
     for ( int r = 0; r < rows; r++ ) {
-	NodeItem *prev = 0;
+	NodeItem *prev = nullptr;
 	for ( int c = 0; c < cols; c++ ) {
 	    NodeItem *ni = new NodeItem( graph );
 	    ni->setAnimated( true );

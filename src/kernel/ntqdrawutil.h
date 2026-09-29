@@ -69,42 +69,42 @@ TQ_EXPORT void qDrawShadeLine( TQPainter *p, const TQPoint &p1, const TQPoint &p
 TQ_EXPORT void qDrawShadeRect( TQPainter *p, int x, int y, int w, int h,
 			      const TQColorGroup &, bool sunken=false,
 			      int lineWidth = 1, int midLineWidth = 0,
-			      const TQBrush *fill = 0 );
+			      const TQBrush *fill = nullptr );
 
 TQ_EXPORT void qDrawShadeRect( TQPainter *p, const TQRect &r,
 			      const TQColorGroup &, bool sunken=false,
 			      int lineWidth = 1, int midLineWidth = 0,
-			      const TQBrush *fill = 0 );
+			      const TQBrush *fill = nullptr );
 
 TQ_EXPORT void qDrawShadePanel( TQPainter *p, int x, int y, int w, int h,
 			       const TQColorGroup &, bool sunken=false,
-			       int lineWidth = 1, const TQBrush *fill = 0 );
+			       int lineWidth = 1, const TQBrush *fill = nullptr );
 
 TQ_EXPORT void qDrawShadePanel( TQPainter *p, const TQRect &r,
 			       const TQColorGroup &, bool sunken=false,
-			       int lineWidth = 1, const TQBrush *fill = 0 );
+			       int lineWidth = 1, const TQBrush *fill = nullptr );
 
 TQ_EXPORT void qDrawWinButton( TQPainter *p, int x, int y, int w, int h,
 			      const TQColorGroup &g, bool sunken = false,
-			      const TQBrush *fill = 0 );
+			      const TQBrush *fill = nullptr );
 
 TQ_EXPORT void qDrawWinButton( TQPainter *p, const TQRect &r,
 			      const TQColorGroup &g, bool sunken = false,
-			      const TQBrush *fill = 0 );
+			      const TQBrush *fill = nullptr );
 
 TQ_EXPORT void qDrawWinPanel( TQPainter *p, int x, int y, int w, int h,
 			     const TQColorGroup &, bool sunken=false,
-			     const TQBrush *fill = 0 );
+			     const TQBrush *fill = nullptr );
 
 TQ_EXPORT void qDrawWinPanel( TQPainter *p, const TQRect &r,
 			     const TQColorGroup &, bool sunken=false,
-			     const TQBrush *fill = 0 );
+			     const TQBrush *fill = nullptr );
 
 TQ_EXPORT void qDrawPlainRect( TQPainter *p, int x, int y, int w, int h, const TQColor &,
-			      int lineWidth = 1, const TQBrush *fill = 0 );
+			      int lineWidth = 1, const TQBrush *fill = nullptr );
 
 TQ_EXPORT void qDrawPlainRect( TQPainter *p, const TQRect &r, const TQColor &,
-			      int lineWidth = 1, const TQBrush *fill = 0 );
+			      int lineWidth = 1, const TQBrush *fill = nullptr );
 
 
 //
@@ -118,7 +118,7 @@ TQ_EXPORT TQRect qItemRect( TQPainter *p, TQt::GUIStyle gs, int x, int y, int w,
 TQ_EXPORT void qDrawItem( TQPainter *p, TQt::GUIStyle gs, int x, int y, int w, int h,
 			 int flags, const TQColorGroup &g, bool enabled,
 			 const TQPixmap *pixmap, const TQString& text,
-			 int len=-1, const TQColor* penColor = 0 );
+			 int len=-1, const TQColor* penColor = nullptr );
 
 TQ_EXPORT void qDrawArrow( TQPainter *p, TQt::ArrowType type, TQt::GUIStyle style, bool down,
 			  int x, int y, int w, int h,

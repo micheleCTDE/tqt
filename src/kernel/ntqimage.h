@@ -76,7 +76,7 @@ public:
     TQImage( const TQSize&, int depth, int numColors=0,
 	    Endian bitOrder=IgnoreEndian );
 #ifndef TQT_NO_IMAGEIO
-    TQImage( const TQString &fileName, const char* format=0 );
+    TQImage( const TQString &fileName, const char* format=nullptr );
     TQImage( const char * const xpm[] );
     TQImage( const TQByteArray &data );
 #endif
@@ -102,7 +102,7 @@ public:
 #ifndef TQT_NO_MIME
     static TQImage fromMimeSource( const TQString& abs_name );
 #endif
-    bool	isNull()	const	{ return data->bits == 0; }
+    bool	isNull()	const	{ return !data->bits; }
 
     int		width()		const	{ return data->w; }
     int		height()	const	{ return data->h; }
@@ -189,10 +189,10 @@ public:
     static TQStringList inputFormatList();
     static TQStringList outputFormatList();
 #endif
-    bool	load( const TQString &fileName, const char* format=0 );
+    bool	load( const TQString &fileName, const char* format=nullptr );
     bool	loadFromData( const uchar *buf, uint len,
-			      const char *format=0 );
-    bool	loadFromData( TQByteArray data, const char* format=0 );
+			      const char *format=nullptr );
+    bool	loadFromData( TQByteArray data, const char* format=nullptr );
     bool	save( const TQString &fileName, const char* format,
 		      int quality=-1 ) const;
     bool	save( TQIODevice * device, const char* format,
@@ -215,7 +215,7 @@ public:
     TQValueList<TQImageTextKeyLang> textList() const;
     TQStringList textLanguages() const;
     TQStringList textKeys() const;
-    TQString text(const char* key, const char* lang=0) const;
+    TQString text(const char* key, const char* lang=nullptr) const;
     TQString text(const TQImageTextKeyLang&) const;
     void setText(const char* key, const char* lang, const TQString&);
 #endif
@@ -350,7 +350,7 @@ inline bool TQImage::hasAlphaBuffer() const
 
 inline uchar *TQImage::bits() const
 {
-    return data->bits ? data->bits[0] : 0;
+    return data->bits ? data->bits[0] : nullptr;
 }
 
 inline uchar **TQImage::jumpTable() const
@@ -403,7 +403,7 @@ inline uchar *TQImage::scanLine( int i ) const
     if ( i >= data->h )
 	warningIndexRange( "scanLine", i );
 #endif
-    return data->bits ? data->bits[i] : 0;
+    return data->bits ? data->bits[i] : nullptr;
 }
 
 inline int TQImage::dotsPerMeterX() const

@@ -130,7 +130,7 @@ public:
     perhaps \c WDestructiveClose or \c WStyle_StaysOnTop.
 */
 TQSplashScreen::TQSplashScreen( const TQPixmap &pixmap, WFlags f )
-    : TQWidget( 0, 0, WStyle_Customize | WStyle_Splash | f )
+    : TQWidget( nullptr, nullptr, WStyle_Customize | WStyle_Splash | f )
 {
     d = new TQSplashScreenPrivate();
     d->pixmap = pixmap;

@@ -87,9 +87,9 @@ void Layout::setup()
 {
     startPoint = TQPoint( 32767, 32767 );
     TQValueList<TQWidgetList> lists;
-    TQWidget *lastParent = 0;
-    TQWidgetList *lastList = 0;
-    TQWidget *w = 0;
+    TQWidget *lastParent = nullptr;
+    TQWidgetList *lastList = nullptr;
+    TQWidget *w = nullptr;
 
     // Go through all widgets of the list we got. As we can only
     // layout widgets which have the same parent, we first do some
@@ -101,7 +101,7 @@ void Layout::setup()
 	if ( w->parentWidget() && WidgetFactory::layoutType( w->parentWidget() ) != WidgetFactory::NoLayout )
 	    continue;
 	if ( lastParent != w->parentWidget() ) {
-	    lastList = 0;
+	    lastList = nullptr;
 	    lastParent = w->parentWidget();
 	    TQValueList<TQWidgetList>::Iterator it = lists.begin();
 	    for ( ; it != lists.end(); ++it ) {
@@ -119,7 +119,7 @@ void Layout::setup()
     }
 
     // So, now find the list with the most entries
-    lastList = 0;
+    lastList = nullptr;
     TQValueList<TQWidgetList>::Iterator it = lists.begin();
     for ( ; it != lists.end(); ++it ) {
 	if ( !lastList || ( *it ).count() > lastList->count() )
@@ -318,7 +318,7 @@ void HorizontalLayout::doLayout()
     if ( !prepareLayout( needMove, needReparent ) )
 	return;
 
-    TQHBoxLayout *layout = (TQHBoxLayout*)WidgetFactory::createLayout( layoutBase, 0, WidgetFactory::HBox );
+    TQHBoxLayout *layout = (TQHBoxLayout*)WidgetFactory::createLayout( layoutBase, nullptr, WidgetFactory::HBox );
 
     for ( TQWidget *w = widgets.first(); w; w = widgets.next() ) {
 	if ( needReparent && w->parent() != layoutBase )
@@ -382,7 +382,7 @@ void VerticalLayout::doLayout()
     if ( !prepareLayout( needMove, needReparent ) )
 	return;
 
-    TQVBoxLayout *layout = (TQVBoxLayout*)WidgetFactory::createLayout( layoutBase, 0, WidgetFactory::VBox );
+    TQVBoxLayout *layout = (TQVBoxLayout*)WidgetFactory::createLayout( layoutBase, nullptr, WidgetFactory::VBox );
 
     for ( TQWidget *w = widgets.first(); w; w = widgets.next() ) {
 	if ( needReparent && w->parent() != layoutBase )
@@ -738,7 +738,7 @@ bool Grid::locateWidget( TQWidget* w, int& row, int& col, int& rowspan, int & co
 GridLayout::GridLayout( const TQWidgetList &wl, TQWidget *p, FormWindow *fw, TQWidget *lb, const TQSize &res, bool doSetup )
     : Layout( wl, p, fw, lb, doSetup ), resolution( res )
 {
-    grid = 0;
+    grid = nullptr;
     if ( doSetup )
 	setup();
 }
@@ -754,7 +754,7 @@ void GridLayout::doLayout()
     if ( !prepareLayout( needMove, needReparent ) )
 	return;
 
-    TQDesignerGridLayout *layout = (TQDesignerGridLayout*)WidgetFactory::createLayout( layoutBase, 0, WidgetFactory::Grid );
+    TQDesignerGridLayout *layout = (TQDesignerGridLayout*)WidgetFactory::createLayout( layoutBase, nullptr, WidgetFactory::Grid );
 
     if ( !grid )
 	buildGrid();
@@ -803,7 +803,7 @@ void GridLayout::buildGrid()
 
     // Using push_back would look nicer, but operator[] is much faster
     int index  = 0;
-    TQWidget* w = 0;
+    TQWidget* w = nullptr;
     for ( w = widgets.first(); w; w = widgets.next() ) {
 	TQRect widgetPos = w->geometry();
 	x[index]   = widgetPos.left();

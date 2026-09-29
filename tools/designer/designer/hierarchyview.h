@@ -231,7 +231,7 @@ signals:
 private:
     struct ClassBrowser
     {
-	ClassBrowser( TQListView * = 0, ClassBrowserInterface * = 0 );
+	ClassBrowser( TQListView * = nullptr, ClassBrowserInterface * = nullptr );
 	~ClassBrowser();
 	TQListView *lv;
 	TQInterfacePtr<ClassBrowserInterface> iface;

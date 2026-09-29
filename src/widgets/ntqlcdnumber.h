@@ -63,8 +63,8 @@ class TQ_EXPORT TQLCDNumber : public TQFrame		// LCD number widget
     TQ_PROPERTY( int intValue READ intValue WRITE display )
 
 public:
-    TQLCDNumber( TQWidget* parent=0, const char* name=0 );
-    TQLCDNumber( uint numDigits, TQWidget* parent=0, const char* name=0 );
+    TQLCDNumber( TQWidget* parent=nullptr, const char* name=nullptr );
+    TQLCDNumber( uint numDigits, TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQLCDNumber();
 
     enum Mode { Hex, Dec, Oct, Bin, HEX = Hex, DEC = Dec, OCT = Oct,
@@ -110,7 +110,7 @@ private:
     void    init();
     void    internalDisplay( const TQString &);
     void    internalSetString( const TQString& s );
-    void    drawString( const TQString& s, TQPainter &, TQBitArray * = 0,
+    void    drawString( const TQString& s, TQPainter &, TQBitArray * = nullptr,
 			bool = true );
     //void    drawString( const TQString &, TQPainter &, TQBitArray * = 0 ) const;
     void    drawDigit( const TQPoint &, TQPainter &, int, char,

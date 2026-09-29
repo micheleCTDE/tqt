@@ -58,8 +58,8 @@ class TQ_EXPORT TQTextView : public TQTextEdit
 
 public:
     TQTextView( const TQString& text, const TQString& context = TQString::null,
-	       TQWidget* parent=0, const char* name=0);
-    TQTextView( TQWidget* parent=0, const char* name=0 );
+	       TQWidget* parent=nullptr, const char* name=nullptr);
+    TQTextView( TQWidget* parent=nullptr, const char* name=nullptr );
 
     virtual ~TQTextView();
 

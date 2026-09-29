@@ -57,7 +57,7 @@ class TQ_EXPORT TQWizard : public TQDialog
     TQ_PROPERTY( TQFont titleFont READ titleFont WRITE setTitleFont )
 
 public:
-    TQWizard( TQWidget* parent=0, const char* name=0, bool modal=false,
+    TQWizard( TQWidget* parent=nullptr, const char* name=nullptr, bool modal=false,
 	     WFlags f=0 );
     ~TQWizard();
 

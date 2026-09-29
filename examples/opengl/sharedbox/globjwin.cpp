@@ -94,6 +94,6 @@ void GLObjectWindow::deleteFirstWidget()
     // Delete only c1; c2 will keep working and use the shared display list
     if ( c1 ) {
 	delete c1;
-	c1 = 0;
+	c1 = nullptr;
     }
 }

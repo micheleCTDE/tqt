@@ -318,16 +318,16 @@ public:
     TQDomElement documentElement() const;
 
     // TQt extensions
-    bool setContent( const TQCString& text, bool namespaceProcessing, TQString *errorMsg=0, int *errorLine=0, int *errorColumn=0  );
-    bool setContent( const TQByteArray& text, bool namespaceProcessing, TQString *errorMsg=0, int *errorLine=0, int *errorColumn=0  );
-    bool setContent( const TQString& text, bool namespaceProcessing, TQString *errorMsg=0, int *errorLine=0, int *errorColumn=0  );
-    bool setContent( TQIODevice* dev, bool namespaceProcessing, TQString *errorMsg=0, int *errorLine=0, int *errorColumn=0  );
-    bool setContent( const TQCString& text, TQString *errorMsg=0, int *errorLine=0, int *errorColumn=0 );
-    bool setContent( const TQByteArray& text, TQString *errorMsg=0, int *errorLine=0, int *errorColumn=0  );
-    bool setContent( const TQString& text, TQString *errorMsg=0, int *errorLine=0, int *errorColumn=0  );
-    bool setContent( TQIODevice* dev, TQString *errorMsg=0, int *errorLine=0, int *errorColumn=0  );
+    bool setContent( const TQCString& text, bool namespaceProcessing, TQString *errorMsg=nullptr, int *errorLine=nullptr, int *errorColumn=nullptr  );
+    bool setContent( const TQByteArray& text, bool namespaceProcessing, TQString *errorMsg=nullptr, int *errorLine=nullptr, int *errorColumn=nullptr  );
+    bool setContent( const TQString& text, bool namespaceProcessing, TQString *errorMsg=nullptr, int *errorLine=nullptr, int *errorColumn=nullptr  );
+    bool setContent( TQIODevice* dev, bool namespaceProcessing, TQString *errorMsg=nullptr, int *errorLine=nullptr, int *errorColumn=nullptr  );
+    bool setContent( const TQCString& text, TQString *errorMsg=nullptr, int *errorLine=nullptr, int *errorColumn=nullptr );
+    bool setContent( const TQByteArray& text, TQString *errorMsg=nullptr, int *errorLine=nullptr, int *errorColumn=nullptr  );
+    bool setContent( const TQString& text, TQString *errorMsg=nullptr, int *errorLine=nullptr, int *errorColumn=nullptr  );
+    bool setContent( TQIODevice* dev, TQString *errorMsg=nullptr, int *errorLine=nullptr, int *errorColumn=nullptr  );
 
-    bool setContent( TQXmlInputSource *source, TQXmlReader *reader, TQString *errorMsg=0, int *errorLine=0, int *errorColumn=0  );
+    bool setContent( TQXmlInputSource *source, TQXmlReader *reader, TQString *errorMsg=nullptr, int *errorLine=nullptr, int *errorColumn=nullptr  );
 
     // Reimplemented from TQDomNode
     TQDomNode::NodeType nodeType() const;

@@ -27,7 +27,7 @@ TQStyle* MotifStyle::create( const TQString& s )
     if ( s.lower() == "motif" )
 	return new TQMotifStyle();
 
-    return 0;
+    return nullptr;
 }
 
 TQ_EXPORT_PLUGIN( MotifStyle )

@@ -47,7 +47,7 @@ class PopupMenuEditorItem : public TQObject
 
     friend class PopupMenuEditor;
 
-    PopupMenuEditorItem( PopupMenuEditor * menu = 0, TQObject * parent = 0, const char * name = 0 );
+    PopupMenuEditorItem( PopupMenuEditor * menu = nullptr, TQObject * parent = nullptr, const char * name = nullptr );
 
 public:
     enum ItemType {
@@ -57,9 +57,9 @@ public:
     };
 
     PopupMenuEditorItem( TQAction * action, PopupMenuEditor * menu,
-			 TQObject * parent = 0, const char * name = 0 );
+			 TQObject * parent = nullptr, const char * name = nullptr );
     PopupMenuEditorItem( PopupMenuEditorItem * item, PopupMenuEditor * menu,
-			 TQObject * parent = 0, const char * name = 0 );
+			 TQObject * parent = nullptr, const char * name = nullptr );
     ~PopupMenuEditorItem();
 
     void init();
@@ -113,8 +113,8 @@ class PopupMenuEditor : public TQWidget
     friend class Resource;
 
 public:
-    PopupMenuEditor( FormWindow * fw, TQWidget * parent = 0, const char * name = 0 );
-    PopupMenuEditor( FormWindow * fw, PopupMenuEditor * menu, TQWidget * parent, const char * name = 0 );
+    PopupMenuEditor( FormWindow * fw, TQWidget * parent = nullptr, const char * name = nullptr );
+    PopupMenuEditor( FormWindow * fw, PopupMenuEditor * menu, TQWidget * parent, const char * name = nullptr );
     ~PopupMenuEditor();
 
     void init();
@@ -166,7 +166,7 @@ public slots:
     void focusOnSubMenu();
     
 protected:
-    PopupMenuEditorItem * createItem( TQAction * a = 0 );
+    PopupMenuEditorItem * createItem( TQAction * a = nullptr );
     void removeItem( int index = -1 );
     PopupMenuEditorItem * currentItem();
     PopupMenuEditorItem * itemAt( int y );

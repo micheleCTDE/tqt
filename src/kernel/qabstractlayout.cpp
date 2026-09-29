@@ -223,7 +223,7 @@ void TQLayoutItem::invalidate()
 */
 TQLayout * TQLayoutItem::layout()
 {
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -232,7 +232,7 @@ TQLayout * TQLayoutItem::layout()
 */
 TQSpacerItem * TQLayoutItem::spacerItem()
 {
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -257,7 +257,7 @@ TQSpacerItem * TQSpacerItem::spacerItem()
 */
 TQWidget * TQLayoutItem::widget()
 {
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -291,7 +291,7 @@ bool TQLayoutItem::hasHeightForWidth() const
 */
 TQLayoutIterator TQLayoutItem::iterator()
 {
-    return TQLayoutIterator( 0 );
+    return TQLayoutIterator( nullptr );
 }
 
 /*!
@@ -635,9 +635,9 @@ void TQLayout::init()
     marginImpl = false;
     autoMinimum = false;
     autoResizeMode = true;
-    extraData = 0;
+    extraData = nullptr;
 #ifndef TQT_NO_MENUBAR
-    menubar = 0;
+    menubar = nullptr;
 #endif
 }
 
@@ -667,7 +667,7 @@ TQLayout::TQLayout( TQLayout *parentLayout, int spacing, const char *name )
     management will work.
 */
 TQLayout::TQLayout( int spacing, const char *name )
-    : TQObject( 0, name )
+    : TQObject( nullptr, name )
 {
     init();
     insideSpacing = spacing;
@@ -775,7 +775,7 @@ TQWidget *TQLayout::mainWidget()
 	    Q_ASSERT(parentLayout);
 	    return parentLayout->mainWidget();
 	} else {
-	    return 0;
+	    return nullptr;
 	}
     } else {
 	Q_ASSERT(parent() && parent()->isWidgetType());
@@ -824,7 +824,7 @@ static bool removeWidgetRecursively( TQLayoutItem *lay, TQWidget *w )
     bool didSomething = false;
     TQLayoutIterator it = lay->iterator();
     TQLayoutItem *child;
-    while ( (child = it.current()) != 0 ) {
+    while ( (child = it.current()) ) {
 	if ( child->widget() == w ) {
 	    it.deleteCurrent();
 	    lay->invalidate(); // maybe redundant
@@ -875,7 +875,7 @@ bool TQLayout::eventFilter( TQObject *o, TQEvent *e )
 		TQWidget *w = (TQWidget *)c->child();
 #ifndef TQT_NO_MENUBAR
 		if ( w == menubar )
-		    menubar = 0;
+		    menubar = nullptr;
 #endif
 		if ( removeWidgetRecursively( this, w ) ) {
 		    TQEvent *lh = new TQEvent( TQEvent::LayoutHint );
@@ -1041,7 +1041,7 @@ TQLayout::~TQLayout()
     */
     if ( isTopLevel() && parent() && parent()->isWidgetType() &&
 	 ((TQWidget*)parent())->layout() == this )
-	setWidgetLayout( (TQWidget*)parent(), 0 );
+	setWidgetLayout( (TQWidget*)parent(), nullptr );
 }
 
 /*!
@@ -1163,7 +1163,7 @@ static void invalidateRecursive( TQLayoutItem *lay )
     lay->invalidate();
     TQLayoutIterator it = lay->iterator();
     TQLayoutItem *child;
-    while ( (child = it.current()) != 0 ) {
+    while ( (child = it.current()) ) {
 	invalidateRecursive( child );
 	++it;
     }
@@ -1866,7 +1866,7 @@ void TQLayout::remove( TQWidget *widget )
 {
     TQLayoutIterator it = iterator();
     TQLayoutItem *child;
-    while ( (child = it.current()) != 0 ) {
+    while ( (child = it.current()) ) {
 	if ( child->widget() == widget ) {
 	    it.deleteCurrent();
 	    invalidate(); // maybe redundant
@@ -1891,7 +1891,7 @@ void TQLayout::removeItem( TQLayoutItem *item )
 {
     TQLayoutIterator it = iterator();
     TQLayoutItem *child;
-    while ( (child = it.current()) != 0 ) {
+    while ( (child = it.current()) ) {
 	if ( child == item ) {
 	    it.takeCurrent();
 	    invalidate(); // maybe redundant

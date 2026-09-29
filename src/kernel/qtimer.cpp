@@ -230,14 +230,14 @@ bool TQTimer::event( TQEvent *e )
   and kills itself when it gets the timeout.
 */
 
-static TQObjectList *sst_list = 0;		// list of single shot timers
+static TQObjectList *sst_list = nullptr;		// list of single shot timers
 
 static void sst_cleanup()
 {
     if ( sst_list ) {
 	sst_list->setAutoDelete( true );
 	delete sst_list;
-	sst_list = 0;
+	sst_list = nullptr;
     }
 }
 
@@ -287,7 +287,7 @@ bool TQSingleShotTimer::event( TQEvent * )
 {
     qKillTimer( timerId );			// no more timeouts
     signal.activate();				// emit the signal
-    signal.disconnect( 0, 0 );
+    signal.disconnect( nullptr, nullptr );
     timerId = 0;                                // mark as inactive
     return true;
 }

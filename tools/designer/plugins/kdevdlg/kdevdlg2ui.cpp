@@ -226,7 +226,7 @@ KDEVDLG2UI::KDEVDLG2UI( TQTextStream* input, const TQString& name )
     writeToFile = true;
     in = input;
     indentation = 0;
-    out = 0;
+    out = nullptr;
 }
 
 /*!
@@ -261,7 +261,7 @@ bool KDEVDLG2UI::parse()
     writeDialog( className );
 
     delete out;
-    out = 0;
+    out = nullptr;
 
     return true;
 }

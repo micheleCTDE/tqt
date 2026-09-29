@@ -69,7 +69,7 @@ int main( int argc, char **argv )
 	}
 
 	numQmFiles++;
-	TQTranslator tor( 0 );
+	TQTranslator tor( nullptr );
 	if ( tor.load(argv[i], ".") ) {
 	    TQString g = argv[i];
 	    g.replace( TQRegExp(TQString("\\.qm$")), TQString::null );
@@ -84,7 +84,7 @@ int main( int argc, char **argv )
 	    TML all = tor.messages();
 	    TML::Iterator it;
 	    for ( it = all.begin(); it != all.end(); ++it ) {
-		if ( (*it).sourceText() == 0 ) {
+		if ( !(*it).sourceText() ) {
 		    ignored++;
 		} else {
 		    TQCString context = (*it).context();

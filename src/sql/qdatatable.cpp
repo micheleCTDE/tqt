@@ -64,13 +64,13 @@ public:
 	: nullTxtChanged( false ),
 	  haveAllRows( false ),
 	  continuousEdit( false ),
-	  editorFactory( 0 ),
-	  propertyMap( 0 ),
+	  editorFactory( nullptr ),
+	  propertyMap( nullptr ),
 	  editRow( -1 ),
 	  editCol( -1 ),
 	  insertRowLast( -1 ),
 	  insertPreRows( -1 ),
-	  editBuffer( 0 ),
+	  editBuffer( nullptr ),
 	  cancelMode( false ),
 	  cancelInsert( false ),
 	  cancelUpdate( false )
@@ -627,15 +627,15 @@ bool TQDataTable::confirmCancels() const
 TQWidget * TQDataTable::createEditor( int , int col, bool initFromCell ) const
 {
     if ( d->dat.mode() == TQSql::None )
-	return 0;
+	return nullptr;
 
-    TQSqlEditorFactory * f = (d->editorFactory == 0) ?
+    TQSqlEditorFactory * f = (!d->editorFactory) ?
 		     TQSqlEditorFactory::defaultFactory() : d->editorFactory;
 
-    TQSqlPropertyMap * m = (d->propertyMap == 0) ?
+    TQSqlPropertyMap * m = (!d->propertyMap) ?
 			  TQSqlPropertyMap::defaultMap() : d->propertyMap;
 
-    TQWidget * w = 0;
+    TQWidget * w = nullptr;
     if( initFromCell && d->editBuffer ){
 	w = f->createEditor( viewport(), d->editBuffer->field( indexOf( col ) ) );
 	if ( w )
@@ -826,11 +826,11 @@ TQWidget* TQDataTable::beginEdit ( int row, int col, bool replace )
     d->editRow = -1;
     d->editCol = -1;
     if ( !sqlCursor() )
-	return 0;
+	return nullptr;
     if ( d->dat.mode() == TQSql::Insert && !sqlCursor()->canInsert() )
-	return 0;
+	return nullptr;
     if ( d->dat.mode() == TQSql::Update && !sqlCursor()->canUpdate() )
-	return 0;
+	return nullptr;
     d->editRow = row;
     d->editCol = col;
     if ( d->continuousEdit ) {
@@ -843,7 +843,7 @@ TQWidget* TQDataTable::beginEdit ( int row, int col, bool replace )
     }
     if ( d->dat.mode() == TQSql::None && sqlCursor()->canUpdate() && sqlCursor()->primaryIndex().count() > 0 )
 	return beginUpdate( row, col, replace );
-    return 0;
+    return nullptr;
 }
 
 /*! \reimp */
@@ -857,7 +857,7 @@ void TQDataTable::endEdit( int row, int col, bool, bool )
     if ( d->cancelMode )
 	return;
     if ( d->dat.mode() != TQSql::None && d->editBuffer ) {
-	TQSqlPropertyMap * m = (d->propertyMap == 0) ?
+	TQSqlPropertyMap * m = (!d->propertyMap) ?
 			      TQSqlPropertyMap::defaultMap() : d->propertyMap;
 	d->editBuffer->setValue( indexOf( col ),  m->property( editor ) );
 	clearCellWidget( row, col );
@@ -918,7 +918,7 @@ void TQDataTable::endInsert()
     if ( d->dat.mode() != TQSql::Insert )
 	return;
     d->dat.setMode( TQSql::None );
-    d->editBuffer = 0;
+    d->editBuffer = nullptr;
     verticalHeader()->setLabel( d->editRow, TQString::number( d->editRow +1 ) );
     d->editRow = -1;
     d->editCol = -1;
@@ -936,7 +936,7 @@ void TQDataTable::endInsert()
 void TQDataTable::endUpdate()
 {
     d->dat.setMode( TQSql::None );
-    d->editBuffer = 0;
+    d->editBuffer = nullptr;
     updateRow( d->editRow );
     d->editRow = -1;
     d->editCol = -1;
@@ -1016,7 +1016,7 @@ bool TQDataTable::beginInsert()
 TQWidget* TQDataTable::beginUpdate ( int row, int col, bool replace )
 {
     if ( !sqlCursor() || isReadOnly() || isColumnReadOnly( col ) )
-	return 0;
+	return nullptr;
     setCurrentCell( row, col );
     d->dat.setMode( TQSql::Update );
     if ( sqlCursor()->seek( row ) ) {
@@ -1025,7 +1025,7 @@ TQWidget* TQDataTable::beginUpdate ( int row, int col, bool replace )
 	emit primeUpdate( d->editBuffer );
 	return TQTable::beginEdit( row, col, replace );
     }
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -1846,7 +1846,7 @@ void TQDataTable::setSize( TQSqlCursor* sql )
 void TQDataTable::setSqlCursor( TQSqlCursor* cursor, bool autoPopulate, bool autoDelete )
 {
     setUpdatesEnabled( false );
-    d->cur.setCursor( 0 );
+    d->cur.setCursor( nullptr );
     if ( cursor ) {
 	d->cur.setCursor( cursor, autoDelete );
 	if ( autoPopulate ) {
@@ -1919,7 +1919,7 @@ void TQDataTable::resizeData ( int )
 
 TQTableItem * TQDataTable::item ( int, int ) const
 {
-    return 0;
+    return nullptr;
 }
 
 /*!  \reimp
@@ -2019,9 +2019,9 @@ void TQDataTable::updateCurrentSelection()
 TQSqlRecord* TQDataTable::currentRecord() const
 {
     if ( !sqlCursor() || currentRow() < 0 )
-	return 0;
+	return nullptr;
     if ( !sqlCursor()->seek( currentRow() ) )
-	return 0;
+	return nullptr;
     return sqlCursor();
 }
 
@@ -2082,7 +2082,7 @@ void TQDataTable::refresh( TQDataTable::Refresh mode )
 	setNumCols( 0 );
 	d->colIndex.clear();
 	if ( d->fld.count() ) {
-	    TQSqlField* field = 0;
+	    TQSqlField* field = nullptr;
 	    int i;
 	    int fpos = -1;
 	    for ( i = 0; i < (int)d->fld.count(); ++i ) {

@@ -67,7 +67,7 @@ class TQ_EXPORT TQMainWindow: public TQWidget
     TQ_PROPERTY( bool opaqueMoving READ opaqueMoving WRITE setOpaqueMoving )
 
 public:
-    TQMainWindow( TQWidget* parent=0, const char* name=0, WFlags f = WType_TopLevel );
+    TQMainWindow( TQWidget* parent=nullptr, const char* name=nullptr, WFlags f = WType_TopLevel );
     ~TQMainWindow();
 
 #ifndef TQT_NO_MENUBAR

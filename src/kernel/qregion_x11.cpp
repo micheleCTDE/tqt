@@ -2199,7 +2199,7 @@ static TQRegionPrivate *PolygonRegion(TQPoint *Pts, int Count, int rule)
     int numFullPtBlocks = 0;
 
     if ( !(region = new TQRegionPrivate) )
-	return 0;
+	return nullptr;
 
     /* special case a rectangle */
     pts = Pts;
@@ -2228,7 +2228,7 @@ static TQRegionPrivate *PolygonRegion(TQPoint *Pts, int Count, int rule)
 
     if (! (pETEs = (EdgeTableEntry *)
 	   malloc((unsigned) (sizeof(EdgeTableEntry) * Count))))
-	return 0;
+	return nullptr;
 
     pts = FirstPtBlock.pts;
     CreateETandAET(Count, Pts, &ET, &AET, pETEs, &SLLBlock);
@@ -2415,12 +2415,12 @@ TQRegionPrivate *tqt_bitmapToRegion(const TQBitmap& bitmap)
 
 // NOT REVISED
 
-static TQRegion *empty_region = 0;
+static TQRegion *empty_region = nullptr;
 
 static void cleanup_empty_region()
 {
     delete empty_region;
-    empty_region = 0;
+    empty_region = nullptr;
 }
 
 
@@ -2451,8 +2451,8 @@ TQRegion::TQRegion( bool is_null )
     TQ_CHECK_PTR( data );
     data->region = new TQRegionPrivate;
     data->is_null = is_null;
-    data->rgn = 0;
-    data->xrectangles = 0;
+    data->rgn = nullptr;
+    data->xrectangles = nullptr;
 }
 
 /*!
@@ -2479,8 +2479,8 @@ TQRegion::TQRegion( const TQRect &r, RegionType t )
 	data = new TQRegionData;
 	TQ_CHECK_PTR( data );
 	data->is_null = false;
-	data->rgn = 0;
-	data->xrectangles = 0;
+	data->rgn = nullptr;
+	data->xrectangles = nullptr;
 	if ( t == Rectangle ) {			// rectangular region
 	    data->region = new TQRegionPrivate( r );
 	} else if ( t == Ellipse ) {		// elliptic region
@@ -2510,8 +2510,8 @@ TQRegion::TQRegion( const TQPointArray &a, bool winding )
 	data = new TQRegionData;
 	TQ_CHECK_PTR( data );
 	data->is_null = false;
-	data->rgn = 0;
-	data->xrectangles = 0;
+	data->rgn = nullptr;
+	data->xrectangles = nullptr;
 	data->region = PolygonRegion( (TQPoint*)a.data(), a.size(),
 				    winding ? WindingRule : EvenOddRule );
     } else {
@@ -2561,8 +2561,8 @@ TQRegion::TQRegion( const TQBitmap & bm )
 	data = new TQRegionData;
 	TQ_CHECK_PTR( data );
 	data->is_null = false;
-	data->rgn = 0;
-	data->xrectangles = 0;
+	data->rgn = nullptr;
+	data->xrectangles = nullptr;
 	data->region = tqt_bitmapToRegion(bm);
     }
 }
@@ -2700,7 +2700,7 @@ void TQRegion::translate( int dx, int dy )
     OffsetRegion( data->region, dx, dy );
     if ( data->xrectangles ) {
 	free( data->xrectangles );
-	data->xrectangles = 0;
+	data->xrectangles = nullptr;
     }
 }
 

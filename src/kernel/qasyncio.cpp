@@ -70,7 +70,7 @@ TQAsyncIO::~TQAsyncIO()
 */
 void TQAsyncIO::connect(TQObject* obj, const char *member)
 {
-    signal.disconnect(0, 0);
+    signal.disconnect(nullptr, nullptr);
     signal.connect(obj, member);
 }
 

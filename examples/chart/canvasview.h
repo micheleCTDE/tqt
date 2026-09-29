@@ -15,9 +15,9 @@ class CanvasView : public TQCanvasView
     TQ_OBJECT
 public:
     CanvasView( TQCanvas *canvas, ElementVector *elements,
-		TQWidget* parent = 0, const char* name = "canvas view",
+		TQWidget* parent = nullptr, const char* name = "canvas view",
 		WFlags f = 0 )
-	: TQCanvasView( canvas, parent, name, f ), m_movingItem(0),
+	: TQCanvasView( canvas, parent, name, f ), m_movingItem(nullptr),
 	  m_elements( elements ) {}
 
 protected:

@@ -99,7 +99,7 @@
 // Some global variables - these are initialized by TQColor::initialize()
 //
 
-Display *TQPaintDevice::x_appdisplay = 0;
+Display *TQPaintDevice::x_appdisplay = nullptr;
 int	 TQPaintDevice::x_appscreen;
 
 int	  TQPaintDevice::x_appdepth;
@@ -142,7 +142,7 @@ TQPaintDevice::TQPaintDevice( uint devflags )
     painters = 0;
     hd = 0;
     rendhd = 0;
-    x11Data = 0;
+    x11Data = nullptr;
 }
 
 /*!
@@ -158,7 +158,7 @@ TQPaintDevice::~TQPaintDevice()
 #endif
     if ( x11Data && x11Data->deref() ) {
 	delete x11Data;
-	x11Data = 0;
+	x11Data = nullptr;
     }
 }
 
@@ -171,7 +171,7 @@ TQPaintDevice::~TQPaintDevice()
 
 void TQPaintDevice::copyX11Data( const TQPaintDevice *fromDevice )
 {
-    setX11Data( fromDevice ? fromDevice->x11Data : 0 );
+    setX11Data( fromDevice ? fromDevice->x11Data : nullptr );
 }
 
 /*
@@ -188,7 +188,7 @@ void TQPaintDevice::cloneX11Data( const TQPaintDevice *fromDevice )
 	d->count = 0;
 	setX11Data( d );
     } else {
-	setX11Data( 0 );
+	setX11Data( nullptr );
     }
 }
 
@@ -222,7 +222,7 @@ void TQPaintDevice::setX11Data( const TQPaintDeviceX11Data* d )
 
 TQPaintDeviceX11Data* TQPaintDevice::getX11Data( bool def ) const
 {
-    TQPaintDeviceX11Data* res = 0;
+    TQPaintDeviceX11Data* res = nullptr;
     if ( def ) {
 	res = new TQPaintDeviceX11Data;
 	res->x_display = x11AppDisplay();
@@ -513,7 +513,7 @@ TQt::HANDLE TQPaintDevice::x11RenderHandle() const
     (X11 only). Using this function is not portable.
 */
 
-static int *dpisX=0, *dpisY=0;
+static int *dpisX=nullptr, *dpisY=nullptr;
 static void create_dpis()
 {
     if ( dpisX )
@@ -785,12 +785,12 @@ static GC cache_mask_gc( Display *dpy, Drawable hd, int mask_no, Pixmap mask )
 	init_mask_gc = true;
 	tqAddPostRoutine( cleanup_mask_gc );
 	for ( int i=0; i<max_mask_gcs; i++ )
-	    gc_vec[i].gc = 0;
+	    gc_vec[i].gc = nullptr;
     }
     mask_gc *p = &gc_vec[mask_no % max_mask_gcs];
     if ( !p->gc || p->mask_no != mask_no ) {	// not a perfect match
 	if ( !p->gc ) {				// no GC
-	    p->gc = XCreateGC( dpy, hd, 0, 0 );
+	    p->gc = XCreateGC( dpy, hd, 0, nullptr );
 	    XSetGraphicsExposures( dpy, p->gc, False );
 	}
 	XSetClipMask( dpy, p->gc, mask );
@@ -836,8 +836,8 @@ void bitBlt( TQPaintDevice *dst, int dx, int dy,
 {
     if ( !src || !dst ) {
 #if defined(QT_CHECK_NULL)
-	Q_ASSERT( src != 0 );
-	Q_ASSERT( dst != 0 );
+	Q_ASSERT( src );
+	Q_ASSERT( dst );
 #endif
 	return;
     }
@@ -898,7 +898,7 @@ void bitBlt( TQPaintDevice *dst, int dx, int dy,
     TQRect r(dx, dy, pm->width(), pm->height());
 	param[0].rect	= &r;
 	param[1].pixmap = pm;
-	dst->cmd( TQPaintDevice::PdcDrawPixmap, 0, param );
+	dst->cmd( TQPaintDevice::PdcDrawPixmap, nullptr, param );
 	if ( tmp_pm )
 	    delete pm;
 	return;
@@ -959,11 +959,11 @@ void bitBlt( TQPaintDevice *dst, int dx, int dy,
     	if ( src_pm->x11Screen() != dst->x11Screen() )
     	    src_pm->x11SetScreen( dst->x11Screen() );
 	mono_src = src_pm->depth() == 1;
-	mask = ignoreMask ? 0 : src_pm->data->mask;
+	mask = ignoreMask ? nullptr : src_pm->data->mask;
     } else {
-	src_pm = 0;
+	src_pm = nullptr;
 	mono_src = false;
-	mask = 0;
+	mask = nullptr;
 	include_inferiors = ((TQWidget*)src)->testWFlags(TQt::WPaintUnclipped);
 	graphics_exposure = td == TQInternal::Widget;
     }
@@ -1033,7 +1033,7 @@ void bitBlt( TQPaintDevice *dst, int dx, int dy,
 		// Create a new mask GC. If BestOptim, we store the mask GC
 		// with the mask (not at the pixmap). This way, many pixmaps
 		// which have a common mask will be optimized at no extra cost.
-		gc = XCreateGC( dpy, dst->handle(), 0, 0 );
+		gc = XCreateGC( dpy, dst->handle(), 0, nullptr );
 		XSetGraphicsExposures( dpy, gc, False );
 		XSetClipMask( dpy, gc, mask->handle() );
 		if ( src_pm->optimization() == TQPixmap::BestOptim ) {

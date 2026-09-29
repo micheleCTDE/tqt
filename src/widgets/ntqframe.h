@@ -61,7 +61,7 @@ class TQ_EXPORT TQFrame : public TQWidget
     TQ_PROPERTY( TQRect frameRect READ frameRect WRITE setFrameRect DESIGNABLE false )
 
 public:
-    TQFrame( TQWidget* parent=0, const char* name=0, WFlags f=0 );
+    TQFrame( TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0 );
 
     int         frameStyle()    const;
     virtual void setFrameStyle( int );

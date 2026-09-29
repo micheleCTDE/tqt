@@ -138,7 +138,7 @@ int TQTextCursor::globalY() const { return totalOffsetY() + para->rect().y() + y
 
 TQTextDocument *TQTextCursor::document() const
 {
-    return para ? para->document() : 0;
+    return para ? para->document() : nullptr;
 }
 
 void TQTextCursor::gotoPosition( TQTextParagraph* p, int index )
@@ -210,7 +210,7 @@ TQTextFormat::TQTextFormat()
 
     missp = false;
     ha = AlignNormal;
-    collection = 0;
+    collection = nullptr;
 }
 
 TQTextFormat::TQTextFormat( const TQStyleSheetItem *style )
@@ -226,7 +226,7 @@ TQTextFormat::TQTextFormat( const TQStyleSheetItem *style )
 
     missp = false;
     ha = AlignNormal;
-    collection = 0;
+    collection = nullptr;
     fn = TQFont( style->fontFamily(),
 		style->fontSize(),
 		style->fontWeight(),
@@ -274,7 +274,7 @@ TQTextFormat::TQTextFormat( const TQTextFormat &f )
     : fm( f.fm )
 {
     ref = 0;
-    collection = 0;
+    collection = nullptr;
     fn = f.fn;
     col = f.col;
     leftBearing = f.leftBearing;
@@ -330,8 +330,8 @@ void TQTextFormat::update()
 }
 
 
-TQPainter* TQTextFormat::pntr = 0;
-TQFontMetrics* TQTextFormat::pntr_fm = 0;
+TQPainter* TQTextFormat::pntr = nullptr;
+TQFontMetrics* TQTextFormat::pntr_fm = nullptr;
 int TQTextFormat::pntr_ldg=-1;
 int TQTextFormat::pntr_asc=-1;
 int TQTextFormat::pntr_hei=-1;
@@ -339,11 +339,11 @@ int TQTextFormat::pntr_dsc=-1;
 
 void TQTextFormat::cleanupPrivateData() {
     delete TQTextFormat::pntr_fm;
-    TQTextFormat::pntr_fm = 0;
-    TQTextFormat::pntr = 0;
+    TQTextFormat::pntr_fm = nullptr;
+    TQTextFormat::pntr = nullptr;
 
     // Not really necessary, but better to tidy-up everything
-    TQTextFormat::pntr_fm = 0;
+    TQTextFormat::pntr_fm = nullptr;
     TQTextFormat::pntr_ldg=-1;
     TQTextFormat::pntr_asc=-1;
     TQTextFormat::pntr_hei=-1;
@@ -454,7 +454,7 @@ TQString TQTextString::toString( const TQMemArray<TQTextStringChar> &data )
 {
     TQString s;
     int l = data.size();
-    s.setUnicode( 0, l );
+    s.setUnicode( nullptr, l );
     TQTextStringChar *c = data.data();
     TQChar *uc = (TQChar *)s.unicode();
     while ( l-- )
@@ -648,7 +648,7 @@ TQTextStringChar::~TQTextStringChar()
 	delete d.custom;
 }
 
-TQTextParagraphPseudoDocument::TQTextParagraphPseudoDocument():pFormatter(0),commandHistory(0), minw(0),wused(0),collection(){}
+TQTextParagraphPseudoDocument::TQTextParagraphPseudoDocument():pFormatter(nullptr),commandHistory(nullptr), minw(0),wused(0),collection(){}
 TQTextParagraphPseudoDocument::~TQTextParagraphPseudoDocument(){ delete pFormatter; delete commandHistory; }
 
 

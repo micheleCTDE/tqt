@@ -53,7 +53,7 @@ class TQThumbWheel : public TQFrame, public TQRangeControl
     TQ_OBJECT
 
 public:
-    TQThumbWheel( TQWidget *parent=0, const char *name=0 );
+    TQThumbWheel( TQWidget *parent=nullptr, const char *name=nullptr );
     ~TQThumbWheel();
 
     virtual void 	setOrientation( Orientation );

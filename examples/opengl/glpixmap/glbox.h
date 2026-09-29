@@ -25,9 +25,9 @@ class GLBox : public TQGLWidget
 
 public:
 
-    GLBox( TQWidget* parent, const char* name, const TQGLWidget* shareWidget=0 );
+    GLBox( TQWidget* parent, const char* name, const TQGLWidget* shareWidget=nullptr );
     GLBox( const TQGLFormat& format, TQWidget* parent, const char* name, 
-	   const TQGLWidget* shareWidget=0 );
+	   const TQGLWidget* shareWidget=nullptr );
     ~GLBox();
 
     void		copyRotation( const GLBox& fromBox );

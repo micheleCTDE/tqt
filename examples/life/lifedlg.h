@@ -41,7 +41,7 @@ class LifeDialog : public TQWidget
 {
     TQ_OBJECT
 public:
-    LifeDialog( int scale = 10, TQWidget *parent = 0, const char *name = 0 );
+    LifeDialog( int scale = 10, TQWidget *parent = nullptr, const char *name = nullptr );
 public slots:
     void	getPattern( int );
 

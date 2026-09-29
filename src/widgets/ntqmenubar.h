@@ -59,7 +59,7 @@ class TQ_EXPORT TQMenuBar : public TQFrame, public TQMenuData
     TQ_PROPERTY( bool defaultUp READ isDefaultUp WRITE setDefaultUp )
 
 public:
-    TQMenuBar( TQWidget* parent=0, const char* name=0 );
+    TQMenuBar( TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQMenuBar();
 
     void	updateItem( int id );

@@ -49,9 +49,9 @@
 // Prevent drawing artifacts on such screens
 #define USE_HUGE_QT_SHARED_DOUBLE_BUFFERS 1
 
-static TQPixmap* qdb_shared_pixmap = 0;
-static TQPixmap *qdb_force_pixmap = 0;
-static TQSharedDoubleBuffer* qdb_owner = 0;
+static TQPixmap* qdb_shared_pixmap = nullptr;
+static TQPixmap *qdb_force_pixmap = nullptr;
+static TQSharedDoubleBuffer* qdb_owner = nullptr;
 
 TQCleanupHandler<TQPixmap> qdb_pixmap_cleanup;
 
@@ -134,7 +134,7 @@ private:
    started when creating the object.
 */
 TQSharedDoubleBufferCleaner::TQSharedDoubleBufferCleaner( void )
-    : TQObject( 0, "internal shared double buffer cleanup object" ),
+    : TQObject( nullptr, "internal shared double buffer cleanup object" ),
       timer_id( -1 )
 {
 }
@@ -164,7 +164,7 @@ void TQSharedDoubleBufferCleaner::doCleanup( void )
 {
     qdb_pixmap_cleanup.remove( &qdb_force_pixmap );
     delete qdb_force_pixmap;
-    qdb_force_pixmap = 0;
+    qdb_force_pixmap = nullptr;
 }
 
 /* \internal
@@ -192,7 +192,7 @@ bool TQSharedDoubleBufferCleaner::event( TQEvent *e )
 }
 
 // static instance
-static TQSharedDoubleBufferCleaner *static_cleaner = 0;
+static TQSharedDoubleBufferCleaner *static_cleaner = nullptr;
 TQSingleCleanupHandler<TQSharedDoubleBufferCleaner> cleanup_static_cleaner;
 
 inline static TQSharedDoubleBufferCleaner *staticCleaner()
@@ -249,8 +249,8 @@ inline static TQSharedDoubleBufferCleaner *staticCleaner()
    \sa DoubleBufferFlags
 */
 TQSharedDoubleBuffer::TQSharedDoubleBuffer( DBFlags f )
-    : wid( 0 ), rx( 0 ), ry( 0 ), rw( 0 ), rh( 0 ), flags( f ), state( 0 ),
-      p( 0 ), external_p( 0 ), pix( 0 )
+    : wid( nullptr ), rx( 0 ), ry( 0 ), rw( 0 ), rh( 0 ), flags( f ), state( 0 ),
+      p( nullptr ), external_p( nullptr ), pix( nullptr )
 {
 }
 
@@ -263,8 +263,8 @@ TQSharedDoubleBuffer::TQSharedDoubleBuffer( DBFlags f )
 TQSharedDoubleBuffer::TQSharedDoubleBuffer( TQWidget* widget,
 					  int x, int y, int w, int h,
 					  DBFlags f )
-    : wid( 0 ), rx( 0 ), ry( 0 ), rw( 0 ), rh( 0 ), flags( f ), state( 0 ),
-      p( 0 ), external_p( 0 ), pix( 0 )
+    : wid( nullptr ), rx( 0 ), ry( 0 ), rw( 0 ), rh( 0 ), flags( f ), state( 0 ),
+      p( nullptr ), external_p( nullptr ), pix( nullptr )
 {
     begin( widget, x, y, w, h );
 }
@@ -278,8 +278,8 @@ TQSharedDoubleBuffer::TQSharedDoubleBuffer( TQWidget* widget,
 TQSharedDoubleBuffer::TQSharedDoubleBuffer( TQPainter* painter,
 					  int x, int y, int w, int h,
 					  DBFlags f)
-    : wid( 0 ), rx( 0 ), ry( 0 ), rw( 0 ), rh( 0 ), flags( f ), state( 0 ),
-      p( 0 ), external_p( 0 ), pix( 0 )
+    : wid( nullptr ), rx( 0 ), ry( 0 ), rw( 0 ), rh( 0 ), flags( f ), state( 0 ),
+      p( nullptr ), external_p( nullptr ), pix( nullptr )
 {
     begin( painter, x, y, w, h );
 }
@@ -291,8 +291,8 @@ TQSharedDoubleBuffer::TQSharedDoubleBuffer( TQPainter* painter,
    \sa DoubleBufferFlags begin()
 */
 TQSharedDoubleBuffer::TQSharedDoubleBuffer( TQWidget *widget, const TQRect &r, DBFlags f )
-    : wid( 0 ), rx( 0 ), ry( 0 ), rw( 0 ), rh( 0 ), flags( f ), state( 0 ),
-      p( 0 ), external_p( 0 ), pix( 0 )
+    : wid( nullptr ), rx( 0 ), ry( 0 ), rw( 0 ), rh( 0 ), flags( f ), state( 0 ),
+      p( nullptr ), external_p( nullptr ), pix( nullptr )
 {
     begin( widget, r );
 }
@@ -304,8 +304,8 @@ TQSharedDoubleBuffer::TQSharedDoubleBuffer( TQWidget *widget, const TQRect &r, D
    \sa DoubleBufferFlags begin()
 */
 TQSharedDoubleBuffer::TQSharedDoubleBuffer( TQPainter *painter, const TQRect &r, DBFlags f )
-    : wid( 0 ), rx( 0 ), ry( 0 ), rw( 0 ), rh( 0 ), flags( f ), state( 0 ),
-      p( 0 ), external_p( 0 ), pix( 0 )
+    : wid( nullptr ), rx( 0 ), ry( 0 ), rw( 0 ), rh( 0 ), flags( f ), state( 0 ),
+      p( nullptr ), external_p( nullptr ), pix( nullptr )
 {
     begin( painter, r );
 }
@@ -464,13 +464,13 @@ bool TQSharedDoubleBuffer::end()
 	releasePixmap();
     }
 
-    wid = 0;
+    wid = nullptr;
     rx = ry = rw = rh = 0;
     // do not reset flags!
     state = 0;
 
-    p = external_p = 0;
-    pix = 0;
+    p = external_p = nullptr;
+    pix = nullptr;
 
     return true;
 }
@@ -521,19 +521,19 @@ TQPixmap *TQSharedDoubleBuffer::getPixmap()
 {
     if ( isDisabled() ) {
 	// double buffering disabled globally
-	return 0;
+	return nullptr;
     }
 
     if ( qdb_owner ) {
 	// shared pixmap already in use
-	return 0;
+	return nullptr;
     }
 
     if ( rw <= 0 || rh <= 0 ||
 	 ( hardLimitWidth > 0 && rw >= hardLimitWidth ) ||
 	 ( hardLimitHeight > 0 && rh >= hardLimitHeight ) ) {
 	// invalid size, or hard limit reached
-	return 0;
+	return nullptr;
     }
 
     if ( rw >= sharedLimitWidth || rh >= sharedLimitHeight ) {
@@ -559,7 +559,7 @@ TQPixmap *TQSharedDoubleBuffer::getPixmap()
 	}
 
 	// size is outside shared limit
-	return 0;
+	return nullptr;
     }
 
     if ( ! qdb_shared_pixmap ) {
@@ -592,7 +592,7 @@ void TQSharedDoubleBuffer::releasePixmap()
 	return;
     }
 
-    qdb_owner = 0;
+    qdb_owner = nullptr;
 }
 
 /* \internal
@@ -619,9 +619,9 @@ void TQSharedDoubleBuffer::cleanup()
     qdb_pixmap_cleanup.remove( &qdb_force_pixmap );
     delete qdb_shared_pixmap;
     delete qdb_force_pixmap;
-    qdb_shared_pixmap = 0;
-    qdb_force_pixmap = 0;
-    qdb_owner = 0;
+    qdb_shared_pixmap = nullptr;
+    qdb_force_pixmap = nullptr;
+    qdb_owner = nullptr;
 }
 
 /* \internal
@@ -721,7 +721,7 @@ bool TQMembuf::scanNewline( TQByteArray *store )
     if ( _size == 0 )
 	return false;
     int i = 0; // index into 'store'
-    TQByteArray *a = 0;
+    TQByteArray *a = nullptr;
     char *p;
     int n;
     for ( ;; ) {

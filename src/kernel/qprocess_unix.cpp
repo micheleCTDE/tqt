@@ -131,7 +131,7 @@ public:
 class TQProc
 {
 public:
-    TQProc( pid_t p, TQProcess *proc=0 ) : pid(p), process(proc)
+    TQProc( pid_t p, TQProcess *proc=nullptr ) : pid(p), process(proc)
     {
 #if defined(QT_QPROCESS_DEBUG)
 	tqDebug( "TQProc: Constructor for pid %d and TQProcess %p", pid, process );
@@ -152,7 +152,7 @@ public:
 		process->d->notifierStdout->setEnabled( false );
 	    if ( process->d->notifierStderr )
 		process->d->notifierStderr->setEnabled( false );
-	    process->d->proc = 0;
+	    process->d->proc = nullptr;
 	}
 	if( socketStdin )
 	    ::close( socketStdin );
@@ -204,7 +204,7 @@ private:
 static void qprocess_cleanup()
 {
     delete TQProcessPrivate::procManager;
-    TQProcessPrivate::procManager = 0;
+    TQProcessPrivate::procManager = nullptr;
 }
 
 #ifdef Q_OS_QNX6
@@ -256,7 +256,7 @@ int qnx6SocketPairReplacement (int socketFD[2]) {
 #undef BAILOUT
 #endif
 
-TQProcessManager::TQProcessManager() : sn(0)
+TQProcessManager::TQProcessManager() : sn(nullptr)
 {
     procList = new TQPtrList<TQProc>;
     procList->setAutoDelete( true );
@@ -322,13 +322,13 @@ TQProcessManager::~TQProcessManager()
 #if defined(QT_QPROCESS_DEBUG)
     tqDebug( "TQProcessManager: restore old sigchild handler" );
 #endif
-    if ( sigaction( SIGCHLD, &oldactChld, 0 ) != 0 )
+    if ( sigaction( SIGCHLD, &oldactChld, nullptr ) != 0 )
 	tqWarning( "Error restoring SIGCHLD handler" );
 
 #if defined(QT_QPROCESS_DEBUG)
     tqDebug( "TQProcessManager: restore old sigpipe handler" );
 #endif
-    if ( sigaction( SIGPIPE, &oldactPipe, 0 ) != 0 )
+    if ( sigaction( SIGPIPE, &oldactPipe, nullptr ) != 0 )
 	tqWarning( "Error restoring SIGPIPE handler" );
 }
 
@@ -360,7 +360,7 @@ void TQProcessManager::removeMe()
 {
     if ( procList->count() == 0 ) {
 	tqRemovePostRoutine(qprocess_cleanup);
-	TQProcessPrivate::procManager = 0;
+	TQProcessPrivate::procManager = nullptr;
 	delete this;
     }
 }
@@ -389,10 +389,10 @@ void TQProcessManager::sigchldHnd( int fd )
     TQProcess *process;
     bool removeProc;
     proc = procList->first();
-    while ( proc != 0 ) {
+    while ( proc ) {
 	removeProc = false;
 	process = proc->process;
-	if ( process != 0 ) {
+	if ( process ) {
 	    if ( !process->isRunning() ) {
 #if defined(QT_QPROCESS_DEBUG)
 		tqDebug( "TQProcessManager::sigchldHnd() (PID: %d): process exited (TQProcess available)", proc->pid );
@@ -477,7 +477,7 @@ void TQProcessManager::sigchldHnd( int fd )
  * TQProcessPrivate
  *
  **********************************************************************/
-TQProcessManager *TQProcessPrivate::procManager = 0;
+TQProcessManager *TQProcessPrivate::procManager = nullptr;
 
 TQProcessPrivate::TQProcessPrivate()
 {
@@ -486,14 +486,14 @@ TQProcessPrivate::TQProcessPrivate()
 #endif
     stdinBufRead = 0;
 
-    notifierStdin = 0;
-    notifierStdout = 0;
-    notifierStderr = 0;
+    notifierStdin = nullptr;
+    notifierStdout = nullptr;
+    notifierStderr = nullptr;
 
     exitValuesCalculated = false;
     socketReadCalled = false;
 
-    proc = 0;
+    proc = nullptr;
 }
 
 TQProcessPrivate::~TQProcessPrivate()
@@ -502,12 +502,12 @@ TQProcessPrivate::~TQProcessPrivate()
     tqDebug( "TQProcessPrivate: Destructor" );
 #endif
 
-    if ( proc != 0 ) {
+    if ( proc ) {
 	if ( proc->socketStdin != 0 ) {
 	    ::close( proc->socketStdin );
 	    proc->socketStdin = 0;
 	}
-	proc->process = 0;
+	proc->process = nullptr;
     }
 
     while ( !stdinBuf.isEmpty() ) {
@@ -525,14 +525,14 @@ TQProcessPrivate::~TQProcessPrivate()
 */
 void TQProcessPrivate::closeOpenSocketsForChild()
 {
-    if ( procManager != 0 ) {
+    if ( procManager ) {
 	if ( procManager->sigchldFd[0] != 0 )
 	    ::close( procManager->sigchldFd[0] );
 	if ( procManager->sigchldFd[1] != 0 )
 	    ::close( procManager->sigchldFd[1] );
 
 	// close also the sockets from other TQProcess instances
-	for ( TQProc *p=procManager->procList->first(); p!=0; p=procManager->procList->next() ) {
+	for ( TQProc *p=procManager->procList->first(); p; p=procManager->procList->next() ) {
 	    ::close( p->socketStdin );
 	    ::close( p->socketStdout );
 	    ::close( p->socketStderr );
@@ -543,7 +543,7 @@ void TQProcessPrivate::closeOpenSocketsForChild()
 void TQProcessPrivate::newProc( pid_t pid, TQProcess *process )
 {
     proc = new TQProc( pid, process );
-    if ( procManager == 0 ) {
+    if ( !procManager ) {
 	procManager = new TQProcessManager;
 	tqAddPostRoutine(qprocess_cleanup);
     }
@@ -558,7 +558,7 @@ void TQProcessPrivate::newProc( pid_t pid, TQProcess *process )
  **********************************************************************/
 QT_SIGNAL_RETTYPE tqt_C_sigchldHnd( QT_SIGNAL_ARGS )
 {
-    if ( TQProcessPrivate::procManager == 0 )
+    if ( !TQProcessPrivate::procManager )
 	return;
     if ( TQProcessPrivate::procManager->sigchldFd[0] == 0 )
 	return;
@@ -786,11 +786,11 @@ bool TQProcess::start( TQStringList *env )
 	}
     }
 #endif
-    arglist[i] = 0;
+    arglist[i] = nullptr;
 
     // Must make sure signal handlers are installed before exec'ing
     // in case the process exits quickly.
-    if ( d->procManager == 0 ) {
+    if ( !d->procManager ) {
 	d->procManager = new TQProcessManager;
 	tqAddPostRoutine(qprocess_cleanup);
     }
@@ -826,7 +826,7 @@ bool TQProcess::start( TQStringList *env )
 	if ( fd[1] )
 	    ::fcntl( fd[1], F_SETFD, FD_CLOEXEC ); // close on exec shows sucess
 
-	if ( env == 0 ) { // inherit environment and start process
+	if ( !env ) { // inherit environment and start process
 #ifndef Q_OS_QNX4
 	    ::execvp( arglist[0], (char*const*)arglist ); // ### cast not nice
 #else
@@ -842,7 +842,7 @@ bool TQProcess::start( TQStringList *env )
 #endif
 	    bool setLibraryPath =
 		env->grep( TQRegExp( "^" + ld_library_path + "=" ) ).empty() &&
-		getenv( ld_library_path ) != 0;
+		getenv( ld_library_path );
 	    if ( setLibraryPath )
 		numEntries++;
 	    TQCString *envlistQ = new TQCString[ numEntries + 1 ];
@@ -858,10 +858,10 @@ bool TQProcess::start( TQStringList *env )
 		envlist[i] = envlistQ[i];
 		i++;
 	    }
-	    envlist[i] = 0;
+	    envlist[i] = nullptr;
 
 	    // look for the executable in the search path
-	    if ( _arguments.count()>0 && getenv("PATH")!=0 ) {
+	    if ( _arguments.count()>0 && getenv("PATH") ) {
 		TQString command = _arguments[0];
 		if ( !command.contains( '/' ) ) {
 		    TQStringList pathList = TQStringList::split( ':', getenv( "PATH" ) );
@@ -916,12 +916,12 @@ bool TQProcess::start( TQStringList *env )
 	    int n = ::read( fd[0], &buf, 1 );
 	    if ( n==1 ) {
 		// socket was not closed => error
-		if ( ::waitpid( pid, 0, WNOHANG ) != pid ) {
+		if ( ::waitpid( pid, nullptr, WNOHANG ) != pid ) {
 		    // The wait did not succeed yet, so try again when we get
 		    // the sigchild (to avoid zombies).
-		    d->newProc( pid, 0 );
+		    d->newProc( pid, nullptr );
 		}
-		d->proc = 0;
+		d->proc = nullptr;
 		goto error;
 	    } else if ( n==-1 ) {
 		if ( errno==EAGAIN || errno==EINTR )
@@ -1014,7 +1014,7 @@ error:
 */
 void TQProcess::tryTerminate() const
 {
-    if ( d->proc != 0 )
+    if ( d->proc )
 	::kill( d->proc->pid, SIGTERM );
 }
 
@@ -1045,7 +1045,7 @@ void TQProcess::tryTerminate() const
 */
 void TQProcess::kill() const
 {
-    if ( d->proc != 0 )
+    if ( d->proc )
 	::kill( d->proc->pid, SIGKILL );
 }
 
@@ -1062,7 +1062,7 @@ bool TQProcess::isRunning() const
 #endif
 	return false;
     }
-    if ( d->proc == 0 )
+    if ( !d->proc )
 	return false;
     int status;
     if ( ::waitpid( d->proc->pid, &status, WNOHANG ) == d->proc->pid ) {
@@ -1083,7 +1083,7 @@ bool TQProcess::isRunning() const
 	    FD_SET( d->procManager->sigchldFd[1], &fds );
 	    tv.tv_sec = 0;
 	    tv.tv_usec = 0;
-	    if ( ::select( d->procManager->sigchldFd[1]+1, &fds, 0, 0, &tv ) > 0 )
+	    if ( ::select( d->procManager->sigchldFd[1]+1, &fds, nullptr, nullptr, &tv ) > 0 )
 		d->procManager->sigchldHnd( d->procManager->sigchldFd[1] );
 	}
 
@@ -1110,7 +1110,7 @@ bool TQProcess::canReadLineStdout() const
 	return d->bufStdout.size() != 0;
 
     TQProcess *that = (TQProcess*)this;
-    return that->membufStdout()->scanNewline( 0 );
+    return that->membufStdout()->scanNewline( nullptr );
 }
 
 /*!
@@ -1125,7 +1125,7 @@ bool TQProcess::canReadLineStderr() const
 	return d->bufStderr.size() != 0;
 
     TQProcess *that = (TQProcess*)this;
-    return that->membufStderr()->scanNewline( 0 );
+    return that->membufStderr()->scanNewline( nullptr );
 }
 
 /*!
@@ -1153,7 +1153,7 @@ void TQProcess::writeToStdin( const TQByteArray& buf )
 //    tqDebug( "TQProcess::writeToStdin(): write to stdin (%d)", d->socketStdin );
 #endif
     d->stdinBuf.enqueue( new TQByteArray(buf) );
-    if ( d->notifierStdin != 0 )
+    if ( d->notifierStdin )
 	d->notifierStdin->setEnabled( true );
 }
 
@@ -1168,14 +1168,14 @@ void TQProcess::writeToStdin( const TQByteArray& buf )
 */
 void TQProcess::closeStdin()
 {
-    if ( d->proc == 0 )
+    if ( !d->proc )
 	return;
     if ( d->proc->socketStdin !=0 ) {
 	while ( !d->stdinBuf.isEmpty() ) {
 	    delete d->stdinBuf.dequeue();
 	}
 	delete d->notifierStdin;
-	d->notifierStdin = 0;
+	d->notifierStdin = nullptr;
 	if ( ::close( d->proc->socketStdin ) != 0 ) {
 	    tqWarning( "Could not close stdin of child process" );
 	}
@@ -1207,7 +1207,7 @@ void TQProcess::socketRead( int fd )
 	return;
     if ( !d->proc )
 	return;
-    TQMembuf *buffer = 0;
+    TQMembuf *buffer = nullptr;
     int n;
     if ( fd == d->proc->socketStdout ) {
 	buffer = &d->bufStdout;
@@ -1228,10 +1228,10 @@ void TQProcess::socketRead( int fd )
     if ( n > 0 ) {
 	ba->resize( n );
 	buffer->append( ba );
-	ba = 0;
+	ba = nullptr;
     } else {
 	delete ba;
-	ba = 0;
+	ba = nullptr;
     }
     // eof or error?
     if ( n == 0 || n == -1 ) {
@@ -1241,7 +1241,7 @@ void TQProcess::socketRead( int fd )
 #endif
 	    d->notifierStdout->setEnabled( false );
 	    delete d->notifierStdout;
-	    d->notifierStdout = 0;
+	    d->notifierStdout = nullptr;
 	    ::close( d->proc->socketStdout );
 	    d->proc->socketStdout = 0;
 	    return;
@@ -1251,7 +1251,7 @@ void TQProcess::socketRead( int fd )
 #endif
 	    d->notifierStderr->setEnabled( false );
 	    delete d->notifierStderr;
-	    d->notifierStderr = 0;
+	    d->notifierStderr = nullptr;
 	    ::close( d->proc->socketStderr );
 	    d->proc->socketStderr = 0;
 	    return;
@@ -1265,7 +1265,7 @@ void TQProcess::socketRead( int fd )
 	FD_SET( fd, &fds );
 	tv.tv_sec = 0;
 	tv.tv_usec = 0;
-	while ( ::select( fd+1, &fds, 0, 0, &tv ) > 0 ) {
+	while ( ::select( fd+1, &fds, nullptr, nullptr, &tv ) > 0 ) {
 	    // prepare for the next round
 	    FD_ZERO( &fds );
 	    FD_SET( fd, &fds );
@@ -1275,10 +1275,10 @@ void TQProcess::socketRead( int fd )
 	    if ( n > 0 ) {
 		ba->resize( n );
 		buffer->append( ba );
-		ba = 0;
+		ba = nullptr;
 	    } else {
 		delete ba;
-		ba = 0;
+		ba = nullptr;
 		break;
 	    }
 	}
@@ -1409,7 +1409,7 @@ void TQProcess::setWroteStdinConnected( bool value )
 */
 TQProcess::PID TQProcess::processIdentifier()
 {
-    if ( d->proc == 0 )
+    if ( !d->proc )
 	return -1;
     return d->proc->pid;
 }

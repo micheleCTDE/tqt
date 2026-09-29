@@ -33,7 +33,7 @@
 
 void PixmapCollectionEditor::init()
 {
-    project = 0;
+    project = nullptr;
     setChooserMode( false );
 }
 

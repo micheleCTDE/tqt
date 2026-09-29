@@ -53,7 +53,7 @@ class TQ_EXPORT TQDateTimeEditBase : public TQWidget
 {
     TQ_OBJECT
 public:
-    TQDateTimeEditBase( TQWidget* parent=0, const char* name=0 )
+    TQDateTimeEditBase( TQWidget* parent=nullptr, const char* name=nullptr )
 	: TQWidget( parent, name ) {}
     
     virtual bool setFocusSection( int sec ) = 0;
@@ -85,8 +85,8 @@ class TQ_EXPORT TQDateEdit : public TQDateTimeEditBase
     TQ_PROPERTY( TQDate minValue READ minValue WRITE setMinValue )
 
 public:
-    TQDateEdit( TQWidget* parent=0,  const char* name=0 );
-    TQDateEdit( const TQDate& date, TQWidget* parent=0,  const char* name=0 );
+    TQDateEdit( TQWidget* parent=nullptr,  const char* name=nullptr );
+    TQDateEdit( const TQDate& date, TQWidget* parent=nullptr,  const char* name=nullptr );
     ~TQDateEdit();
 
     enum Order { DMY, MDY, YMD, YDM };
@@ -173,8 +173,8 @@ public:
 	AMPM	= 0x10
     };
 
-    TQTimeEdit( TQWidget* parent=0,  const char* name=0 );
-    TQTimeEdit( const TQTime& time, TQWidget* parent=0,  const char* name=0 );
+    TQTimeEdit( TQWidget* parent=nullptr,  const char* name=nullptr );
+    TQTimeEdit( const TQTime& time, TQWidget* parent=nullptr,  const char* name=nullptr );
     ~TQTimeEdit();
 
     TQSize sizeHint() const;
@@ -244,9 +244,9 @@ class TQ_EXPORT TQDateTimeEdit : public TQWidget
     TQ_PROPERTY( TQDateTime dateTime READ dateTime WRITE setDateTime )
 
 public:
-    TQDateTimeEdit( TQWidget* parent=0, const char* name=0 );
-    TQDateTimeEdit( const TQDateTime& datetime, TQWidget* parent=0,
-		   const char* name=0 );
+    TQDateTimeEdit( TQWidget* parent=nullptr, const char* name=nullptr );
+    TQDateTimeEdit( const TQDateTime& datetime, TQWidget* parent=nullptr,
+		   const char* name=nullptr );
     ~TQDateTimeEdit();
 
     TQSize sizeHint() const;

@@ -53,15 +53,15 @@
 
 extern TQ_EXPORT TQNetworkProtocolDict *tqNetworkProtocolRegister;
 
-TQNetworkProtocolDict *tqNetworkProtocolRegister = 0;
+TQNetworkProtocolDict *tqNetworkProtocolRegister = nullptr;
 
 class TQNetworkProtocolPrivate
 {
 public:
     TQNetworkProtocolPrivate( TQNetworkProtocol *p )
     {
-	url = 0;
-	opInProgress = 0;
+	url = nullptr;
+	opInProgress = nullptr;
 	opStartTimer = new TQTimer( p );
 	removeTimer = new TQTimer( p );
 	operationQueue.setAutoDelete( false );
@@ -610,13 +610,13 @@ TQNetworkProtocol *TQNetworkProtocol::getNetworkProtocol( const TQString &protoc
     }
 
     if ( protocol.isNull() )
-	return 0;
+	return nullptr;
 
     TQNetworkProtocolFactoryBase *factory = tqNetworkProtocolRegister->find( protocol );
     if ( factory )
 	return factory->createObject();
 
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -647,7 +647,7 @@ void TQNetworkProtocol::startOps()
 #ifdef TQNETWORKPROTOCOL_DEBUG
     tqDebug( "TQNetworkOperation: start processing operations" );
 #endif
-    processNextOperation( 0 );
+    processNextOperation( nullptr );
 }
 
 /*!
@@ -844,7 +844,7 @@ void TQNetworkProtocol::processNextOperation( TQNetworkOperation *old )
 	d->oldOps.append( d->opInProgress );
 
     if ( d->operationQueue.isEmpty() ) {
-	d->opInProgress = 0;
+	d->opInProgress = nullptr;
 	if ( d->autoDelete )
 	    d->removeTimer->start( d->removeInterval, true );
 	return;
@@ -914,7 +914,7 @@ void TQNetworkProtocol::stop()
 	op->setState( StStopped );
 	op->setProtocolDetail( tr( "Operation stopped by the user" ) );
 	emit finished( op );
-	setUrl( 0 );
+	setUrl( nullptr );
 	op->free();
     }
 }

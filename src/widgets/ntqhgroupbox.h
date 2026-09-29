@@ -51,8 +51,8 @@ class TQ_EXPORT TQHGroupBox : public TQGroupBox
 {
     TQ_OBJECT
 public:
-    TQHGroupBox( TQWidget* parent=0, const char* name=0 );
-    TQHGroupBox( const TQString &title, TQWidget* parent=0, const char* name=0 );
+    TQHGroupBox( TQWidget* parent=nullptr, const char* name=nullptr );
+    TQHGroupBox( const TQString &title, TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQHGroupBox();
 
 private:	// Disabled copy constructor and operator=

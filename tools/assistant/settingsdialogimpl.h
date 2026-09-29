@@ -45,7 +45,7 @@ class SettingsDialog : public SettingsDialogBase
     TQ_OBJECT
 
 public:
-    SettingsDialog( TQWidget *parent, const char* name = 0 );
+    SettingsDialog( TQWidget *parent, const char* name = nullptr );
 
 protected slots:
     void selectColor();

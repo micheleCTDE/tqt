@@ -40,7 +40,7 @@ extern void setIndentSize( int s );
 
 CIndent::CIndent()
     : TQTextIndent(), tabSize( 8 ), indentSize( 4 ),
-      autoIndent( true ), keepTabs( true ), lastDoc( 0 )
+      autoIndent( true ), keepTabs( true ), lastDoc( nullptr )
 {
 }
 
@@ -145,7 +145,7 @@ void CIndent::reindent()
     // #### this is sloooooooow (O(n^2))
     TQTextParagraph *parag = lastDoc->firstParagraph();
     while ( parag ) {
-	indent( lastDoc, parag, 0, 0 );
+	indent( lastDoc, parag, nullptr, nullptr );
 	parag = parag->next();
     }
 }

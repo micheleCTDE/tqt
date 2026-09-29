@@ -308,7 +308,7 @@ const TQFileInfoList * TQDir::drives()
 {
     // at most one instance of TQFileInfoList is leaked, and this variable
     // points to that list
-    static TQFileInfoList * knownMemoryLeak = 0;
+    static TQFileInfoList * knownMemoryLeak = nullptr;
 
     if ( !knownMemoryLeak ) {
 

@@ -945,11 +945,11 @@ const TQChar TQXmlInputSource::EndOfDocument = TQChar((ushort)0xffff);
 */
 void TQXmlInputSource::init()
 {
-    inputDevice = 0;
-    inputStream = 0;
+    inputDevice = nullptr;
+    inputStream = nullptr;
 
     setData( TQString::null );
-    encMapper = 0;
+    encMapper = nullptr;
 }
 
 /*!
@@ -1108,10 +1108,10 @@ void TQXmlInputSource::fetchData()
 {
     TQByteArray rawData;
 
-    if ( inputDevice != 0 ) {
+    if ( inputDevice ) {
 	if ( inputDevice->isOpen() || inputDevice->open( IO_ReadOnly )  )
 	    rawData = inputDevice->readAll();
-    } else if ( inputStream != 0 ) {
+    } else if ( inputStream ) {
 	if ( inputStream->device()->isDirectAccess() ) {
 	    rawData = inputStream->device()->readAll();
 	} else {
@@ -1144,10 +1144,10 @@ TQString TQXmlInputSource::fromRawData( const TQByteArray &data, bool beginning 
 	return TQString::null;
     if ( beginning ) {
 	delete encMapper;
-	encMapper = 0;
+	encMapper = nullptr;
     }
-    if ( encMapper == 0 ) {
-	TQTextCodec *codec = 0;
+    if ( !encMapper ) {
+	TQTextCodec *codec = nullptr;
 	// look for byte order mark and read the first 5 characters
 	if ( data.size() >= 2 &&
 		( ((uchar)data.at(0)==(uchar)0xfe &&
@@ -1187,7 +1187,7 @@ TQString TQXmlInputSource::fromRawData( const TQByteArray &data, bool beginning 
 		}
 
 		codec = TQTextCodec::codecForName( encoding );
-		if ( codec == 0 ) {
+		if ( !codec ) {
 		    return input;
 		}
 		delete encMapper;
@@ -2095,7 +2095,7 @@ bool TQXmlDefaultHandler::unparsedEntityDecl( const TQString&, const TQString&,
 bool TQXmlDefaultHandler::resolveEntity( const TQString&, const TQString&,
 	TQXmlInputSource*& ret )
 {
-    ret = 0;
+    ret = nullptr;
     return true;
 }
 
@@ -2222,7 +2222,7 @@ private:
     // functions
     inline TQXmlSimpleReaderPrivate()
     {
-	parseStack = 0;
+	parseStack = nullptr;
         undefEntityInAttrHack = false;
     }
 
@@ -2683,12 +2683,12 @@ TQXmlSimpleReader::TQXmlSimpleReader()
     d = new TQXmlSimpleReaderPrivate();
     d->locator = new TQXmlSimpleReaderLocator( this );
 
-    entityRes  = 0;
-    dtdHnd     = 0;
-    contentHnd = 0;
-    errorHnd   = 0;
-    lexicalHnd = 0;
-    declHnd    = 0;
+    entityRes  = nullptr;
+    dtdHnd     = nullptr;
+    contentHnd = nullptr;
+    errorHnd   = nullptr;
+    lexicalHnd = nullptr;
+    declHnd    = nullptr;
 
     // default feature settings
     d->useNamespaces = true;
@@ -2711,7 +2711,7 @@ TQXmlSimpleReader::~TQXmlSimpleReader()
 */
 bool TQXmlSimpleReader::feature( const TQString& name, bool *ok ) const
 {
-    if ( ok != 0 )
+    if ( ok )
 	*ok = true;
     if        ( name == "http://xml.org/sax/features/namespaces" ) {
 	return d->useNamespaces;
@@ -2723,7 +2723,7 @@ bool TQXmlSimpleReader::feature( const TQString& name, bool *ok ) const
 	return d->reportEntities;
     } else {
 	tqWarning( "Unknown feature %s", name.latin1() );
-	if ( ok != 0 )
+	if ( ok )
 	    *ok = false;
     }
     return false;
@@ -2802,9 +2802,9 @@ bool TQXmlSimpleReader::hasFeature( const TQString& name ) const
 */
 void* TQXmlSimpleReader::property( const TQString&, bool *ok ) const
 {
-    if ( ok != 0 )
+    if ( ok )
 	*ok = false;
-    return 0;
+    return nullptr;
 }
 
 /*! \reimp
@@ -2942,7 +2942,7 @@ bool TQXmlSimpleReader::parse( const TQXmlInputSource *input, bool incremental )
 	d->initIncrementalParsing();
     } else {
 	delete d->parseStack;
-	d->parseStack = 0;
+	d->parseStack = nullptr;
     }
     // call the handler
     if ( contentHnd ) {
@@ -2984,7 +2984,7 @@ bool TQXmlSimpleReader::parse( const TQXmlInputSource *input, bool incremental )
 */
 bool TQXmlSimpleReader::parseContinue()
 {
-    if ( d->parseStack == 0 || d->parseStack->isEmpty() )
+    if ( !d->parseStack || d->parseStack->isEmpty() )
 	return false;
     initData();
     int state = d->parseStack->pop().state;
@@ -3001,7 +3001,7 @@ bool TQXmlSimpleReader::parseBeginOrContinue( int state, bool incremental )
     if ( state==0 ) {
 	if ( !parseProlog() ) {
 	    if ( incremental && d->error.isNull() ) {
-		pushParseState( 0, 0 );
+		pushParseState( nullptr, 0 );
 		return true;
 	    } else {
 		d->tags.clear();
@@ -3013,7 +3013,7 @@ bool TQXmlSimpleReader::parseBeginOrContinue( int state, bool incremental )
     if ( state==1 ) {
 	if ( !parseElement() ) {
 	    if ( incremental && d->error.isNull() ) {
-		pushParseState( 0, 1 );
+		pushParseState( nullptr, 1 );
 		return true;
 	    } else {
 		d->tags.clear();
@@ -3026,7 +3026,7 @@ bool TQXmlSimpleReader::parseBeginOrContinue( int state, bool incremental )
     while ( !atEnd() ) {
 	if ( !parseMisc() ) {
 	    if ( incremental && d->error.isNull() ) {
-		pushParseState( 0, 2 );
+		pushParseState( nullptr, 2 );
 		return true;
 	    } else {
 		d->tags.clear();
@@ -3036,7 +3036,7 @@ bool TQXmlSimpleReader::parseBeginOrContinue( int state, bool incremental )
     }
     if ( !atEndOrig && incremental ) {
 	// we parsed something at all, so be prepared to come back later
-	pushParseState( 0, 2 );
+	pushParseState( nullptr, 2 );
 	return true;
     }
     // is stack empty?
@@ -3048,7 +3048,7 @@ bool TQXmlSimpleReader::parseBeginOrContinue( int state, bool incremental )
     // call the handler
     if ( contentHnd ) {
 	delete d->parseStack;
-	d->parseStack = 0;
+	d->parseStack = nullptr;
 	if ( !contentHnd->endDocument() ) {
 	    reportParseError( contentHnd->errorString() );
 	    return false;
@@ -3172,7 +3172,7 @@ bool TQXmlSimpleReader::parseProlog()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	d->xmldecl_possible = true;
 	d->doctype_read = false;
 	state = Init;
@@ -3362,7 +3362,7 @@ bool TQXmlSimpleReader::parseElement()
     int state;
     int input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -3725,7 +3725,7 @@ bool TQXmlSimpleReader::parseContent()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	d->contentCharDataRead = false;
 	state = Init;
     } else {
@@ -4027,7 +4027,7 @@ bool TQXmlSimpleReader::parseMisc()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -4181,7 +4181,7 @@ bool TQXmlSimpleReader::parsePI()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -4407,7 +4407,7 @@ bool TQXmlSimpleReader::parseDoctype()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	d->startDTDwasReported = false;
 	d->systemId = TQString::null;
 	d->publicId = TQString::null;
@@ -4615,7 +4615,7 @@ bool TQXmlSimpleReader::parseExternalID()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	d->systemId = TQString::null;
 	d->publicId = TQString::null;
 	state = Init;
@@ -4778,7 +4778,7 @@ bool TQXmlSimpleReader::parseMarkupdecl()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -4935,7 +4935,7 @@ bool TQXmlSimpleReader::parsePEReference()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -4972,7 +4972,7 @@ bool TQXmlSimpleReader::parsePEReference()
 		    } else if ( entityRes ) {
 			TQMap<TQString,TQXmlSimpleReaderPrivate::ExternParameterEntity>::Iterator it2;
 			it2 = d->externParameterEntities.find( ref() );
-			TQXmlInputSource *ret = 0;
+			TQXmlInputSource *ret = nullptr;
 			if ( it2 != d->externParameterEntities.end() ) {
 			    if ( !entityRes->resolveEntity( it2.data().publicId, it2.data().systemId, ret ) ) {
 				delete ret;
@@ -5107,7 +5107,7 @@ bool TQXmlSimpleReader::parseAttlistDecl()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -5322,7 +5322,7 @@ bool TQXmlSimpleReader::parseAttType()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -5542,7 +5542,7 @@ bool TQXmlSimpleReader::parseAttValue()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -5683,7 +5683,7 @@ bool TQXmlSimpleReader::parseElementDecl()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -5891,7 +5891,7 @@ bool TQXmlSimpleReader::parseNotationDecl()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -6034,7 +6034,7 @@ bool TQXmlSimpleReader::parseChoiceSeq()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -6250,7 +6250,7 @@ bool TQXmlSimpleReader::parseEntityDecl()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -6524,7 +6524,7 @@ bool TQXmlSimpleReader::parseEntityValue()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -6642,7 +6642,7 @@ bool TQXmlSimpleReader::parseComment()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -6753,7 +6753,7 @@ bool TQXmlSimpleReader::parseAttribute()
     int state;
     int input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -6859,7 +6859,7 @@ bool TQXmlSimpleReader::parseName()
     };
     int state;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -6944,7 +6944,7 @@ bool TQXmlSimpleReader::parseNmtoken()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	state = Init;
     } else {
 	state = d->parseStack->pop().state;
@@ -7051,7 +7051,7 @@ bool TQXmlSimpleReader::parseReference()
     signed char state;
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	d->parseReference_charDataRead = false;
 	state = Init;
     } else {
@@ -7302,7 +7302,7 @@ bool TQXmlSimpleReader::processReference()
 			    // Included if validating
 			    bool skipIt = true;
 			    if ( entityRes ) {
-				TQXmlInputSource *ret = 0;
+				TQXmlInputSource *ret = nullptr;
 				if ( !entityRes->resolveEntity( itExtern.data().publicId, itExtern.data().systemId, ret ) ) {
 				    delete ret;
 				    reportParseError( entityRes->errorString() );
@@ -7378,7 +7378,7 @@ bool TQXmlSimpleReader::parseString()
     signed char state; // state in this function is the position in the string s
     signed char input;
 
-    if ( d->parseStack==0 || d->parseStack->isEmpty() ) {
+    if ( !d->parseStack || d->parseStack->isEmpty() ) {
 	d->Done = d->parseString_s.length();
 	state = 0;
     } else {
@@ -7513,7 +7513,7 @@ bool TQXmlSimpleReader::eat_ws()
 	}
 	next();
     }
-    if ( d->parseStack != 0 ) {
+    if ( d->parseStack ) {
 	unexpectedEof( &TQXmlSimpleReader::eat_ws, 0 );
 	return false;
     }
@@ -7599,7 +7599,7 @@ void TQXmlSimpleReader::reportParseError( const TQString& error )
 */
 void TQXmlSimpleReader::unexpectedEof( ParseFunction where, int state )
 {
-    if ( d->parseStack == 0 ) {
+    if ( !d->parseStack ) {
 	reportParseError( XMLERR_UNEXPECTEDEOF );
     } else {
 	if ( c == TQXmlInputSource::EndOfDocument ) {
@@ -7619,7 +7619,7 @@ void TQXmlSimpleReader::unexpectedEof( ParseFunction where, int state )
 */
 void TQXmlSimpleReader::parseFailed( ParseFunction where, int state )
 {
-    if ( d->parseStack!=0 && d->error.isNull() ) {
+    if ( d->parseStack && d->error.isNull() ) {
 	pushParseState( where, state );
     }
 }

@@ -90,7 +90,7 @@ public:
     bool isInvertible() const { return (_m11*_m22 - _m12*_m21) != 0; }
     double det() const { return _m11*_m22 - _m12*_m21; }
 
-    TQWMatrix	invert( bool * = 0 ) const;
+    TQWMatrix	invert( bool * = nullptr ) const;
 
     bool	operator==( const TQWMatrix & ) const;
     bool	operator!=( const TQWMatrix & ) const;

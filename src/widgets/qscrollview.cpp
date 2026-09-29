@@ -104,7 +104,7 @@ class TQViewportWidget : public TQWidget
     TQ_OBJECT
 
 public:
-    TQViewportWidget( TQScrollView* parent=0, const char* name=0, WFlags f = 0 )
+    TQViewportWidget( TQScrollView* parent=nullptr, const char* name=nullptr, WFlags f = 0 )
 	: TQWidget( parent, name, f ) {}
 };
 
@@ -113,7 +113,7 @@ class TQClipperWidget : public TQWidget
     TQ_OBJECT
 
 public:
-    TQClipperWidget( TQWidget * parent=0, const char * name=0, WFlags f=0 )
+    TQClipperWidget( TQWidget * parent=nullptr, const char * name=nullptr, WFlags f=0 )
         : TQWidget ( parent,name,f) {}
 };
 
@@ -125,7 +125,7 @@ public:
         hbar( new TQScrollBar( TQScrollBar::Horizontal, parent, "qt_hbar" ) ),
         vbar( new TQScrollBar( TQScrollBar::Vertical, parent, "qt_vbar" ) ),
         viewport( new TQViewportWidget( parent, "qt_viewport", vpwflags ) ),
-        clipped_viewport( 0 ),
+        clipped_viewport( nullptr ),
         flags( vpwflags ),
         vx( 0 ), vy( 0 ), vwidth( 1 ), vheight( 1 ),
 #ifndef TQT_NO_DRAGANDDROP
@@ -141,7 +141,7 @@ public:
 	viewport->setBackgroundOrigin( TQWidget::WidgetOrigin );
 	vMode = TQScrollView::Auto;
 	hMode = TQScrollView::Auto;
-	corner = 0;
+	corner = nullptr;
 	defaultCorner = new TQWidget( parent, "qt_default_corner" );
 	defaultCorner->hide();
 	vbar->setSteps( 20, 1/*set later*/ );
@@ -233,12 +233,12 @@ TQSVChildRec* TQScrollViewData::ancestorRec(TQWidget* w)
     if ( clipped_viewport ) {
 	while (w->parentWidget() != clipped_viewport) {
 	    w = w->parentWidget();
-	    if (!w) return 0;
+	    if (!w) return nullptr;
 	}
     } else {
 	while (w->parentWidget() != viewport) {
 	    w = w->parentWidget();
-	    if (!w) return 0;
+	    if (!w) return nullptr;
 	}
     }
     return rec(w);
@@ -627,13 +627,13 @@ TQScrollView::~TQScrollView()
     // order is important
     // ~TQWidget may cause a WM_ERASEBKGND on Windows
     delete d->vbar;
-    d->vbar = 0;
+    d->vbar = nullptr;
     delete d->hbar;
-    d->hbar = 0;
+    d->hbar = nullptr;
     delete d->viewport;
-    d->viewport = 0;
+    d->viewport = nullptr;
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 /*!
@@ -2535,7 +2535,7 @@ bool TQScrollView::focusNextPrevChild( bool next )
     // first set things up for the scan
     TQFocusData *f = focusData();
     TQWidget *startingPoint = f->home();
-    TQWidget *candidate = 0;
+    TQWidget *candidate = nullptr;
     TQWidget *w = next ? f->next() : f->prev();
     TQSVChildRec *r;
     extern bool tqt_tab_all_widgets;
@@ -2601,7 +2601,7 @@ void TQScrollView::enableClipper(bool y)
 	d->clipped_viewport->show();
     } else {
 	delete d->clipped_viewport;
-	d->clipped_viewport = 0;
+	d->clipped_viewport = nullptr;
     }
 }
 

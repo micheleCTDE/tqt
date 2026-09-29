@@ -115,11 +115,11 @@ void setIndentSize( int size )
     ppContinuationIndentSize = 2 * size;
 }
 
-static TQRegExp *literal = 0;
-static TQRegExp *label = 0;
-static TQRegExp *inlineCComment = 0;
-static TQRegExp *braceX = 0;
-static TQRegExp *iflikeKeyword = 0;
+static TQRegExp *literal = nullptr;
+static TQRegExp *label = nullptr;
+static TQRegExp *inlineCComment = nullptr;
+static TQRegExp *braceX = nullptr;
+static TQRegExp *iflikeKeyword = nullptr;
 
 /*
   Returns the first non-space character in the string t, or
@@ -299,13 +299,13 @@ struct LinizerState
     bool pendingRightBrace;
 };
 
-static TQStringList *yyProgram = 0;
-static LinizerState *yyLinizerState = 0;
+static TQStringList *yyProgram = nullptr;
+static LinizerState *yyLinizerState = nullptr;
 
 // shorthands
-static const TQString *yyLine = 0;
-static const int *yyBraceDepth = 0;
-static const bool *yyLeftBraceFollows = 0;
+static const TQString *yyLine = nullptr;
+static const int *yyBraceDepth = nullptr;
+static const bool *yyLeftBraceFollows = nullptr;
 
 /*
   Saves and restores the state of the global linizer. This enables

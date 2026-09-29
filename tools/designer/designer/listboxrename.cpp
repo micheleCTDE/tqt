@@ -47,7 +47,7 @@ public:
 
 ListBoxRename::ListBoxRename( TQListBox * eventSource, const char * name )
     : TQObject( eventSource, name ),
-      clickedItem( 0 ), activity( false )
+      clickedItem( nullptr ), activity( false )
 {
     src = eventSource;
     src->installEventFilter( this );
@@ -150,7 +150,7 @@ void ListBoxRename::showLineEdit()
 void ListBoxRename::hideLineEdit()
 {
     ed->hide();
-    clickedItem = 0;
+    clickedItem = nullptr;
     src->setFocus();
 }
 

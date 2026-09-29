@@ -26,7 +26,7 @@ int main( int argc, char ** argv )
 	home = TQDir( "../../doc/html/index.html" ).absPath();
     }
 
-    HelpWindow *help = new HelpWindow(home, ".", 0, "help viewer");
+    HelpWindow *help = new HelpWindow(home, ".", nullptr, "help viewer");
     help->setCaption("TQt Example - Helpviewer");
     if ( TQApplication::desktop()->width() > 400
 	 && TQApplication::desktop()->height() > 500 )

@@ -260,7 +260,7 @@ public:
 
     TQMenuItem  *findItem( int id )	const;
     TQMenuItem  *findItem( int id, TQMenuData ** parent )	const;
-    TQMenuItem * findPopup( TQPopupMenu *, int *index = 0 );
+    TQMenuItem * findPopup( TQPopupMenu *, int *index = nullptr );
 
     virtual void activateItemAt( int index );
 
@@ -281,7 +281,7 @@ protected:
 
 private:
     int		insertAny( const TQString *, const TQPixmap *, TQPopupMenu *,
-			   const TQIconSet*, int, int, TQWidget* = 0, TQCustomMenuItem* = 0);
+			   const TQIconSet*, int, int, TQWidget* = nullptr, TQCustomMenuItem* = nullptr);
     void	removePopup( TQPopupMenu * );
     void	changeItemIconSet( int id, const TQIconSet &icon );
 

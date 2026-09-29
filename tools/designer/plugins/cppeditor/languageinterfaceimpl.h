@@ -40,7 +40,7 @@
 class LanguageInterfaceImpl : public LanguageInterface
 {
 public:
-    LanguageInterfaceImpl( TQUnknownInterface *outer = 0 );
+    LanguageInterfaceImpl( TQUnknownInterface *outer = nullptr );
 
     ulong addRef();
     ulong release();

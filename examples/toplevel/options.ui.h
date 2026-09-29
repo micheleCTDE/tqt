@@ -45,7 +45,7 @@ void OptionsDialog::apply()
 
     TQWidget *parent = this;
     if ( cbBehaviorTaskbar->isChecked() ) {
-	parent = 0;
+	parent = nullptr;
 	f |= WGroupLeader;
 	flagList += "WGroupLeader";
     }
@@ -72,7 +72,7 @@ void OptionsDialog::apply()
 	flagList.push_front("WStyle_Customize");
 
     if ( !widget ) {
-	widget = new TQVBox( parent, 0, f );
+	widget = new TQVBox( parent, nullptr, f );
 	widget->setMargin( 20 );
 	TQLabel *label = new TQLabel(flagList.join("&nbsp;| "), widget);
 	label->setTextFormat(RichText);

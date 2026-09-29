@@ -290,7 +290,7 @@
     avoid unnecessary performance penalties if no client is listening.
 */
 
-static TQPluginManager<TQAccessibleFactoryInterface> *qAccessibleManager = 0;
+static TQPluginManager<TQAccessibleFactoryInterface> *qAccessibleManager = nullptr;
 
 class AccessibleCache : public TQObject, public TQPtrDict<TQAccessibleInterface>
 {
@@ -313,7 +313,7 @@ public slots:
 
 #include "qaccessible.moc"
 
-static AccessibleCache *qAccessibleInterface = 0;
+static AccessibleCache *qAccessibleInterface = nullptr;
 static bool cleanupAdded = false;
 
 static void qAccessibleCleanup()
@@ -322,9 +322,9 @@ static void qAccessibleCleanup()
 	qAccessibleManager->setAutoUnload( false );
 
     delete qAccessibleInterface;
-    qAccessibleInterface = 0;
+    qAccessibleInterface = nullptr;
     delete qAccessibleManager;
-    qAccessibleManager = 0;
+    qAccessibleManager = nullptr;
 }
 
 #ifdef TQ_WS_MAC
@@ -348,7 +348,7 @@ void AccessibleCache::removeObject(TQObject *object)
     remove(object);
     if (!count()) {
         delete this;
-        qAccessibleInterface = 0;
+        qAccessibleInterface = nullptr;
     }
 }
 
@@ -390,7 +390,7 @@ TQRESULT TQAccessible::queryAccessibleInterface( TQObject *object, TQAccessibleI
 	}
     }
 
-    TQInterfacePtr<TQAccessibleFactoryInterface> factory = 0;
+    TQInterfacePtr<TQAccessibleFactoryInterface> factory = nullptr;
     TQMetaObject *mo = object->metaObject();
     while ( mo ) {
 	qAccessibleManager->queryInterface( mo->className(), &factory );
@@ -418,7 +418,7 @@ TQRESULT TQAccessible::queryAccessibleInterface( TQObject *object, TQAccessibleI
 */
 bool TQAccessible::isActive()
 {
-    return qAccessibleManager != 0;
+    return qAccessibleManager;
 }
 
 /*!
@@ -672,7 +672,7 @@ TQAccessibleObject::~TQAccessibleObject()
 	qAccessibleInterface->removeObject(object_);
 	if ( !qAccessibleInterface->count() ) {
 	    delete qAccessibleInterface;
-	    qAccessibleInterface = 0;
+	    qAccessibleInterface = nullptr;
 	}
     }
 }

@@ -62,11 +62,11 @@ class TQ_EXPORT TQLabel : public TQFrame
     TQ_OVERRIDE( BackgroundMode backgroundMode DESIGNABLE true)
 
 public:
-    TQLabel( TQWidget *parent, const char* name=0, WFlags f=0 );
-    TQLabel( const TQString &text, TQWidget *parent, const char* name=0,
+    TQLabel( TQWidget *parent, const char* name=nullptr, WFlags f=0 );
+    TQLabel( const TQString &text, TQWidget *parent, const char* name=nullptr,
 	    WFlags f=0 );
     TQLabel( TQWidget *buddy, const TQString &,
-	    TQWidget *parent, const char* name=0, WFlags f=0 );
+	    TQWidget *parent, const char* name=nullptr, WFlags f=0 );
     ~TQLabel();
 
     TQString	 text()		const	{ return ltext; }

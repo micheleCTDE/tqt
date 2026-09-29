@@ -175,7 +175,7 @@
 class TQTabBarBase : public TQWidget
 {
 public:
-    TQTabBarBase( TQTabWidget* parent=0, const char* name=0 )
+    TQTabBarBase( TQTabWidget* parent=nullptr, const char* name=nullptr )
         : TQWidget( parent, name ) {};
 protected:
     void paintEvent( TQPaintEvent * )
@@ -203,9 +203,9 @@ class TQTabWidgetData
 {
 public:
     TQTabWidgetData()
-        : tabs(0), tabBase(0), stack(0), dirty( true ),
+        : tabs(nullptr), tabBase(nullptr), stack(nullptr), dirty( true ),
           pos( TQTabWidget::Top ), shape( TQTabWidget::Rounded ),
-	  leftCornerWidget(0), rightCornerWidget(0) {};
+	  leftCornerWidget(nullptr), rightCornerWidget(nullptr) {};
     ~TQTabWidgetData(){};
     TQTabBar* tabs;
     TQTabBarBase* tabBase;
@@ -416,7 +416,7 @@ void TQTabWidget::changeTab( TQWidget *w, const TQIconSet& iconset, const TQStri
         return;
     if ( t->iconset ) {
         delete t->iconset;
-        t->iconset = 0;
+        t->iconset = nullptr;
     }
     // this will update the accelerators
     t->iconset = new TQIconSet( iconset );
@@ -989,7 +989,7 @@ TQWidget *TQTabWidget::page( int index ) const
     if ( t )
 	return d->stack->widget( t->id );
     // else
-    return 0;
+    return nullptr;
 }
 
 /*!

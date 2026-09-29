@@ -474,13 +474,13 @@ private:
     TQWidget *cur_widget;
 };
 
-TQWidgetMapper *TQWidget::mapper = 0;		// app global widget mapper
+TQWidgetMapper *TQWidget::mapper = nullptr;		// app global widget mapper
 
 
 TQWidgetMapper::TQWidgetMapper() : TQWidgetIntDict(WDictSize)
 {
     cur_id = 0;
-    cur_widget = 0;
+    cur_widget = nullptr;
 }
 
 TQWidgetMapper::~TQWidgetMapper()
@@ -509,7 +509,7 @@ inline bool TQWidgetMapper::remove( WId id )
 {
     if ( cur_id == id ) {			// reset current widget
 	cur_id = 0;
-	cur_widget = 0;
+	cur_widget = nullptr;
     }
     return TQWidgetIntDict::remove((long)id);
 }
@@ -912,9 +912,9 @@ TQWidget::TQWidget( TQWidget *parent, const char *name, WFlags f, NFlags n )
     in_show_maximized = 0;
     im_enabled = false;
 #ifndef TQT_NO_LAYOUT
-    lay_out = 0;
+    lay_out = nullptr;
 #endif
-    extra = 0;					// no extra widget info
+    extra = nullptr;					// no extra widget info
 #ifndef TQT_NO_PALETTE
     bg_col = pal.active().background();		// default background color
 #endif
@@ -983,7 +983,7 @@ TQWidget::~TQWidget()
     --instanceCounter;
 
     if ( TQApplication::main_widget == this ) {	// reset main widget
-	TQApplication::main_widget = 0;
+	TQApplication::main_widget = nullptr;
 	if (tqApp)
 	    tqApp->quit();
     }
@@ -1000,12 +1000,12 @@ TQWidget::~TQWidget()
 	TQObject *obj;
 	while ( (obj=it.current()) ) {
 	    ++it;
-	    obj->parentObj = 0;
+	    obj->parentObj = nullptr;
 	    childObjects->removeRef( obj );
 	    delete obj;
 	}
 	delete childObjects;
-	childObjects = 0;
+	childObjects = nullptr;
     }
 
     if ( tqApp )
@@ -1046,7 +1046,7 @@ void TQWidget::destroyMapper()
 	return;
     TQWidgetIntDictIt it( *((TQWidgetIntDict*)mapper) );
     TQWidgetMapper * myMapper = mapper;
-    mapper = 0;
+    mapper = nullptr;
     TQWidget *w;
     while ( (w=it.current()) ) {		// remove parents widgets
 	++it;
@@ -1146,9 +1146,9 @@ void TQWidget::createTLExtra()
 	x->opacity = 255;
 #endif
 #ifndef TQT_NO_WIDGET_TOPEXTRA
-	x->icon = 0;
+	x->icon = nullptr;
 #endif
-	x->focusData = 0;
+	x->focusData = nullptr;
 	x->fleft = x->fright = x->ftop = x->fbottom = 0;
 	x->incw = x->inch = 0;
 	x->basew = x->baseh = 0;
@@ -1182,17 +1182,17 @@ void TQWidget::createExtra()
 	TQ_CHECK_PTR( extra );
 	extra->minw = extra->minh = 0;
 	extra->maxw = extra->maxh = TQWIDGETSIZE_MAX;
-	extra->bg_pix = 0;
-	extra->focus_proxy = 0;
+	extra->bg_pix = nullptr;
+	extra->focus_proxy = nullptr;
 #ifndef TQT_NO_CURSOR
-	extra->curs = 0;
+	extra->curs = nullptr;
 #endif
-	extra->topextra = 0;
+	extra->topextra = nullptr;
 	extra->bg_mode = PaletteBackground;
 	extra->bg_mode_visual = PaletteBackground;
 	extra->bg_origin = WidgetOrigin;
 #ifndef TQT_NO_STYLE
-	extra->style = 0;
+	extra->style = nullptr;
 #endif
 	extra->size_policy = TQSizePolicy( TQSizePolicy::Preferred,
 					  TQSizePolicy::Preferred );
@@ -1231,7 +1231,7 @@ void TQWidget::deleteExtra()
 	}
 	delete extra;
 	// extra->xic destroyed in TQWidget::destroy()
-	extra = 0;
+	extra = nullptr;
     }
 }
 
@@ -1247,7 +1247,7 @@ void TQWidget::deactivateWidgetCleanup()
 {
     // If this was the active application window, reset it
     if ( this == TQApplication::active_window )
-	tqApp->setActiveWindow( 0 );
+	tqApp->setActiveWindow( nullptr );
     // If the is the active mouse press widget, reset it
 #ifdef TQ_WS_MAC
     extern TQGuardedPtr<TQWidget> tqt_button_down;
@@ -1255,7 +1255,7 @@ void TQWidget::deactivateWidgetCleanup()
     extern TQWidget *tqt_button_down;
 #endif
     if ( this == (TQWidget *)tqt_button_down )
-	tqt_button_down = 0;
+	tqt_button_down = nullptr;
 }
 
 
@@ -1270,7 +1270,7 @@ void TQWidget::deactivateWidgetCleanup()
 
 TQWidget *TQWidget::find( WId id )
 {
-    return mapper ? mapper->find( id ) : 0;
+    return mapper ? mapper->find( id ) : nullptr;
 }
 
 /*!
@@ -1740,7 +1740,7 @@ void TQWidget::setEnabled( bool enable )
 	    if ( children() ) {
 		TQObjectListIt it( *children() );
 		TQWidget *w;
-		while( (w = (TQWidget *)it.current()) != 0 ) {
+		while( (w = (TQWidget *)it.current()) ) {
 		    ++it;
 		    if ( w->isWidgetType() &&
 			 !w->testWState( WState_ForceDisabled ) )
@@ -1761,7 +1761,7 @@ void TQWidget::setEnabled( bool enable )
 	    if ( children() ) {
 		TQObjectListIt it( *children() );
 		TQWidget *w;
-		while( (w = (TQWidget *)it.current()) != 0 ) {
+		while( (w = (TQWidget *)it.current()) ) {
 		    ++it;
 		    if ( w->isWidgetType() && w->isEnabled() ) {
 			w->setEnabled( false );
@@ -2222,7 +2222,7 @@ TQSize TQWidget::sizeIncrement() const
 
 TQSize TQWidget::baseSize() const
 {
-    return ( extra != 0 && extra->topextra != 0 )
+    return ( extra && extra->topextra )
 	? TQSize( extra->topextra->basew, extra->topextra->baseh )
 	: TQSize( 0, 0 );
 }
@@ -2480,7 +2480,7 @@ void TQWidget::setEraseColor( const TQColor & color )
 */
 const TQPixmap *TQWidget::erasePixmap() const
 {
-    return ( extra && extra->bg_pix ) ? extra->bg_pix : 0;
+    return ( extra && extra->bg_pix ) ? extra->bg_pix : nullptr;
 }
 
 /*!
@@ -2931,7 +2931,7 @@ void TQWidget::setPalette( const TQPalette &palette )
 	TQEvent e( TQEvent::ParentPaletteChange );
 	TQObjectListIt it( *children() );
 	TQWidget *w;
-	while( (w=(TQWidget *)it.current()) != 0 ) {
+	while( (w=(TQWidget *)it.current()) ) {
 	    ++it;
 	    if ( w->isWidgetType() )
 		TQApplication::sendEvent( w, &e );
@@ -3011,7 +3011,7 @@ void TQWidget::setFont( const TQFont &font )
 	TQEvent e( TQEvent::ParentFontChange );
 	TQObjectListIt it( *children() );
 	TQWidget *w;
-	while( (w=(TQWidget *)it.current()) != 0 ) {
+	while( (w=(TQWidget *)it.current()) ) {
 	    ++it;
 	    if ( w->isWidgetType() )
 		TQApplication::sendEvent( w, &e );
@@ -3138,7 +3138,7 @@ TQString TQWidget::caption() const
 */
 const TQPixmap *TQWidget::icon() const
 {
-    return ( extra && extra->topextra ) ? extra->topextra->icon : 0;
+    return ( extra && extra->topextra ) ? extra->topextra->icon : nullptr;
 }
 
 /*!
@@ -3208,7 +3208,7 @@ void TQWidget::setFocusProxy( TQWidget * w )
     if ( extra->focus_proxy ) {
 	disconnect( extra->focus_proxy, TQ_SIGNAL(destroyed()),
 		    this, TQ_SLOT(focusProxyDestroyed()) );
-	extra->focus_proxy = 0;
+	extra->focus_proxy = nullptr;
     }
 
     if ( w ) {
@@ -3228,7 +3228,7 @@ void TQWidget::setFocusProxy( TQWidget * w )
 
 TQWidget * TQWidget::focusProxy() const
 {
-    return extra ? extra->focus_proxy : 0;
+    return extra ? extra->focus_proxy : nullptr;
 }
 
 
@@ -3243,7 +3243,7 @@ TQWidget * TQWidget::focusProxy() const
 void TQWidget::focusProxyDestroyed()
 {
     if ( extra )
-	extra->focus_proxy = 0;
+	extra->focus_proxy = nullptr;
     setFocusPolicy( NoFocus );
 }
 
@@ -3402,7 +3402,7 @@ void TQWidget::clearFocus()
 #endif
 	TQWidget* w = tqApp->focusWidget();
 	// clear active focus
-	tqApp->focus_widget = 0;
+	tqApp->focus_widget = nullptr;
 	TQFocusEvent out( TQEvent::FocusOut );
 	TQApplication::sendEvent( w, &out );
 #if defined(TQ_WS_WIN)
@@ -3457,7 +3457,7 @@ bool TQWidget::focusNextPrevChild( bool next )
     TQFocusData *f = focusData( true );
 
     TQWidget *startingPoint = f->it.current();
-    TQWidget *candidate = 0;
+    TQWidget *candidate = nullptr;
     TQWidget *w = next ? f->focusWidgets.last() : f->focusWidgets.first();
     extern bool tqt_tab_all_widgets;
     uint focus_flag = tqt_tab_all_widgets ? TabFocus : StrongFocus;
@@ -3486,9 +3486,9 @@ TQWidget *TQWidget::focusWidget() const
 {
     TQWidget *that = (TQWidget *)this;		// mutable
     TQFocusData *f = that->focusData( false );
-    if ( f && f->focusWidgets.count() && f->it.current() == 0 )
+    if ( f && f->focusWidgets.count() && !f->it.current() )
 	f->it.toFirst();
-    return ( f && f->it.current() ) ? f->it.current() : 0;
+    return ( f && f->it.current() ) ? f->it.current() : nullptr;
 }
 
 
@@ -3520,7 +3520,7 @@ TQFocusData * TQWidget::focusData( bool create )
     TQWExtra * ed = tlw->extraData();
     if ( !ed || !ed->topextra ) {
 	if ( !create )
-	    return 0;
+	    return nullptr;
 	tlw->createTLExtra();
 	ed = tlw->extraData();
     }
@@ -3734,7 +3734,7 @@ void TQWidget::reparentFocusWidgets( TQWidget * oldtlw )
     if ( oldtlw == topLevelWidget() )
 	return; // nothing to do
 
-    TQFocusData * from = oldtlw ? oldtlw->topData()->focusData : 0;
+    TQFocusData * from = oldtlw ? oldtlw->topData()->focusData : nullptr;
     TQFocusData * to;
     to = focusData();
 
@@ -3765,7 +3765,7 @@ void TQWidget::reparentFocusWidgets( TQWidget * oldtlw )
 	// this widget is no longer a top-level widget, so get rid
 	// of old focus data
 	delete extra->topextra->focusData;
-	extra->topextra->focusData = 0;
+	extra->topextra->focusData = nullptr;
     }
 }
 
@@ -4055,7 +4055,7 @@ void TQWidget::show()
 
     // Required for Mac, not sure whether we should always do that
     if( isTopLevel() )
-	TQApplication::sendPostedEvents(0, TQEvent::LayoutHint);
+	TQApplication::sendPostedEvents(nullptr, TQEvent::LayoutHint);
 
     // On Windows, show the popup now so that our own focus handling
     // stores the correct old focus widget even if it's stolen in the showevent
@@ -4250,17 +4250,17 @@ void TQWidget::polish()
 	const TQPixmap *pm = icon();
 	if ( !pm || pm->isNull() ) {
 	    TQWidget *mw = (TQWidget *)parent();
-	    pm = mw ? mw->icon() : 0;
+	    pm = mw ? mw->icon() : nullptr;
 	    if ( pm && !pm->isNull() )
 		setIcon( *pm );
 	    else {
-		mw = mw ? mw->topLevelWidget() : 0;
-		pm = mw ? mw->icon() : 0;
+		mw = mw ? mw->topLevelWidget() : nullptr;
+		pm = mw ? mw->icon() : nullptr;
 		if ( pm && !pm->isNull() )
 		    setIcon( *pm );
 		else {
-		    mw = tqApp ? tqApp->mainWidget() : 0;
-		    pm = mw ? mw->icon() : 0;
+		    mw = tqApp ? tqApp->mainWidget() : nullptr;
+		    pm = mw ? mw->icon() : nullptr;
 		    if ( pm && !pm->isNull() )
 			setIcon( *pm );
 		}
@@ -4356,7 +4356,7 @@ bool TQWidget::close( bool alsoDelete )
 	    widget = list->next();
 	}
 	delete list;
-	if ( widget == 0 )
+	if ( !widget )
 	    emit tqApp->lastWindowClosed();
     }
     if ( isMain )
@@ -4538,8 +4538,8 @@ TQRegion TQWidget::clipRegion() const
 
 void TQWidget::adjustSize()
 {
-    TQApplication::sendPostedEvents( 0, TQEvent::ChildInserted );
-    TQApplication::sendPostedEvents( 0, TQEvent::LayoutHint );
+    TQApplication::sendPostedEvents( nullptr, TQEvent::ChildInserted );
+    TQApplication::sendPostedEvents( nullptr, TQEvent::LayoutHint );
     if ( !testWState(WState_Polished) )
 	polish();
     TQSize s = sizeHint();
@@ -4941,7 +4941,7 @@ bool TQWidget::event( TQEvent *e )
 	    if ( children() ) {
 		TQObjectListIt it( *children() );
 		TQObject *o;
-		while( ( o = it.current() ) != 0 ) {
+		while( ( o = it.current() ) ) {
 		    ++it;
 		    if ( o->isWidgetType() &&
 			 ((TQWidget*)o)->isVisible() &&
@@ -4956,7 +4956,7 @@ bool TQWidget::event( TQEvent *e )
 	    if ( children() ) {
 		TQObjectListIt it( *children() );
 		TQObject *o;
-		while( ( o = it.current() ) != 0 ) {
+		while( ( o = it.current() ) ) {
 		    ++it;
 		    TQApplication::sendEvent( o, e );
 		}
@@ -4964,7 +4964,7 @@ bool TQWidget::event( TQEvent *e )
 	    if ( e->type() == TQEvent::LanguageChange ) {
 		int index = metaObject()->findSlot( "languageChange()", true );
 		if ( index >= 0 )
-		    tqt_invoke( index, 0 );
+		    tqt_invoke( index, nullptr );
 	    }
 	    update();
 	    break;
@@ -4973,10 +4973,10 @@ bool TQWidget::event( TQEvent *e )
 	    if ( layout() ) {
 		layout()->activate();
 	    } else {
-		TQObjectList* llist = queryList( "TQLayout", 0, true, true );
+		TQObjectList* llist = queryList( "TQLayout", nullptr, true, true );
 		TQObjectListIt lit( *llist );
 		TQLayout *lay;
-		while ( ( lay = (TQLayout*)lit.current() ) != 0 ) {
+		while ( ( lay = (TQLayout*)lit.current() ) ) {
 		    ++lit;
 		    lay->activate();
 		}
@@ -5007,7 +5007,7 @@ bool TQWidget::event( TQEvent *e )
 	if ( children() ) {
 	    TQObjectListIt it( *children() );
 	    TQObject *o;
-	    while( ( o = it.current() ) != 0 ) {
+	    while( ( o = it.current() ) ) {
 		++it;
                 TQWidget *w = ::tqt_cast<TQWidget*>(o);
                 if (w && !w->testWFlags(TQt::WShowModal))
@@ -5941,12 +5941,12 @@ bool TQWidget::customWhatsThis() const
 TQWidget  *TQWidget::childAt( int x, int y, bool includeThis ) const
 {
     if ( !rect().contains( x, y ) )
-	return 0;
+	return nullptr;
     if ( children() ) {
 	TQObjectListIt it( *children() );
 	it.toLast();
 	TQWidget *w, *t;
-	while( (w=(TQWidget *)it.current()) != 0 ) {
+	while( (w=(TQWidget *)it.current()) ) {
 	    --it;
 	    if ( w->isWidgetType() && !w->isTopLevel() && !w->isHidden() ) {
 		if ( ( t = w->childAt( x - w->x(), y - w->y(), true ) ) )
@@ -5956,7 +5956,7 @@ TQWidget  *TQWidget::childAt( int x, int y, bool includeThis ) const
     }
     if ( includeThis )
 	return (TQWidget*)this;
-    return 0;
+    return nullptr;
 }
 
 /*!

@@ -124,37 +124,37 @@ static TQIconSet createIconSet( const TQString &name )
 
 void MainWindow::setupEditActions()
 {
-    actionEditUndo = new TQAction( tr("Undo"), createIconSet( "designer_undo.png" ),tr("&Undo: Not Available"), CTRL + Key_Z, this, 0 );
+    actionEditUndo = new TQAction( tr("Undo"), createIconSet( "designer_undo.png" ),tr("&Undo: Not Available"), CTRL + Key_Z, this, nullptr );
     actionEditUndo->setStatusTip( tr( "Undoes the last action" ) );
     actionEditUndo->setWhatsThis( whatsThisFrom( "Edit|Undo" ) );
     connect( actionEditUndo, TQ_SIGNAL( activated() ), this, TQ_SLOT( editUndo() ) );
     actionEditUndo->setEnabled( false );
 
-    actionEditRedo = new TQAction( tr( "Redo" ), createIconSet("designer_redo.png"), tr( "&Redo: Not Available" ), CTRL + Key_Y, this, 0 );
+    actionEditRedo = new TQAction( tr( "Redo" ), createIconSet("designer_redo.png"), tr( "&Redo: Not Available" ), CTRL + Key_Y, this, nullptr );
     actionEditRedo->setStatusTip( tr( "Redoes the last undone operation") );
     actionEditRedo->setWhatsThis( whatsThisFrom( "Edit|Redo" ) );
     connect( actionEditRedo, TQ_SIGNAL( activated() ), this, TQ_SLOT( editRedo() ) );
     actionEditRedo->setEnabled( false );
 
-    actionEditCut = new TQAction( tr( "Cut" ), createIconSet("designer_editcut.png"), tr( "Cu&t" ), CTRL + Key_X, this, 0 );
+    actionEditCut = new TQAction( tr( "Cut" ), createIconSet("designer_editcut.png"), tr( "Cu&t" ), CTRL + Key_X, this, nullptr );
     actionEditCut->setStatusTip( tr( "Cuts the selected widgets and puts them on the clipboard" ) );
     actionEditCut->setWhatsThis(  whatsThisFrom( "Edit|Cut" ) );
     connect( actionEditCut, TQ_SIGNAL( activated() ), this, TQ_SLOT( editCut() ) );
     actionEditCut->setEnabled( false );
 
-    actionEditCopy = new TQAction( tr( "Copy" ), createIconSet("designer_editcopy.png"), tr( "&Copy" ), CTRL + Key_C, this, 0 );
+    actionEditCopy = new TQAction( tr( "Copy" ), createIconSet("designer_editcopy.png"), tr( "&Copy" ), CTRL + Key_C, this, nullptr );
     actionEditCopy->setStatusTip( tr( "Copies the selected widgets to the clipboard" ) );
     actionEditCopy->setWhatsThis(  whatsThisFrom( "Edit|Copy" ) );
     connect( actionEditCopy, TQ_SIGNAL( activated() ), this, TQ_SLOT( editCopy() ) );
     actionEditCopy->setEnabled( false );
 
-    actionEditPaste = new TQAction( tr( "Paste" ), createIconSet("designer_editpaste.png"), tr( "&Paste" ), CTRL + Key_V, this, 0 );
+    actionEditPaste = new TQAction( tr( "Paste" ), createIconSet("designer_editpaste.png"), tr( "&Paste" ), CTRL + Key_V, this, nullptr );
     actionEditPaste->setStatusTip( tr( "Pastes the clipboard's contents" ) );
     actionEditPaste->setWhatsThis( whatsThisFrom( "Edit|Paste" ) );
     connect( actionEditPaste, TQ_SIGNAL( activated() ), this, TQ_SLOT( editPaste() ) );
     actionEditPaste->setEnabled( false );
 
-    actionEditDelete = new TQAction( tr( "Delete" ), TQPixmap(), tr( "&Delete" ), Key_Delete, this, 0 );
+    actionEditDelete = new TQAction( tr( "Delete" ), TQPixmap(), tr( "&Delete" ), Key_Delete, this, nullptr );
     actionEditDelete->setStatusTip( tr( "Deletes the selected widgets" ) );
     actionEditDelete->setWhatsThis( whatsThisFrom( "Edit|Delete" ) );
     connect( actionEditDelete, TQ_SIGNAL( activated() ), this, TQ_SLOT( editDelete() ) );
@@ -164,61 +164,61 @@ void MainWindow::setupEditActions()
     connect( macDelete, TQ_SIGNAL( activated() ), this, TQ_SLOT( editDelete() ) );
 #endif
 
-    actionEditSelectAll = new TQAction( tr( "Select All" ), TQPixmap(), tr( "Select &All" ), CTRL + Key_A, this, 0 );
+    actionEditSelectAll = new TQAction( tr( "Select All" ), TQPixmap(), tr( "Select &All" ), CTRL + Key_A, this, nullptr );
     actionEditSelectAll->setStatusTip( tr( "Selects all widgets" ) );
     actionEditSelectAll->setWhatsThis( whatsThisFrom( "Edit|Select All" ) );
     connect( actionEditSelectAll, TQ_SIGNAL( activated() ), this, TQ_SLOT( editSelectAll() ) );
     actionEditSelectAll->setEnabled( true );
 
-    actionEditRaise = new TQAction( tr( "Bring to Front" ), createIconSet("designer_editraise.png"), tr( "Bring to &Front" ), 0, this, 0 );
+    actionEditRaise = new TQAction( tr( "Bring to Front" ), createIconSet("designer_editraise.png"), tr( "Bring to &Front" ), 0, this, nullptr );
     actionEditRaise->setStatusTip( tr( "Raises the selected widgets" ) );
     actionEditRaise->setWhatsThis( tr( "Raises the selected widgets" ) );
     connect( actionEditRaise, TQ_SIGNAL( activated() ), this, TQ_SLOT( editRaise() ) );
     actionEditRaise->setEnabled( false );
 
-    actionEditLower = new TQAction( tr( "Send to Back" ), createIconSet("designer_editlower.png"), tr( "Send to &Back" ), 0, this, 0 );
+    actionEditLower = new TQAction( tr( "Send to Back" ), createIconSet("designer_editlower.png"), tr( "Send to &Back" ), 0, this, nullptr );
     actionEditLower->setStatusTip( tr( "Lowers the selected widgets" ) );
     actionEditLower->setWhatsThis( tr( "Lowers the selected widgets" ) );
     connect( actionEditLower, TQ_SIGNAL( activated() ), this, TQ_SLOT( editLower() ) );
     actionEditLower->setEnabled( false );
 
     actionEditAccels = new TQAction( tr( "Check Accelerators" ), TQPixmap(),
-				    tr( "Chec&k Accelerators" ), ALT + Key_R, this, 0 );
+				    tr( "Chec&k Accelerators" ), ALT + Key_R, this, nullptr );
     actionEditAccels->setStatusTip( tr("Checks if the accelerators used in the form are unique") );
     actionEditAccels->setWhatsThis( whatsThisFrom( "Edit|Check Accelerator" ) );
     connect( actionEditAccels, TQ_SIGNAL( activated() ), this, TQ_SLOT( editAccels() ) );
     connect( this, TQ_SIGNAL( hasActiveForm(bool) ), actionEditAccels, TQ_SLOT( setEnabled(bool) ) );
 
     actionEditFunctions = new TQAction( tr( "Slots" ), createIconSet("designer_editslots.png"),
-				   tr( "S&lots..." ), 0, this, 0 );
+				   tr( "S&lots..." ), 0, this, nullptr );
     actionEditFunctions->setStatusTip( tr("Opens a dialog for editing slots") );
     actionEditFunctions->setWhatsThis( whatsThisFrom( "Edit|Slots" ) );
     connect( actionEditFunctions, TQ_SIGNAL( activated() ), this, TQ_SLOT( editFunctions() ) );
     connect( this, TQ_SIGNAL( hasActiveForm(bool) ), actionEditFunctions, TQ_SLOT( setEnabled(bool) ) );
 
     actionEditConnections = new TQAction( tr( "Connections" ), createIconSet("designer_connecttool.png"),
-					 tr( "Co&nnections..." ), 0, this, 0 );
+					 tr( "Co&nnections..." ), 0, this, nullptr );
     actionEditConnections->setStatusTip( tr("Opens a dialog for editing connections") );
     actionEditConnections->setWhatsThis( whatsThisFrom( "Edit|Connections" ) );
     connect( actionEditConnections, TQ_SIGNAL( activated() ), this, TQ_SLOT( editConnections() ) );
     connect( this, TQ_SIGNAL( hasActiveForm(bool) ), actionEditConnections, TQ_SLOT( setEnabled(bool) ) );
 
     actionEditSource = new TQAction( tr( "Source" ), TQIconSet(),
-					 tr( "&Source..." ), CTRL + Key_E, this, 0 );
+					 tr( "&Source..." ), CTRL + Key_E, this, nullptr );
     actionEditSource->setStatusTip( tr("Opens an editor to edit the form's source code") );
     actionEditSource->setWhatsThis( whatsThisFrom( "Edit|Source" ) );
     connect( actionEditSource, TQ_SIGNAL( activated() ), this, TQ_SLOT( editSource() ) );
     connect( this, TQ_SIGNAL( hasActiveForm(bool) ), actionEditSource, TQ_SLOT( setEnabled(bool) ) );
 
     actionEditFormSettings = new TQAction( tr( "Form Settings" ), TQPixmap(),
-					  tr( "&Form Settings..." ), 0, this, 0 );
+					  tr( "&Form Settings..." ), 0, this, nullptr );
     actionEditFormSettings->setStatusTip( tr("Opens a dialog to change the form's settings") );
     actionEditFormSettings->setWhatsThis( whatsThisFrom( "Edit|Form Settings" ) );
     connect( actionEditFormSettings, TQ_SIGNAL( activated() ), this, TQ_SLOT( editFormSettings() ) );
     connect( this, TQ_SIGNAL( hasActiveForm(bool) ), actionEditFormSettings, TQ_SLOT( setEnabled(bool) ) );
 
     actionEditPreferences = new TQAction( tr( "Preferences" ), TQPixmap(),
-					 tr( "Preferences..." ), 0, this, 0 );
+					 tr( "Preferences..." ), 0, this, nullptr );
     actionEditPreferences->setStatusTip( tr("Opens a dialog to change preferences") );
     actionEditPreferences->setWhatsThis( whatsThisFrom( "Edit|Preferences" ) );
     connect( actionEditPreferences, TQ_SIGNAL( activated() ), this, TQ_SLOT( editPreferences() ) );
@@ -269,25 +269,25 @@ void MainWindow::setupEditActions()
 void MainWindow::setupSearchActions()
 {
     actionSearchFind = new TQAction( tr( "Find" ), createIconSet( "designer_searchfind.png" ),
-				    tr( "&Find..." ), CTRL + Key_F, this, 0 );
+				    tr( "&Find..." ), CTRL + Key_F, this, nullptr );
     connect( actionSearchFind, TQ_SIGNAL( activated() ), this, TQ_SLOT( searchFind() ) );
     actionSearchFind->setEnabled( false );
     actionSearchFind->setWhatsThis( whatsThisFrom( "Search|Find" ) );
 
     actionSearchIncremetal = new TQAction( tr( "Find Incremental" ), TQIconSet(),
-					  tr( "Find &Incremental" ), ALT + Key_I, this, 0 );
+					  tr( "Find &Incremental" ), ALT + Key_I, this, nullptr );
     connect( actionSearchIncremetal, TQ_SIGNAL( activated() ), this, TQ_SLOT( searchIncremetalFindMenu() ) );
     actionSearchIncremetal->setEnabled( false );
     actionSearchIncremetal->setWhatsThis( whatsThisFrom( "Search|Find Incremental" ) );
 
     actionSearchReplace = new TQAction( tr( "Replace" ), TQIconSet(),
-				    tr( "&Replace..." ), CTRL + Key_R, this, 0 );
+				    tr( "&Replace..." ), CTRL + Key_R, this, nullptr );
     connect( actionSearchReplace, TQ_SIGNAL( activated() ), this, TQ_SLOT( searchReplace() ) );
     actionSearchReplace->setEnabled( false );
     actionSearchReplace->setWhatsThis( whatsThisFrom( "Search|Replace" ) );
 
     actionSearchGotoLine = new TQAction( tr( "Goto Line" ), TQIconSet(),
-				    tr( "&Goto Line..." ), ALT + Key_G, this, 0 );
+				    tr( "&Goto Line..." ), ALT + Key_G, this, nullptr );
     connect( actionSearchGotoLine, TQ_SIGNAL( activated() ), this, TQ_SLOT( searchGotoLine() ) );
     actionSearchGotoLine->setEnabled( false );
     actionSearchGotoLine->setWhatsThis( whatsThisFrom( "Search|Goto line" ) );
@@ -323,49 +323,49 @@ void MainWindow::setupLayoutActions()
     }
 
     actionEditAdjustSize = new TQAction( tr( "Adjust Size" ), createIconSet("designer_adjustsize.png"),
-					tr( "Adjust &Size" ), CTRL + Key_J, this, 0 );
+					tr( "Adjust &Size" ), CTRL + Key_J, this, nullptr );
     actionEditAdjustSize->setStatusTip(tr("Adjusts the size of the selected widget") );
     actionEditAdjustSize->setWhatsThis( whatsThisFrom( "Layout|Adjust Size" ) );
     connect( actionEditAdjustSize, TQ_SIGNAL( activated() ), this, TQ_SLOT( editAdjustSize() ) );
     actionEditAdjustSize->setEnabled( false );
 
     actionEditHLayout = new TQAction( tr( "Lay Out Horizontally" ), createIconSet("designer_edithlayout.png"),
-				     tr( "Lay Out &Horizontally" ), CTRL + Key_H, this, 0 );
+				     tr( "Lay Out &Horizontally" ), CTRL + Key_H, this, nullptr );
     actionEditHLayout->setStatusTip(tr("Lays out the selected widgets horizontally") );
     actionEditHLayout->setWhatsThis( whatsThisFrom( "Layout|Lay Out Horizontally" ) );
     connect( actionEditHLayout, TQ_SIGNAL( activated() ), this, TQ_SLOT( editLayoutHorizontal() ) );
     actionEditHLayout->setEnabled( false );
 
     actionEditVLayout = new TQAction( tr( "Lay Out Vertically" ), createIconSet("designer_editvlayout.png"),
-				     tr( "Lay Out &Vertically" ), CTRL + Key_L, this, 0 );
+				     tr( "Lay Out &Vertically" ), CTRL + Key_L, this, nullptr );
     actionEditVLayout->setStatusTip(tr("Lays out the selected widgets vertically") );
     actionEditVLayout->setWhatsThis(  whatsThisFrom( "Layout|Lay Out Vertically" ) );
     connect( actionEditVLayout, TQ_SIGNAL( activated() ), this, TQ_SLOT( editLayoutVertical() ) );
     actionEditVLayout->setEnabled( false );
 
     actionEditGridLayout = new TQAction( tr( "Lay Out in a Grid" ), createIconSet("designer_editgrid.png"),
-					tr( "Lay Out in a &Grid" ), CTRL + Key_G, this, 0 );
+					tr( "Lay Out in a &Grid" ), CTRL + Key_G, this, nullptr );
     actionEditGridLayout->setStatusTip(tr("Lays out the selected widgets in a grid") );
     actionEditGridLayout->setWhatsThis( whatsThisFrom( "Layout|Lay Out in a Grid" ) );
     connect( actionEditGridLayout, TQ_SIGNAL( activated() ), this, TQ_SLOT( editLayoutGrid() ) );
     actionEditGridLayout->setEnabled( false );
 
     actionEditSplitHorizontal = new TQAction( tr( "Lay Out Horizontally (in Splitter)" ), createIconSet("designer_editvlayoutsplit.png"),
-					     tr( "Lay Out Horizontally (in S&plitter)" ), 0, this, 0 );
+					     tr( "Lay Out Horizontally (in S&plitter)" ), 0, this, nullptr );
     actionEditSplitHorizontal->setStatusTip(tr("Lays out the selected widgets horizontally in a splitter") );
     actionEditSplitHorizontal->setWhatsThis( whatsThisFrom( "Layout|Lay Out Horizontally (in Splitter)" ) );
     connect( actionEditSplitHorizontal, TQ_SIGNAL( activated() ), this, TQ_SLOT( editLayoutHorizontalSplit() ) );
     actionEditSplitHorizontal->setEnabled( false );
 
     actionEditSplitVertical = new TQAction( tr( "Lay Out Vertically (in Splitter)" ), createIconSet("designer_edithlayoutsplit.png"),
-					     tr( "Lay Out Vertically (in Sp&litter)" ), 0, this, 0 );
+					     tr( "Lay Out Vertically (in Sp&litter)" ), 0, this, nullptr );
     actionEditSplitVertical->setStatusTip(tr("Lays out the selected widgets vertically in a splitter") );
     actionEditSplitVertical->setWhatsThis( whatsThisFrom( "Layout|Lay Out Vertically (in Splitter)" ) );
     connect( actionEditSplitVertical, TQ_SIGNAL( activated() ), this, TQ_SLOT( editLayoutVerticalSplit() ) );
     actionEditSplitVertical->setEnabled( false );
 
     actionEditBreakLayout = new TQAction( tr( "Break Layout" ), createIconSet("designer_editbreaklayout.png"),
-					 tr( "&Break Layout" ), CTRL + Key_B, this, 0 );
+					 tr( "&Break Layout" ), CTRL + Key_B, this, nullptr );
     actionEditBreakLayout->setStatusTip(tr("Breaks the selected layout") );
     actionEditBreakLayout->setWhatsThis( whatsThisFrom( "Layout|Break Layout" ) );
     connect( actionEditBreakLayout, TQ_SIGNAL( activated() ), this, TQ_SLOT( editBreakLayout() ) );
@@ -481,12 +481,12 @@ void MainWindow::setupToolActions()
     actionBuddyTool->addTo( mmenu );
     mmenu->insertSeparator();
 
-    customWidgetToolBar = 0;
-    customWidgetMenu = 0;
+    customWidgetToolBar = nullptr;
+    customWidgetMenu = nullptr;
 
     actionToolsCustomWidget = new TQAction( tr("Custom Widgets"),
 					   createIconSet( "designer_customwidget.png" ),
-					   tr("Edit &Custom Widgets..."), 0, this, 0 );
+					   tr("Edit &Custom Widgets..."), 0, this, nullptr );
     actionToolsCustomWidget->setStatusTip( tr("Opens a dialog to add and change "
 					      "custom widgets") );
     actionToolsCustomWidget->setWhatsThis( whatsThisFrom( "Tools|Custom|Edit Custom"
@@ -517,7 +517,7 @@ void MainWindow::setupToolActions()
 	TQPopupMenu *menu = new TQPopupMenu( this, grp.latin1() );
 	mmenu->insertItem( grp, menu );
 
-	TQToolBar *tb2 = new TQToolBar( grp, 0, toolBox, false, grp.latin1() );
+	TQToolBar *tb2 = new TQToolBar( grp, nullptr, toolBox, false, grp.latin1() );
 	tb2->setFrameStyle( TQFrame::NoFrame );
 	tb2->setOrientation( TQt::Vertical );
 	tb2->setBackgroundMode( PaletteBase );
@@ -592,7 +592,7 @@ void MainWindow::setupToolActions()
 	customWidgetToolBar->hide();
 	actionToolsCustomWidget->addTo( customWidgetMenu );
 	customWidgetMenu->insertSeparator();
-	TQToolBar *tb2 = new TQToolBar( "Custom Widgets", 0,
+	TQToolBar *tb2 = new TQToolBar( "Custom Widgets", nullptr,
 				      toolBox, false, "Custom Widgets" );
 	tb2->setBackgroundMode(PaletteBase);
 	tb2->setOrientation( TQt::Vertical );
@@ -621,10 +621,10 @@ void MainWindow::setupFileActions()
     fileMenu = new TQPopupMenu( this, "File" );
     menubar->insertItem( tr( "&File" ), fileMenu );
 
-    TQAction *a = 0;
+    TQAction *a = nullptr;
 
     if ( !singleProject ) {
-	a = new TQAction( this, 0 );
+	a = new TQAction( this, nullptr );
 	a->setText( tr( "New" ) );
 	a->setToolTip( tr( "New Dialog or File" ) );
 	a->setMenuText( tr( "&New..." ) );
@@ -636,7 +636,7 @@ void MainWindow::setupFileActions()
 	a->addTo( tb );
 	a->addTo( fileMenu );
     } else {
-	actionGroupNew = new TQActionGroup( this, 0, false );
+	actionGroupNew = new TQActionGroup( this, nullptr, false );
 	 a = actionGroupNew;
 	( (TQActionGroup*)a )->setUsesDropDown( true );
 	a->setText( tr( "New" ) );
@@ -645,7 +645,7 @@ void MainWindow::setupFileActions()
 	a->setStatusTip( tr( "Creates a new dialog or file" ) );
 	a->setWhatsThis( whatsThisFrom( "File|New" ) );
 
-	TQAction *newForm = new TQAction( a, 0 );
+	TQAction *newForm = new TQAction( a, nullptr );
 	newForm->setText( tr( "New Dialog" ) );
 	newForm->setMenuText( tr( "&Dialog..." ) );
 	newForm->setIconSet( createIconSet("designer_form.png") );
@@ -653,7 +653,7 @@ void MainWindow::setupFileActions()
 	newForm->setStatusTip( tr( "Creates a new dialog." ) );
 	connect( newForm, TQ_SIGNAL( activated() ), this, TQ_SLOT( fileNewDialog() ) );
 
-	TQAction *newFile = new TQAction( a, 0 );
+	TQAction *newFile = new TQAction( a, nullptr );
 	newFile->setText( tr( "New File" ) );
 	newFile->setMenuText( tr( "&File..." ) );
 	newFile->setIconSet( createIconSet("designer_filenew.png") );
@@ -668,7 +668,7 @@ void MainWindow::setupFileActions()
 	fileMenu->insertSeparator();
     }
 
-    a = new TQAction( this, 0 );
+    a = new TQAction( this, nullptr );
     a->setText( tr( "Open" ) );
     a->setMenuText( tr( "&Open..." ) );
     a->setIconSet( createIconSet("designer_fileopen.png") );
@@ -683,7 +683,7 @@ void MainWindow::setupFileActions()
     }
 
 
-    a = new TQAction( this, 0 );
+    a = new TQAction( this, nullptr );
     a->setText( tr( "Close" ) );
     a->setMenuText( tr( "&Close" ) );
     a->setStatusTip( tr( "Closes the current project or document" ) );
@@ -695,7 +695,7 @@ void MainWindow::setupFileActions()
 	fileMenu->insertSeparator();
     }
 
-    a = new TQAction( this, 0 );
+    a = new TQAction( this, nullptr );
     actionFileSave = a;
     a->setText( tr( "Save" ) );
     a->setMenuText( tr( "&Save" ) );
@@ -708,7 +708,7 @@ void MainWindow::setupFileActions()
     a->addTo( tb );
     a->addTo( fileMenu );
 
-    a = new TQAction( this, 0 );
+    a = new TQAction( this, nullptr );
     a->setText( tr( "Save As" ) );
     a->setMenuText( tr( "Save &As..." ) );
     a->setStatusTip( tr( "Saves the current form with a new filename" ) );
@@ -718,7 +718,7 @@ void MainWindow::setupFileActions()
     if ( !singleProject )
 	a->addTo( fileMenu );
 
-    a = new TQAction( this, 0 );
+    a = new TQAction( this, nullptr );
     a->setText( tr( "Save All" ) );
     a->setMenuText( tr( "Sa&ve All" ) );
     a->setStatusTip( tr( "Saves all open documents" ) );
@@ -730,7 +730,7 @@ void MainWindow::setupFileActions()
 	fileMenu->insertSeparator();
     }
 
-    a = new TQAction( this, 0 );
+    a = new TQAction( this, nullptr );
     a->setText( tr( "Create Template" ) );
     a->setMenuText( tr( "Create &Template..." ) );
     a->setStatusTip( tr( "Creates a new template" ) );
@@ -762,7 +762,7 @@ void MainWindow::setupFileActions()
     if ( !singleProject )
 	fileMenu->insertSeparator();
 
-    a = new TQAction( this, 0 );
+    a = new TQAction( this, nullptr );
     actionFileExit = a;
     a->setAccel(CTRL + Key_Q);
     if  ( !singleProjectMode() ) {
@@ -783,14 +783,14 @@ void MainWindow::setupProjectActions()
     projectMenu = new TQPopupMenu( this, "Project" );
     menubar->insertItem( tr( "Pr&oject" ), projectMenu );
 
-    TQActionGroup *ag = new TQActionGroup( this, 0 );
+    TQActionGroup *ag = new TQActionGroup( this, nullptr );
     ag->setText( tr( "Active Project" ) );
     ag->setMenuText( tr( "Active Project" ) );
     ag->setExclusive( true );
     ag->setUsesDropDown( true );
     connect( ag, TQ_SIGNAL( selected( TQAction * ) ), this, TQ_SLOT( projectSelected( TQAction * ) ) );
     connect( ag, TQ_SIGNAL( selected( TQAction * ) ), this, TQ_SIGNAL( projectChanged() ) );
-    TQAction *a = new TQAction( tr( "<No Project>" ), tr( "<No Project>" ), 0, ag, 0, true );
+    TQAction *a = new TQAction( tr( "<No Project>" ), tr( "<No Project>" ), 0, ag, nullptr, true );
     eProject = new Project( "", tr( "<No Project>" ), projectSettingsPluginManager, true );
     projects.insert( a, eProject );
     a->setOn( true );
@@ -801,7 +801,7 @@ void MainWindow::setupProjectActions()
     if ( !singleProject )
 	projectMenu->insertSeparator();
 
-    a = new TQAction( tr( "Add File" ), TQPixmap(), tr( "&Add File..." ), 0, this, 0 );
+    a = new TQAction( tr( "Add File" ), TQPixmap(), tr( "&Add File..." ), 0, this, nullptr );
     a->setStatusTip( tr("Adds a file to the current project") );
     a->setWhatsThis( whatsThisFrom( "Project|Add File" ) );
     connect( a, TQ_SIGNAL( activated() ), this, TQ_SLOT( projectInsertFile() ) );
@@ -811,7 +811,7 @@ void MainWindow::setupProjectActions()
 	a->addTo( projectMenu );
 
     TQAction* actionEditPixmapCollection = new TQAction( tr( "Image Collection..." ), TQPixmap(),
-					  tr( "&Image Collection..." ), 0, this, 0 );
+					  tr( "&Image Collection..." ), 0, this, nullptr );
     actionEditPixmapCollection->setStatusTip( tr("Opens a dialog for editing the current project's image collection") );
     actionEditPixmapCollection->setWhatsThis( whatsThisFrom( "Project|Image Collection" ) );
     connect( actionEditPixmapCollection, TQ_SIGNAL( activated() ), this, TQ_SLOT( editPixmapCollection() ) );
@@ -821,7 +821,7 @@ void MainWindow::setupProjectActions()
 
 #ifndef TQT_NO_SQL
     TQAction* actionEditDatabaseConnections = new TQAction( tr( "Database Connections..." ), TQPixmap(),
-						 tr( "&Database Connections..." ), 0, this, 0 );
+						 tr( "&Database Connections..." ), 0, this, nullptr );
     actionEditDatabaseConnections->setStatusTip( tr("Opens a dialog for editing the current project's database connections") );
     actionEditDatabaseConnections->setWhatsThis( whatsThisFrom( "Project|Database Connections" ) );
     connect( actionEditDatabaseConnections, TQ_SIGNAL( activated() ), this, TQ_SLOT( editDatabaseConnections() ) );
@@ -832,7 +832,7 @@ void MainWindow::setupProjectActions()
 #endif
 
     TQAction* actionEditProjectSettings = new TQAction( tr( "Project Settings..." ), TQPixmap(),
-					  tr( "&Project Settings..." ), 0, this, 0 );
+					  tr( "&Project Settings..." ), 0, this, nullptr );
     actionEditProjectSettings->setStatusTip( tr("Opens a dialog to change the project's settings") );
     actionEditProjectSettings->setWhatsThis( whatsThisFrom( "Project|Project Settings" ) );
     connect( actionEditProjectSettings, TQ_SIGNAL( activated() ), this, TQ_SLOT( editProjectSettings() ) );
@@ -844,12 +844,12 @@ void MainWindow::setupProjectActions()
 
 void MainWindow::setupPreviewActions()
 {
-    TQAction* a = 0;
+    TQAction* a = nullptr;
     TQPopupMenu *menu = new TQPopupMenu( this, "Preview" );
     layoutMenu = menu;
     menubar->insertItem( tr( "&Preview" ), menu, toolsMenuId + 2 );
 
-    a = new TQAction( tr( "Preview Form" ), TQPixmap(), tr( "Preview &Form" ), 0, this, 0 );
+    a = new TQAction( tr( "Preview Form" ), TQPixmap(), tr( "Preview &Form" ), 0, this, nullptr );
     a->setAccel( CTRL + Key_T );
     a->setStatusTip( tr("Opens a preview") );
     a->setWhatsThis( whatsThisFrom( "Preview|Preview Form" ) );
@@ -878,7 +878,7 @@ void MainWindow::setupPreviewActions()
 	    info = tr( "The preview will use the advanced Motif look and feel used by the GIMP toolkit (GTK) on Linux." );
 
 	a = new TQAction( tr( "Preview Form in %1 Style" ).arg( *it ), TQPixmap(),
-					 tr( "... in %1 Style" ).arg( *it ), 0, this, 0 );
+					 tr( "... in %1 Style" ).arg( *it ), 0, this, nullptr );
 	a->setStatusTip( tr("Opens a preview in %1 style").arg( *it ) );
 	a->setWhatsThis( tr("<b>Open a preview in %1 style.</b>"
 			"<p>Use the preview to test the design and "
@@ -973,28 +973,28 @@ void MainWindow::setupWindowActions()
 
 void MainWindow::setupHelpActions()
 {
-    actionHelpContents = new TQAction( tr( "Contents" ), tr( "&Contents" ), Key_F1, this, 0 );
+    actionHelpContents = new TQAction( tr( "Contents" ), tr( "&Contents" ), Key_F1, this, nullptr );
     actionHelpContents->setStatusTip( tr("Opens the online help") );
     actionHelpContents->setWhatsThis( whatsThisFrom( "Help|Contents" ) );
     connect( actionHelpContents, TQ_SIGNAL( activated() ), this, TQ_SLOT( helpContents() ) );
 
-    actionHelpManual = new TQAction( tr( "Manual" ), tr( "&Manual" ), CTRL + Key_M, this, 0 );
+    actionHelpManual = new TQAction( tr( "Manual" ), tr( "&Manual" ), CTRL + Key_M, this, nullptr );
     actionHelpManual->setStatusTip( tr("Opens the TQt Designer manual") );
     actionHelpManual->setWhatsThis( whatsThisFrom( "Help|Manual" ) );
     connect( actionHelpManual, TQ_SIGNAL( activated() ), this, TQ_SLOT( helpManual() ) );
 
-    actionHelpAbout = new TQAction( tr("About"), TQPixmap(), tr("&About"), 0, this, 0 );
+    actionHelpAbout = new TQAction( tr("About"), TQPixmap(), tr("&About"), 0, this, nullptr );
     actionHelpAbout->setStatusTip( tr("Displays information about TQt Designer") );
     actionHelpAbout->setWhatsThis( whatsThisFrom( "Help|About" ) );
     connect( actionHelpAbout, TQ_SIGNAL( activated() ), this, TQ_SLOT( helpAbout() ) );
 
-    actionHelpAboutTQt = new TQAction( tr("About TQt"), TQPixmap(), tr("About &TQt"), 0, this, 0 );
+    actionHelpAboutTQt = new TQAction( tr("About TQt"), TQPixmap(), tr("About &TQt"), 0, this, nullptr );
     actionHelpAboutTQt->setStatusTip( tr("Displays information about the TQt Toolkit") );
     actionHelpAboutTQt->setWhatsThis( whatsThisFrom( "Help|About TQt" ) );
     connect( actionHelpAboutTQt, TQ_SIGNAL( activated() ), this, TQ_SLOT( helpAboutTQt() ) );
 
     actionHelpWhatsThis = new TQAction( tr("What's This?"), TQIconSet( whatsthis_image, whatsthis_image ),
-				       tr("What's This?"), SHIFT + Key_F1, this, 0 );
+				       tr("What's This?"), SHIFT + Key_F1, this, nullptr );
     actionHelpWhatsThis->setStatusTip( tr("\"What's This?\" context sensitive help") );
     actionHelpWhatsThis->setWhatsThis( whatsThisFrom( "Help|What's This?" ) );
     connect( actionHelpWhatsThis, TQ_SIGNAL( activated() ), this, TQ_SLOT( whatsThis() ) );
@@ -1031,7 +1031,7 @@ void MainWindow::fileNewDialog()
     TQString n = "Dialog" + TQString::number( ++forms );
     while ( currentProject->findFormFile( n + ".ui" ) )
 	n = "Dialog" + TQString::number( ++forms );
-    FormWindow *fw = 0;
+    FormWindow *fw = nullptr;
     FormFile *ff = new FormFile( n + ".ui", false, currentProject );
     fw = new FormWindow( ff, MainWindow::self, MainWindow::self->qWorkspace(), n );
     ff->setModified( true );
@@ -1093,8 +1093,8 @@ void MainWindow::fileCloseProject()
     if ( currentProject->isDummy() )
 	return;
     Project *pro = currentProject;
-    TQAction* a = 0;
-    TQAction* lastValid = 0;
+    TQAction* a = nullptr;
+    TQAction* lastValid = nullptr;
     for ( TQMap<TQAction*, Project* >::Iterator it = projects.begin(); it != projects.end(); ++it ) {
 	if ( it.data() == pro ) {
 	    a = it.key();
@@ -1144,7 +1144,7 @@ void MainWindow::fileCloseProject()
 	actionGroupProjects->removeChild( a );
 	projects.remove( a );
 	delete a;
-	currentProject = 0;
+	currentProject = nullptr;
 	if ( lastValid ) {
 	    projectSelected( lastValid );
 	    statusBar()->message( "Selected project '" + tr( currentProject->projectName() + "'") );
@@ -1211,11 +1211,11 @@ TQ_EXPORT void MainWindow::fileOpen( const TQString &filter, const TQString &ext
 	TQStringList filenames;
 	if ( fn.isEmpty() ) {
 	    if ( !inProject ) {
-		TQString f = TQFileDialog::getOpenFileName( TQString::null, filters, this, 0,
+		TQString f = TQFileDialog::getOpenFileName( TQString::null, filters, this, nullptr,
 							  tr("Open" ), &lastOpenFilter );
 		filenames << f;
 	    } else {
-		filenames = TQFileDialog::getOpenFileNames( filters, TQString::null, this, 0,
+		filenames = TQFileDialog::getOpenFileNames( filters, TQString::null, this, nullptr,
 							   tr("Add"), &lastOpenFilter );
 	    }
 	} else {
@@ -1250,7 +1250,7 @@ TQ_EXPORT void MainWindow::fileOpen( const TQString &filter, const TQString &ext
 			}
 		    }
 
-		    ImportFilterInterface* iface = 0;
+		    ImportFilterInterface* iface = nullptr;
 		    manager.queryInterface( filter, &iface );
 		    if ( !iface ) {
 			statusBar()->message( tr( "No import filter is available to import '%1'").
@@ -1281,7 +1281,7 @@ TQ_EXPORT void MainWindow::fileOpen( const TQString &filter, const TQString &ext
 TQ_EXPORT FormWindow *MainWindow::openFormWindow( const TQString &filename, bool validFileName, FormFile *ff )
 {
     if ( filename.isEmpty() )
-	return 0;
+	return nullptr;
 
     bool makeNew = false;
 
@@ -1344,7 +1344,7 @@ bool MainWindow::fileSaveForm()
 	}
     }
 
-    FormWindow *fw = 0;
+    FormWindow *fw = nullptr;
 
     TQWidget *w = qWorkspace()->activeWindow();
     if ( w ) {
@@ -1396,7 +1396,7 @@ void MainWindow::fileSaveAll()
 
 void MainWindow::fileCreateTemplate()
 {
-    CreateTemplate dia( this, 0, true );
+    CreateTemplate dia( this, nullptr, true );
 
     int i = 0;
     for ( i = 0; i < WidgetDatabase::count(); ++i ) {
@@ -1543,7 +1543,7 @@ void MainWindow::editPaste()
 
     if ( w && WidgetFactory::layoutType( w ) == WidgetFactory::NoLayout ) {
 	formWindow()->paste( tqApp->clipboard()->text(), WidgetFactory::containerOfWidget( w ) );
-	hierarchyView->widgetInserted( 0 );
+	hierarchyView->widgetInserted( nullptr );
 	formWindow()->commandHistory()->setModified( true );
     } else {
 	TQMessageBox::information( this, tr( "Paste error" ),
@@ -1729,24 +1729,24 @@ void MainWindow::editConnections()
 SourceEditor *MainWindow::editSource()
 {
     if ( !formWindow() )
-	return 0;
+	return nullptr;
     return formWindow()->formFile()->showEditor();
 }
 
 SourceEditor *MainWindow::openSourceEditor()
 {
     if ( !formWindow() )
-	return 0;
+	return nullptr;
     
     TQString lang = currentProject->language();
     if ( !MetaDataBase::hasEditor( lang ) ) {
 	TQMessageBox::information( this, tr( "Edit Source" ),
 				  tr( "There is no plugin for editing " + lang + " code installed!\n"
 				      "Note: Plugins are not available in static TQt configurations." ) );
-	return 0;
+	return nullptr;
     }
 
-    SourceEditor *editor = 0;
+    SourceEditor *editor = nullptr;
     for ( SourceEditor *e = sourceEditors.first(); e; e = sourceEditors.next() ) {
 	if ( e->language() == lang && e->formWindow() == formWindow() ) {
 	    editor = e;
@@ -1766,10 +1766,10 @@ SourceEditor *MainWindow::editSource( SourceFile *f )
 	TQMessageBox::information( this, tr( "Edit Source" ),
 				  tr( "There is no plugin for editing " + lang + " code installed!\n"
 				      "Note: Plugins are not available in static TQt configurations." ) );
-	return 0;
+	return nullptr;
     }
 
-    SourceEditor *editor = 0;
+    SourceEditor *editor = nullptr;
     if ( f )
 	editor = f->editor();
     if ( !editor )
@@ -1783,14 +1783,14 @@ SourceEditor *MainWindow::createSourceEditor( TQObject *object, Project *project
 					      const TQString &lang, const TQString &func,
 					      bool rereadSource )
 {
-    SourceEditor *editor = 0;
-    EditorInterface *eIface = 0;
+    SourceEditor *editor = nullptr;
+    EditorInterface *eIface = nullptr;
     editorPluginManager->queryInterface( lang, &eIface );
     if ( !eIface )
-	return 0;
+	return nullptr;
     LanguageInterface *lIface = MetaDataBase::languageInterface( lang );
     if ( !lIface )
-	return 0;
+	return nullptr;
     TQApplication::setOverrideCursor( WaitCursor );
     editor = new SourceEditor( qWorkspace(), eIface, lIface );
     eIface->release();
@@ -1833,7 +1833,7 @@ void MainWindow::editProjectSettings()
 
 void MainWindow::editPixmapCollection()
 {
-    PixmapCollectionEditor dia( this, 0, true );
+    PixmapCollectionEditor dia( this, nullptr, true );
     dia.setProject( currentProject );
     dia.exec();
 }
@@ -1841,7 +1841,7 @@ void MainWindow::editPixmapCollection()
 void MainWindow::editDatabaseConnections()
 {
 #ifndef TQT_NO_SQL
-    DatabaseConnectionsEditor dia( currentProject, this, 0, true );
+    DatabaseConnectionsEditor dia( currentProject, this, nullptr, true );
     dia.exec();
 #endif
 }
@@ -1849,7 +1849,7 @@ void MainWindow::editDatabaseConnections()
 void MainWindow::editPreferences()
 {
     statusBar()->message( tr( "Edit preferences..." ) );
-    Preferences *dia = new Preferences( this, 0, true );
+    Preferences *dia = new Preferences( this, nullptr, true );
     prefDia = dia;
     connect( dia->helpButton, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
     dia->buttonColor->setEditor( StyledButton::ColorEditor );
@@ -1928,14 +1928,14 @@ void MainWindow::editPreferences()
     for ( it = preferenceTabs.begin(); it != preferenceTabs.end(); ++it ) {
 	Tab t = *it;
 	dia->tabWidget->removePage( t.w );
-	t.w->reparent( 0, TQPoint(0,0), false );
+	t.w->reparent( nullptr, TQPoint(0,0), false );
     }
 
     for ( SourceEditor *e = sourceEditors.first(); e; e = sourceEditors.next() )
 	e->configChanged();
 
     delete dia;
-    prefDia = 0;
+    prefDia = nullptr;
     statusBar()->clear();
 }
 
@@ -1946,7 +1946,7 @@ void MainWindow::searchFind()
 	 return;
 
     if ( !findDialog )
-	findDialog = new FindDialog( this, 0, false );
+	findDialog = new FindDialog( this, nullptr, false );
     findDialog->show();
     findDialog->raise();
     findDialog->setEditor( ( (SourceEditor*)qWorkspace()->activeWindow() )->editorInterface(),
@@ -1988,7 +1988,7 @@ void MainWindow::searchReplace()
 	 return;
 
     if ( !replaceDialog )
-	replaceDialog = new ReplaceDialog( this, 0, false );
+	replaceDialog = new ReplaceDialog( this, nullptr, false );
     replaceDialog->show();
     replaceDialog->raise();
     replaceDialog->setEditor( ( (SourceEditor*)qWorkspace()->activeWindow() )->editorInterface(),
@@ -2004,7 +2004,7 @@ void MainWindow::searchGotoLine()
 	 return;
 
     if ( !gotoLineDialog )
-	gotoLineDialog = new GotoLineDialog( this, 0, false );
+	gotoLineDialog = new GotoLineDialog( this, nullptr, false );
     gotoLineDialog->show();
     gotoLineDialog->raise();
     gotoLineDialog->setEditor( ( (SourceEditor*)qWorkspace()->activeWindow() )->editorInterface() );

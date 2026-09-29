@@ -65,7 +65,7 @@
 */
 
 static int tqt_mime_serial_number = 0;
-static TQMimeSourceFactory* defaultfactory = 0;
+static TQMimeSourceFactory* defaultfactory = nullptr;
 static TQSingleCleanupHandler<TQMimeSourceFactory> qmime_cleanup_factory;
 
 /*!
@@ -93,13 +93,13 @@ void TQMimeSource::clearCache()
     if ( cacheType == Text ) {
 	delete cache.txt.str;
 	delete cache.txt.subtype;
-	cache.txt.str = 0;
-	cache.txt.subtype = 0;
+	cache.txt.str = nullptr;
+	cache.txt.subtype = nullptr;
     } else if ( cacheType == Graphics ) {
 	delete cache.gfx.img;
 	delete cache.gfx.pix;
-	cache.gfx.img = 0;
-	cache.gfx.pix = 0;
+	cache.gfx.img = nullptr;
+	cache.gfx.pix = nullptr;
     }
     cacheType = NoCache;
 }
@@ -158,7 +158,7 @@ bool TQMimeSource::provides(const char* mimeType) const
 class TQMimeSourceFactoryData {
 public:
     TQMimeSourceFactoryData() :
-	last(0)
+	last(nullptr)
     {
     }
 
@@ -266,13 +266,13 @@ TQMimeSourceFactory::TQMimeSourceFactory() :
 TQMimeSourceFactory::~TQMimeSourceFactory()
 {
     if ( defaultFactory() == this )
-	defaultfactory = 0;
+	defaultfactory = nullptr;
     delete d;
 }
 
 TQMimeSource* TQMimeSourceFactory::dataInternal(const TQString& abs_name, const TQMap<TQString, TQString> &extensions ) const
 {
-    TQMimeSource* r = 0;
+    TQMimeSource* r = nullptr;
     TQFileInfo fi(abs_name);
     if ( fi.isReadable() ) {
 
@@ -360,7 +360,7 @@ const TQMimeSource* TQMimeSourceFactory::data(const TQString& abs_name) const
     if ( d->stored.contains(abs_name) )
 	return d->stored[abs_name];
 
-    TQMimeSource* r = 0;
+    TQMimeSource* r = nullptr;
     TQStringList::Iterator it;
     if ( abs_name[0] == '/'
 #ifdef TQ_WS_WIN
@@ -586,7 +586,7 @@ void TQMimeSourceFactory::setDefaultFactory( TQMimeSourceFactory* factory)
 TQMimeSourceFactory* TQMimeSourceFactory::takeDefaultFactory()
 {
     TQMimeSourceFactory *f = defaultfactory;
-    defaultfactory = 0;
+    defaultfactory = nullptr;
     return f;
 }
 

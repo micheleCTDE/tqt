@@ -114,14 +114,14 @@ public:
     static bool	     hasGlobalMouseTracking();
     static void	     setGlobalMouseTracking( bool enable );
 #ifndef TQT_NO_PALETTE
-    static TQPalette  palette( const TQWidget* = 0 );
+    static TQPalette  palette( const TQWidget* = nullptr );
     static TQPalette  palette( TQStringList );
     static void	     setPalette( const TQPalette &, bool informWidgets=false,
-				 const char* className = 0 );
+				 const char* className = nullptr );
 #endif
-    static TQFont     font( const TQWidget* = 0 );
+    static TQFont     font( const TQWidget* = nullptr );
     static void	     setFont( const TQFont &, bool informWidgets=false,
-			      const char* className = 0 );
+			      const char* className = nullptr );
     static TQFontMetrics fontMetrics();
 
     TQWidget	    *mainWidget()  const;
@@ -185,7 +185,7 @@ public:
     enum Encoding { DefaultCodec, UnicodeUTF8 };
     TQString	     translate( const char * context,
 				const char * key,
-				const char * comment = 0,
+				const char * comment = nullptr,
 				Encoding encoding = DefaultCodec ) const;
 #ifndef TQT_NO_DIR
     TQString   applicationDirPath();
@@ -516,7 +516,7 @@ inline TQWidget *TQApplication::widgetAt( const TQPoint &p, bool child )
 
 inline bool TQApplication::inPopupMode() const
 {
-    return popupWidgets != 0;
+    return popupWidgets;
 }
 #ifndef TQT_NO_SESSIONMANAGER
 inline bool TQApplication::isSessionRestored() const

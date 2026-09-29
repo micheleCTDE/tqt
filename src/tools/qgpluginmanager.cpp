@@ -339,10 +339,10 @@ void TQGPluginManager::addLibraryPath( const TQString& path )
 const TQLibrary* TQGPluginManager::library( const TQString& feature ) const
 {
     if ( !enabled() || feature.isEmpty() )
-	return 0;
+	return nullptr;
 
     // We already have a TQLibrary object for this feature
-    TQLibrary *library = 0;
+    TQLibrary *library = nullptr;
     if ( ( library = plugDict[feature] ) )
 	return library;
 
@@ -367,7 +367,7 @@ const TQLibrary* TQGPluginManager::library( const TQString& feature ) const
     }
 
     if ( map.isEmpty() )
-	return 0; // no libraries to add
+	return nullptr; // no libraries to add
 
     // Start with the best match to get the library object
     TQGPluginManager *that = (TQGPluginManager*)this;
@@ -396,7 +396,7 @@ const TQLibrary* TQGPluginManager::library( const TQString& feature ) const
 		for ( TQStringList::ConstIterator bit = sameBasename.begin();
 		      bit != sameBasename.end(); ++bit )
 		    same.append( new TQComLibrary( *bit ) );
-		TQComLibrary* bestMatch = 0;
+		TQComLibrary* bestMatch = nullptr;
 		for ( TQComLibrary* candidate = same.first(); candidate; candidate = same.next() )
 		    if ( candidate->qtVersion() && candidate->qtVersion() <= TQT_VERSION
 			 && ( !bestMatch || candidate->qtVersion() > bestMatch->qtVersion() ) )
@@ -411,7 +411,7 @@ const TQLibrary* TQGPluginManager::library( const TQString& feature ) const
 		return library;
 	}
     }
-    return 0;
+    return nullptr;
 }
 
 TQStringList TQGPluginManager::featureList() const
@@ -461,11 +461,11 @@ bool TQGPluginManager::addLibrary( TQLibrary* lib )
     TQComLibrary* plugin = (TQComLibrary*)lib;
     bool useful = false;
 
-    TQUnknownInterface* iFace = 0;
+    TQUnknownInterface* iFace = nullptr;
     plugin->queryInterface( interfaceId, &iFace );
     if ( iFace ) {
-	TQFeatureListInterface *fliFace = 0;
-	TQComponentInformationInterface *cpiFace = 0;
+	TQFeatureListInterface *fliFace = nullptr;
+	TQComponentInformationInterface *cpiFace = nullptr;
 	iFace->queryInterface( IID_QFeatureList, (TQUnknownInterface**)&fliFace );
 	if ( !fliFace )
 	    plugin->queryInterface( IID_QFeatureList, (TQUnknownInterface**)&fliFace );
@@ -542,7 +542,7 @@ bool TQGPluginManager::enabled() const
 
 TQRESULT TQGPluginManager::queryUnknownInterface(const TQString& feature, TQUnknownInterface** iface) const
 {
-    TQComLibrary* plugin = 0;
+    TQComLibrary* plugin = nullptr;
     plugin = (TQComLibrary*)library( feature );
     return plugin ? plugin->queryInterface( interfaceId, (TQUnknownInterface**)iface ) : TQE_NOINTERFACE;
 }

@@ -62,7 +62,7 @@ UicManager::UicManager()
 
     if ( !proc->start() ) {
 	// error handling
-	TQMessageBox::critical( 0,
+	TQMessageBox::critical( nullptr,
 		tr("Fatal error"),
 		tr("Could not start the uic command."),
 		tr("Quit") );

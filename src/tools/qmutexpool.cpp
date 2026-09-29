@@ -42,7 +42,7 @@
 
 #include <ntqthread.h>
 
-TQ_EXPORT TQMutexPool *tqt_global_mutexpool = 0;
+TQ_EXPORT TQMutexPool *tqt_global_mutexpool = nullptr;
 
 
 /*!
@@ -111,7 +111,7 @@ TQMutexPool::TQMutexPool( bool recursive, int size )
 {
     mutexes = new TQMutex*[count];
     for ( int index = 0; index < count; ++index ) {
-	mutexes[index] = 0;
+	mutexes[index] = nullptr;
     }
 }
 
@@ -124,10 +124,10 @@ TQMutexPool::~TQMutexPool()
     TQMutexLocker locker( &mutex );
     for ( int index = 0; index < count; ++index ) {
 	delete mutexes[index];
-	mutexes[index] = 0;
+	mutexes[index] = nullptr;
     }
     delete [] mutexes;
-    mutexes = 0;
+    mutexes = nullptr;
 }
 
 /*!

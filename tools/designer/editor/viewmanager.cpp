@@ -42,7 +42,7 @@
 #include <ntqtimer.h>
 
 ViewManager::ViewManager( TQWidget *parent, const char *name )
-    : TQWidget( parent, name ), curView( 0 )
+    : TQWidget( parent, name ), curView( nullptr )
 {
     TQHBoxLayout *l = new TQHBoxLayout( this );
     markerWidget = new MarkerWidget( this, "editor_markerwidget" );

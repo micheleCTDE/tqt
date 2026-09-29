@@ -79,7 +79,7 @@ public:
 
     bool exactMatch( const TQString& str ) const;
 #ifndef TQT_NO_COMPAT
-    int match( const TQString& str, int index = 0, int *len = 0,
+    int match( const TQString& str, int index = 0, int *len = nullptr,
 	       bool indexIsStart = true ) const;
 #endif
 

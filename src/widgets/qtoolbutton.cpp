@@ -194,8 +194,8 @@ void TQToolButton::init()
     d->textPos = Under;
 #ifndef TQT_NO_POPUPMENU
     d->delay = 600;
-    d->popup = 0;
-    d->popupTimer = 0;
+    d->popup = nullptr;
+    d->popupTimer = nullptr;
 #endif
     d->autoraise = false;
     d->arrow = LeftArrow;
@@ -208,7 +208,7 @@ void TQToolButton::init()
     ubp = true;
     hasArrow = false;
 
-    s = 0;
+    s = nullptr;
 
     setFocusPolicy( NoFocus );
     setBackgroundMode( PaletteButton);
@@ -272,8 +272,8 @@ TQToolButton::TQToolButton( const TQIconSet& iconSet, const TQString &textLabel,
 TQToolButton::~TQToolButton()
 {
 #ifndef TQT_NO_POPUPMENU
-    d->popupTimer = 0;
-    d->popup = 0;
+    d->popupTimer = nullptr;
+    d->popup = nullptr;
 #endif
     delete d;
     delete s;
@@ -1025,7 +1025,7 @@ void TQToolButton::setText( const TQString &txt )
     TQButton::setText( txt );
     if ( !text().isEmpty() ) {
 	delete s;
-	s = 0;
+	s = nullptr;
     }
 }
 

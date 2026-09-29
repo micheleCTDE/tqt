@@ -260,7 +260,7 @@ static const char * const link_xpm[] = {
 #ifndef TQT_NO_DRAGANDDROP
 
 // the universe's only drag manager
-TQDragManager * tqt_dnd_manager = 0;
+TQDragManager * tqt_dnd_manager = nullptr;
 
 
 TQDragManager::TQDragManager()
@@ -274,9 +274,9 @@ TQDragManager::TQDragManager()
 #if defined(TQ_WS_X11)
     createCursors(); // Xcursors cache can hold only 8 bitmaps (4 cursors)
 #endif
-    object = 0;
-    dragSource = 0;
-    dropWidget = 0;
+    object = nullptr;
+    dragSource = nullptr;
+    dropWidget = nullptr;
     if ( !tqt_dnd_manager )
 	tqt_dnd_manager = this;
     beingCancelled = false;
@@ -291,7 +291,7 @@ TQDragManager::~TQDragManager()
     if ( restoreCursor )
 	TQApplication::restoreOverrideCursor();
 #endif
-    tqt_dnd_manager = 0;
+    tqt_dnd_manager = nullptr;
     delete [] pm_cursor;
 }
 
@@ -310,7 +310,7 @@ TQDragObject::TQDragObject( TQWidget * dragSource, const char * name )
     : TQObject( dragSource, name )
 {
     d = new TQDragObjectData();
-    d->pm_cursor = 0;
+    d->pm_cursor = nullptr;
 #ifndef TQT_NO_DRAGANDDROP
     if ( !tqt_dnd_manager && tqApp )
 	(void)new TQDragManager();
@@ -564,7 +564,7 @@ TQWidget * TQDragObject::source()
     if ( parent() && parent()->isWidgetType() )
 	return (TQWidget *)parent();
     else
-	return 0;
+	return nullptr;
 }
 
 
@@ -628,7 +628,7 @@ const char * staticCharset(int i)
 	}
 	return localcharset;
     }
-    return 0;
+    return nullptr;
 }
 
 
@@ -745,7 +745,7 @@ void TQTextDrag::setText( const TQString &text )
 const char * TQTextDrag::format(int i) const
 {
     if ( i >= d->nfmt )
-	return 0;
+	return nullptr;
     return d->fmt[i];
 }
 
@@ -774,7 +774,7 @@ static TQTextCodec *codecForHTML(const TQCString &ba)
     // determine charset
     int mib = 0;
     int pos;
-    TQTextCodec *c = 0;
+    TQTextCodec *c = nullptr;
 
     if (ba.size() > 1 && (((uchar)ba[0] == 0xfe && (uchar)ba[1] == 0xff)
 			  || ((uchar)ba[0] == 0xff && (uchar)ba[1] == 0xfe))) {
@@ -810,7 +810,7 @@ static TQTextCodec *codecForHTML(const TQCString &ba)
 static
 TQTextCodec* findcodec(const TQMimeSource* e)
 {
-    TQTextCodec* r = 0;
+    TQTextCodec* r = nullptr;
     const char* f;
     int i;
     for ( i=0; (f=e->format(i)); i++ ) {
@@ -822,7 +822,7 @@ TQTextCodec* findcodec(const TQMimeSource* e)
 	if (r)
 	    return r;
     }
-    return 0;
+    return nullptr;
 }
 
 
@@ -873,7 +873,7 @@ bool TQTextDrag::canDecode( const TQMimeSource* e )
     const char* f;
     for (int i=0; (f=e->format(i)); i++) {
 	if ( 0==tqstrnicmp(f,"text/",5) ) {
-	    return findcodec(e) != 0;
+	    return findcodec(e);
 	}
     }
     return 0;
@@ -921,7 +921,7 @@ bool TQTextDrag::decode( const TQMimeSource* e, TQString& str, TQCString& subtyp
 	    TQCString foundst = m.mid(5,semi-5);
 	    if ( subtype.isNull() || foundst == subtype ) {
 		bool html = !tqstrnicmp(mime, "text/html", 9);
-		TQTextCodec* codec = 0;
+		TQTextCodec* codec = nullptr;
                 if (html) {
                     TQByteArray bytes = e->encodedData(mime);
 		    // search for the charset tag in the HTML
@@ -1012,7 +1012,7 @@ public:
 TQImageDrag::TQImageDrag( TQImage image,
 			TQWidget * dragSource, const char * name )
     : TQDragObject( dragSource, name ),
-	d(0)
+	d(nullptr)
 {
     setImage( image );
 }
@@ -1024,7 +1024,7 @@ TQImageDrag::TQImageDrag( TQImage image,
 
 TQImageDrag::TQImageDrag( TQWidget * dragSource, const char * name )
     : TQDragObject( dragSource, name ),
-	d(0)
+	d(nullptr)
 {
 }
 
@@ -1061,7 +1061,7 @@ void TQImageDrag::setImage( TQImage image )
     if(cacheType == TQMimeSource::NoCache) { //cache it
 	cacheType = TQMimeSource::Graphics;
 	cache.gfx.img = new TQImage( img );
-	cache.gfx.pix = 0;
+	cache.gfx.pix = nullptr;
     }
 }
 
@@ -1078,7 +1078,7 @@ const char * TQImageDrag::format(int i) const
 	    str = "image/ppm";
 	return str;
     } else {
-	return 0;
+	return nullptr;
     }
 }
 
@@ -1166,7 +1166,7 @@ bool TQImageDrag::decode( const TQMimeSource* e, TQImage& img )
     m->clearCache();
     m->cacheType = TQMimeSource::Graphics;
     m->cache.gfx.img = new TQImage( img );
-    m->cache.gfx.pix = 0;
+    m->cache.gfx.pix = nullptr;
     return true;
 }
 
@@ -1253,7 +1253,7 @@ const char * TQStoredDrag::format(int i) const
     if ( i==0 )
 	return d->fmt;
     else
-	return 0;
+	return nullptr;
 }
 
 
@@ -1698,7 +1698,7 @@ bool TQUriDrag::decodeToUnicodeUris( const TQMimeSource* e, TQStringList& l )
 */
 TQWidget* TQDropEvent::source() const
 {
-    return tqt_dnd_manager ? tqt_dnd_manager->dragSource : 0;
+    return tqt_dnd_manager ? tqt_dnd_manager->dragSource : nullptr;
 }
 #endif
 

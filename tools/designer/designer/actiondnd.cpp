@@ -54,26 +54,26 @@
 #include <ntqstyle.h>
 #include <ntqtimer.h>
 
-TQAction *ActionDrag::the_action = 0;
+TQAction *ActionDrag::the_action = nullptr;
 
 ActionDrag::ActionDrag(TQAction *action, TQWidget *source)
 : TQStoredDrag("application/x-designer-actions", source)
 {
-    Q_ASSERT(the_action == 0);
+    Q_ASSERT(!the_action);
     the_action = action;
 }
 
 ActionDrag::ActionDrag(TQActionGroup *group, TQWidget *source)
 : TQStoredDrag("application/x-designer-actiongroup", source)
 {
-    Q_ASSERT(the_action == 0);
+    Q_ASSERT(!the_action);
     the_action = group;
 }
 
 ActionDrag::ActionDrag(const TQString &type, TQAction *action, TQWidget *source)
 : TQStoredDrag(type, source)
 {
-    Q_ASSERT(the_action == 0);
+    Q_ASSERT(!the_action);
     the_action = action;
 }
 
@@ -86,7 +86,7 @@ bool ActionDrag::canDecode(TQDropEvent *e)
 
 ActionDrag::~ActionDrag()
 {
-    the_action = 0;
+    the_action = nullptr;
 }
 
 void TQDesignerAction::init()
@@ -133,7 +133,7 @@ void TQDesignerAction::remove()
     if ( !widgetToInsert )
 	return;
     MainWindow::self->formWindow()->selectWidget( widgetToInsert, false );
-    widgetToInsert->reparent( 0, TQPoint( 0, 0 ), false );
+    widgetToInsert->reparent( nullptr, TQPoint( 0, 0 ), false );
 }
 
 class TQDesignerIndicatorWidget : public TQWidget
@@ -195,7 +195,7 @@ void TQDesignerToolBarSeparator::paintEvent( TQPaintEvent * )
 
 
 TQSeparatorAction::TQSeparatorAction( TQObject *parent )
-    : TQAction( parent, "qt_designer_separator" ), wid( 0 )
+    : TQAction( parent, "qt_designer_separator" ), wid( nullptr )
 {
 }
 
@@ -235,7 +235,7 @@ TQWidget *TQSeparatorAction::widget() const
 TQDesignerToolBar::TQDesignerToolBar( TQMainWindow *mw )
     : TQToolBar( mw ), lastIndicatorPos( -1, -1 )
 {
-    insertAnchor = 0;
+    insertAnchor = nullptr;
     afterAnchor = true;
     setAcceptDrops( true );
     MetaDataBase::addEntry( this );
@@ -251,7 +251,7 @@ TQDesignerToolBar::TQDesignerToolBar( TQMainWindow *mw )
 TQDesignerToolBar::TQDesignerToolBar( TQMainWindow *mw, Dock dock )
     : TQToolBar( TQString::null, mw, dock), lastIndicatorPos( -1, -1 )
 {
-    insertAnchor = 0;
+    insertAnchor = nullptr;
     afterAnchor = true;
     setAcceptDrops( true );
     indicator = new TQDesignerIndicatorWidget( this );
@@ -362,12 +362,12 @@ void TQDesignerToolBar::paintEvent( TQPaintEvent *e )
 void TQDesignerToolBar::contextMenuEvent( TQContextMenuEvent *e )
 {
     e->accept();
-    TQPopupMenu menu( 0 );
+    TQPopupMenu menu( nullptr );
     menu.insertItem( tr( "Delete Toolbar" ), 1 );
     int res = menu.exec( e->globalPos() );
     if ( res != -1 ) {
 	RemoveToolBarCommand *cmd = new RemoveToolBarCommand( tr( "Delete Toolbar '%1'" ).arg( name() ),
-							      formWindow, 0, this );
+							      formWindow, nullptr, this );
 	formWindow->commandHistory()->addCommand( cmd );
 	cmd->execute();
     }
@@ -405,7 +405,7 @@ void TQDesignerToolBar::buttonMouseReleaseEvent( TQMouseEvent *e, TQObject *w )
 void TQDesignerToolBar::buttonContextMenuEvent( TQContextMenuEvent *e, TQObject *o )
 {
     e->accept();
-    TQPopupMenu menu( 0 );
+    TQPopupMenu menu( nullptr );
     const int ID_DELETE = 1;
     const int ID_SEP = 2;
     const int ID_DELTOOLBAR = 3;
@@ -432,7 +432,7 @@ void TQDesignerToolBar::buttonContextMenuEvent( TQContextMenuEvent *e, TQObject 
 	cmd->execute();
     } else if ( res == ID_SEP ) {
 	calcIndicatorPos( mapFromGlobal( e->globalPos() ) );
-	TQAction *a = new TQSeparatorAction( 0 );
+	TQAction *a = new TQSeparatorAction( nullptr );
 	int index = actionList.findRef( *actionMap.find( insertAnchor ) );
 	if ( index != -1 && afterAnchor )
 	    ++index;
@@ -447,7 +447,7 @@ void TQDesignerToolBar::buttonContextMenuEvent( TQContextMenuEvent *e, TQObject 
 	cmd->execute();
     } else if ( res == ID_DELTOOLBAR ) {
 	RemoveToolBarCommand *cmd = new RemoveToolBarCommand( tr( "Delete Toolbar '%1'" ).arg( name() ),
-							      formWindow, 0, this );
+							      formWindow, nullptr, this );
 	formWindow->commandHistory()->addCommand( cmd );
 	cmd->execute();
     }
@@ -551,7 +551,7 @@ void TQDesignerToolBar::dragMoveEvent( TQDragMoveEvent *e )
 void TQDesignerToolBar::dragLeaveEvent( TQDragLeaveEvent * )
 {
     indicator->hide();
-    insertAnchor = 0;
+    insertAnchor = nullptr;
     afterAnchor = true;
 }
 
@@ -563,7 +563,7 @@ void TQDesignerToolBar::dropEvent( TQDropEvent *e )
     e->accept();
 
     indicator->hide();
-    TQAction *a = 0;
+    TQAction *a = nullptr;
     int index = actionList.findRef( *actionMap.find( insertAnchor ) );
     if ( index != -1 && afterAnchor )
 	++index;
@@ -600,7 +600,7 @@ void TQDesignerToolBar::dropEvent( TQDropEvent *e )
 
 void TQDesignerToolBar::reInsert()
 {
-    TQAction *a = 0;
+    TQAction *a = nullptr;
     actionMap.clear();
     clear();
     for ( a = actionList.first(); a; a = actionList.next() ) {
@@ -630,14 +630,14 @@ TQPoint TQDesignerToolBar::calcIndicatorPos( const TQPoint &pos )
 {
     if ( orientation() == Horizontal ) {
 	TQPoint pnt( width() - 2, 0 );
-	insertAnchor = 0;
+	insertAnchor = nullptr;
 	afterAnchor = true;
 	if ( !children() )
 	    return pnt;
 	pnt = TQPoint( 13, 0 );
 	TQObjectListIt it( *children() );
 	TQObject * obj;
-	while( (obj=it.current()) != 0 ) {
+	while( (obj=it.current()) ) {
 	    ++it;
 	    if ( obj->isWidgetType() &&
 		 qstrcmp( "qt_dockwidget_internal", obj->name() ) != 0 ) {
@@ -652,14 +652,14 @@ TQPoint TQDesignerToolBar::calcIndicatorPos( const TQPoint &pos )
 	return pnt;
     } else {
 	TQPoint pnt( 0, height() - 2 );
-	insertAnchor = 0;
+	insertAnchor = nullptr;
 	afterAnchor = true;
 	if ( !children() )
 	    return pnt;
 	pnt = TQPoint( 0, 13 );
 	TQObjectListIt it( *children() );
 	TQObject * obj;
-	while( (obj=it.current()) != 0 ) {
+	while( (obj=it.current()) ) {
 	    ++it;
 	    if ( obj->isWidgetType() &&
 		 qstrcmp( "qt_dockwidget_internal", obj->name() ) != 0 ) {
@@ -704,7 +704,7 @@ void TQDesignerToolBar::doInsertWidget( const TQPoint &p )
     if ( formWindow != MainWindow::self->formWindow() )
 	return;
     calcIndicatorPos( p );
-    TQWidget *w = WidgetFactory::create( MainWindow::self->currentTool(), this, 0, true );
+    TQWidget *w = WidgetFactory::create( MainWindow::self->currentTool(), this, nullptr, true );
     installEventFilters( w );
     MainWindow::self->formWindow()->insertWidget( w, true );
     TQDesignerAction *a = new TQDesignerAction( w, parent() );

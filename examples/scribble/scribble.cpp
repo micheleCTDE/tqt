@@ -146,7 +146,7 @@ Scribble::Scribble( TQWidget *parent, const char *name )
 
 void Scribble::slotSave()
 {
-    TQPopupMenu *menu = new TQPopupMenu( 0 );
+    TQPopupMenu *menu = new TQPopupMenu( nullptr );
     TQIntDict<TQString> formats;
     formats.setAutoDelete( true );
 

@@ -15,8 +15,8 @@
 
 // We use a global variable to save memory - all the brushes and pens in
 // the mesh are shared.
-static TQBrush *tb = 0;
-static TQPen *tp = 0;
+static TQBrush *tb = nullptr;
+static TQPen *tp = nullptr;
 
 class EdgeItem;
 class NodeItem;
@@ -178,7 +178,7 @@ void FigureEditor::contentsMousePressEvent(TQMouseEvent* e)
 	moving_start = p;
 	return;
     }
-    moving = 0;
+    moving = nullptr;
 }
 
 void FigureEditor::clear()
@@ -203,10 +203,10 @@ void FigureEditor::contentsMouseMoveEvent(TQMouseEvent* e)
 }
 
 static uint bouncyLogoCount = 0;
-static TQCanvasPixmapArray *logoarr = 0;
+static TQCanvasPixmapArray *logoarr = nullptr;
 
 BouncyLogo::BouncyLogo(TQCanvas* canvas) :
-    TQCanvasSprite(0,canvas)
+    TQCanvasSprite(nullptr,canvas)
 {
     if ( !logoarr ) {
 	logoarr = new TQCanvasPixmapArray("qt-trans.xpm");
@@ -312,8 +312,8 @@ void BouncyLogo::advance(int stage)
 
 // Some objects to cache among different views
 static uint mainCount = 0;
-static TQImage *butterflyimg = 0;
-static TQImage *logoimg = 0;
+static TQImage *butterflyimg = nullptr;
+static TQImage *logoimg = nullptr;
 
 Main::Main(TQCanvas& c, TQWidget* parent, const char* name, WFlags f) :
     TQMainWindow(parent,name,f),
@@ -376,7 +376,7 @@ Main::Main(TQCanvas& c, TQWidget* parent, const char* name, WFlags f) :
 
     setCentralWidget(editor);
 
-    printer = 0;
+    printer = nullptr;
 
     mainCount++;
 
@@ -407,12 +407,12 @@ Main::~Main()
     delete printer;
     if ( !--mainCount ) {
 	delete[] butterflyimg;
-	butterflyimg = 0;
+	butterflyimg = nullptr;
 	delete[] logoimg;
-	logoimg = 0;
+	logoimg = nullptr;
 	if ( bouncyLogoCount == 0 ) {
 	    delete logoarr;
-	    logoarr = 0;
+	    logoarr = nullptr;
 	}
     }
 }
@@ -420,10 +420,10 @@ Main::~Main()
 void Main::newView()
 {
     // Open a new view... have it delete when closed.
-    Main *m = new Main(canvas, 0, 0, WDestructiveClose);
+    Main *m = new Main(canvas, nullptr, nullptr, WDestructiveClose);
     tqApp->setMainWidget(m);
     m->show();
-    tqApp->setMainWidget(0);
+    tqApp->setMainWidget(nullptr);
 }
 
 void Main::clear()
@@ -441,7 +441,7 @@ void Main::help()
 		"<li> Press ALT-L for some lines."
 		"<li> Drag the objects around."
 		"<li> Read the code!"
-	    "</ul>", TQMessageBox::Information, 1, 0, 0, this, 0, false );
+	    "</ul>", TQMessageBox::Information, 1, 0, 0, this, nullptr, false );
     about->setButtonText( 1, "Dismiss" );
     about->show();
 }
@@ -709,7 +709,7 @@ void Main::addMesh()
     TQMemArray<NodeItem*> lastRow(cols);
     for ( int j = 0; j < rows; j++ ) {
 	int n = j%2 ? cols-1 : cols;
-	NodeItem *prev = 0;
+	NodeItem *prev = nullptr;
 	for ( int i = 0; i < n; i++ ) {
 	    NodeItem *el = new NodeItem( &canvas );
 	    nodecount++;

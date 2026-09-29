@@ -51,8 +51,8 @@ class TQ_EXPORT TQHButtonGroup : public TQButtonGroup
 {
     TQ_OBJECT
 public:
-    TQHButtonGroup( TQWidget* parent=0, const char* name=0 );
-    TQHButtonGroup( const TQString &title, TQWidget* parent=0, const char* name=0 );
+    TQHButtonGroup( TQWidget* parent=nullptr, const char* name=nullptr );
+    TQHButtonGroup( const TQString &title, TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQHButtonGroup();
 
 private:	// Disabled copy constructor and operator=

@@ -136,9 +136,9 @@ TQStyleControlElementDataPrivate* TQObject::controlElementDataPrivateObject() {
 
 void TQObject::cleanupControlElementData() {
     delete d->controlElementData;
-    d->controlElementData = 0;
+    d->controlElementData = nullptr;
     delete d->controlElementDataPrivate;
-    d->controlElementDataPrivate = 0;
+    d->controlElementDataPrivate = nullptr;
 }
 
 #if defined(TQT_THREAD_SUPPORT)
@@ -266,7 +266,7 @@ class TQSenderObjectList : public TQObjectList, public TQShared
 #endif
 };
 
-TQSenderObjectList::TQSenderObjectList() : currentSender( 0 ) {
+TQSenderObjectList::TQSenderObjectList() : currentSender( nullptr ) {
 #ifdef TQT_THREAD_SUPPORT
 	listMutex = new TQMutex( true );
 #endif
@@ -496,7 +496,7 @@ void *tqt_find_obj_child( TQObject *parent, const char *type, const char *name )
 		return obj;
 	}
     }
-    return 0;
+    return nullptr;
 }
 
 #ifdef TQT_THREAD_SUPPORT
@@ -519,8 +519,8 @@ TQThread* TQObject::contextThreadObject() const
 /*
   Preliminary signal spy
  */
-TQ_EXPORT TQObject* tqt_preliminary_signal_spy = 0;
-static TQObject* tqt_spy_signal_sender = 0;
+TQ_EXPORT TQObject* tqt_preliminary_signal_spy = nullptr;
+static TQObject* tqt_spy_signal_sender = nullptr;
 
 static void tqt_spy_signal( TQObject* sender, int signal, TQUObject* o )
 {
@@ -542,7 +542,7 @@ static void tqt_spy_signal( TQObject* sender, int signal, TQUObject* o )
 	    // protect access to tqt_spy_signal_sender
 	    void * const address = &tqt_spy_signal_sender;
 	    TQMutexLocker locker( tqt_global_mutexpool ?
-				 tqt_global_mutexpool->get( address ) : 0 );
+				 tqt_global_mutexpool->get( address ) : nullptr );
 #endif // TQT_THREAD_SUPPORT
 
 	    TQObject* old_sender = tqt_spy_signal_sender;
@@ -560,19 +560,19 @@ static void tqt_spy_signal( TQObject* sender, int signal, TQUObject* o )
  */
 #endif // TQT_NO_PRELIMINARY_SIGNAL_SPY
 
-static TQObjectList* object_trees = 0;
+static TQObjectList* object_trees = nullptr;
 
 #ifdef TQT_THREAD_SUPPORT
-static TQMutex *obj_trees_mutex = 0;
+static TQMutex *obj_trees_mutex = nullptr;
 #endif
 
 static void cleanup_object_trees()
 {
     delete object_trees;
-    object_trees = 0;
+    object_trees = nullptr;
 #ifdef TQT_THREAD_SUPPORT
     delete obj_trees_mutex;
-    obj_trees_mutex = 0;
+    obj_trees_mutex = nullptr;
 #endif
 }
 
@@ -662,14 +662,14 @@ TQObject::TQObject( TQObject *parent, const char *name )
     blockSig( false ),      			// not blocking signals
     wasDeleted( false ),       			// double-delete catcher
     isTree( false ), 				// no tree yet
-    objname( name ? tqstrdup(name) : 0 ),        // set object name
-    parentObj( 0 ),				// no parent yet. It is set by insertChild()
-    childObjects( 0 ), 				// no children yet
-    connections( 0 ),				// no connections yet
-    senderObjects( 0 ),        			// no signals connected yet
-    eventFilters( 0 ), 				// no filters installed
-    postedEvents( 0 ), 				// no events posted
-    d( 0 )
+    objname( name ? tqstrdup(name) : nullptr ),        // set object name
+    parentObj( nullptr ),				// no parent yet. It is set by insertChild()
+    childObjects( nullptr ), 				// no children yet
+    connections( nullptr ),				// no connections yet
+    senderObjects( nullptr ),        			// no signals connected yet
+    eventFilters( nullptr ), 				// no filters installed
+    postedEvents( nullptr ), 				// no events posted
+    d( nullptr )
 {
     if ( !d ) {
 	d = new TQObjectPrivate(0);
@@ -734,7 +734,7 @@ TQObject::~TQObject()
     if ( objname ) {
 	delete [] (char*)objname;
     }
-    objname = 0;
+    objname = nullptr;
     if ( pendTimer ) {				// might be pending timers
 	qKillTimer( this );
     }
@@ -751,7 +751,7 @@ TQObject::~TQObject()
     TQObject *obj;
     if ( senderObjects ) {			// disconnect from senders
 	TQSenderObjectList *tmp = senderObjects;
-	senderObjects = 0;
+	senderObjects = nullptr;
 	obj = tmp->first();
 	while ( obj ) {				// for all senders...
 	    obj->disconnect( this );
@@ -775,17 +775,17 @@ TQObject::~TQObject()
 	    }
 	}
 	delete connections;
-	connections = 0;
+	connections = nullptr;
     }
     if ( eventFilters ) {
 	delete eventFilters;
-	eventFilters = 0;
+	eventFilters = nullptr;
     }
     if ( childObjects ) {			// delete children objects
 	TQObjectListIt it(*childObjects);
 	while ( (obj=it.current()) ) {
 	    ++it;
-	    obj->parentObj = 0;
+	    obj->parentObj = nullptr;
 	    childObjects->removeRef( obj );
 	    delete obj;
 	}
@@ -890,14 +890,14 @@ bool TQObject::inherits( const char *clname ) const
 void *tqt_inheritedBy( TQMetaObject *superClass, const TQObject *object )
 {
     if (!object)
-	return 0;
+	return nullptr;
     TQMetaObject *mo = object->metaObject();
     while (mo) {
 	if (mo == superClass)
 	    return (void*)object;
 	mo = mo->superClass();
     }
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -939,7 +939,7 @@ void TQObject::setName( const char *name )
 {
     if ( objname )
 	delete [] (char*) objname;
-    objname = name ? tqstrdup(name) : 0;
+    objname = name ? tqstrdup(name) : nullptr;
 }
 
 /*!
@@ -973,7 +973,7 @@ TQObject* TQObject::child( const char *objName, const char *inheritsClass,
 {
     const TQObjectList *list = children();
     if ( !list )
-	return 0;
+	return nullptr;
 
     bool onlyWidgets = ( inheritsClass && qstrcmp( inheritsClass, "TQWidget" ) == 0 );
     TQObjectListIt it( *list );
@@ -1056,7 +1056,7 @@ void destroyDeepCopiedTQUObjectArray(TQUObject* uArray)
 bool TQObject::event( TQEvent *e )
 {
 #if defined(QT_CHECK_NULL)
-    if ( e == 0 ) {
+    if ( !e ) {
 	tqWarning( "TQObject::event: Null events are not permitted" );
     }
 #endif
@@ -1578,12 +1578,12 @@ TQObjectList *TQObject::queryList( const char *inheritsClass,
     if ( regexpMatch && objName ) {		// regexp matching
 	TQRegExp rx(TQString::fromLatin1(objName));
 	objSearch( list, (TQObjectList *)children(), inheritsClass, onlyWidgets,
-		   0, &rx, recursiveSearch );
+		   nullptr, &rx, recursiveSearch );
     } else
 #endif
 	{
 	objSearch( list, (TQObjectList *)children(), inheritsClass, onlyWidgets,
-		   objName, 0, recursiveSearch );
+		   objName, nullptr, recursiveSearch );
     }
     return list;
 }
@@ -1604,7 +1604,7 @@ TQConnectionList *TQObject::receivers( const char* signal ) const
 	    return receivers( metaObject()->findSignal(signal, true ) );
 	}
     }
-    return 0;
+    return nullptr;
 }
 
 /*! \internal
@@ -1632,7 +1632,7 @@ TQConnectionList *TQObject::receivers( int signal ) const
 #endif
     if ( connections && signal >= 0 )
 	return connections->at( signal );
-    return 0;
+    return nullptr;
 }
 
 
@@ -1700,14 +1700,14 @@ void TQObject::removeChild( TQObject *obj )
 #endif // TQT_THREAD_SUPPORT
 
     if ( childObjects && childObjects->removeRef(obj) ) {
-	obj->parentObj = 0;
+	obj->parentObj = nullptr;
 	if ( !obj->wasDeleted ) {
 	    insert_tree( obj );			// it's a root object now
 	    obj->isTree = true;
 	}
 	if ( childObjects->isEmpty() ) {
 	    delete childObjects;		// last child removed
-	    childObjects = 0;			// reset children list
+	    childObjects = nullptr;			// reset children list
 	}
 
 	// remove events must be sent, not posted!!!
@@ -1815,7 +1815,7 @@ void TQObject::removeEventFilter( const TQObject *obj )
     if ( eventFilters && eventFilters->removeRef(obj) ) {
 	if ( eventFilters->isEmpty() ) {	// last event filter removed
 	    delete eventFilters;
-	    eventFilters = 0;			// reset event filter list
+	    eventFilters = nullptr;			// reset event filter list
 	}
 	disconnect( obj,  TQ_SIGNAL(destroyed(TQObject*)),
 		    this, TQ_SLOT(cleanupEventFilter(TQObject*)) );
@@ -1859,12 +1859,12 @@ static bool check_member_code( int code, const TQObject *object,
 static void err_member_notfound( int code, const TQObject *object,
 				 const char *member, const char *func )
 {
-    const char *type = 0;
+    const char *type = nullptr;
     switch ( code ) {
 	case TQ_SLOT_CODE:   type = "slot";   break;
 	case TQ_SIGNAL_CODE: type = "signal"; break;
     }
-    if ( strchr(member,')') == 0 )		// common typing mistake
+    if ( !strchr(member,')') )		// common typing mistake
 	tqWarning( "TQObject::%s: Parentheses expected, %s %s::%s",
 		 func, type, object->className(), member );
     else
@@ -1896,7 +1896,7 @@ static void err_info_about_candidates( int code,
 	while ( (p=newname.find("const char*")) >= 0 ) {
 	    newname.replace(p, 11, "const TQString&");
 	}
-	const TQMetaData *rm = 0;
+	const TQMetaData *rm = nullptr;
 	switch ( code ) {
 	case TQ_SLOT_CODE:
 	    rm = mo->slot( mo->findSlot( newname, true ), true );
@@ -1939,7 +1939,7 @@ const TQObject *TQObject::sender()
 	// protect access to tqt_spy_signal_sender
 	void * const address = &tqt_spy_signal_sender;
 	TQMutexLocker locker( tqt_global_mutexpool ?
-			     tqt_global_mutexpool->get( address ) : 0 );
+			     tqt_global_mutexpool->get( address ) : nullptr );
 #  endif // TQT_THREAD_SUPPORT
 	return tqt_spy_signal_sender;
     }
@@ -1955,7 +1955,7 @@ const TQObject *TQObject::sender()
 
 	 senderObjects->findRef( senderObjects->currentSender ) != -1 )
 	return senderObjects->currentSender;
-    return 0;
+    return nullptr;
 }
 
 
@@ -2129,7 +2129,7 @@ bool TQObject::connect( const TQObject *sender,	const char *signal,
 		       const TQObject *receiver, const char *member )
 {
 #if defined(QT_CHECK_NULL)
-    if ( sender == 0 || receiver == 0 || signal == 0 || member == 0 ) {
+    if ( !sender || !receiver || !signal || !member ) {
 	tqWarning( "TQObject::connect: Cannot connect %s::%s to %s::%s",
 		 sender ? sender->className() : "(null)",
 		 signal ? signal+1 : "(null)",
@@ -2269,7 +2269,7 @@ void TQObject::connectInternal( const TQObject *sender, int signal_index, const 
     }
 
     TQMetaObject *rmeta = r->metaObject();
-    const TQMetaData *rm = 0;
+    const TQMetaData *rm = nullptr;
 
     switch ( membcode ) {			// get receiver member
 	case TQ_SLOT_CODE:
@@ -2386,7 +2386,7 @@ bool TQObject::disconnect( const TQObject *sender,   const char *signal,
 			  const TQObject *receiver, const char *member )
 {
 #if defined(QT_CHECK_NULL)
-    if ( sender == 0 || (receiver == 0 && member != 0) ) {
+    if ( !sender || (!receiver && member) ) {
 	tqWarning( "TQObject::disconnect: Unexpected null parameter" );
 	return false;
     }
@@ -2435,9 +2435,9 @@ bool TQObject::disconnect( const TQObject *sender,   const char *signal,
 	}
     }
 
-    if ( signal == 0 ) {			// any/all signals
+    if ( !signal ) {			// any/all signals
 	if ( disconnectInternal( s, -1, r, membcode, member_index ) )
-	    s->disconnectNotify( 0 );
+	    s->disconnectNotify( nullptr );
 	else
 	    return false;
     } else {					// specific signal
@@ -2506,7 +2506,7 @@ bool TQObject::disconnectInternal( const TQObject *sender, int signal_index,
 		continue;
 	    c = clist->first();
 	    while ( c ) {			// for all receivers...
-		if ( r == 0 ) {			// remove all receivers
+		if ( !r ) {			// remove all receivers
 #ifdef TQT_THREAD_SUPPORT
 		    if (c->object()->senderObjects) c->object()->senderObjects->listMutex->lock();
 #endif // TQT_THREAD_SUPPORT
@@ -2533,8 +2533,8 @@ bool TQObject::disconnectInternal( const TQObject *sender, int signal_index,
 		    c = clist->next();
 		}
 	    }
-	    if ( r == 0 )			// disconnect all receivers
-		s->connections->insert( i, 0 );
+	    if ( !r )			// disconnect all receivers
+		s->connections->insert( i, nullptr );
 	}
     } else {
 	clist = s->connections->at( signal_index );
@@ -2543,7 +2543,7 @@ bool TQObject::disconnectInternal( const TQObject *sender, int signal_index,
 
 	c = clist->first();
 	while ( c ) {				// for all receivers...
-	    if ( r == 0 ) {			// remove all receivers
+	    if ( !r ) {			// remove all receivers
 #ifdef TQT_THREAD_SUPPORT
 		    if (c->object()->senderObjects) c->object()->senderObjects->listMutex->lock();
 #endif // TQT_THREAD_SUPPORT
@@ -2570,8 +2570,8 @@ bool TQObject::disconnectInternal( const TQObject *sender, int signal_index,
 		c = clist->next();
 	    }
 	}
-	if ( r == 0 ) {				// disconnect all receivers
-	    s->connections->insert( signal_index, 0 );
+	if ( !r ) {				// disconnect all receivers
+	    s->connections->insert( signal_index, nullptr );
 	}
     }
     return success;
@@ -2667,7 +2667,7 @@ static TQMetaObjectCleanUp cleanUp_TQt = TQMetaObjectCleanUp( "TQObject", &TQObj
 
 TQMetaObject* TQObject::staticTQtMetaObject()
 {
-    static TQMetaObject* qtMetaObject = 0;
+    static TQMetaObject* qtMetaObject = nullptr;
     if ( qtMetaObject )
 	return qtMetaObject;
 
@@ -2733,14 +2733,14 @@ TQMetaObject* TQObject::staticTQtMetaObject()
     };
 #endif
 
-    qtMetaObject = new TQMetaObject( "TQt", 0,
-			  0, 0,
-			  0, 0,
+    qtMetaObject = new TQMetaObject( "TQt", nullptr,
+			  nullptr, 0,
+			  nullptr, 0,
 #ifndef TQT_NO_PROPERTIES
-			  0, 0,
+			  nullptr, 0,
 			  enum_tbl, 5,
 #endif
-			  0, 0 );
+			  nullptr, 0 );
     cleanUp_TQt.setMetaObject( qtMetaObject );
 
     return qtMetaObject;
@@ -2800,7 +2800,7 @@ void TQObject::activate_signal( TQConnectionList *clist, TQUObject *o )
 
     TQObject *object;
     TQSenderObjectList* sol;
-    TQObject* oldSender = 0;
+    TQObject* oldSender = nullptr;
     TQConnection *c;
     if ( clist->count() == 1 ) { // save iterator
 	c = clist->first();
@@ -2872,7 +2872,7 @@ void TQObject::activate_signal( TQConnectionList *clist, TQUObject *o )
 	if (sol) sol->listMutex->unlock();
 #endif // TQT_THREAD_SUPPORT
     } else {
-	TQConnection *cd = 0;
+	TQConnection *cd = nullptr;
 	TQConnectionListIt it(*clist);
 	while ( (c=it.current()) ) {
 	    ++it;
@@ -3249,7 +3249,7 @@ TQObjectUserData* TQObject::userData( uint id ) const
 {
     if ( d && id < d->size() )
 	return d->at( id );
-    return 0;
+    return nullptr;
 }
 
 #endif // TQT_NO_USERDATA

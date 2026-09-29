@@ -87,7 +87,7 @@
 static TQ_UINT16 id; // ### seeded started by now()
 
 
-static TQDateTime * originOfTime = 0;
+static TQDateTime * originOfTime = nullptr;
 
 static TQCleanupHandler<TQDateTime> qdns_cleanup_time;
 
@@ -107,8 +107,8 @@ static TQ_UINT32 now()
 #else
 #endif
 
-static TQPtrList<TQHostAddress> * ns = 0;
-static TQStrList * domains = 0;
+static TQPtrList<TQHostAddress> * ns = nullptr;
+static TQStrList * domains = nullptr;
 static bool ipv6support = false;
 
 #if defined(Q_MODERN_RES_API)
@@ -135,7 +135,7 @@ static int qdns_res_init()
 
 class TQDnsPrivate {
 public:
-    TQDnsPrivate() : queryTimer( 0 ), noNames(false)
+    TQDnsPrivate() : queryTimer( nullptr ), noNames(false)
     {
 #if defined(Q_DNS_SYNCHRONOUS)
 #if defined(Q_OS_UNIX)
@@ -213,7 +213,7 @@ public:
 
     void sweep( TQ_UINT32 thisSweep );
 
-    bool isEmpty() const { return rrs == 0 || rrs->isEmpty(); }
+    bool isEmpty() const { return !rrs || rrs->isEmpty(); }
 
     TQString name() const { return l; }
 
@@ -280,7 +280,7 @@ private:
 
 
 TQDnsRR::TQDnsRR( const TQString & label )
-    : domain( 0 ), t( TQDns::None ),
+    : domain( nullptr ), t( TQDns::None ),
       nxdomain( false ), current( false ),
       expireTime( 0 ), deleteTime( 0 ),
       priority( 0 ), weight( 0 ), port( 0 )
@@ -301,7 +301,7 @@ TQDnsAnswer::TQDnsAnswer( TQDnsQuery * query_ )
 {
     ok = true;
 
-    answer = 0;
+    answer = nullptr;
     size = 0;
     query = query_;
     pp = 0;
@@ -310,7 +310,7 @@ TQDnsAnswer::TQDnsAnswer( TQDnsQuery * query_ )
     next = size;
     ttl = 0;
     label = TQString::null;
-    rr = 0;
+    rr = nullptr;
 
     TQDnsRR * newrr = new TQDnsRR( query->l );
     newrr->t = query->t;
@@ -336,7 +336,7 @@ TQDnsAnswer::TQDnsAnswer( const TQByteArray& answer_,
     next = size;
     ttl = 0;
     label = TQString::null;
-    rr = 0;
+    rr = nullptr;
 }
 
 
@@ -345,7 +345,7 @@ TQDnsAnswer::~TQDnsAnswer()
     if ( !ok && rrs ) {
 	TQPtrListIterator<TQDnsRR> it( *rrs );
 	TQDnsRR * tmprr;
-	while( (tmprr=it.current()) != 0 ) {
+	while( (tmprr=it.current()) ) {
 	    ++it;
 	    tmprr->t = TQDns::None; // will be deleted soonish
 	}
@@ -701,7 +701,7 @@ void TQDnsAnswer::parse()
 #endif
 	} else {
             next = pp + rdlength;
-	    rr = 0;
+	    rr = nullptr;
 	    switch( type ) {
 	    case 1:
 		parseA();
@@ -767,24 +767,24 @@ void TQDnsAnswer::parse()
     rrs->first();
     TQDict<void> used( 17 );
     used.setAutoDelete( false );
-    while( (rr=rrs->current()) != 0 ) {
+    while( (rr=rrs->current()) ) {
 	rrs->next();
 	if ( rr->target.length() && rr->deleteTime > 0 && rr->current )
 	    used.insert( rr->target, (void*)42 );
 	if ( ( rr->t == TQDns::A || rr->t == TQDns::Aaaa ) &&
-	     used.find( rr->domain->name() ) != 0 )
+	     used.find( rr->domain->name() ) )
 	    rr->deleteTime = rr->expireTime;
     }
 
     // next, for each RR, delete any older RRs that are equal to it
     rrs->first();
-    while( (rr=rrs->current()) != 0 ) {
+    while( (rr=rrs->current()) ) {
 	rrs->next();
 	if ( rr && rr->domain && rr->domain->rrs ) {
 	    TQPtrList<TQDnsRR> * drrs = rr->domain->rrs;
 	    drrs->first();
 	    TQDnsRR * older;
-	    while( (older=drrs->current()) != 0 ) {
+	    while( (older=drrs->current()) ) {
 		if ( older != rr &&
 		     older->t == rr->t &&
 		     older->nxdomain == rr->nxdomain &&
@@ -837,9 +837,9 @@ void TQDnsAnswer::notify()
     TQPtrDictIterator<void> it( *query->dns );
     TQDns * dns;
     it.toFirst();
-    while( (dns=(TQDns*)(it.current())) != 0 ) {
+    while( (dns=(TQDns*)(it.current())) ) {
 	++it;
-	if ( notified.find( (void*)dns ) == 0 ) {
+	if ( !notified.find( (void*)dns ) ) {
 	    notified.insert( (void*)dns, (void*)42 );
 	    if ( rrs->count() == 0 ) {
 #if defined(TQDNS_DEBUG)
@@ -898,12 +898,12 @@ public:
 
 
 
-static TQDnsManager * globalManager = 0;
+static TQDnsManager * globalManager = nullptr;
 
 static void cleanupDns()
 {
     delete globalManager;
-    globalManager = 0;
+    globalManager = nullptr;
 }
 
 TQDnsManager * TQDnsManager::manager()
@@ -977,9 +977,9 @@ TQDnsManager::TQDnsManager()
 
     ::ns->first();
     TQHostAddress * h;
-    while( (h=::ns->current()) != 0 ) {
+    while( (h=::ns->current()) ) {
 	ns->first();
-	while( ns->current() != 0 && !(*ns->current() == *h) )
+	while( ns->current() && !(*ns->current() == *h) )
 	    ns->next();
 	if ( !ns->current() ) {
 	    ns->append( new TQHostAddress(*h) );
@@ -1000,9 +1000,9 @@ TQDnsManager::TQDnsManager()
 
     ::domains->first();
     const char * s;
-    while( (s=::domains->current()) != 0 ) {
+    while( (s=::domains->current()) ) {
 	domains->first();
-	while( domains->current() != 0 && qstrcmp( domains->current(), s ) )
+	while( domains->current() && qstrcmp( domains->current(), s ) )
 	    domains->next();
 	if ( !domains->current() ) {
 	    domains->append( s );
@@ -1024,7 +1024,7 @@ TQDnsManager::TQDnsManager()
 TQDnsManager::~TQDnsManager()
 {
     if ( globalManager )
-	globalManager = 0;
+	globalManager = nullptr;
     queries.setAutoDelete( true );
     cache.setAutoDelete( true );
     delete ipv4Socket;
@@ -1046,7 +1046,7 @@ void TQDnsManager::cleanCache()
 	   thisSweep, lastSweep );
 #endif
 
-    while( (d=it.current()) != 0 ) {
+    while( (d=it.current()) ) {
 	++it;
 	d->sweep( thisSweep ); // after this, d may be empty
 	if ( !again )
@@ -1061,7 +1061,7 @@ void TQDnsManager::cleanCache()
 void TQDnsManager::retransmit()
 {
     const TQObject * o = sender();
-    if ( o == 0 || globalManager == 0 || this != globalManager )
+    if ( !o || !globalManager || this != globalManager )
 	return;
     uint q = 0;
     while( q < queries.size() && queries[q] != o )
@@ -1139,7 +1139,7 @@ void TQDnsManager::transmitQuery( TQDnsQuery * query_ )
 	return;
 
     uint i = 0;
-    while( i < queries.size() && queries[i] != 0 )
+    while( i < queries.size() && queries[i] )
 	i++;
     if ( i == queries.size() )
 	queries.resize( i+1 );
@@ -1160,7 +1160,7 @@ void TQDnsManager::transmitQuery( int i )
 	TQDnsAnswer answer( q );
 	answer.notify();
 
-        if (globalManager == 0)
+        if (!globalManager)
             return;
 
 	// and then get rid of the query
@@ -1288,7 +1288,7 @@ void TQDnsManager::transmitQuery( int i )
 	// name servers too.
 	p[2] = 0;
 	TQHostAddress * server;
-	while( (server=ns->next()) != 0 ) {
+	while( (server=ns->next()) ) {
 	    if (server->isIPv4Address())
 		ipv4Socket->writeBlock( p.data(), pp, *server, 53 );
 #if !defined (TQT_NO_IPV6)
@@ -1334,14 +1334,14 @@ TQDnsDomain * TQDnsManager::domain( const TQString & label )
 TQDnsDomain::TQDnsDomain( const TQString & label )
 {
     l = label;
-    rrs = 0;
+    rrs = nullptr;
 }
 
 
 TQDnsDomain::~TQDnsDomain()
 {
     delete rrs;
-    rrs = 0;
+    rrs = nullptr;
 }
 
 
@@ -1426,7 +1426,7 @@ TQPtrList<TQDnsRR> * TQDnsDomain::cached( const TQDns * r )
 	    d->rrs->first();
 	TQDnsRR * rr;
 	bool answer = false;
-	while( d->rrs && (rr=d->rrs->current()) != 0 ) {
+	while( d->rrs && (rr=d->rrs->current()) ) {
 	    if ( rr->t == TQDns::Cname && r->recordType() != TQDns::Cname &&
 		 !rr->nxdomain && cnamecount < 16 ) {
 		// cname.  if the code is ugly, that may just
@@ -1504,7 +1504,7 @@ TQPtrList<TQDnsRR> * TQDnsDomain::cached( const TQDns * r )
 	    // we need to transmit a query.
 	    uint q = 0;
 	    while ( q < m->queries.size() &&
-		    ( m->queries[q] == 0 ||
+		    ( !m->queries[q] ||
 		      m->queries[q]->t != r->recordType() ||
 		      m->queries[q]->l != s ) )
 		q++;
@@ -1541,7 +1541,7 @@ void TQDnsDomain::sweep( TQ_UINT32 thisSweep )
 
     TQDnsRR * rr;
     rrs->first();
-    while( (rr=rrs->current()) != 0 ) {
+    while( (rr=rrs->current()) ) {
 	if ( !rr->deleteTime )
 	    rr->deleteTime = thisSweep; // will hit next time around
 
@@ -1562,7 +1562,7 @@ void TQDnsDomain::sweep( TQ_UINT32 thisSweep )
 
     if ( rrs->isEmpty() ) {
 	delete rrs;
-	rrs = 0;
+	rrs = nullptr;
     }
 }
 
@@ -1725,7 +1725,7 @@ TQDns::~TQDns()
     }
 
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 
@@ -1764,7 +1764,7 @@ void TQDns::setLabel( const TQString & label )
 	    (void)TQDnsManager::manager(); // create a TQDnsManager, if it is not already there
 	    TQStrListIterator it( *domains );
 	    const char * dom;
-	    while( (dom=it.current()) != 0 ) {
+	    while( (dom=it.current()) ) {
 		++it;
 		n.append( l.lower() + "." + dom );
 	    }
@@ -1984,7 +1984,7 @@ bool TQDns::isWorking() const
 
     TQPtrList<TQDnsRR> * ll = TQDnsDomain::cached( this );
     TQ_LONG queries = n.count();
-    while( ll->current() != 0 ) {
+    while( ll->current() ) {
 	if ( ll->current()->nxdomain ) {
 	    queries--;
 	} else {
@@ -2036,7 +2036,7 @@ TQValueList<TQHostAddress> TQDns::addresses() const
     TQPtrList<TQDnsRR> * cached = TQDnsDomain::cached( this );
 
     TQDnsRR * rr;
-    while( (rr=cached->current()) != 0 ) {
+    while( (rr=cached->current()) ) {
 	if ( rr->current && !rr->nxdomain )
 	    result.append( rr->address );
 	cached->next();
@@ -2090,7 +2090,7 @@ TQValueList<TQDns::MailServer> TQDns::mailServers() const
     TQPtrList<TQDnsRR> * cached = TQDnsDomain::cached( this );
 
     TQDnsRR * rr;
-    while( (rr=cached->current()) != 0 ) {
+    while( (rr=cached->current()) ) {
 	if ( rr->current && !rr->nxdomain ) {
 	    MailServer ms( rr->target, rr->priority );
 	    result.append( ms );
@@ -2147,7 +2147,7 @@ TQValueList<TQDns::Server> TQDns::servers() const
     TQPtrList<TQDnsRR> * cached = TQDnsDomain::cached( this );
 
     TQDnsRR * rr;
-    while( (rr=cached->current()) != 0 ) {
+    while( (rr=cached->current()) ) {
 	if ( rr->current && !rr->nxdomain ) {
 	    Server s( rr->target, rr->priority, rr->weight, rr->port );
 	    result.append( s );
@@ -2186,7 +2186,7 @@ TQStringList TQDns::hostNames() const
     TQPtrList<TQDnsRR> * cached = TQDnsDomain::cached( this );
 
     TQDnsRR * rr;
-    while( (rr=cached->current()) != 0 ) {
+    while( (rr=cached->current()) ) {
 	if ( rr->current && !rr->nxdomain ) {
 	    TQString str( rr->target );
 	    result.append( str );
@@ -2224,7 +2224,7 @@ TQStringList TQDns::texts() const
     TQPtrList<TQDnsRR> * cached = TQDnsDomain::cached( this );
 
     TQDnsRR * rr;
-    while( (rr=cached->current()) != 0 ) {
+    while( (rr=cached->current()) ) {
 	if ( rr->current && !rr->nxdomain ) {
 	    TQString str( rr->text );
 	    result.append( str );
@@ -2262,7 +2262,7 @@ TQString TQDns::canonicalName() const
     that->t = oldType;
 
     TQDnsRR * rr;
-    while( (rr=cached->current()) != 0 ) {
+    while( (rr=cached->current()) ) {
 	if ( rr->current && !rr->nxdomain && rr->domain ) {
 	    delete cached;
 	    return rr->target;

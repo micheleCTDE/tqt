@@ -42,7 +42,7 @@
 #include <ntqsettings.h>
 #include <ntqxml.h>
 
-static Config *static_configuration = 0;
+static Config *static_configuration = nullptr;
 
 inline TQString getVersionString()
 {

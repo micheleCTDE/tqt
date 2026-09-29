@@ -71,7 +71,7 @@ public:
 	Any	= Move|Resize
     };
 
-    TQWidgetResizeHandler( TQWidget *parent, TQWidget *cw = 0, const char *name = 0 );
+    TQWidgetResizeHandler( TQWidget *parent, TQWidget *cw = nullptr, const char *name = nullptr );
     void setActive( bool b ) { setActive( Any, b ); }
     void setActive( Action ac, bool b );
     bool isActive() const { return isActive( Any ); }

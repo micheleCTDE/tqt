@@ -110,8 +110,8 @@ private:
 class TQ_EXPORT_SQLDRIVER_ODBC TQODBCDriver : public TQSqlDriver
 {
 public:
-    TQODBCDriver( TQObject * parent=0, const char * name=0 );
-    TQODBCDriver( SQLHANDLE env, SQLHANDLE con, TQObject * parent=0, const char * name=0 );
+    TQODBCDriver( TQObject * parent=nullptr, const char * name=nullptr );
+    TQODBCDriver( SQLHANDLE env, SQLHANDLE con, TQObject * parent=nullptr, const char * name=nullptr );
     ~TQODBCDriver();
     bool		hasFeature( DriverFeature f ) const;
     bool		open( const TQString & db,

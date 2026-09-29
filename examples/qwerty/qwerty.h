@@ -19,7 +19,7 @@ class Editor : public TQWidget
 {
     TQ_OBJECT
 public:
-    Editor( TQWidget *parent=0, const char *name="qwerty" );
+    Editor( TQWidget *parent=nullptr, const char *name="qwerty" );
    ~Editor();
 
     void load( const TQString& fileName, int code=-1 );

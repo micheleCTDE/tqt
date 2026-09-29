@@ -52,7 +52,7 @@ private:
     TQPluginManager<ImportFilterInterface> * importFiltersManager;
 };
 
-Conv2ui::Conv2ui() : importFiltersManager( 0 )
+Conv2ui::Conv2ui() : importFiltersManager( nullptr )
 {
     reinit();
 }
@@ -90,7 +90,7 @@ bool Conv2ui::convert( const TQString & filename, const TQDir & dest )
 
     for ( TQStringList::Iterator it = lst.begin(); it != lst.end(); ++it ) {
 
-	ImportFilterInterface * interface = 0;
+	ImportFilterInterface * interface = nullptr;
 	importFiltersManager->queryInterface( *it, &interface );
 
 	if ( !interface ) continue;
@@ -114,7 +114,7 @@ bool Conv2ui::convert( const TQString & filename, const TQDir & dest )
 TQStringList Conv2ui::featureList()
 {
     if ( !importFiltersManager ) {
-	return 0;
+	return nullptr;
     }
     return importFiltersManager->featureList();
 }

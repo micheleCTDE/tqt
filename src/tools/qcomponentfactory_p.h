@@ -62,7 +62,7 @@
 class TQ_EXPORT TQComponentFactory
 {
 public:
-    static TQRESULT createInstance( const TQString &cid, const TQUuid &iid, TQUnknownInterface** instance, TQUnknownInterface *outer = 0 );
+    static TQRESULT createInstance( const TQString &cid, const TQUuid &iid, TQUnknownInterface** instance, TQUnknownInterface *outer = nullptr );
     static TQRESULT registerServer( const TQString &filename );
     static TQRESULT unregisterServer( const TQString &filename );
 

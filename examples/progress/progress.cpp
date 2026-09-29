@@ -139,7 +139,7 @@ class CPUWaster : public TQWidget
 
 public:
     CPUWaster() :
-	pb(0)
+	pb(nullptr)
     {
 	menubar = new TQMenuBar( this, "menu" );
 	TQ_CHECK_PTR( menubar );
@@ -246,7 +246,7 @@ private:
 	    enableDrawingItems(true);
 	    killTimers();
 	    delete pb;
-	    pb = 0;
+	    pb = nullptr;
 	}
     }
 

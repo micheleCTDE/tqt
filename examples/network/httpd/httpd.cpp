@@ -23,7 +23,7 @@ class HttpDaemon : public TQServerSocket
 {
     TQ_OBJECT
 public:
-    HttpDaemon( TQObject* parent=0 ) :
+    HttpDaemon( TQObject* parent=nullptr ) :
 	TQServerSocket(8080,1,parent)
     {
 	if ( !ok() ) {

@@ -60,7 +60,7 @@ class AssistantSocket : public TQSocket
 {
     TQ_OBJECT
 public:
-    AssistantSocket( int sock, TQObject *parent = 0 );
+    AssistantSocket( int sock, TQObject *parent = nullptr );
     ~AssistantSocket() {}
 
 signals:
@@ -76,7 +76,7 @@ class AssistantServer : public TQServerSocket
 {
     TQ_OBJECT
 public:
-    AssistantServer( TQObject* parent = 0 );
+    AssistantServer( TQObject* parent = nullptr );
     void newConnection( int socket );
     TQ_UINT16 getPort() const;
 
@@ -157,7 +157,7 @@ int main( int argc, char ** argv )
     TQApplication a(argc, argv, withGUI);
 
     TQString resourceDir;
-    AssistantServer *as = 0;
+    AssistantServer *as = nullptr;
     TQStringList catlist;
     TQString file, profileName, aDocPath;
     bool server = false;
@@ -297,7 +297,7 @@ int main( int argc, char ** argv )
     a.installTranslator( &qtTranslator );
 
 
-    Config *conf = 0;
+    Config *conf = nullptr;
     if (configLoaded)
         conf = Config::configuration();
     else

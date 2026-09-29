@@ -1628,7 +1628,7 @@ void TQWindowsStyle::drawComplexControl( ComplexControl ctrl, TQPainter *p,
 		}
 		p->setPen( cg.text() );
 
-		static TQBitmap *verticalLine = 0, *horizontalLine = 0;
+		static TQBitmap *verticalLine = nullptr, *horizontalLine = 0;
 		static TQCleanupHandler<TQBitmap> qlv_cleanup_bitmap;
 		if ( !verticalLine ) {
 		    // make 128*1 and 1*128 bitmaps that can be used for

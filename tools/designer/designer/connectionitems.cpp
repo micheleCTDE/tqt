@@ -86,11 +86,11 @@ static const char* const ignore_slots[] = {
     "init()",
     "destroy()",
     "deleteLater()",
-    0
+    nullptr
 };
 
 ConnectionItem::ConnectionItem( TQTable *table, FormWindow *fw )
-    : TQComboTableItem( table, TQStringList(), false ), formWindow( fw ), conn( 0 )
+    : TQComboTableItem( table, TQStringList(), false ), formWindow( fw ), conn( nullptr )
 {
     setReplaceable( false );
 }
@@ -393,7 +393,7 @@ SlotItem::SlotItem( TQTable *table, FormWindow *fw )
     lst.sort();
     setStringList( lst );
 
-    lastReceiver = 0;
+    lastReceiver = nullptr;
     lastSignal = "<No Signal>";
 }
 

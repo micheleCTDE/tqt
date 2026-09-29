@@ -147,7 +147,7 @@ FormWindow::FormWindow( FormFile *f, MainWindow *mw, TQWidget *parent, const cha
 }
 
 FormWindow::FormWindow( FormFile *f, TQWidget *parent, const char *name )
-    : TQWidget( parent, name, WDestructiveClose ), mainwindow( 0 ),
+    : TQWidget( parent, name, WDestructiveClose ), mainwindow( nullptr ),
       commands( 100 ), pixInline( true )
 {
     ff = f;
@@ -159,19 +159,19 @@ void FormWindow::init()
     fake = qstrcmp( name(), "qt_fakewindow" ) == 0;
     MetaDataBase::addEntry( this );
     ff->setFormWindow( this );
-    iface = 0;
-    proj = 0;
-    propertyWidget = 0;
+    iface = nullptr;
+    proj = nullptr;
+    propertyWidget = nullptr;
     toolFixed = false;
     checkedSelectionsForMove = false;
-    mContainer = 0;
-    startWidget = endWidget = 0;
+    mContainer = nullptr;
+    startWidget = endWidget = nullptr;
     currTool = POINTER_TOOL;
-    unclippedPainter = 0;
+    unclippedPainter = nullptr;
     widgetPressed = false;
     drawRubber = false;
     setFocusPolicy( ClickFocus );
-    sizePreviewLabel = 0;
+    sizePreviewLabel = nullptr;
     checkSelectionsTimer = new TQTimer( this, "checkSelectionsTimer" );
     connect( checkSelectionsTimer, TQ_SIGNAL( timeout() ),
 	     this, TQ_SLOT( invalidCheckedSelections() ) );
@@ -187,7 +187,7 @@ void FormWindow::init()
     windowsRepaintWorkaroundTimer = new TQTimer( this );
     connect( windowsRepaintWorkaroundTimer, TQ_SIGNAL( timeout() ),
 	     this, TQ_SLOT( windowsRepaintWorkaroundTimerTimeout() ) );
-    insertParent = 0;
+    insertParent = nullptr;
     connect( &commands, TQ_SIGNAL( undoRedoChanged( bool, bool, const TQString &, const TQString & ) ),
 	     this, TQ_SIGNAL( undoRedoChanged( bool, bool, const TQString &, const TQString & ) ) );
     propShowBlocked = false;
@@ -196,12 +196,12 @@ void FormWindow::init()
 
     connect( &commands, TQ_SIGNAL( modificationChanged( bool ) ),
 	     this, TQ_SLOT( modificationChanged( bool ) ) );
-    buffer = 0;
+    buffer = nullptr;
 
     TQWidget *w = WidgetFactory::create( WidgetDatabase::idFromClassName( "TQFrame" ), this );
     setMainContainer( w );
     propertyWidget = w;
-    targetContainer = 0;
+    targetContainer = nullptr;
     hadOwnPalette = false;
 
     defSpacing = BOXLAYOUT_DEFAULT_SPACING;
@@ -234,11 +234,11 @@ void FormWindow::initSlots()
 FormWindow::~FormWindow()
 {
     if ( MainWindow::self && MainWindow::self->objectHierarchy()->formWindow() == this )
-	MainWindow::self->objectHierarchy()->setFormWindow( 0, 0 );
+	MainWindow::self->objectHierarchy()->setFormWindow( nullptr, nullptr );
 
     MetaDataBase::clear( this );
     if ( ff )
-	ff->setFormWindow( 0 );
+	ff->setFormWindow( nullptr );
     delete iface;
 }
 
@@ -309,7 +309,7 @@ void FormWindow::endUnclippedPainter()
     if ( unclippedPainter )
 	unclippedPainter->end();
     delete unclippedPainter;
-    unclippedPainter = 0;
+    unclippedPainter = nullptr;
 }
 
 TQPoint FormWindow::gridPoint( const TQPoint &p )
@@ -365,7 +365,7 @@ void FormWindow::insertWidget()
     }
 
 
-    TQWidget *w = WidgetFactory::create( currTool, insertParent, 0, true, &currRect, orient );
+    TQWidget *w = WidgetFactory::create( currTool, insertParent, nullptr, true, &currRect, orient );
     if ( !w )
 	return;
 
@@ -832,7 +832,7 @@ void FormWindow::handleMouseMove( TQMouseEvent *e, TQWidget *w )
 			targetContainer->setPalette( restorePalette );
 		    else
 			targetContainer->unsetPalette();
-		    targetContainer = 0;
+		    targetContainer = nullptr;
 		}
 
 		// finally move the selected widgets and show/update preview label
@@ -890,7 +890,7 @@ void FormWindow::handleMouseMove( TQMouseEvent *e, TQWidget *w )
 	if ( wid && canBeBuddy( wid ) && wid->isVisibleTo( this ) )
 	    newendWidget = wid;
 	else
-	    newendWidget = 0;
+	    newendWidget = nullptr;
 	if ( ::tqt_cast<TQLayoutWidget*>(newendWidget) || ::tqt_cast<Spacer*>(newendWidget) )
 	    newendWidget = (TQWidget*)endWidget;
 	drawRecRect = newendWidget != endWidget;
@@ -1056,7 +1056,7 @@ void FormWindow::handleMouseRelease( TQMouseEvent *e, TQWidget *w )
 	}
 	if ( !toolFixed )
 	    mainwindow->resetTool();
-	startWidget = endWidget = 0;
+	startWidget = endWidget = nullptr;
 	mainWindow()->statusBar()->clear();
 	break;
     case ORDER_TOOL:
@@ -1087,9 +1087,9 @@ void FormWindow::handleMouseRelease( TQMouseEvent *e, TQWidget *w )
     }
     widgetPressed = false;
     drawRubber = false;
-    insertParent = 0;
+    insertParent = nullptr;
     delete buffer;
-    buffer = 0;
+    buffer = nullptr;
 }
 
 void FormWindow::handleKeyPress( TQKeyEvent *e, TQWidget *w )
@@ -1154,7 +1154,7 @@ void FormWindow::handleKeyPress( TQKeyEvent *e, TQWidget *w )
 	}
 	if ( !widgets.isEmpty() ) {
 	    MoveCommand *cmd = new MoveCommand( tr( "Move" ), this,
-						widgets, oldPos, newPos, 0, 0 );
+						widgets, oldPos, newPos, nullptr, nullptr );
 	    commandHistory()->addCommand( cmd, true );
 	    cmd->execute();
 	}
@@ -1235,7 +1235,7 @@ void FormWindow::selectWidget( TQObject *o, bool select )
     } else {
 	WidgetSelection *s = usedSelections.find( w );
 	if ( s )
-	    s->setWidget( 0 );
+	    s->setWidget( nullptr );
 	TQObject *opw = propertyWidget;
 	if ( !usedSelections.isEmpty() )
 	    propertyWidget = TQPtrDictIterator<WidgetSelection>( usedSelections ).current()->widget();
@@ -1283,7 +1283,7 @@ void FormWindow::clearSelection( bool changePropertyDisplay )
 {
     TQPtrDictIterator<WidgetSelection> it( usedSelections );
     for ( ; it.current(); ++it )
-	it.current()->setWidget( 0, false );
+	it.current()->setWidget( nullptr, false );
 
     usedSelections.clear();
     if ( changePropertyDisplay ) {
@@ -1385,7 +1385,7 @@ void FormWindow::selectWidgets()
 bool FormWindow::isWidgetSelected( TQObject *w )
 {
     if ( w->isWidgetType() )
-	return usedSelections.find( (TQWidget*)w ) != 0;
+	return usedSelections.find( (TQWidget*)w );
     return false; // #### do stuff for TQObjects
 }
 
@@ -1451,18 +1451,18 @@ void FormWindow::checkSelectionsForMove( TQWidget *w )
 {
     checkedSelectionsForMove = true;
 
-    TQObjectList *l = w->parentWidget()->queryList( "TQWidget", 0, false, false );
+    TQObjectList *l = w->parentWidget()->queryList( "TQWidget", nullptr, false, false );
     moving.clear();
     if ( l ) {
 	TQPtrDictIterator<WidgetSelection> it( usedSelections );
 	WidgetSelection *sel;
-	while ( ( sel = it.current() ) != 0 ) {
+	while ( ( sel = it.current() ) ) {
 	    if ( it.current()->widget() == mainContainer() )
 		continue;
 	    ++it;
 	    if ( l->find( sel->widget() ) == -1 ) {
 		if ( WidgetFactory::layoutType( w ) == WidgetFactory::NoLayout )
-		    sel->setWidget( 0 );
+		    sel->setWidget( nullptr );
 	    } else {
 		if ( WidgetFactory::layoutType( sel->widget()->parentWidget() ) == WidgetFactory::NoLayout ) {
 		    moving.insert( sel->widget(), sel->widget()->pos() );
@@ -1482,7 +1482,7 @@ void FormWindow::deleteWidgets()
     TQWidgetList widgets;
     TQPtrDictIterator<WidgetSelection> it( usedSelections );
     for ( ; it.current(); ++it ) {
-	TQWidget *tb = 0;
+	TQWidget *tb = nullptr;
 	if ( !( tb = mainWindow()->isAToolBarChild( it.current()->widget() ) ) )
 	     widgets.append( it.current()->widget() );
 	else
@@ -1630,7 +1630,7 @@ TQPtrDict<TQWidget> *FormWindow::widgets()
 TQWidget *FormWindow::designerWidget( TQObject *o ) const
 {
     if ( !o || !o->isWidgetType() )
-	return 0;
+	return nullptr;
     TQWidget *w = (TQWidget*)o;
     while ( ( w && !isMainContainer( w ) && !insertedWidgets[ (void*)w ] ) || isCentralWidget( w ) )
 	w = (TQWidget*)w->parent();
@@ -1716,12 +1716,12 @@ void FormWindow::currentToolChanged()
 	break;
     }
 
-    startWidget = endWidget = 0;
+    startWidget = endWidget = nullptr;
     widgetPressed = false;
     drawRubber = false;
-    insertParent = 0;
+    insertParent = nullptr;
     delete buffer;
-    buffer = 0;
+    buffer = nullptr;
 
     currTool = t;
 
@@ -1999,7 +1999,7 @@ void FormWindow::layoutHorizontal()
 {
     TQWidgetList widgets( selectedWidgets() );
     LayoutHorizontalCommand *cmd = new LayoutHorizontalCommand( tr( "Lay out horizontally" ),
-								this, mainContainer(), 0, widgets );
+								this, mainContainer(), nullptr, widgets );
     clearSelection( false );
     commandHistory()->addCommand( cmd );
     cmd->execute();
@@ -2009,7 +2009,7 @@ void FormWindow::layoutVertical()
 {
     TQWidgetList widgets( selectedWidgets() );
     LayoutVerticalCommand *cmd = new LayoutVerticalCommand( tr( "Lay out vertically" ),
-							    this, mainContainer(), 0, widgets );
+							    this, mainContainer(), nullptr, widgets );
     clearSelection( false );
     commandHistory()->addCommand( cmd );
     cmd->execute();
@@ -2019,7 +2019,7 @@ void FormWindow::layoutHorizontalSplit()
 {
     TQWidgetList widgets( selectedWidgets() );
     LayoutHorizontalSplitCommand *cmd = new LayoutHorizontalSplitCommand( tr( "Lay out horizontally (in splitter)" ),
-									  this, mainContainer(), 0, widgets );
+									  this, mainContainer(), nullptr, widgets );
     clearSelection( false );
     commandHistory()->addCommand( cmd );
     cmd->execute();
@@ -2029,7 +2029,7 @@ void FormWindow::layoutVerticalSplit()
 {
     TQWidgetList widgets( selectedWidgets() );
     LayoutVerticalSplitCommand *cmd = new LayoutVerticalSplitCommand( tr( "Lay out vertically (in splitter)" ),
-								      this, mainContainer(), 0, widgets );
+								      this, mainContainer(), nullptr, widgets );
     clearSelection( false );
     commandHistory()->addCommand( cmd );
     cmd->execute();
@@ -2042,7 +2042,7 @@ void FormWindow::layoutGrid()
 
     TQWidgetList widgets( selectedWidgets() );
     LayoutGridCommand *cmd = new LayoutGridCommand( tr( "Lay out in a grid" ),
-						    this, mainContainer(), 0, widgets, xres, yres );
+						    this, mainContainer(), nullptr, widgets, xres, yres );
     clearSelection( false );
     commandHistory()->addCommand( cmd );
     cmd->execute();
@@ -2146,10 +2146,10 @@ void FormWindow::breakLayout( TQWidget *w )
 
 BreakLayoutCommand *FormWindow::breakLayoutCommand( TQWidget *w )
 {
-    CHECK_MAINWINDOW_VALUE( 0 );
+    CHECK_MAINWINDOW_VALUE( nullptr );
     TQObjectList *l = (TQObjectList*)w->children();
     if ( !l )
-	return 0;
+	return nullptr;
 
     TQWidgetList widgets;
     for ( TQObject *o = l->first(); o; o = l->next() ) {
@@ -2214,7 +2214,7 @@ bool FormWindow::allowMove( TQWidget *w )
 void FormWindow::editConnections()
 {
     CHECK_MAINWINDOW;
-    buffer = 0;
+    buffer = nullptr;
     if ( !startWidget || !endWidget )
 	return;
 
@@ -2373,7 +2373,7 @@ bool FormWindow::unify( TQObject *w, TQString &s, bool changeIt )
 	}
 	if ( !found ) {
 	    TQPtrList<TQAction> al;
-	    TQAction *a = 0;
+	    TQAction *a = nullptr;
 	    for ( a = actions.first(); a; a = actions.next() ) {
 		TQObjectList *l = a->queryList( "TQAction" );
 		al.append( a );
@@ -2408,7 +2408,7 @@ bool FormWindow::unify( TQObject *w, TQString &s, bool changeIt )
 	}
 	if ( ::tqt_cast<TQMainWindow*>(mainContainer()) ) {
 	    if ( !found ) {
-		TQObjectList *l = mainContainer()->queryList( "TQDockWindow", 0, true );
+		TQObjectList *l = mainContainer()->queryList( "TQDockWindow", nullptr, true );
 		for ( TQObject *o = l->first(); o; o = l->next() ) {
 		    if ( o != w &&
 			 qstrcmp( o->name(), s.latin1() ) == 0 ) {
@@ -2521,7 +2521,7 @@ static bool isChildOf( TQWidget *c, TQWidget *p )
 TQWidget *FormWindow::containerAt( const TQPoint &pos, TQWidget *notParentOf )
 {
     TQPtrDictIterator<TQWidget> it( insertedWidgets );
-    TQWidget *container = 0;
+    TQWidget *container = nullptr;
     int depth = -1;
     TQWidgetList selected = selectedWidgets();
     if ( rect().contains( mapFromGlobal( pos ) ) ) {
@@ -2548,7 +2548,7 @@ TQWidget *FormWindow::containerAt( const TQPoint &pos, TQWidget *notParentOf )
 		break;
 	    w = w->parentWidget();
 	}
-	if ( !( w == 0 || w->isTopLevel() ) ) continue; // we did not get through the full while loop
+	if ( !( !w || w->isTopLevel() ) ) continue; // we did not get through the full while loop
 
 	int wd = widgetDepth( it.current() );
 	if ( wd == depth && container ) {
@@ -2576,7 +2576,7 @@ void FormWindow::setMainContainer( TQWidget *w )
     if ( mContainer )
 	insertedWidgets.remove( mContainer );
     if ( propertyWidget == mContainer )
-	propertyWidget = 0;
+	propertyWidget = nullptr;
     delete mContainer;
     mContainer = w;
     insertedWidgets.insert( mContainer, mContainer );
@@ -2666,7 +2666,7 @@ TQAction *FormWindow::findAction( const TQString &name )
 	if ( ac )
 	    return ac;
     }
-    return 0;
+    return nullptr;
 }
 
 void FormWindow::killAccels( TQObject *top )

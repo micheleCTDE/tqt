@@ -135,7 +135,7 @@ enum Flags  {
     StoredOverride 	= 0x00020000
 };
 
-static TQAsciiDict<void> *tqt_metaobjects = 0;
+static TQAsciiDict<void> *tqt_metaobjects = nullptr;
 static int tqt_metaobjects_count = 0;
 
 class TQMetaObjectPrivate
@@ -143,11 +143,11 @@ class TQMetaObjectPrivate
 public:
     TQMetaObjectPrivate() :
 #ifndef TQT_NO_PROPERTIES
-	enumData(0), numEnumData(0),
-	propData(0),numPropData(0),
-	tqt_static_property(0),
+	enumData(nullptr), numEnumData(0),
+	propData(nullptr),numPropData(0),
+	tqt_static_property(nullptr),
 #endif
-	classInfo(0), numClassInfo(0) {}
+	classInfo(nullptr), numClassInfo(0) {}
 #ifndef TQT_NO_PROPERTIES
     const TQMetaEnum *enumData;
     int numEnumData;
@@ -214,12 +214,12 @@ TQMetaObject::TQMetaObject( const char *const class_name, TQMetaObject *super_cl
 {
     classname = class_name;			// set meta data
     superclass = super_class;
-    superclassname = superclass ? superclass->className() : 0;
+    superclassname = superclass ? superclass->className() : nullptr;
     slotDict = init( slotData = slot_data, n_slots );
     signalDict = init( signalData = signal_data, n_signals );
 
     d = new TQMetaObjectPrivate;
-    reserved = 0;
+    reserved = nullptr;
 
 #ifndef TQT_NO_PROPERTIES
     d->propData = prop_data;
@@ -250,12 +250,12 @@ TQMetaObject::TQMetaObject( const char *const class_name, TQMetaObject *super_cl
 {
     classname = class_name;			// set meta data
     superclass = super_class;
-    superclassname = superclass ? superclass->className() : 0;
+    superclassname = superclass ? superclass->className() : nullptr;
     slotDict = init( slotData = slot_data, n_slots );
     signalDict = init( signalData = signal_data, n_signals );
 
     d = new TQMetaObjectPrivate;
-    reserved = 0;
+    reserved = nullptr;
 
     d->propData = prop_data;
     d->numPropData = n_props;
@@ -280,13 +280,13 @@ TQMetaObject::~TQMetaObject()
     delete d;
 #ifdef TQT_THREAD_SUPPORT
     TQMutexLocker locker( tqt_global_mutexpool ?
-                          tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
+                          tqt_global_mutexpool->get( &tqt_metaobjects ) : nullptr );
 #endif // TQT_THREAD_SUPPORT
     if ( tqt_metaobjects ) {
 	tqt_metaobjects->remove( classname );
 	if ( tqt_metaobjects->isEmpty() ) {
 	    delete tqt_metaobjects;
-	    tqt_metaobjects = 0;
+	    tqt_metaobjects = nullptr;
 	}
     }
 
@@ -363,7 +363,7 @@ const TQMetaData* TQMetaObject::slot( int index, bool super ) const
 	return slotData + idx;
     }
     if ( !super || !superclass )
-	return 0;
+	return nullptr;
     return superclass->slot( index, super );
 }
 
@@ -381,7 +381,7 @@ const TQMetaData* TQMetaObject::signal( int index, bool super ) const
 	return signalData + idx;
     }
     if ( !super || !superclass )
-	return 0;
+	return nullptr;
     return superclass->signal( index, super );
 }
 
@@ -415,7 +415,7 @@ int TQMetaObject::findSignal( const char* n, bool super ) const
     int offset = -1;
 
     do {
-	const TQMetaData *md = mo->signalDict ? mo->signalDict->find( n ) : 0;
+	const TQMetaData *md = mo->signalDict ? mo->signalDict->find( n ) : nullptr;
 	if ( md ) {
 #if defined(QT_CHECK_RANGE)
 	    if ( offset != -1 ) {
@@ -450,7 +450,7 @@ int TQMetaObject::findSignal( const char* n, bool super ) const
  */
 int TQMetaObject::findSlot( const char* n, bool super ) const
 {
-    const TQMetaData *md = slotDict ? slotDict->find( n ) : 0;
+    const TQMetaData *md = slotDict ? slotDict->find( n ) : nullptr;
     if ( md )
 	return slotOffset() + ( md - slotData );
     if ( !super || !superclass)
@@ -505,7 +505,7 @@ TQMetaObject *TQMetaObject::new_metaobject( const char *classname,
 TQMemberDict *TQMetaObject::init( const TQMetaData * data, int n )
 {
     if ( n == 0 )				// nothing, then make no dict
-	return 0;
+	return nullptr;
     TQMemberDict *dict = new TQMemberDict( optDictSize(n), true, false );
     TQ_CHECK_PTR( dict );
     while ( n-- ) {				// put all members into dict
@@ -535,11 +535,11 @@ int TQMetaObject::numClassInfo( bool super ) const
 const TQClassInfo* TQMetaObject::classInfo( int index, bool super ) const
 {
     if ( index < 0 )
-	return 0;
+	return nullptr;
     if ( index < d->numClassInfo )
 	return &(d->classInfo[ index ]);
     if ( !super || !superclass )
-	return 0;
+	return nullptr;
     return superclass->classInfo( index - d->numClassInfo, super );
 }
 
@@ -557,7 +557,7 @@ const char* TQMetaObject::classInfo( const char* name, bool super ) const
 	    return d->classInfo[i].value;
     }
     if ( !super || !superclass )
-	return 0;
+	return nullptr;
     return superclass->classInfo( name, super );
 }
 
@@ -592,7 +592,7 @@ const TQMetaProperty* TQMetaObject::property( int index, bool super ) const
     if ( d->propData && idx >= 0 && idx < (int)d->numPropData )
 	return d->propData + idx;
     if ( !super || !superclass )
-	return 0;
+	return nullptr;
     return superclass->property( index, super );
 }
 
@@ -648,7 +648,7 @@ int TQMetaObject::indexOfProperty( const TQMetaProperty* prop, bool super ) cons
 const TQMetaProperty* TQMetaObject::resolveProperty( const TQMetaProperty* p ) const
 {
     if ( !superclass )
-	return 0;
+	return nullptr;
     return superclass->property( superclass->findProperty( p->n, true ), true );
 }
 
@@ -765,7 +765,7 @@ const TQMetaEnum* TQMetaObject::enumerator( const char* name, bool super ) const
 	if ( qstrcmp( d->enumData[i].name, name ) == 0 )
 	    return &(d->enumData[i]);
     if ( !super || !superclass )
-	return 0;
+	return nullptr;
     return superclass->enumerator( name, super );
 }
 
@@ -794,15 +794,15 @@ bool TQMetaObject::inherits( const char* clname ) const
 TQMetaObject *TQMetaObject::metaObject( const char *class_name )
 {
     if ( !tqt_metaobjects )
-	return 0;
+	return nullptr;
 #ifdef TQT_THREAD_SUPPORT
     TQMutexLocker locker( tqt_global_mutexpool ?
-                          tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
+                          tqt_global_mutexpool->get( &tqt_metaobjects ) : nullptr );
 #endif // TQT_THREAD_SUPPORT
     TQtStaticMetaObjectFunction func = (TQtStaticMetaObjectFunction)tqt_metaobjects->find( class_name );
     if ( func )
 	return func();
-    return 0;
+    return nullptr;
 }
 
 /*! \internal */
@@ -812,7 +812,7 @@ bool TQMetaObject::hasMetaObject( const char *class_name )
 	return false;
 #ifdef TQT_THREAD_SUPPORT
     TQMutexLocker locker( tqt_global_mutexpool ?
-                          tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
+                          tqt_global_mutexpool->get( &tqt_metaobjects ) : nullptr );
 #endif // TQT_THREAD_SUPPORT
     return !!tqt_metaobjects->find( class_name );
 }
@@ -879,7 +879,7 @@ TQStrList TQMetaProperty::enumKeys() const
 	ed = (*meta)->enumerator( t, true );
     if ( !ed )
 	return l;
-    if ( ed != 0 ) {
+    if ( ed ) {
 	for( uint i = 0; i < ed->count; ++i ) {
 	    uint j = 0;
 	    while ( j < i &&
@@ -926,12 +926,12 @@ const char* TQMetaProperty::valueToKey( int value ) const
     if ( !enumData && meta )
 	ed = (*meta)->enumerator( t, true );
     if ( !ed )
-	return 0;
+	return nullptr;
     for ( uint i = 0; i < ed->count; ++i ) {
 	if ( value == ed->items[i].value )
 	    return ed->items[i].key ;
     }
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -1018,9 +1018,9 @@ int TQMetaProperty::id() const
 */
 void TQMetaProperty::clear()
 {
-    t = n = 0;
-    meta = 0;
-    enumData = 0;
+    t = n = nullptr;
+    meta = nullptr;
+    enumData = nullptr;
     _id = -1;
     flags = 0;
 }
@@ -1043,7 +1043,7 @@ bool TQMetaProperty::isSetType() const
     const TQMetaEnum* ed = enumData;
     if ( !enumData && meta )
 	ed = (*meta)->enumerator( t, true );
-    return ( ed != 0 && ed->set );
+    return ( ed && ed->set );
 }
 
 bool TQMetaProperty::isEnumType() const
@@ -1112,7 +1112,7 @@ bool TQMetaProperty::designable( TQObject* o ) const
 	return false;
     if ( o ) {
 	int idx = _id >= 0 ? _id : (*meta)->indexOfProperty( this, true );
-	return idx >= 0 && o->tqt_property( idx, 3, 0 );
+	return idx >= 0 && o->tqt_property( idx, 3, nullptr );
     }
     if ( testFlags( DesignableOverride ) ) {
 	const TQMetaObject* mo = (*meta);
@@ -1133,7 +1133,7 @@ bool TQMetaProperty::scriptable( TQObject* o ) const
 {
     if ( o ) {
 	int idx = _id >= 0 ? _id : (*meta)->indexOfProperty( this, true );
-	return idx >= 0 && o->tqt_property( idx, 4, 0 );
+	return idx >= 0 && o->tqt_property( idx, 4, nullptr );
     }
     if ( testFlags( ScriptableOverride ) ) {
 	const TQMetaObject* mo = (*meta);
@@ -1156,7 +1156,7 @@ bool TQMetaProperty::stored( TQObject* o ) const
 	return false;
     if ( o ) {
 	int idx = _id >= 0 ? _id : (*meta)->indexOfProperty( this, true );
-	return idx >= 0 && o->tqt_property( idx, 5, 0 );
+	return idx >= 0 && o->tqt_property( idx, 5, nullptr );
     }
     if ( testFlags( StoredOverride ) ) {
 	const TQMetaObject* mo = (*meta);
@@ -1181,7 +1181,7 @@ bool TQMetaProperty::reset( TQObject* o ) const
     int idx = _id >= 0 ? _id : (*meta)->indexOfProperty( this, true );
     if ( idx < 0 )
 	return 0;
-    return o->tqt_property( idx, 2, 0 );
+    return o->tqt_property( idx, 2, nullptr );
 }
 
 
@@ -1198,11 +1198,11 @@ bool TQMetaProperty::reset( TQObject* o ) const
  * TQObject reference to the metaObj to NULL when it is destroyed.
  */
 TQMetaObjectCleanUp::TQMetaObjectCleanUp( const char *mo_name, TQtStaticMetaObjectFunction func )
-    : metaObject( 0 )
+    : metaObject( nullptr )
 {
 #ifdef TQT_THREAD_SUPPORT
     TQMutexLocker locker( tqt_global_mutexpool ?
-                          tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
+                          tqt_global_mutexpool->get( &tqt_metaobjects ) : nullptr );
 #endif // TQT_THREAD_SUPPORT
     if ( !tqt_metaobjects )
 	tqt_metaobjects = new TQAsciiDict<void>( 257 );
@@ -1212,7 +1212,7 @@ TQMetaObjectCleanUp::TQMetaObjectCleanUp( const char *mo_name, TQtStaticMetaObje
 }
 
 TQMetaObjectCleanUp::TQMetaObjectCleanUp()
-    : metaObject( 0 )
+    : metaObject( nullptr )
 {
 }
 
@@ -1224,16 +1224,16 @@ TQMetaObjectCleanUp::~TQMetaObjectCleanUp()
 {
 #ifdef TQT_THREAD_SUPPORT
     TQMutexLocker locker( tqt_global_mutexpool ?
-                          tqt_global_mutexpool->get( &tqt_metaobjects ) : 0 );
+                          tqt_global_mutexpool->get( &tqt_metaobjects ) : nullptr );
 #endif // TQT_THREAD_SUPPORT
     if ( !--tqt_metaobjects_count ) {
 	delete tqt_metaobjects;
-	tqt_metaobjects = 0;
+	tqt_metaobjects = nullptr;
     }
     if ( metaObject ) {
 	delete *metaObject;
-	*metaObject = 0;
-	metaObject = 0;
+	*metaObject = nullptr;
+	metaObject = nullptr;
     }
 }
 

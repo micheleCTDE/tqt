@@ -100,7 +100,7 @@ private:
     void saveAttributes();
     void restoreAttributes();
     TQColor parseColor( const TQString &col );
-    double parseLen( const TQString &str, bool *ok=0, bool horiz=true ) const;
+    double parseLen( const TQString &str, bool *ok=nullptr, bool horiz=true ) const;
     int lenToInt( const TQDomNamedNodeMap &map, const TQString &attr,
 		  int def=0 ) const;
     double lenToDouble( const TQDomNamedNodeMap &map, const TQString &attr,

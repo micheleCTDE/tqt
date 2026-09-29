@@ -78,8 +78,8 @@ class TQIBaseDriver : public TQSqlDriver
     friend class TQIBaseResultPrivate;
     friend class TQIBaseResult;
 public:
-    TQIBaseDriver(TQObject *parent = 0, const char *name = 0);
-    TQIBaseDriver(void *connection, TQObject *parent = 0, const char *name = 0);
+    TQIBaseDriver(TQObject *parent = nullptr, const char *name = nullptr);
+    TQIBaseDriver(void *connection, TQObject *parent = nullptr, const char *name = nullptr);
     virtual ~TQIBaseDriver();
     bool hasFeature(DriverFeature f) const;
     bool open(const TQString & db,

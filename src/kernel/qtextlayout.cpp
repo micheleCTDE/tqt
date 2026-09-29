@@ -214,7 +214,7 @@ bool TQTextItem::isTab() const
 
 
 TQTextLayout::TQTextLayout()
-    :d(0) {}
+    :d(nullptr) {}
 
 TQTextLayout::TQTextLayout( const TQString& string, TQPainter *p )
 {

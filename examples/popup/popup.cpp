@@ -82,7 +82,7 @@ Frame::Frame(TQWidget* parent, const char* name): TQFrame(parent, name){
     //create a very simple popup: it is just composed with other
     //widget and will be shown after clicking on button1
 
-    popup1 = new TQFrame( this ,0, WType_Popup);
+    popup1 = new TQFrame( this ,nullptr, WType_Popup);
     popup1->setFrameStyle( WinPanel|Raised );
     popup1->resize(150,100);
     TQLineEdit *tmpE = new TQLineEdit( popup1 );

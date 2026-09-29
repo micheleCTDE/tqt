@@ -64,8 +64,8 @@ static const char * invalid_connection[] = {
     "                 "
 };
 
-static TQPixmap *invalidConnection = 0;
-static TQPixmap *validConnection = 0;
+static TQPixmap *invalidConnection = nullptr;
+static TQPixmap *validConnection = nullptr;
 
 void ConnectionDialog::init()
 {
@@ -90,7 +90,7 @@ void ConnectionDialog::init()
 	updateConnectionState( c );
     }
 
-    defaultSender = defaultReceiver = 0;
+    defaultSender = defaultReceiver = nullptr;
     connectionsTable->setCurrentCell( 0, 0 );
 }
 

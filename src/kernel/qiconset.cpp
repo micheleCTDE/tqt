@@ -50,7 +50,7 @@
 
 enum { NumSizes = 2, NumModes = 3, NumStates = 2 };
 
-static TQIconFactory *defaultFac = 0;
+static TQIconFactory *defaultFac = nullptr;
 static TQSingleCleanupHandler<TQIconFactory> q_cleanup_icon_factory;
 
 static short widths[2] = { 22, 32 };
@@ -71,10 +71,10 @@ struct TQIconSetIcon
 	TQPixmap *pixmap;
     };
 
-    TQIconSetIcon() : origin( Generated ) { pixmap = 0; }
+    TQIconSetIcon() : origin( Generated ) { pixmap = nullptr; }
     TQIconSetIcon( const TQIconSetIcon& other )
 	: origin( Generated ) {
-	pixmap = 0;
+	pixmap = nullptr;
 	operator=( other );
     }
     ~TQIconSetIcon() {
@@ -91,15 +91,15 @@ struct TQIconSetIcon
 	if ( pixmap && (origin == Manufactured || origin == Generated) ) {
 	    origin = Generated;
 	    delete pixmap;
-	    pixmap = 0;
+	    pixmap = nullptr;
 	}
     }
 };
 
 TQIconSetIcon& TQIconSetIcon::operator=( const TQIconSetIcon& other )
 {
-    TQPixmap *oldPixmap = 0;
-    TQString *oldFileName = 0;
+    TQPixmap *oldPixmap = nullptr;
+    TQString *oldFileName = nullptr;
     if ( origin == SuppliedFileName ) {
 	oldFileName = fileName;
     } else {
@@ -113,7 +113,7 @@ TQIconSetIcon& TQIconSetIcon::operator=( const TQIconSetIcon& other )
 	if ( other.pixmap ) {
 	    pixmap = new TQPixmap( *other.pixmap );
 	} else {
-	    pixmap = 0;
+	    pixmap = nullptr;
 	}
     }
     delete oldPixmap;
@@ -128,7 +128,7 @@ public:
     TQPixmap defaultPix;
     TQIconFactory *factory;
 
-    TQIconSetPrivate() : factory( 0 ) { }
+    TQIconSetPrivate() : factory( nullptr ) { }
     TQIconSetPrivate( const TQIconSetPrivate& other ) : TQShared() {
 	count = 1;
 	for ( int i = 0; i < NumSizes; i++ ) {
@@ -144,7 +144,7 @@ public:
 	    factory->ref();
     }
     ~TQIconSetPrivate() {
-	setFactory( 0 );
+	setFactory( nullptr );
     }
 
     TQIconSetIcon *icon( const TQIconSet *iconSet, TQIconSet::Size size,
@@ -172,7 +172,7 @@ TQIconSetIcon *TQIconSetPrivate::icon( const TQIconSet *iconSet,
 	    if ( newPixmap->isNull() ) {
 		delete newPixmap;
 		ik->origin = Generated;
-		ik->pixmap = 0;
+		ik->pixmap = nullptr;
 	    } else {
 		ik->origin = SuppliedPixmap;
 		ik->pixmap = newPixmap;
@@ -361,7 +361,7 @@ TQIconSetIcon *TQIconSetPrivate::icon( const TQIconSet *iconSet,
   \sa setPixmap(), reset()
 */
 TQIconSet::TQIconSet()
-    : d( 0 )
+    : d( nullptr )
 {
 }
 
@@ -378,7 +378,7 @@ TQIconSet::TQIconSet()
   \sa setIconSize() reset()
 */
 TQIconSet::TQIconSet( const TQPixmap& pixmap, Size size )
-    : d( 0 )
+    : d( nullptr )
 {
     reset( pixmap, size );
 }
@@ -388,7 +388,7 @@ TQIconSet::TQIconSet( const TQPixmap& pixmap, Size size )
   large icon.
 */
 TQIconSet::TQIconSet( const TQPixmap& smallPix, const TQPixmap& largePix )
-    : d( 0 )
+    : d( nullptr )
 {
     reset( smallPix, Small );
     reset( largePix, Large );
@@ -431,7 +431,7 @@ void TQIconSet::reset( const TQPixmap& pixmap, Size size )
     normalize( size, pixmap.size() );
     setPixmap( pixmap, size, Normal );
     d->defaultPix = pixmap;
-    d->setFactory( 0 );
+    d->setFactory( nullptr );
 }
 
 /*!
@@ -462,13 +462,13 @@ void TQIconSet::setPixmap( const TQPixmap& pixmap, Size size, Mode mode,
     detach();
     clearGenerated();
 
-    TQIconSetIcon *icon = d->icon( 0, size, mode, state );
+    TQIconSetIcon *icon = d->icon( nullptr, size, mode, state );
     if ( icon->origin == SuppliedFileName ) {
 	delete icon->fileName;
-	icon->pixmap = 0;
+	icon->pixmap = nullptr;
     }
     icon->origin = SuppliedPixmap;
-    if ( icon->pixmap == 0 ) {
+    if ( !icon->pixmap ) {
 	icon->pixmap = new TQPixmap( pixmap );
     } else {
 	*icon->pixmap = pixmap;
@@ -489,7 +489,7 @@ void TQIconSet::setPixmap( const TQString& fileName, Size size, Mode mode,
 	detach();
 	clearGenerated();
 
-	TQIconSetIcon *icon = d->icon( 0, size, mode, state );
+	TQIconSetIcon *icon = d->icon( nullptr, size, mode, state );
 	if ( icon->origin == SuppliedFileName ) {
 	    *icon->fileName = fileName;
 	} else {
@@ -780,7 +780,7 @@ void TQIconSet::normalize( Size& which, const TQSize& pixSize )
 TQPixmap *TQIconSet::createScaled( Size size, const TQPixmap *suppliedPix ) const
 {
     if ( !suppliedPix || suppliedPix->isNull() )
-	return 0;
+	return nullptr;
 
     TQImage img = suppliedPix->convertToImage();
     TQSize imgSize = iconSize( size );
@@ -809,10 +809,10 @@ TQPixmap *TQIconSet::createDisabled( Size size, State state ) const
 {
     TQPixmap normalPix = pixmap( size, Normal, state );
     if ( normalPix.isNull() )
-	return 0;
+	return nullptr;
 
     TQImage img;
-    TQPixmap *pixmap = 0;
+    TQPixmap *pixmap = nullptr;
     TQBitmap normalMask;
     if ( normalPix.mask() ) {
 	normalMask = *normalPix.mask();
@@ -891,7 +891,7 @@ TQPixmap *TQIconFactory::createPixmap( const TQIconSet& /* iconSet */,
 				     TQIconSet::Mode /* mode */,
 				     TQIconSet::State /* state */ )
 {
-    return 0;
+    return nullptr;
 }
 
 /*!

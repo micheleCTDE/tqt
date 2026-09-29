@@ -27,7 +27,7 @@ TQStyle* CompactStyle::create( const TQString& s )
     if ( s.lower() == "compact" )
         return new TQCompactStyle();
 
-    return 0;
+    return nullptr;
 }
 
 

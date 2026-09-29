@@ -222,12 +222,12 @@ public:
     const TQKeySequence toKeySequence() const;
 #endif
     const TQPen toPen() const;
-    int toInt( bool * ok=0 ) const;
-    uint toUInt( bool * ok=0 ) const;
-    TQ_LLONG toLongLong( bool * ok=0 ) const;
-    TQ_ULLONG toULongLong( bool * ok=0 ) const;
+    int toInt( bool * ok=nullptr ) const;
+    uint toUInt( bool * ok=nullptr ) const;
+    TQ_LLONG toLongLong( bool * ok=nullptr ) const;
+    TQ_ULLONG toULongLong( bool * ok=nullptr ) const;
     bool toBool() const;
-    double toDouble( bool * ok=0 ) const;
+    double toDouble( bool * ok=nullptr ) const;
 #ifndef TQT_NO_TEMPLATE_VARIANT
     const TQValueList<TQVariant> toList() const;
     const TQMap<TQString,TQVariant> toMap() const;
@@ -320,7 +320,7 @@ private:
     Private* d;
 
 public:
-    void* rawAccess( void* ptr = 0, Type typ = Invalid, bool deepCopy = false );
+    void* rawAccess( void* ptr = nullptr, Type typ = Invalid, bool deepCopy = false );
 };
 
 inline TQVariant::Type TQVariant::type() const

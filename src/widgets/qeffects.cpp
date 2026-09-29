@@ -58,7 +58,7 @@ class TQAccessWidget : public TQWidget
     friend class TQAlphaWidget;
     friend class TQRollEffect;
 public:
-    TQAccessWidget( TQWidget* parent=0, const char* name=0, WFlags f = 0 )
+    TQAccessWidget( TQWidget* parent=nullptr, const char* name=nullptr, WFlags f = 0 )
 	: TQWidget( parent, name, f ) {}
 };
 
@@ -100,7 +100,7 @@ private:
     TQTime checkTime;
 };
 
-static TQAlphaWidget* q_blend = 0;
+static TQAlphaWidget* q_blend = nullptr;
 
 /*
   Constructs a TQAlphaWidget.
@@ -285,7 +285,7 @@ void TQAlphaWidget::render()
 		widget->show();
 	    }
 	}
-	q_blend = 0;
+	q_blend = nullptr;
 	deleteLater();
     } else {
 	if (widget)
@@ -372,7 +372,7 @@ private:
     TQPixmap pm;
 };
 
-static TQRollEffect* q_roll = 0;
+static TQRollEffect* q_roll = nullptr;
 
 /*
   Construct a TQRollEffect widget.
@@ -611,7 +611,7 @@ void TQRollEffect::scroll()
 		}
 	    }
 	}
-	q_roll = 0;
+	q_roll = nullptr;
 	deleteLater();
     }
 }
@@ -630,7 +630,7 @@ void qScrollEffect( TQWidget* w, TQEffects::DirFlags orient, int time )
 {
     if ( q_roll ) {
 	delete q_roll;
-	q_roll = 0;
+	q_roll = nullptr;
     }
 
     tqApp->sendPostedEvents( w, TQEvent::Move );
@@ -654,7 +654,7 @@ void qFadeEffect( TQWidget* w, int time )
 {
     if ( q_blend ) {
 	delete q_blend;
-	q_blend = 0;
+	q_blend = nullptr;
     }
 
     tqApp->sendPostedEvents( w, TQEvent::Move );

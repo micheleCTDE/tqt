@@ -78,7 +78,7 @@ class TQWellArray : public TQGridView
     TQ_PROPERTY( int selectedRow READ selectedRow )
 
 public:
-    TQWellArray( TQWidget* parent=0, const char* name=0, bool popup = false );
+    TQWellArray( TQWidget* parent=nullptr, const char* name=nullptr, bool popup = false );
 
     ~TQWellArray() {}
     TQString cellContent( int row, int col ) const;
@@ -149,7 +149,7 @@ TQWellArray::TQWellArray( TQWidget *parent, const char * name, bool popup )
     : TQGridView( parent, name,
 		 (popup ? (WStyle_Customize|WStyle_Tool|WStyle_NoBorder) : 0 ) )
 {
-    d = 0;
+    d = nullptr;
     setFocusPolicy( StrongFocus );
     setVScrollBarMode(AlwaysOff);
     setHScrollBarMode(AlwaysOff);
@@ -351,7 +351,7 @@ void TQWellArray::dimensionChange( int, int )
 	if ( d->brush )
 	    delete[] d->brush;
 	delete d;
-	d = 0;
+	d = nullptr;
     }
 }
 
@@ -634,7 +634,7 @@ class TQColorPicker : public TQFrame
 {
     TQ_OBJECT
 public:
-    TQColorPicker(TQWidget* parent=0, const char* name=0);
+    TQColorPicker(TQWidget* parent=nullptr, const char* name=nullptr);
     ~TQColorPicker();
 
 public slots:
@@ -668,7 +668,7 @@ class TQColorLuminancePicker : public TQWidget
 {
     TQ_OBJECT
 public:
-    TQColorLuminancePicker(TQWidget* parent=0, const char* name=0);
+    TQColorLuminancePicker(TQWidget* parent=nullptr, const char* name=nullptr);
     ~TQColorLuminancePicker();
 
 public slots:
@@ -714,7 +714,7 @@ TQColorLuminancePicker::TQColorLuminancePicker(TQWidget* parent,
     :TQWidget( parent, name )
 {
     hue = 100; val = 100; sat = 100;
-    pix = 0;
+    pix = nullptr;
     //    setBackgroundMode( NoBackground );
 }
 
@@ -737,7 +737,7 @@ void TQColorLuminancePicker::setVal( int v )
     if ( val == v )
 	return;
     val = TQMAX( 0, TQMIN(v,255));
-    delete pix; pix=0;
+    delete pix; pix=nullptr;
     repaint( false ); //###
     emit newHsv( hue, sat, val );
 }
@@ -788,7 +788,7 @@ void TQColorLuminancePicker::setCol( int h, int s , int v )
     val = v;
     hue = h;
     sat = s;
-    delete pix; pix=0;
+    delete pix; pix=nullptr;
     repaint( false );//####
 }
 
@@ -880,7 +880,7 @@ class TQColIntValidator: public TQIntValidator
 {
 public:
     TQColIntValidator( int bottom, int top,
-		   TQWidget * parent, const char *name = 0 )
+		   TQWidget * parent, const char *name = nullptr )
 	:TQIntValidator( bottom, top, parent, name ) {}
 
     TQValidator::State validate( TQString &, int & ) const;
@@ -909,7 +909,7 @@ TQValidator::State TQColIntValidator::validate( TQString &s, int &pos ) const
 class TQColNumLineEdit : public TQLineEdit
 {
 public:
-    TQColNumLineEdit( TQWidget *parent, const char* name=0 )
+    TQColNumLineEdit( TQWidget *parent, const char* name=nullptr )
 	: TQLineEdit( parent, name ) { setMaxLength( 3 );}
     TQSize sizeHint() const {
 	return TQSize( fontMetrics().width( "999" ) + 2 * ( margin() + frameWidth() ),
@@ -930,7 +930,7 @@ class TQColorShower : public TQWidget
 {
     TQ_OBJECT
 public:
-    TQColorShower( TQWidget *parent, const char *name=0 );
+    TQColorShower( TQWidget *parent, const char *name=nullptr );
 
     //things that don't emit signals
     void setHsv( int h, int s, int v );
@@ -1312,7 +1312,7 @@ TQColorDialogPrivate::TQColorDialogPrivate( TQColorDialog *dialog ) :
     if ( compact )
 	border = 6;
     TQHBoxLayout *topLay = new TQHBoxLayout( dialog, border, 6 );
-    TQVBoxLayout *leftLay = 0;
+    TQVBoxLayout *leftLay = nullptr;
 
     if ( !compact )
 	leftLay = new TQVBoxLayout( topLay );
@@ -1352,8 +1352,8 @@ TQColorDialogPrivate::TQColorDialogPrivate( TQColorDialog *dialog ) :
 	pWidth = 150;
 	pHeight = 100;
 
-        custom = 0;
-        standard = 0;
+        custom = nullptr;
+        standard = nullptr;
     }
 
     TQVBoxLayout *rightLay = new TQVBoxLayout( topLay );

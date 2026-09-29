@@ -67,7 +67,7 @@ class TQ_EXPORT TQTabWidget : public TQWidget
     TQ_OVERRIDE( bool autoMask DESIGNABLE true SCRIPTABLE true )
 
 public:
-    TQTabWidget( TQWidget *parent = 0, const char *name = 0, WFlags f = 0 );
+    TQTabWidget( TQWidget *parent = nullptr, const char *name = nullptr, WFlags f = 0 );
     ~TQTabWidget();
 
     virtual void addTab( TQWidget *, const TQString & ); // ### make these inline in 4.0

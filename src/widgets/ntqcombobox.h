@@ -73,8 +73,8 @@ class TQ_EXPORT TQComboBox : public TQWidget
     TQ_OVERRIDE( bool autoMask DESIGNABLE true SCRIPTABLE true )
 
 public:
-    TQComboBox( TQWidget* parent=0, const char* name=0 );
-    TQComboBox( bool rw, TQWidget* parent=0, const char* name=0 );
+    TQComboBox( TQWidget* parent=nullptr, const char* name=nullptr );
+    TQComboBox( bool rw, TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQComboBox();
 
     int		count() const;

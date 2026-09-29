@@ -457,7 +457,7 @@ static const char * const mb_texts[] = {
 #else
 const char * mb_texts[] = {
 #endif
-    0,
+    nullptr,
     TQT_TRANSLATE_NOOP("TQMessageBox","OK"),
     TQT_TRANSLATE_NOOP("TQMessageBox","Cancel"),
     TQT_TRANSLATE_NOOP("TQMessageBox","&Yes"),
@@ -467,7 +467,7 @@ const char * mb_texts[] = {
     TQT_TRANSLATE_NOOP("TQMessageBox","&Ignore"),
     TQT_TRANSLATE_NOOP("TQMessageBox","Yes to &All"),
     TQT_TRANSLATE_NOOP("TQMessageBox","N&o to All"),
-    0
+    nullptr
 };
 
 /*!
@@ -579,7 +579,7 @@ TQMessageBox::~TQMessageBox()
     delete mbd;
 }
 
-static TQString * translatedTextAboutTQt = 0;
+static TQString * translatedTextAboutTQt = nullptr;
 
 void TQMessageBox::init( int button0, int button1, int button2 )
 {
@@ -668,7 +668,7 @@ void TQMessageBox::init( int button0, int button1, int button2 )
     }
     for ( i=0; i<3; i++ ) {
         if ( i >= mbd->numButtons ) {
-            mbd->pb[i] = 0;
+            mbd->pb[i] = nullptr;
         } else {
             TQCString buttonName;
             buttonName.sprintf( "button%d", i+1 );
@@ -685,7 +685,7 @@ void TQMessageBox::init( int button0, int button1, int button2 )
         }
     }
     resizeButtons();
-    reserved1 = reserved2 = 0;
+    reserved1 = reserved2 = nullptr;
 }
 
 
@@ -1308,15 +1308,15 @@ void TQMessageBox::about( TQWidget *parent, const TQString &caption,
 				       WDestructiveClose);
     TQ_CHECK_PTR( mb );
 #ifndef TQT_NO_WIDGET_TOPEXTRA
-    const TQPixmap *pm = parent ? parent->icon() : 0;
+    const TQPixmap *pm = parent ? parent->icon() : nullptr;
     if ( pm && !pm->isNull() )
 	mb->setIconPixmap( *pm );
     else {
-	pm = parent ? parent->topLevelWidget()->icon() : 0;
+	pm = parent ? parent->topLevelWidget()->icon() : nullptr;
 	if ( pm && !pm->isNull() )
 	    mb->setIconPixmap( *pm );
 	else {
-	    pm = tqApp && tqApp->mainWidget() ? tqApp->mainWidget()->icon() : 0;
+	    pm = tqApp && tqApp->mainWidget() ? tqApp->mainWidget()->icon() : nullptr;
 	    if ( pm && !pm->isNull() )
 		mb->setIconPixmap( *pm );
 	}

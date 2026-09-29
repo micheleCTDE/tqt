@@ -39,7 +39,7 @@
 #include <ntqvariant.h>
 
 PropertyObject::PropertyObject( const TQWidgetList &objs )
-    : TQObject(), objects( objs ), mobj( 0 )
+    : TQObject(), objects( objs ), mobj( nullptr )
 {
     TQPtrVector<TQPtrList<TQMetaObject> > v;
     v.resize( objects.count() );

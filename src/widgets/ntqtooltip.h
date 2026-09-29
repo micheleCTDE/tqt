@@ -60,7 +60,7 @@ class TQ_EXPORT TQToolTipGroup: public TQObject
     TQ_PROPERTY( bool enabled READ enabled WRITE setEnabled )
 
 public:
-    TQToolTipGroup( TQObject *parent, const char *name = 0 );
+    TQToolTipGroup( TQObject *parent, const char *name = nullptr );
    ~TQToolTipGroup();
 
     bool delay() const;

@@ -75,7 +75,7 @@ public:
 	CsConnectionRefused
     };
 
-    TQFtpDTP( TQFtpPI *p, TQObject *parent=0, const char *name=0 );
+    TQFtpDTP( TQFtpPI *p, TQObject *parent=nullptr, const char *name=nullptr );
 
     void setData( TQByteArray * );
     void setDevice( TQIODevice * );
@@ -137,7 +137,7 @@ private:
     void clearData()
     {
 	is_ba = false;
-	data.dev = 0;
+	data.dev = nullptr;
     }
 
     TQSocket socket;
@@ -161,7 +161,7 @@ class TQFtpPI : public TQObject
     TQ_OBJECT
 
 public:
-    TQFtpPI( TQObject *parent = 0 );
+    TQFtpPI( TQObject *parent = nullptr );
 
     void connectToHost( const TQString &host, TQ_UINT16 port );
 
@@ -261,7 +261,7 @@ TQFtpCommand::TQFtpCommand( TQFtp::Command cmd, TQStringList raw )
     : command(cmd), rawCmds(raw), is_ba(false)
 {
     id = ++idCounter;
-    data.dev = 0;
+    data.dev = nullptr;
 }
 
 TQFtpCommand::TQFtpCommand( TQFtp::Command cmd, TQStringList raw, const TQByteArray &ba )
@@ -291,7 +291,7 @@ TQFtpCommand::~TQFtpCommand()
  *********************************************************************/
 TQFtpDTP::TQFtpDTP( TQFtpPI *p, TQObject *parent, const char *name ) :
     TQObject( parent, name ),
-    socket( 0, "TQFtpDTP_socket" ),
+    socket( nullptr, "TQFtpDTP_socket" ),
     pi( p ),
     callWriteData( false )
 {
@@ -631,7 +631,7 @@ TQFtpPI::TQFtpPI( TQObject *parent ) :
     TQObject( parent ),
     rawCommand(false),
     dtp( this ),
-    commandSocket( 0, "TQFtpPI_socket" ),
+    commandSocket( nullptr, "TQFtpPI_socket" ),
     state( Begin ), abortState( None ),
     currentCmd( TQString::null ),
     waitForDtpToConnect( false ),
@@ -936,7 +936,7 @@ bool TQFtpPI::processReply()
 }
 
 #ifndef TQT_NO_TEXTCODEC
-TQM_EXPORT_FTP TQTextCodec *tqt_ftp_filename_codec = 0;
+TQM_EXPORT_FTP TQTextCodec *tqt_ftp_filename_codec = nullptr;
 #endif
 
 /*
@@ -1031,11 +1031,11 @@ public:
     bool npWaitForLoginDone;
 };
 
-static TQPtrDict<TQFtpPrivate> *d_ptr = 0;
+static TQPtrDict<TQFtpPrivate> *d_ptr = nullptr;
 static void cleanup_d_ptr()
 {
     delete d_ptr;
-    d_ptr = 0;
+    d_ptr = nullptr;
 }
 static TQFtpPrivate* d( const TQFtp* foo )
 {
@@ -1840,7 +1840,7 @@ int TQFtp::currentId() const
 {
     TQFtpPrivate *d = ::d( this );
     TQFtpCommand *c = d->pending.getFirst();
-    if ( c == 0 )
+    if ( !c )
 	return 0;
     return c->id;
 }
@@ -1855,7 +1855,7 @@ TQFtp::Command TQFtp::currentCommand() const
 {
     TQFtpPrivate *d = ::d( this );
     TQFtpCommand *c = d->pending.getFirst();
-    if ( c == 0 )
+    if ( !c )
 	return None;
     return c->command;
 }
@@ -1875,9 +1875,9 @@ TQIODevice* TQFtp::currentDevice() const
     TQFtpPrivate *d = ::d( this );
     TQFtpCommand *c = d->pending.getFirst();
     if ( !c )
-	return 0;
+	return nullptr;
     if ( c->is_ba )
-	return 0;
+	return nullptr;
     return c->data.dev;
 }
 
@@ -1906,7 +1906,7 @@ bool TQFtp::hasPendingCommands() const
 void TQFtp::clearPendingCommands()
 {
     TQFtpPrivate *d = ::d( this );
-    TQFtpCommand *c = 0;
+    TQFtpCommand *c = nullptr;
     if ( d->pending.count() > 0 )
 	c = d->pending.take( 0 );
     d->pending.clear();
@@ -1973,7 +1973,7 @@ void TQFtp::startNextCommand()
     TQFtpPrivate *d = ::d( this );
 
     TQFtpCommand *c = d->pending.getFirst();
-    if ( c == 0 )
+    if ( !c )
 	return;
 
     d->error = NoError;
@@ -2015,7 +2015,7 @@ void TQFtp::piFinished( const TQString& )
 {
     TQFtpPrivate *d = ::d( this );
     TQFtpCommand *c = d->pending.getFirst();
-    if ( c == 0 )
+    if ( !c )
 	return;
 
     if ( c->command == Close ) {

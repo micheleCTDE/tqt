@@ -18,7 +18,7 @@ class AnalogClock : public TQWidget		// analog clock widget
 {
     TQ_OBJECT
 public:
-    AnalogClock( TQWidget *parent=0, const char *name=0 );
+    AnalogClock( TQWidget *parent=nullptr, const char *name=nullptr );
     void setAutoMask(bool b);
     
 protected:

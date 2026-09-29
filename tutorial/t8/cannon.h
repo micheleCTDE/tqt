@@ -14,7 +14,7 @@ class CannonField : public TQWidget
 {
     TQ_OBJECT
 public:
-    CannonField( TQWidget *parent=0, const char *name=0 );
+    CannonField( TQWidget *parent=nullptr, const char *name=nullptr );
 
     int angle() const { return ang; }
     TQSizePolicy sizePolicy() const;

@@ -59,7 +59,7 @@
 #include <ntqcheckbox.h>
 
 CustomWidgetEditor::CustomWidgetEditor( TQWidget *parent, MainWindow *mw )
-    : CustomWidgetEditorBase( parent, 0, true ), mainWindow( mw )
+    : CustomWidgetEditorBase( parent, nullptr, true ), mainWindow( mw )
 {
     connect( helpButton, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
     checkTimer = new TQTimer( this );
@@ -105,7 +105,7 @@ void CustomWidgetEditor::setupDefinition()
 	boxWidgets->setCurrentItem( boxWidgets->firstItem() );
 	boxWidgets->setSelected( boxWidgets->firstItem(), true );
     }
-    oldItem = 0;
+    oldItem = nullptr;
 }
 
 void CustomWidgetEditor::setupSignals()
@@ -215,7 +215,7 @@ void CustomWidgetEditor::currentWidgetChanged( TQListBoxItem *i )
 
 void CustomWidgetEditor::addWidgetClicked()
 {
-    oldItem = 0;
+    oldItem = nullptr;
     checkTimer->stop();
     checkWidgetName();
 
@@ -264,7 +264,7 @@ void CustomWidgetEditor::classNameChanged( const TQString &s )
 
 void CustomWidgetEditor::deleteWidgetClicked()
 {
-    oldItem = 0;
+    oldItem = nullptr;
     checkTimer->stop();
     checkWidgetName();
 
@@ -364,11 +364,11 @@ void CustomWidgetEditor::widthChanged( int wid )
 MetaDataBase::CustomWidget *CustomWidgetEditor::findWidget( TQListBoxItem *i )
 {
     if ( !i )
-	return 0;
+	return nullptr;
 
     TQMap<TQListBoxItem*, MetaDataBase::CustomWidget*>::Iterator it = customWidgets.find( i );
     if ( it == customWidgets.end() )
-	return 0;
+	return nullptr;
     return *it;
 }
 
@@ -390,7 +390,7 @@ void CustomWidgetEditor::checkWidgetName()
 {
     TQListBoxItem *i = oldItem ? oldItem : boxWidgets->item( boxWidgets->currentItem() );
     MetaDataBase::CustomWidget *w = findWidget( i );
-    oldItem = 0;
+    oldItem = nullptr;
     if ( !i || !w )
 	return;
 
@@ -412,7 +412,7 @@ void CustomWidgetEditor::checkWidgetName()
 
 void CustomWidgetEditor::closeClicked()
 {
-    oldItem = 0;
+    oldItem = nullptr;
     checkTimer->stop();
     checkWidgetName();
     accept();
@@ -773,7 +773,7 @@ void CustomWidgetEditor::loadDescription()
     while ( firstWidget.tagName() != "customwidgets" )
 	firstWidget = firstWidget.nextSibling().toElement();
 
-    Resource::loadCustomWidgets( firstWidget, 0 );
+    Resource::loadCustomWidgets( firstWidget, nullptr );
     boxWidgets->clear();
     setupDefinition();
     setupSignals();

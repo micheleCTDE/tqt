@@ -92,7 +92,7 @@ TQSqlEditorFactory::~TQSqlEditorFactory()
 
 }
 
-static TQSqlEditorFactory * defaultfactory = 0;
+static TQSqlEditorFactory * defaultfactory = nullptr;
 static TQCleanupHandler< TQSqlEditorFactory > qsql_cleanup_editor_factory;
 
 /*!
@@ -101,7 +101,7 @@ static TQCleanupHandler< TQSqlEditorFactory > qsql_cleanup_editor_factory;
 
 TQSqlEditorFactory * TQSqlEditorFactory::defaultFactory()
 {
-    if( defaultfactory == 0 ){
+    if( !defaultfactory ){
 	defaultfactory = new TQSqlEditorFactory();
 	qsql_cleanup_editor_factory.add( &defaultfactory );
     }
@@ -118,9 +118,9 @@ TQSqlEditorFactory * TQSqlEditorFactory::defaultFactory()
 
 void TQSqlEditorFactory::installDefaultFactory( TQSqlEditorFactory * factory )
 {
-    if( factory == 0 ) return;
+    if( !factory ) return;
 
-    if( defaultfactory != 0 ){
+    if( defaultfactory ){
 	qsql_cleanup_editor_factory.remove( &defaultfactory );
 	delete defaultfactory;
     }
@@ -153,13 +153,13 @@ TQWidget * TQSqlEditorFactory::createEditor( TQWidget * parent,
 					   const TQSqlField * field )
 {    
     if ( !field ) {
-	return 0;
+	return nullptr;
     }
     
-    TQWidget * w = 0;
+    TQWidget * w = nullptr;
     switch( field->type() ){
 	case TQVariant::Invalid:
-	    w = 0;
+	    w = nullptr;
 	    break;
 	case TQVariant::Bool:
 	    w = new TQComboBox( parent, "qt_editor_bool" );

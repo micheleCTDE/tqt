@@ -52,7 +52,7 @@ class TQ_EXPORT TQSocketNotifier : public TQObject
 public:
     enum Type { Read, Write, Exception };
 
-    TQSocketNotifier( int socket, Type, TQObject *parent=0, const char *name=0 );
+    TQSocketNotifier( int socket, Type, TQObject *parent=nullptr, const char *name=nullptr );
    ~TQSocketNotifier();
 
     int		 socket()	const;

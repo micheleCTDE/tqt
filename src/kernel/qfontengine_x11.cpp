@@ -90,7 +90,7 @@ inline static void qSafeXDestroyImage( XImage *x )
 {
     if ( x->data ) {
 	free( x->data );
-	x->data = 0;
+	x->data = nullptr;
     }
     XDestroyImage( x );
 }
@@ -400,7 +400,7 @@ TQFontEngine::Type TQFontEngineBox::type() const
 
 static inline XCharStruct *charStruct( XFontStruct *xfs, uint ch )
 {
-    XCharStruct *xcs = 0;
+    XCharStruct *xcs = nullptr;
     unsigned char r = ch>>8;
     unsigned char c = ch&0xff;
     if ( r >= xfs->min_byte1 &&
@@ -415,14 +415,14 @@ static inline XCharStruct *charStruct( XFontStruct *xfs, uint ch )
 				    xfs->min_char_or_byte2 + 1)) +
 		  (c - xfs->min_char_or_byte2);
 	    if (xcs->width == 0 && xcs->ascent == 0 &&  xcs->descent == 0)
-		xcs = 0;
+		xcs = nullptr;
 	}
     }
     return xcs;
 }
 
 TQFontEngineXLFD::TQFontEngineXLFD( XFontStruct *fs, const char *name, int mib )
-    : _fs( fs ), _name( name ), _codec( 0 ), _scale( 1. ), _cmap( mib )
+    : _fs( fs ), _name( name ), _codec( nullptr ), _scale( 1. ), _cmap( mib )
 {
     if ( _cmap ) _codec = TQTextCodec::codecForMib( _cmap );
 
@@ -456,7 +456,7 @@ TQFontEngineXLFD::TQFontEngineXLFD( XFontStruct *fs, const char *name, int mib )
 TQFontEngineXLFD::~TQFontEngineXLFD()
 {
     XFreeFont( TQPaintDevice::x11AppDisplay(), _fs );
-    _fs = 0;
+    _fs = nullptr;
     TransformedFont *trf = transformed_fonts;
     while ( trf ) {
 	XUnloadFont( TQPaintDevice::x11AppDisplay(), trf->xlfd_font );
@@ -527,7 +527,7 @@ TQFontEngine::Error TQFontEngineXLFD::stringToCMap( const TQChar *str, int len, 
 	    while ( g-- != glyphs ) {
 		unsigned int gl = *g;
 		xcs = (gl >= _fs->min_char_or_byte2 && gl <= _fs->max_char_or_byte2) ?
-		      base + gl : 0;
+		      base + gl : nullptr;
 		*(--a) = (!xcs || (!xcs->width && !xcs->ascent && !xcs->descent)) ? _fs->ascent : xcs->width;
 	    }
 	}
@@ -602,7 +602,7 @@ void TQFontEngineXLFD::draw( TQPainter *p, int x, int y, const TQTextEngine *eng
 
 	    // check if we have it cached
 	    TransformedFont *trf = transformed_fonts;
-	    TransformedFont *prev = 0;
+	    TransformedFont *prev = nullptr;
 	    int i = 0;
 	    while ( trf ) {
 		if ( trf->xx == mat[0] &&
@@ -942,9 +942,9 @@ bool TQFontEngineXLFD::canRender( const TQChar *string, int len )
     glyph_t glyphs[256];
     int nglyphs = 255;
     glyph_t *g = glyphs;
-    if ( stringToCMap( string, len, g, 0, &nglyphs, false ) == OutOfMemory ) {
+    if ( stringToCMap( string, len, g, nullptr, &nglyphs, false ) == OutOfMemory ) {
 	g = (glyph_t *)malloc( nglyphs*sizeof(glyph_t) );
-	stringToCMap( string, len, g, 0, &nglyphs, false );
+	stringToCMap( string, len, g, nullptr, &nglyphs, false );
     }
 
     bool allExist = true;
@@ -999,10 +999,10 @@ TQFontEngineLatinXLFD::~TQFontEngineLatinXLFD()
 {
     for ( int i = 0; i < _count; ++i ) {
 	delete _engines[i];
-	_engines[i] = 0;
+	_engines[i] = nullptr;
     }
     delete [] _engines;
-    _engines = 0;
+    _engines = nullptr;
 }
 
 void TQFontEngineLatinXLFD::findEngine( const TQChar &ch )
@@ -1024,7 +1024,7 @@ void TQFontEngineLatinXLFD::findEngine( const TQChar &ch )
     static const int mib_count = sizeof( alternate_encodings ) / sizeof( const char * );
 
     // see if one of the above mibs can map the char we want
-    TQTextCodec *codec = 0;
+    TQTextCodec *codec = nullptr;
     int which = -1;
     int i;
     for ( i = 0; i < mib_count; ++i ) {
@@ -1050,10 +1050,10 @@ void TQFontEngineLatinXLFD::findEngine( const TQChar &ch )
 
     const int enc_id = tqt_xlfd_encoding_id( alternate_encodings[which] );
     TQFontDef req = fontDef;
-    TQFontEngine *engine = TQFontDatabase::findFont( TQFont::Latin, 0, req, enc_id );
+    TQFontEngine *engine = TQFontDatabase::findFont( TQFont::Latin, nullptr, req, enc_id );
     if ( ! engine ) {
 	req.family = TQString::null;
-	engine = TQFontDatabase::findFont( TQFont::Latin, 0, req, enc_id );
+	engine = TQFontDatabase::findFont( TQFont::Latin, nullptr, req, enc_id );
 	if ( ! engine ) return;
     }
     engine->setScale( scale() );
@@ -1469,7 +1469,7 @@ static inline void unlockFTFace( XftFont *font )
 }
 
 TQFontEngineXft::TQFontEngineXft( XftFont *font, XftPattern *pattern, int cmap )
-    : _font( font ), _pattern( pattern ), _openType( 0 ), _cmap( cmap )
+    : _font( font ), _pattern( pattern ), _openType( nullptr ), _cmap( cmap )
 {
     _face = lockFTFace( _font );
 
@@ -1511,8 +1511,8 @@ TQFontEngineXft::~TQFontEngineXft()
 
     XftFontClose( TQPaintDevice::x11AppDisplay(),_font );
     XftPatternDestroy( _pattern );
-    _font = 0;
-    _pattern = 0;
+    _font = nullptr;
+    _pattern = nullptr;
     TransformedFont *trf = transformed_fonts;
     while ( trf ) {
 	XftFontClose( TQPaintDevice::x11AppDisplay(), trf->xft_font );
@@ -1558,8 +1558,8 @@ TQFontEngine::Error TQFontEngineXft::stringToCMap( const TQChar *str, int len, g
 	glyphs[glyph_pos] = uc < cmapCacheSize ? cmapCache[uc] : 0;
 	if ( !glyphs[glyph_pos] ) {
 	    glyph_t glyph = 0;
-	    if (XftCharExists(0, _font, uc)) {
-		glyph = XftCharIndex(0, _font, uc);
+	    if (XftCharExists(nullptr, _font, uc)) {
+		glyph = XftCharIndex(nullptr, _font, uc);
 	    }
 	    if ( !glyph && _cmap != -1 ) {
 		glyph = getAdobeCharIndex(_font, _cmap, uc);
@@ -1631,7 +1631,7 @@ void TQFontEngineXft::draw( TQPainter *p, int x, int y, const TQTextEngine *engi
 	    return;
 	}
 
-	XftMatrix *mat = 0;
+	XftMatrix *mat = nullptr;
 	XftPatternGetMatrix( _pattern, XFT_MATRIX, 0, &mat );
 	XftMatrix m2;
 	m2.xx = p->m11()*_scale;
@@ -1641,7 +1641,7 @@ void TQFontEngineXft::draw( TQPainter *p, int x, int y, const TQTextEngine *engi
 
 	// check if we have it cached
 	TransformedFont *trf = transformed_fonts;
-	TransformedFont *prev = 0;
+	TransformedFont *prev = nullptr;
 	int i = 0;
 	while ( trf ) {
 	    if ( trf->xx == (float)m2.xx &&
@@ -1948,7 +1948,7 @@ int TQFontEngineXft::minRightBearing() const
 	TQChar *ch = (TQChar *)char_table;
 	glyph_t glyphs[char_table_entries];
 	int ng = char_table_entries;
-	stringToCMap(ch, char_table_entries, glyphs, 0, &ng, false);
+	stringToCMap(ch, char_table_entries, glyphs, nullptr, &ng, false);
 	while (--ng) {
 	    if (glyphs[ng]) {
 		glyph_metrics_t gi = that->boundingBox( glyphs[ng] );
@@ -1985,7 +1985,7 @@ bool TQFontEngineXft::canRender( const TQChar *string, int len )
     if (_cmap != -1) {
 	for ( int i = 0; i < len; i++ ) {
 	    uint uc = getCodepoint(string, i, len);
-	    if (!XftCharExists(0, _font, uc)
+	    if (!XftCharExists(nullptr, _font, uc)
 		&& getAdobeCharIndex(_font, _cmap, uc) == 0) {
 		allExist = false;
 		break;
@@ -1994,7 +1994,7 @@ bool TQFontEngineXft::canRender( const TQChar *string, int len )
     } else {
 	for ( int i = 0; i < len; i++ ) {
 	    uint uc = getCodepoint(string, i, len);
-	    if (!XftCharExists(0, _font, uc)) {
+	    if (!XftCharExists(nullptr, _font, uc)) {
 		allExist = false;
 		break;
 	    }
@@ -2011,7 +2011,7 @@ TQOpenType *TQFontEngineXft::openType() const
 	return _openType;
 
     if ( !_face || ! FT_IS_SFNT( _face ) )
-	return 0;
+	return nullptr;
 
     TQFontEngineXft *that = (TQFontEngineXft *)this;
     that->_openType = new TQOpenType(that);
@@ -2194,23 +2194,23 @@ static const OTScripts ot_scripts [] = {
 };
 
 TQOpenType::TQOpenType(TQFontEngineXft *fe)
-    : fontEngine(fe), gdef(0), gsub(0), gpos(0), current_script(0)
+    : fontEngine(fe), gdef(nullptr), gsub(nullptr), gpos(nullptr), current_script(0)
 {
     face = fe->face();
     otl_buffer_new(face->memory, &otl_buffer);
-    tmpAttributes = 0;
-    tmpLogClusters = 0;
+    tmpAttributes = nullptr;
+    tmpLogClusters = nullptr;
 
     FT_Error error;
     if ((error = TT_Load_GDEF_Table(face, &gdef))) {
 #ifdef OT_DEBUG
         tqDebug("error loading gdef table: %d", error);
 #endif
-        gdef = 0;
+        gdef = nullptr;
     }
 
     if ((error = TT_Load_GSUB_Table(face, &gsub, gdef))) {
-        gsub = 0;
+        gsub = nullptr;
 #ifdef OT_DEBUG
         if (error != FT_Err_Table_Missing) {
             tqDebug("error loading gsub table: %d", error);
@@ -2221,7 +2221,7 @@ TQOpenType::TQOpenType(TQFontEngineXft *fe)
     }
 
     if ((error = TT_Load_GPOS_Table(face, &gpos, gdef))) {
-        gpos = 0;
+        gpos = nullptr;
 #ifdef OT_DEBUG
         tqDebug("error loading gpos table: %d", error);
 #endif

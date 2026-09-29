@@ -29,7 +29,7 @@ void CanvasView::contentsMousePressEvent( TQMouseEvent *e )
 	    m_pos = e->pos();
 	    return;
 	}
-    m_movingItem = 0;
+    m_movingItem = nullptr;
 }
 
 

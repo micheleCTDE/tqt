@@ -42,7 +42,7 @@ class CppProjectSettings;
 class ProjectSettingsInterfaceImpl : public ProjectSettingsInterface
 {
 public:
-    ProjectSettingsInterfaceImpl( TQUnknownInterface *outer = 0 );
+    ProjectSettingsInterfaceImpl( TQUnknownInterface *outer = nullptr );
 
     ulong addRef();
     ulong release();

@@ -136,10 +136,10 @@ static const char * pix_file []={
     ".....##aa#......",
     ".......##......."};
 
-TQPixmap *folderLocked = 0;
-TQPixmap *folderClosed = 0;
-TQPixmap *folderOpen = 0;
-TQPixmap *fileNormal = 0;
+TQPixmap *folderLocked = nullptr;
+TQPixmap *folderClosed = nullptr;
+TQPixmap *folderOpen = nullptr;
+TQPixmap *fileNormal = nullptr;
 
 /*****************************************************************************
  *
@@ -150,7 +150,7 @@ TQPixmap *fileNormal = 0;
 Directory::Directory( Directory * parent, const TQString& filename )
     : TQListViewItem( parent ), f(filename),
       showDirsOnly( parent->showDirsOnly ),
-      pix( 0 )
+      pix( nullptr )
 {
     p = parent;
     readable = TQDir( fullName() ).isReadable();
@@ -165,9 +165,9 @@ Directory::Directory( Directory * parent, const TQString& filename )
 Directory::Directory( TQListView * parent, const TQString& filename )
     : TQListViewItem( parent ), f(filename),
       showDirsOnly( ( (DirectoryView*)parent )->showDirsOnly() ),
-      pix( 0 )
+      pix( nullptr )
 {
-    p = 0;
+    p = nullptr;
     readable = TQDir( fullName() ).isReadable();
 }
 
@@ -185,7 +185,7 @@ void Directory::setPixmap( TQPixmap *px )
 const TQPixmap *Directory::pixmap( int i ) const
 {
     if ( i )
-	return 0;
+	return nullptr;
     return pix;
 }
 
@@ -210,7 +210,7 @@ void Directory::setOpen( bool o )
 	if ( files ) {
 	    TQFileInfoListIterator it( *files );
 	    TQFileInfo * fi;
-	    while( (fi=it.current()) != 0 ) {
+	    while( (fi=it.current()) ) {
 		++it;
 		if ( fi->fileName() == "." || fi->fileName() == ".." )
 		    ; // nothing
@@ -273,8 +273,8 @@ TQString Directory::text( int column ) const
  *****************************************************************************/
 
 DirectoryView::DirectoryView( TQWidget *parent, const char *name, bool sdo )
-    : TQListView( parent, name ), dirsOnly( sdo ), oldCurrent( 0 ),
-      dropItem( 0 ), mousePressed( false )
+    : TQListView( parent, name ), dirsOnly( sdo ), oldCurrent( nullptr ),
+      dropItem( nullptr ), mousePressed( false )
 {
     autoopen_timer = new TQTimer( this );
     if ( !folderLocked ) {
@@ -366,14 +366,14 @@ void DirectoryView::contentsDragMoveEvent( TQDragMoveEvent *e )
     } else {
 	e->ignore();
 	autoopen_timer->stop();
-	dropItem = 0;
+	dropItem = nullptr;
     }
 }
 
 void DirectoryView::contentsDragLeaveEvent( TQDragLeaveEvent * )
 {
     autoopen_timer->stop();
-    dropItem = 0;
+    dropItem = nullptr;
 
     setCurrentItem( oldCurrent );
     setSelected( oldCurrent, true );
@@ -527,6 +527,6 @@ void FileItem::setPixmap( TQPixmap *p )
 const TQPixmap *FileItem::pixmap( int i ) const
 {
     if ( i )
-	return 0;
+	return nullptr;
     return pix;
 }

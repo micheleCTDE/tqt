@@ -448,16 +448,16 @@ public:
     Country country() const;
     TQString name() const;
 
-    short toShort(const TQString &s, bool *ok = 0) const;
-    ushort toUShort(const TQString &s, bool *ok = 0) const;
-    int toInt(const TQString &s, bool *ok = 0) const;
-    uint toUInt(const TQString &s, bool *ok = 0) const;
-    TQ_LONG toLong(const TQString &s, bool *ok = 0) const;
-    TQ_ULONG toULong(const TQString &s, bool *ok = 0) const;
-    TQ_LLONG toLongLong(const TQString &s, bool *ok = 0) const;
-    TQ_ULLONG toULongLong(const TQString &s, bool *ok = 0) const;
-    float toFloat(const TQString &s, bool *ok = 0) const;
-    double toDouble(const TQString &s, bool *ok = 0) const;
+    short toShort(const TQString &s, bool *ok = nullptr) const;
+    ushort toUShort(const TQString &s, bool *ok = nullptr) const;
+    int toInt(const TQString &s, bool *ok = nullptr) const;
+    uint toUInt(const TQString &s, bool *ok = nullptr) const;
+    TQ_LONG toLong(const TQString &s, bool *ok = nullptr) const;
+    TQ_ULONG toULong(const TQString &s, bool *ok = nullptr) const;
+    TQ_LLONG toLongLong(const TQString &s, bool *ok = nullptr) const;
+    TQ_ULLONG toULongLong(const TQString &s, bool *ok = nullptr) const;
+    float toFloat(const TQString &s, bool *ok = nullptr) const;
+    double toDouble(const TQString &s, bool *ok = nullptr) const;
 
     TQString toString(short i) const
     { return toString((TQ_LLONG)i); }

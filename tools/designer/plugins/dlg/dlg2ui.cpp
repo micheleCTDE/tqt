@@ -62,7 +62,7 @@ static const char *widgetTypes[] = {
     "IconView", "LCDNumber", "Label", "LineEdit", "ListBox", "ListView",
     "MenuBar", "MultiLineEdit", "ProgressBar", "PushButton", "RadioButton",
     "ScrollBar", "ScrollView", "Slider", "SpinBox", "Splitter", "TabBar",
-    "TextBrowser", "TextView", "User", "VBox", "VButtonGroup", "VGroupBox", 0
+    "TextBrowser", "TextView", "User", "VBox", "VButtonGroup", "VGroupBox", nullptr
 };
 
 /*
@@ -77,19 +77,19 @@ static const struct {
     const char *type;
 } propertyDefs[] = {
     { "Button", "AutoRepeat", "autoRepeat", "boolean" },
-    { "Button", "AutoResize", 0, 0 },
+    { "Button", "AutoResize", nullptr, nullptr },
     { "Button", "Text", "text", "qstring" },
     { "ButtonGroup", "Exclusive", "exclusive", "boolean" },
     { "ButtonGroup", "RadioButtonExclusive", "radioButtonExclusive",
       "boolean" },
     { "CheckBox", "Checked", "checked", "boolean" },
     { "ComboBox", "AutoCompletion", "autoCompletion", "boolean" },
-    { "ComboBox", "AutoResize", 0, 0 },
+    { "ComboBox", "AutoResize", nullptr, nullptr },
     { "ComboBox", "DuplicatesEnabled", "duplicatesEnabled", "boolean" },
     { "ComboBox", "MaxCount", "maxCount", "integer" },
     { "ComboBox", "Policy", "insertionPolicy", "enum" },
     { "ComboBox", "SizeLimit", "sizeLimit", "integer" },
-    { "ComboBox", "Style", 0, 0 },
+    { "ComboBox", "Style", nullptr, nullptr },
     { "Dial", "Initial", "value", "integer" },
     { "Dial", "LineStep", "lineStep", "integer" },
     { "Dial", "MaxValue", "maxValue", "integer" },
@@ -99,33 +99,33 @@ static const struct {
     { "Dial", "ShowNotches", "notchesVisible", "boolean" },
     { "Dial", "Tracking", "tracking", "boolean" },
     { "Dial", "Wrapping", "wrapping", "boolean" },
-    { "DlgWidget", "AdjustSize", 0, 0 },
+    { "DlgWidget", "AdjustSize", nullptr, nullptr },
     { "DlgWidget", "BackgroundMode", "backgroundMode", "enum" },
     { "DlgWidget", "BackgroundOrigin", "backgroundOrigin", "enum" },
     { "DlgWidget", "BackgroundPixmap", "backgroundPixmap", "qpixmap" },
-    { "DlgWidget", "DataLenName", 0, 0 },
-    { "DlgWidget", "DataVarName", 0, 0 },
+    { "DlgWidget", "DataLenName", nullptr, nullptr },
+    { "DlgWidget", "DataVarName", nullptr, nullptr },
     { "DlgWidget", "Enabled", "enabled", "boolean" },
     { "DlgWidget", "FocusPolicy", "focusPolicy", "enum" },
     { "DlgWidget", "Font", "font", "qfont" },
-    { "DlgWidget", "FontPropagation", 0, 0 },
+    { "DlgWidget", "FontPropagation", nullptr, nullptr },
     { "DlgWidget", "MaximumSize", "maximumSize", "qsize" },
     { "DlgWidget", "MinimumSize", "minimumSize", "qsize" },
-    { "DlgWidget", "Name", 0, 0 },
+    { "DlgWidget", "Name", nullptr, nullptr },
     { "DlgWidget", "Palette", "palette", "qpalette" },
-    { "DlgWidget", "PalettePropagation", 0, 0 },
-    { "DlgWidget", "ReadPixmapFromData", 0, 0 },
-    { "DlgWidget", "Rect", 0, 0 },
-    { "DlgWidget", "SignalConnection", 0, 0 },
-    { "DlgWidget", "UseBackgroudPixmap", 0, 0 },
-    { "DlgWidget", "Variable", 0, 0 },
+    { "DlgWidget", "PalettePropagation", nullptr, nullptr },
+    { "DlgWidget", "ReadPixmapFromData", nullptr, nullptr },
+    { "DlgWidget", "Rect", nullptr, nullptr },
+    { "DlgWidget", "SignalConnection", nullptr, nullptr },
+    { "DlgWidget", "UseBackgroudPixmap", nullptr, nullptr },
+    { "DlgWidget", "Variable", nullptr, nullptr },
     { "Frame", "FrameMargin", "margin", "integer" },
     { "Frame", "LineWidth", "lineWidth", "integer" },
     { "Frame", "MidLineWidth", "midLineWidth", "integer" },
-    { "Frame", "Style", 0, 0 },
+    { "Frame", "Style", nullptr, nullptr },
     { "GroupBox", "Title", "title", "qstring" },
-    { "IconView", "AlignMode", 0, 0 },
-    { "IconView", "Aligning", 0, 0 },
+    { "IconView", "AlignMode", nullptr, nullptr },
+    { "IconView", "Aligning", nullptr, nullptr },
     { "IconView", "Arrangement", "arrangement", "enum" },
     { "IconView", "AutoArrange", "autoArrange", "boolean" },
     { "IconView", "EnableMoveItems", "itemsMovable", "boolean" },
@@ -145,8 +145,8 @@ static const struct {
     { "LCDNumber", "Mode", "mode", "enum" },
     { "LCDNumber", "SegmentStyle", "segmentStyle", "enum" },
     { "LCDNumber", "SmallDecimalPoint", "smallDecimalPoint", "boolean" },
-    { "LCDNumber", "Value", 0, 0 },
-    { "Label", "AutoResize", 0, 0 },
+    { "LCDNumber", "Value", nullptr, nullptr },
+    { "Label", "AutoResize", nullptr, nullptr },
     { "Label", "Indent", "indent", "integer" },
     { "Label", "Text", "text", "qstring" },
     { "Label", "TextFormat", "textFormat", "enum" },
@@ -154,33 +154,33 @@ static const struct {
     { "LineEdit", "FrameShown", "frame", "boolean"  },
     { "LineEdit", "MaxLength", "maxLength", "integer" },
     { "LineEdit", "Text", "text", "qstring" },
-    { "ListBox", "AutoScroll", 0, 0 },
-    { "ListBox", "AutoUpdate", 0, 0 },
+    { "ListBox", "AutoScroll", nullptr, nullptr },
+    { "ListBox", "AutoUpdate", nullptr, nullptr },
     { "ListBox", "ColumnMode", "columnMode", "enum" },
-    { "ListBox", "DragSelect", 0, 0 },
+    { "ListBox", "DragSelect", nullptr, nullptr },
     { "ListBox", "RowMode", "rowMode", "enum" },
     { "ListBox", "SelectionMode", "selectionMode", "enum" },
-    { "ListBox", "SmoothScrolling", 0, 0 },
+    { "ListBox", "SmoothScrolling", nullptr, nullptr },
     { "ListView", "AllColumnsShowFocus", "allColumnsShowFocus", "boolean" },
-    { "ListView", "HeaderInformation", 0, 0 },
+    { "ListView", "HeaderInformation", nullptr, nullptr },
     { "ListView", "ItemMargin", "itemMargin", "integer" },
     { "ListView", "MultiSelection", "multiSelection", "boolean" },
     { "ListView", "RootIsDecorated", "rootIsDecorated", "boolean" },
     { "ListView", "TreeStepSize", "treeStepSize", "boolean" },
-    { "MultiLineEdit", "AutoUpdate", 0, 0 },
-    { "MultiLineEdit", "EchoMode", 0, 0 },
-    { "MultiLineEdit", "HorizontalMargin", 0, 0 },
-    { "MultiLineEdit", "MaxLength", 0, 0 },
-    { "MultiLineEdit", "MaxLineLength", 0, 0 },
-    { "MultiLineEdit", "MaxLines", 0, 0 },
-    { "MultiLineEdit", "OverwriteMode", 0, 0 },
-    { "MultiLineEdit", "ReadOnly", 0, 0 },
-    { "MultiLineEdit", "Text", 0, 0 },
+    { "MultiLineEdit", "AutoUpdate", nullptr, nullptr },
+    { "MultiLineEdit", "EchoMode", nullptr, nullptr },
+    { "MultiLineEdit", "HorizontalMargin", nullptr, nullptr },
+    { "MultiLineEdit", "MaxLength", nullptr, nullptr },
+    { "MultiLineEdit", "MaxLineLength", nullptr, nullptr },
+    { "MultiLineEdit", "MaxLines", nullptr, nullptr },
+    { "MultiLineEdit", "OverwriteMode", nullptr, nullptr },
+    { "MultiLineEdit", "ReadOnly", nullptr, nullptr },
+    { "MultiLineEdit", "Text", nullptr, nullptr },
     { "MultiLineEdit", "UndoDepth", "undoDepth", "integer" },
-    { "MultiLineEdit", "UndoEnabled", 0, 0 },
-    { "MultiLineEdit", "WordWrap", 0, 0 },
-    { "MultiLineEdit", "WrapColumnOrWidth", 0, 0 },
-    { "MultiLineEdit", "WrapPolicy", 0, 0 },
+    { "MultiLineEdit", "UndoEnabled", nullptr, nullptr },
+    { "MultiLineEdit", "WordWrap", nullptr, nullptr },
+    { "MultiLineEdit", "WrapColumnOrWidth", nullptr, nullptr },
+    { "MultiLineEdit", "WrapPolicy", nullptr, nullptr },
     { "ProgressBar", "CenterIndicator", "centerIndicator", "boolean" },
     { "ProgressBar", "IndicatorFollowsStyle", "indicatorFollowsStyle",
       "boolean" },
@@ -188,7 +188,7 @@ static const struct {
     { "ProgressBar", "TotalSteps", "totalSteps", "integer" },
     { "PushButton", "AutoDefault", "autoDefault", "boolean" },
     { "PushButton", "Default", "default", "boolean" },
-    { "PushButton", "IsMenuButton", 0, 0 },
+    { "PushButton", "IsMenuButton", nullptr, nullptr },
     { "PushButton", "ToggleButton", "toggleButton", "boolean" },
     { "RadioButton", "Checked", "checked", "boolean" },
     { "ScrollBar", "Initial", "value", "integer" },
@@ -219,17 +219,17 @@ static const struct {
     { "SpinBox", "Step", "lineStep", "integer" },
     { "SpinBox", "Suffix", "suffix", "qstring" },
     { "SpinBox", "Wrapping", "wrapping", "boolean" },
-    { "Splitter", "OpaqueResize", 0, 0 },
+    { "Splitter", "OpaqueResize", nullptr, nullptr },
     { "Splitter", "Orientation", "orientation", "enum" },
     { "TabBar", "Shape", "shape", "enum" },
-    { "TabBar", "TabNames", 0, 0 },
-    { "TextView", "Context", 0, 0 },
+    { "TabBar", "TabNames", nullptr, nullptr },
+    { "TextView", "Context", nullptr, nullptr },
     { "TextView", "LinkUnderline", "linkUnderline", "boolean" },
     { "TextView", "Text", "text", "qstring" },
     { "TextView", "TextFormat", "textFormat", "enum" },
-    { "User", "UserClassHeader", 0, 0 },
-    { "User", "UserClassName", 0, 0 },
-    { 0, 0, 0, 0 }
+    { "User", "UserClassHeader", nullptr, nullptr },
+    { "User", "UserClassName", nullptr, nullptr },
+    { nullptr, nullptr, nullptr, nullptr }
 };
 
 /*
@@ -291,7 +291,7 @@ TQString Dlg2Ui::closing( const TQString& tag )
 void Dlg2Ui::error( const TQString& message )
 {
     if ( numErrors++ == 0 )
-	TQMessageBox::warning( 0, yyFileName, message );
+	TQMessageBox::warning( nullptr, yyFileName, message );
 }
 
 void Dlg2Ui::syntaxError()
@@ -1333,18 +1333,18 @@ void Dlg2Ui::matchBox( const TQDomElement& box )
 	{ "Grid_Row", &Dlg2Ui::matchGridRow },
 	{ "Grid_Spacer", &Dlg2Ui::matchGridSpacer },
 	{ "Layout_Widget", &Dlg2Ui::matchLayoutWidget },
-	{ 0, 0 }
+	{ nullptr, nullptr }
     };
 
     int i = 0;
-    while ( jumpTable[i].tagName != 0 ) {
+    while ( jumpTable[i].tagName ) {
 	if ( TQString(jumpTable[i].tagName) == box.tagName() ) {
 	    (this->*jumpTable[i].matchFunc)( box );
 	    break;
 	}
 	i++;
     }
-    if ( jumpTable[i].tagName == 0 )
+    if ( !jumpTable[i].tagName )
 	syntaxError();
 }
 
@@ -1540,13 +1540,13 @@ TQStringList Dlg2Ui::convertTQtArchitectDlgFile( const TQString& fileName )
     uniqueWidget = 1;
 
     i = 0;
-    while ( widgetTypes[i] != 0 ) {
+    while ( widgetTypes[i] ) {
 	yyWidgetTypeSet.insert( TQString(widgetTypes[i]), 0 );
 	i++;
     }
 
     i = 0;
-    while ( propertyDefs[i].widgetName != 0 ) {
+    while ( propertyDefs[i].widgetName ) {
 	yyPropertyMap[TQString(propertyDefs[i].widgetName)]
 		.insert( TQString(propertyDefs[i].architectName), i );
 	i++;

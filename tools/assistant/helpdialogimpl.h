@@ -68,7 +68,7 @@ class SearchValidator : public TQValidator
 {
     TQ_OBJECT
 public:
-    SearchValidator( TQObject *parent, const char *name = 0 )
+    SearchValidator( TQObject *parent, const char *name = nullptr )
 	: TQValidator( parent, name ) {}
     ~SearchValidator() {}
     TQValidator::State validate( TQString &str, int & ) const;

@@ -69,7 +69,7 @@ public:
     uint  size()    const	{ return TQGArray::size()/sizeof(type); }
     uint  count()   const	{ return size(); }
     bool  isEmpty() const	{ return TQGArray::size() == 0; }
-    bool  isNull()  const	{ return TQGArray::data() == 0; }
+    bool  isNull()  const	{ return !TQGArray::data(); }
     bool  resize( uint size )	{ return TQGArray::resize(size*sizeof(type)); }
     bool  resize( uint size, Optimization optim ) { return TQGArray::resize(size*sizeof(type), optim); }
     bool  truncate( uint pos )	{ return TQGArray::resize(pos*sizeof(type)); }

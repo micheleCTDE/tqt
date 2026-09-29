@@ -86,7 +86,7 @@ TQTextParagraph* TextEdit::paragraph()
 
 MultiLineEditor::MultiLineEditor( bool call_static, bool richtextMode, TQWidget *parent, TQWidget *editWidget,
 				  FormWindow *fw, const TQString &text )
-    : MultiLineEditorBase( parent, 0, WType_Dialog | WShowModal ), formwindow( fw ), doWrap( false )
+    : MultiLineEditorBase( parent, nullptr, WType_Dialog | WShowModal ), formwindow( fw ), doWrap( false )
 {
     callStatic = call_static;
 
@@ -382,7 +382,7 @@ TQString MultiLineEditor::getStaticText()
 
 TQString MultiLineEditor::getText( TQWidget *parent, const TQString &text, bool richtextMode, bool *useWrap )
 {
-    MultiLineEditor medit( true, richtextMode, parent, 0, 0, text );
+    MultiLineEditor medit( true, richtextMode, parent, nullptr, nullptr, text );
     if ( richtextMode )
 	medit.setUseWrapping( *useWrap );
     if ( medit.exec() == TQDialog::Accepted ) {

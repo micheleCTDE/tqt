@@ -12,7 +12,7 @@ int main( int argc, char **argv )
 {
     TQApplication a( argc, argv );
 
-    TQPushButton hello( "Hello world!", 0 );
+    TQPushButton hello( "Hello world!", nullptr );
     hello.resize( 100, 30 );
 
     a.setMainWidget( &hello );

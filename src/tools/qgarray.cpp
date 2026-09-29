@@ -173,7 +173,7 @@ TQGArray::~TQGArray()
 	if ( shd->data )			// is lost
 	    DELETE(shd->data);
 	deleteData( shd );
-	shd = 0;
+	shd = nullptr;
     }
 }
 
@@ -248,7 +248,7 @@ bool TQGArray::resize( uint newsize, Optimization optim )
     if ( newsize == 0 ) {			// remove array
 	if ( shd->data )
 	    DELETE(shd->data);
-	shd->data = 0;
+	shd->data = nullptr;
 	shd->len = 0;
 #ifdef QT_QGARRAY_SPEED_OPTIM
 	shd->maxl = 0;
@@ -405,13 +405,13 @@ TQGArray &TQGArray::duplicate( const TQGArray &a )
 		if ( n->data )
 		    memcpy( n->data, shd->data, n->len );
 	    } else {
-		n->data = 0;
+		n->data = nullptr;
 	    }
 	    shd = n;
 	}
 	return *this;
     }
-    char *oldptr = 0;
+    char *oldptr = nullptr;
     if ( shd->count > 1 ) {			// disconnect this
 	shd->count--;
 	shd = newData();
@@ -425,7 +425,7 @@ TQGArray &TQGArray::duplicate( const TQGArray &a )
 	if ( shd->data )
 	    memcpy( shd->data, a.shd->data, a.shd->len );
     } else {
-	shd->data = 0;
+	shd->data = nullptr;
     }
     shd->len =
 #ifdef QT_QGARRAY_SPEED_OPTIM
@@ -448,8 +448,8 @@ TQGArray &TQGArray::duplicate( const TQGArray &a )
 TQGArray &TQGArray::duplicate( const char *d, uint len )
 {
     char *data;
-    if ( d == 0 || len == 0 ) {
-	data = 0;
+    if ( !d || len == 0 ) {
+	data = nullptr;
 	len  = 0;
     } else {
 	if ( shd->count == 1 && shd->len == len ) {
@@ -558,7 +558,7 @@ void TQGArray::store( const char *d, uint len )
 
 TQGArray &TQGArray::setRawData( const char *d, uint len )
 {
-    duplicate( 0, 0 );				// set null data
+    duplicate( nullptr, 0 );				// set null data
     shd->data = (char *)d;
     shd->len  = len;
     return *this;
@@ -579,7 +579,7 @@ void TQGArray::resetRawData( const char *d, uint len )
 #endif
 	return;
     }
-    shd->data = 0;
+    shd->data = nullptr;
     shd->len  = 0;
 }
 

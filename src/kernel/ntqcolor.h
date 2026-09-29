@@ -131,7 +131,7 @@ public:
     static void destroyAllocContext( int );
 
 #if defined(TQ_WS_WIN)
-    static const TQRgb* palette( int* numEntries = 0 );
+    static const TQRgb* palette( int* numEntries = nullptr );
     static int setPaletteEntries( const TQRgb* entries, int numEntries,
 				  int base = -1 );
     static HPALETTE hPal()  { return hpal; }

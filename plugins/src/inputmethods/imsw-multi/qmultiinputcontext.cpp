@@ -54,8 +54,8 @@
 #define TQT_NO_IM_QMULTIINPUTCONTEXT_IMINDEX
 
 TQMultiInputContext::TQMultiInputContext()
-    : TQInputContext(), _slave( 0 ), imIndex( 0 ), cachedFocus( false ),
-      cachedFocusWidget( 0 ), cachedHolderWidget( 0 ),
+    : TQInputContext(), _slave( nullptr ), imIndex( 0 ), cachedFocus( false ),
+      cachedFocusWidget( nullptr ), cachedHolderWidget( nullptr ),
       beIndirectlyConnected( false ), popup( nullptr ), currentIMKey( TQString::null )
 {
     keyDict.setAutoDelete( true );
@@ -173,7 +173,7 @@ void TQMultiInputContext::destroyInputContext()
 	    emit imEventGenerated( _slave->focusWidget(), terminator );
 	}
 	_slave->deleteLater();
-	_slave = 0;
+	_slave = nullptr;
     }
 }
 
@@ -192,12 +192,12 @@ void TQMultiInputContext::postIMEvent( TQObject *receiver, TQIMEvent *event )
 #if defined(TQ_WS_X11)
 TQWidget *TQMultiInputContext::focusWidget() const
 {
-    return ( slave() ) ? slave()->focusWidget() : 0;
+    return ( slave() ) ? slave()->focusWidget() : nullptr;
 }
 
 TQWidget *TQMultiInputContext::holderWidget() const
 {
-    return ( slave() ) ? slave()->holderWidget() : 0;
+    return ( slave() ) ? slave()->holderWidget() : nullptr;
 }
 
 
@@ -320,7 +320,7 @@ TQPtrList<TQInputContextMenu> *TQMultiInputContext::menus()
     TQPtrList<TQInputContextMenu> *result = new TQPtrList<TQInputContextMenu>;
     result->append( imSelMenu );
 
-    TQPtrList<TQInputContextMenu> *slaveMenus = ( slave() ) ? slave()->menus() : 0;
+    TQPtrList<TQInputContextMenu> *slaveMenus = ( slave() ) ? slave()->menus() : nullptr;
     if ( slaveMenus ) {
 	for ( TQPtrList<TQInputContextMenu>::Iterator it = slaveMenus->begin();
 	      it != slaveMenus->end();

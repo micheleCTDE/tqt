@@ -63,14 +63,14 @@ class TQListBoxPrivate
 {
 public:
     TQListBoxPrivate( TQListBox *lb ):
-	head( 0 ), last( 0 ), cache( 0 ), cacheIndex( -1 ), current( 0 ),
-	highlighted( 0 ), tmpCurrent( 0 ), columnPos( 1 ), rowPos( 1 ), rowPosCache( 0 ),
+	head( nullptr ), last( nullptr ), cache( nullptr ), cacheIndex( -1 ), current( nullptr ),
+	highlighted( nullptr ), tmpCurrent( nullptr ), columnPos( 1 ), rowPos( 1 ), rowPosCache( 0 ),
 	columnPosOne( 0 ), rowMode( TQListBox::FixedNumber ),
 	columnMode( TQListBox::FixedNumber ), numRows( 1 ), numColumns( 1 ),
 	currentRow( 0 ), currentColumn( 0 ),
 	mousePressRow( -1 ), mousePressColumn( -1 ),
 	mouseMoveRow( -1 ), mouseMoveColumn( -1 ), mouseInternalPress( false ),
-	scrollTimer( 0 ), updateTimer( 0 ), visibleTimer( 0 ),
+	scrollTimer( nullptr ), updateTimer( nullptr ), visibleTimer( nullptr ),
 	selectionMode( TQListBox::Single ),
 	count( 0 ),
 	listBox( lb ), currInputString( TQString::null ),
@@ -351,7 +351,7 @@ TQListBoxItem::TQListBoxItem( TQListBox* listbox )
     s = false;
     dirty = true;
     custom_highlight = false;
-    p = n = 0;
+    p = n = nullptr;
 
     // just something that'll look noticeable in the debugger
     x = y = 42;
@@ -372,7 +372,7 @@ TQListBoxItem::TQListBoxItem( TQListBox* listbox, TQListBoxItem *after )
     s = false;
     dirty = true;
     custom_highlight = false;
-    p = n = 0;
+    p = n = nullptr;
 
     // just something that'll be noticeable in the debugger
     x = y = 42;
@@ -469,7 +469,7 @@ TQString TQListBoxItem::text() const
 */
 const TQPixmap *TQListBoxItem::pixmap() const
 {
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -1008,10 +1008,10 @@ TQListBox::TQListBox( TQWidget *parent, const char *name, WFlags f )
     d->inputTimer = new TQTimer( this, "listbox input timer" );
     d->resizeTimer = new TQTimer( this, "listbox resize timer" );
     d->clearing = false;
-    d->pressedItem = 0;
-    d->selectAnchor = 0;
+    d->pressedItem = nullptr;
+    d->selectAnchor = nullptr;
     d->select = false;
-    d->rubber = 0;
+    d->rubber = nullptr;
     d->selectable.setAutoDelete( true );
 
     setMouseTracking( true );
@@ -1030,7 +1030,7 @@ TQListBox::TQListBox( TQWidget *parent, const char *name, WFlags f )
 }
 
 
-TQListBox * TQListBox::changedListBox = 0;
+TQListBox * TQListBox::changedListBox = nullptr;
 
 /*!
     Destroys the list box. Deletes all list box items.
@@ -1039,10 +1039,10 @@ TQListBox * TQListBox::changedListBox = 0;
 TQListBox::~TQListBox()
 {
     if ( changedListBox == this )
-	changedListBox = 0;
+	changedListBox = nullptr;
     clear();
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 /*!
@@ -1307,7 +1307,7 @@ void TQListBox::insertStrList( const TQStrList *list, int index )
 {
     if ( !list ) {
 #if defined(QT_CHECK_NULL)
-	Q_ASSERT( list != 0 );
+	Q_ASSERT( list );
 #endif
 	return;
     }
@@ -1402,14 +1402,14 @@ void TQListBox::insertStrList( const char **strings, int numStrings, int index )
 {
     if ( !strings ) {
 #if defined(QT_CHECK_NULL)
-	Q_ASSERT( strings != 0 );
+	Q_ASSERT( strings );
 #endif
 	return;
     }
     if ( index < 0 )
 	index = count();
     int i = 0;
-    while ( (numStrings<0 && strings[i]!=0) || i<numStrings ) {
+    while ( (numStrings<0 && strings[i]) || i<numStrings ) {
 	insertItem( new TQListBoxText( TQString::fromLatin1(strings[i])),
 		    index + i );
 	i++;
@@ -1430,7 +1430,7 @@ void TQListBox::insertStrList( const char **strings, int numStrings, int index )
 void TQListBox::insertItem( const TQListBoxItem *lbi, int index )
 {
 #if defined ( QT_CHECK_NULL )
-    Q_ASSERT( lbi != 0 );
+    Q_ASSERT( lbi );
 #else
     if ( !lbi )
 	return;
@@ -1446,12 +1446,12 @@ void TQListBox::insertItem( const TQListBoxItem *lbi, int index )
 
     TQListBoxItem * item = (TQListBoxItem *)lbi;
     d->count++;
-    d->cache = 0;
+    d->cache = nullptr;
 
     item->lbox = this;
     if ( !d->head || index == 0 ) {
 	item->n = d->head;
-	item->p = 0;
+	item->p = nullptr;
 	d->head = item;
 	item->dirty = true;
 	if ( item->n )
@@ -1470,7 +1470,7 @@ void TQListBox::insertItem( const TQListBoxItem *lbi, int index )
 	} else {
 	    i->n = item;
 	    item->p = i;
-	    item->n = 0;
+	    item->n = nullptr;
 	}
     }
 
@@ -1497,7 +1497,7 @@ void TQListBox::insertItem( const TQListBoxItem *lbi, int index )
 void TQListBox::insertItem( const TQListBoxItem *lbi, const TQListBoxItem *after )
 {
 #if defined ( QT_CHECK_NULL )
-    Q_ASSERT( lbi != 0 );
+    Q_ASSERT( lbi );
 #else
     if ( !lbi )
 	return;
@@ -1505,12 +1505,12 @@ void TQListBox::insertItem( const TQListBoxItem *lbi, const TQListBoxItem *after
 
     TQListBoxItem * item = (TQListBoxItem*)lbi;
     d->count++;
-    d->cache = 0;
+    d->cache = nullptr;
 
     item->lbox = this;
     if ( !d->head || !after ) {
 	item->n = d->head;
-	item->p = 0;
+	item->p = nullptr;
 	d->head = item;
 	item->dirty = true;
 	if ( item->n )
@@ -1622,13 +1622,13 @@ void TQListBox::clear()
     bool blocked = signalsBlocked();
     blockSignals( true );
     d->clearing = true;
-    d->current = 0;
-    d->tmpCurrent = 0;
+    d->current = nullptr;
+    d->tmpCurrent = nullptr;
     TQListBoxItem * i = d->head;
-    d->head = 0;
+    d->head = nullptr;
     while ( i ) {
 	TQListBoxItem * n = i->n;
-	i->n = i->p = 0;
+	i->n = i->p = nullptr;
 	delete i;
 	i = n;
     }
@@ -1645,7 +1645,7 @@ void TQListBox::clear()
     clearSelection();
     blockSignals( blocked );
     triggerUpdate( true );
-    d->last = 0;
+    d->last = nullptr;
     d->clearing = false;
 }
 
@@ -1678,7 +1678,7 @@ const TQPixmap *TQListBox::pixmap( int index ) const
     TQListBoxItem * i = item( index );
     if ( i )
 	return i->pixmap();
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -1907,7 +1907,7 @@ void TQListBox::setCurrentItem( TQListBoxItem * i )
 TQListBoxItem *TQListBox::item( int index ) const
 {
     if ( index < 0 || index > d->count -1 )
-	return 0;
+	return nullptr;
 
     TQListBoxItem * i = d->head;
 
@@ -1958,7 +1958,7 @@ int TQListBox::index( const TQListBoxItem * lbi ) const
     }
     TQListBoxItem* i_p = i_n;
     int c_p = c_n;
-    while ( ( i_n != 0 || i_p != 0 ) && i_n != lbi && i_p != lbi ) {
+    while ( ( i_n || i_p ) && i_n != lbi && i_p != lbi ) {
 	if ( i_n ) {
 	    c_n++;
 	    i_n = i_n->n;
@@ -2111,11 +2111,11 @@ void TQListBox::mousePressEventEx( TQMouseEvent *e )
 	    if ( d->selectionMode == Multi ||
 		 d->selectionMode == Extended ) {
 		d->tmpCurrent = d->current;
-		d->current = 0;
+		d->current = nullptr;
 		updateItem( d->tmpCurrent );
 		if ( d->rubber )
 		    delete d->rubber;
-		d->rubber = 0;
+		d->rubber = nullptr;
 		d->rubber = new TQRect( e->x(), e->y(), 0, 0 );
 
 		if ( d->selectionMode == Extended && !( e->state() & ControlButton ) )
@@ -2130,7 +2130,7 @@ void TQListBox::mousePressEventEx( TQMouseEvent *e )
 
     // for sanity, in case people are event-filtering or whatnot
     delete d->scrollTimer;
-    d->scrollTimer = 0;
+    d->scrollTimer = nullptr;
     if ( i ) {
 	d->mousePressColumn = d->currentColumn;
 	d->mousePressRow = d->currentRow;
@@ -2165,14 +2165,14 @@ void TQListBox::mouseReleaseEvent( TQMouseEvent *e )
     if ( d->rubber ) {
 	drawRubber();
 	delete d->rubber;
-	d->rubber = 0;
+	d->rubber = nullptr;
 	d->current = d->tmpCurrent;
 	updateItem( d->current );
     }
     if ( d->scrollTimer )
 	mouseMoveEvent( e );
     delete d->scrollTimer;
-    d->scrollTimer = 0;
+    d->scrollTimer = nullptr;
     d->ignoreMoves = false;
 
     if ( d->selectionMode == Extended &&
@@ -2189,7 +2189,7 @@ void TQListBox::mouseReleaseEvent( TQMouseEvent *e )
     TQListBoxItem * i = itemAt( e->pos() );
     bool emitClicked = ( d->mousePressColumn != -1 && d->mousePressRow != -1 ) || !d->pressedItem;
     emitClicked = emitClicked && d->pressedItem == i;
-    d->pressedItem = 0;
+    d->pressedItem = nullptr;
     d->mousePressRow = -1;
     d->mousePressColumn = -1;
     d->mouseInternalPress = false;
@@ -2340,7 +2340,7 @@ void TQListBox::updateSelection()
 		    d->dirtyDrag = false;
 		else
 		    clearSelection(); // dont reset drag-selected items
-		d->pressedItem = 0;
+		d->pressedItem = nullptr;
 		if ( i && i->isSelectable() ) {
 		    bool block = signalsBlocked();
 		    blockSignals( true );
@@ -2987,10 +2987,10 @@ this function returns 0.
 TQListBoxItem* TQListBox::selectedItem() const
 {
     if ( d->selectionMode != Single )
-	return 0;
+	return nullptr;
     if ( isSelected( currentItem() ) )
 	return  d->current;
-    return 0;
+    return nullptr;
 }
 
 
@@ -3520,7 +3520,7 @@ TQListBoxItem * TQListBox::itemAt( const TQPoint& p ) const
     // take into acount frame margin to get to viewport
     np -= viewport()->pos();
     if (!viewport()->rect().contains(np))
-	return 0;
+	return nullptr;
 
     // take into account contents position
     np = viewportToContents( np );
@@ -3530,7 +3530,7 @@ TQListBoxItem * TQListBox::itemAt( const TQPoint& p ) const
 
     // return 0 when y is below the last row
     if ( y > d->rowPos[ numRows() ] )
-	return 0;
+	return nullptr;
 
     int col = columnAt( x );
     int row = rowAt( y );
@@ -3543,7 +3543,7 @@ TQListBoxItem * TQListBox::itemAt( const TQPoint& p ) const
 	if ( d->columnPos[ col + 1 ] >= x )
 	    return i;
     }
-    return 0;
+    return nullptr;
 }
 
 
@@ -3628,7 +3628,7 @@ void TQListBox::doAutoScroll()
 
     if ( d->scrollPos == TQPoint( 0, 0 ) ) {
 	delete d->scrollTimer;
-	d->scrollTimer = 0;
+	d->scrollTimer = nullptr;
     }
 }
 
@@ -4227,7 +4227,7 @@ void TQListBox::takeItem( const TQListBoxItem * item )
 {
     if ( !item || d->clearing )
 	return;
-    d->cache = 0;
+    d->cache = nullptr;
     d->count--;
     if ( item == d->last )
 	d->last = d->last->p;
@@ -4260,7 +4260,7 @@ void TQListBox::takeItem( const TQListBoxItem * item )
 
     if ( item->s )
 	emit selectionChanged();
-    ((TQListBoxItem *)item)->lbox = 0;
+    ((TQListBoxItem *)item)->lbox = nullptr;
     triggerUpdate( true );
 }
 
@@ -4313,7 +4313,7 @@ void TQListBox::clearInputString()
 TQListBoxItem *TQListBox::findItem( const TQString &text, ComparisonFlags compare ) const
 {
     if ( text.isEmpty() )
-	return 0;
+	return nullptr;
 
     if ( compare == CaseSensitive || compare == 0 )
 	compare |= ExactMatch;
@@ -4329,9 +4329,9 @@ TQListBoxItem *TQListBox::findItem( const TQString &text, ComparisonFlags compar
     else
 	item = d->head;
 
-    TQListBoxItem *beginsWithItem = 0;
-    TQListBoxItem *endsWithItem = 0;
-    TQListBoxItem *containsItem = 0;
+    TQListBoxItem *beginsWithItem = nullptr;
+    TQListBoxItem *endsWithItem = nullptr;
+    TQListBoxItem *containsItem = nullptr;
 
     if ( item ) {
 	for ( ; item; item = item->n ) {
@@ -4377,7 +4377,7 @@ TQListBoxItem *TQListBox::findItem( const TQString &text, ComparisonFlags compar
 	return endsWithItem;
     else if ( containsItem )
 	return containsItem;
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -4439,7 +4439,7 @@ void TQListBox::doRubberSelection( const TQRect &old, const TQRect &rubber )
 
 bool TQListBox::isRubberSelecting() const
 {
-    return d->rubber != 0;
+    return d->rubber;
 }
 
 
@@ -4513,7 +4513,7 @@ void TQListBox::sort( bool ascending )
     if ( count() == 0 )
 	return;
 
-    d->cache = 0;
+    d->cache = nullptr;
 
     TQListBoxPrivate::SortableItem *items = new TQListBoxPrivate::SortableItem[ count() ];
 
@@ -4524,8 +4524,8 @@ void TQListBox::sort( bool ascending )
 
     qsort( items, count(), sizeof( TQListBoxPrivate::SortableItem ), cmpListBoxItems );
 
-    TQListBoxItem *prev = 0;
-    item = 0;
+    TQListBoxItem *prev = nullptr;
+    item = nullptr;
     if ( ascending ) {
 	for ( i = 0; i < (int)count(); ++i ) {
 	    item = items[ i ].item;
@@ -4534,7 +4534,7 @@ void TQListBox::sort( bool ascending )
 		item->dirty = true;
 		if ( item->p )
 		    item->p->n = item;
-		item->n = 0;
+		item->n = nullptr;
 	    }
 	    if ( i == 0 )
 		d->head = item;
@@ -4548,7 +4548,7 @@ void TQListBox::sort( bool ascending )
 		item->dirty = true;
 		if ( item->p )
 		    item->p->n = item;
-		item->n = 0;
+		item->n = nullptr;
 	    }
 	    if ( i == (int)count() - 1 )
 		d->head = item;
@@ -4594,7 +4594,7 @@ void TQListBox::selectRange( TQListBoxItem *from, TQListBoxItem *to, bool invert
 	return;
     if ( from == to && !includeFirst )
 	return;
-    TQListBoxItem *i = 0;
+    TQListBoxItem *i = nullptr;
     int index =0;
     int f_idx = -1, t_idx = -1;
     for ( i = d->head; i; i = i->n, index++ ) {

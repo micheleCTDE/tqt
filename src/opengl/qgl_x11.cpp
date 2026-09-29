@@ -216,21 +216,21 @@ CMapEntry::~CMapEntry()
 	XFreeColormap( TQPaintDevice::x11AppDisplay(), cmap );
 }
 
-static TQIntDict<CMapEntry> *cmap_dict = 0;
+static TQIntDict<CMapEntry> *cmap_dict = nullptr;
 static bool		    mesa_gl   = false;
-static TQIntDict< TQMap<int, TQRgb> > *qglcmap_dict = 0;
+static TQIntDict< TQMap<int, TQRgb> > *qglcmap_dict = nullptr;
 
 static void cleanup_cmaps()
 {
     if (cmap_dict) {
 	cmap_dict->setAutoDelete(true);
 	delete cmap_dict;
-	cmap_dict = 0;
+	cmap_dict = nullptr;
     }
     if (qglcmap_dict) {
 	qglcmap_dict->setAutoDelete(true);
 	delete qglcmap_dict;
-	qglcmap_dict = 0;
+	qglcmap_dict = nullptr;
     }
 }
 
@@ -240,7 +240,7 @@ static Colormap choose_cmap( Display *dpy, XVisualInfo *vi )
 	cmap_dict = new TQIntDict<CMapEntry>;
 	const char *v = glXQueryServerString( dpy, vi->screen, GLX_VERSION );
 	if ( v )
-	    mesa_gl = strstr(v,"Mesa") != 0;
+	    mesa_gl = strstr(v,"Mesa");
 	tqAddPostRoutine( cleanup_cmaps );
     }
 
@@ -362,7 +362,7 @@ static void find_trans_colors()
 	int actualFormat;
 	ulong nItems;
 	ulong bytesAfter;
-	OverlayProp* overlayProps = 0;
+	OverlayProp* overlayProps = nullptr;
 	int res = XGetWindowProperty( appDisplay, rootWin->winId(),
 				      overlayVisualsAtom, 0, 10000, False,
 				      overlayVisualsAtom, &actualType,
@@ -399,7 +399,7 @@ bool TQGLFormat::hasOpenGL()
 {
     if (!tqt_resolve_gl_symbols(false))
 	return false;
-    return glXQueryExtension(tqt_xdisplay(),0,0) != 0;
+    return glXQueryExtension(tqt_xdisplay(),nullptr,nullptr) != 0;
 }
 
 
@@ -468,7 +468,7 @@ bool TQGLContext::chooseContext( const TQGLContext* shareContext )
 #if defined(QT_CHECK_NULL)
 	    tqWarning("TQGLContext::chooseContext(): Cannot share with invalid context");
 #endif
-	    shareContext = 0;
+	    shareContext = nullptr;
     }
 
     // 1. Sharing between rgba and color-index will give wrong colors.
@@ -477,9 +477,9 @@ bool TQGLContext::chooseContext( const TQGLContext* shareContext )
     if ( shareContext && (format().rgba() != shareContext->format().rgba() ||
 			  (deviceIsPixmap() &&
 			   glXIsDirect( disp, (GLXContext)shareContext->cx ))))
-	shareContext = 0;
+	shareContext = nullptr;
 
-    cx = 0;
+    cx = nullptr;
     if ( shareContext ) {
 	cx = glXCreateContext( disp, (XVisualInfo *)vi,
 			       (GLXContext)shareContext->cx, direct );
@@ -487,7 +487,7 @@ bool TQGLContext::chooseContext( const TQGLContext* shareContext )
 	    d->sharing = true;
     }
     if ( !cx )
-	cx = glXCreateContext( disp, (XVisualInfo *)vi, None, direct );
+	cx = glXCreateContext( disp, (XVisualInfo *)vi, nullptr, direct );
     if ( !cx )
 	return false;
     glFormat.setDirectRendering( glXIsDirect( disp, (GLXContext)cx ) );
@@ -523,7 +523,7 @@ void *TQGLContext::chooseVisual()
 {
     static int bufDepths[] = { 8, 4, 2, 1 };	// Try 16, 12 also?
     //todo: if pixmap, also make sure that vi->depth == pixmap->depth
-    void* vis = 0;
+    void* vis = nullptr;
     int i = 0;
     bool fail = false;
     TQGLFormat fmt = format();
@@ -689,8 +689,8 @@ void TQGLContext::reset()
     glXDestroyContext( d->paintDevice->x11Display(), (GLXContext)cx );
     if ( vi )
 	XFree( vi );
-    vi = 0;
-    cx = 0;
+    vi = nullptr;
+    cx = nullptr;
     d->crWin = false;
     d->sharing = false;
     d->valid = false;
@@ -728,8 +728,8 @@ void TQGLContext::makeCurrent()
 
 void TQGLContext::doneCurrent()
 {
-    glXMakeCurrent( d->paintDevice->x11Display(), 0, 0 );
-    currentCtx = 0;
+    glXMakeCurrent( d->paintDevice->x11Display(), 0, nullptr );
+    currentCtx = nullptr;
 }
 
 
@@ -800,7 +800,7 @@ uint TQGLContext::colorIndex( const TQColor& c ) const
 		qglcmap_dict = new TQIntDict< TQMap<int, TQRgb> >;
 	    }
 	    TQMap<int, TQRgb> *cmap;
-	    if ((cmap = qglcmap_dict->find((long) info->visualid)) == 0) {
+	    if (!(cmap = qglcmap_dict->find((long) info->visualid))) {
 		cmap = new TQMap<int, TQRgb>;
 		qglcmap_dict->insert((long) info->visualid, cmap);
 	    }
@@ -893,8 +893,8 @@ void qgl_use_font(TQFontEngineXft *engine, int first, int count, int listBase)
 	dx = face->glyph->metrics.horiAdvance >> 6;
 	dy = 0;
  	int sz = bm.pitch * bm.rows;
-	uint *aa_glyph = 0;
-	uchar *ua_glyph = 0;
+	uint *aa_glyph = nullptr;
+	uchar *ua_glyph = nullptr;
 
 	if (antialiased)
 	    aa_glyph = new uint[sz];
@@ -920,9 +920,9 @@ void qgl_use_font(TQFontEngineXft *engine, int first, int count, int listBase)
 	if (antialiased) {
 	    // calling glBitmap() is just a trick to move the current
 	    // raster pos, since glGet*() won't work in display lists
-	    glBitmap(0, 0, 0, 0, x0, -y0, 0);
+	    glBitmap(0, 0, 0, 0, x0, -y0, nullptr);
 	    glDrawPixels(bm.pitch, bm.rows, GL_RGBA, GL_UNSIGNED_INT_8_8_8_8, aa_glyph);
-	    glBitmap(0, 0, 0, 0, dx-x0, y0, 0);
+	    glBitmap(0, 0, 0, 0, dx-x0, y0, nullptr);
 	} else {
 	    glBitmap(bm.pitch*8, bm.rows, -x0, y0, dx, dy, ua_glyph);
 	}
@@ -971,7 +971,7 @@ class TQGLOverlayWidget : public TQGLWidget
     TQ_OBJECT
 public:
     TQGLOverlayWidget( const TQGLFormat& format, TQGLWidget* parent,
-		      const char* name=0, const TQGLWidget* shareWidget=0 );
+		      const char* name=nullptr, const TQGLWidget* shareWidget=nullptr );
 
 protected:
     void		initializeGL();
@@ -992,7 +992,7 @@ private:	// Disabled copy constructor and operator=
 TQGLOverlayWidget::TQGLOverlayWidget( const TQGLFormat& format, TQGLWidget* parent,
 				    const char* name,
 				    const TQGLWidget* shareWidget )
-    : TQGLWidget( format, parent, name, shareWidget ? shareWidget->olw : 0 )
+    : TQGLWidget( format, parent, name, shareWidget ? shareWidget->olw : nullptr )
 {
     realWidget = parent;
 }
@@ -1032,8 +1032,8 @@ void TQGLWidget::init( TQGLContext *context, const TQGLWidget *shareWidget )
 {
     tqt_resolve_gl_symbols();
 
-    glcx = 0;
-    olw = 0;
+    glcx = nullptr;
+    olw = nullptr;
     autoSwap = true;
     if ( !context->device() )
 	context->setDevice( this );
@@ -1055,7 +1055,7 @@ void TQGLWidget::init( TQGLContext *context, const TQGLWidget *shareWidget )
 	}
 	else {
 	    delete olw;
-	    olw = 0;
+	    olw = nullptr;
 	    glcx->glFormat.setOverlay( false );
 	}
     }
@@ -1099,7 +1099,7 @@ const TQGLContext* TQGLWidget::overlayContext() const
     if ( olw )
 	return olw->context();
     else
-	return 0;
+	return nullptr;
 }
 
 
@@ -1120,7 +1120,7 @@ void TQGLWidget::setContext( TQGLContext *context,
 			    const TQGLContext* shareContext,
 			    bool deleteOldContext )
 {
-    if ( context == 0 ) {
+    if ( !context ) {
 #if defined(QT_CHECK_NULL)
 	tqWarning( "TQGLWidget::setContext: Cannot set null context" );
 #endif
@@ -1202,7 +1202,7 @@ void TQGLWidget::setContext( TQGLContext *context,
 #endif
     if ( deleteOldContext )
 	delete oldcx;
-    oldcx = 0;
+    oldcx = nullptr;
 
     create( w );
 

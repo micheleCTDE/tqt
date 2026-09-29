@@ -78,7 +78,7 @@ public:
     virtual const TQNetworkOperation *put( const TQByteArray &data, const TQString &location = TQString::null  );
     virtual TQPtrList<TQNetworkOperation> copy( const TQString &from, const TQString &to, bool move = false, bool toPath = true );
     virtual void copy( const TQStringList &files, const TQString &dest, bool move = false );
-    virtual bool isDir( bool *ok = 0 );
+    virtual bool isDir( bool *ok = nullptr );
 
     virtual void setNameFilter( const TQString &nameFilter );
     TQString nameFilter() const;

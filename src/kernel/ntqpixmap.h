@@ -69,7 +69,7 @@ public:
     TQPixmap( int w, int h,  int depth = -1, Optimization = DefaultOptim );
     TQPixmap( const TQSize &, int depth = -1, Optimization = DefaultOptim );
 #ifndef TQT_NO_IMAGEIO
-    TQPixmap( const TQString& fileName, const char *format=0,
+    TQPixmap( const TQString& fileName, const char *format=nullptr,
 	     ColorMode mode=Auto );
     TQPixmap( const TQString& fileName, const char *format,
 	     int conversion_flags );
@@ -122,18 +122,18 @@ public:
     bool	convertFromImage( const TQImage &, int conversion_flags );
 #ifndef TQT_NO_IMAGEIO
     static const char* imageFormat( const TQString &fileName );
-    bool	load( const TQString& fileName, const char *format=0,
+    bool	load( const TQString& fileName, const char *format=nullptr,
 		      ColorMode mode=Auto );
     bool	load( const TQString& fileName, const char *format,
 		      int conversion_flags );
     bool	loadFromData( const uchar *buf, uint len,
-			      const char* format=0,
+			      const char* format=nullptr,
 			      ColorMode mode=Auto );
     bool	loadFromData( const uchar *buf, uint len,
 			      const char* format,
 			      int conversion_flags );
     bool	loadFromData( const TQByteArray &data,
-			      const char* format=0,
+			      const char* format=nullptr,
 			      int conversion_flags=0 );
     bool	save( const TQString& fileName, const char* format, int quality = -1 ) const;
     bool	save( TQIODevice* device, const char* format, int quality = -1 ) const;

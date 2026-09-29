@@ -216,14 +216,14 @@ static const char * folder_locked_icon[]={
     "....................##d#b###....",
     "......................####......"};
 
-static TQPixmap *iconFolderLockedLarge = 0;
-static TQPixmap *iconFolderLarge = 0;
-static TQPixmap *iconFileLarge = 0;
-static TQPixmap *iconLinkLarge = 0;
-static TQPixmap *iconFolderLockedSmall = 0;
-static TQPixmap *iconFolderSmall = 0;
-static TQPixmap *iconFileSmall = 0;
-static TQPixmap *iconLinkSmall = 0;
+static TQPixmap *iconFolderLockedLarge = nullptr;
+static TQPixmap *iconFolderLarge = nullptr;
+static TQPixmap *iconFileLarge = nullptr;
+static TQPixmap *iconLinkLarge = nullptr;
+static TQPixmap *iconFolderLockedSmall = nullptr;
+static TQPixmap *iconFolderSmall = nullptr;
+static TQPixmap *iconFileSmall = nullptr;
+static TQPixmap *iconLinkSmall = nullptr;
 
 static void cleanup()
 {
@@ -263,7 +263,7 @@ const char* TQtFileIconDrag::format( int i ) const
     else if ( i == 1 )
 	return "text/uri-list";
     else
-	return 0;
+	return nullptr;
 }
 
 TQByteArray TQtFileIconDrag::encodedData( const char* mime ) const
@@ -512,7 +512,7 @@ TQtFileIconView::TQtFileIconView( const TQString &dir, TQWidget *parent, const c
 
     setAutoArrange( true );
     setSorting( true );
-    openItem = 0;
+    openItem = nullptr;
 }
 
 void TQtFileIconView::openFolder()
@@ -608,7 +608,7 @@ void TQtFileIconView::readDir( const TQDir &dir )
     TQFileInfoListIterator it( *filist );
     TQFileInfo *fi;
     bool allowRename = false, allowRenameSet = false;
-    while ( ( fi = it.current() ) != 0 ) {
+    while ( ( fi = it.current() ) ) {
 	++it;
 	if ( fi && fi->fileName() == ".." && ( fi->dirPath() == "/" || fi->dirPath().isEmpty() ) )
 	    continue;
@@ -657,7 +657,7 @@ void TQtFileIconView::itemDoubleClicked( TQIconViewItem *i )
 TQDragObject *TQtFileIconView::dragObject()
 {
     if ( !currentItem() )
-	return 0;
+	return nullptr;
 
     TQPoint orig = viewportToContents( viewport()->mapFromGlobal( TQCursor::pos() ) );
     TQtFileIconDrag *drag = new TQtFileIconDrag( viewport() );
@@ -718,7 +718,7 @@ void TQtFileIconView::slotDropped( TQDropEvent *e, const TQValueList<TQIconDragI
     if ( e->action() == TQDropEvent::Move )
 	TQMessageBox::information( this, "Remove" , TQDir::convertSeparators(lst.join("\n")), "Not Implemented" );
     e->acceptAction();
-    openItem = 0;
+    openItem = nullptr;
 }
 
 void TQtFileIconView::viewLarge()

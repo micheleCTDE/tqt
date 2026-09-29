@@ -45,7 +45,7 @@ class TQAssistantClientPrivate
     TQStringList arguments;
 };
 
-static TQMap<const TQAssistantClient*,TQAssistantClientPrivate*> *dpointers = 0;
+static TQMap<const TQAssistantClient*,TQAssistantClientPrivate*> *dpointers = nullptr;
 
 static TQAssistantClientPrivate *data( const TQAssistantClient *client, bool create=false )
 {
@@ -183,7 +183,7 @@ TQAssistantClient::~TQAssistantClient()
 	    delete d;
 	    if( dpointers->isEmpty() ) {
 		delete dpointers;
-		dpointers = 0;
+		dpointers = nullptr;
 	    }
 	}
     }

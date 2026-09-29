@@ -45,7 +45,7 @@ class FindDialog : public TQDialog
 public:
     enum { SourceText = 0x1, Translations = 0x2, Comments = 0x4 };
 
-    FindDialog( bool replace, TQWidget *parent = 0, const char *name = 0, bool modal = false );
+    FindDialog( bool replace, TQWidget *parent = nullptr, const char *name = nullptr, bool modal = false );
 
 signals:
     void findNext( const TQString& text, int where, bool matchCase );

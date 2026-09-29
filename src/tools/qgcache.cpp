@@ -65,7 +65,7 @@
 struct TQCacheItem
 {
     TQCacheItem( void *k, TQPtrCollection::Item d, int c, short p )
-	: priority(p), skipPriority(p), cost(c), key(k), data(d), node(0) {}
+	: priority(p), skipPriority(p), cost(c), key(k), data(d), node(nullptr) {}
     short	priority;
     short	skipPriority;
     int		cost;
@@ -135,7 +135,7 @@ void TQCList::insert( TQCacheItem *ci )
     else
 	append( ci );
 #if defined(QT_DEBUG)
-    Q_ASSERT( ci->node == 0 );
+    Q_ASSERT( !ci->node );
 #endif
     ci->node = currentNode();
 }
@@ -144,7 +144,7 @@ inline void TQCList::insert( int i, TQCacheItem *ci )
 {
     TQPtrList<TQCacheItem>::insert( i, ci );
 #if defined(QT_DEBUG)
-    Q_ASSERT( ci->node == 0 );
+    Q_ASSERT( !ci->node );
 #endif
     ci->node = currentNode();
 }
@@ -154,10 +154,10 @@ void TQCList::take( TQCacheItem *ci )
 {
     if ( ci ) {
 #if defined(QT_DEBUG)
-	Q_ASSERT( ci->node != 0 );
+	Q_ASSERT( ci->node );
 #endif
 	takeNode( ci->node );
-	ci->node = 0;
+	ci->node = nullptr;
     }
 }
 
@@ -165,7 +165,7 @@ void TQCList::take( TQCacheItem *ci )
 inline void TQCList::reference( TQCacheItem *ci )
 {
 #if defined(QT_DEBUG)
-    Q_ASSERT( ci != 0 && ci->node != 0 );
+    Q_ASSERT( ci && ci->node );
 #endif
     ci->skipPriority = ci->priority;
     relinkNode( ci->node );			// relink as first item
@@ -200,11 +200,11 @@ public:
     void clear() { TQGDict::clear(); }
 
     TQCacheItem *find_string(const TQString &key) const
-	{ return (TQCacheItem*)((TQCDict*)this)->look_string(key, 0, 0); }
+	{ return (TQCacheItem*)((TQCDict*)this)->look_string(key, nullptr, 0); }
     TQCacheItem *find_ascii(const char *key) const
-	{ return (TQCacheItem*)((TQCDict*)this)->look_ascii(key, 0, 0); }
+	{ return (TQCacheItem*)((TQCDict*)this)->look_ascii(key, nullptr, 0); }
     TQCacheItem *find_int(long key) const
-	{ return (TQCacheItem*)((TQCDict*)this)->look_int(key, 0, 0); }
+	{ return (TQCacheItem*)((TQCDict*)this)->look_int(key, nullptr, 0); }
 
     TQCacheItem *take_string(const TQString &key)
 	{ return (TQCacheItem*)TQGDict::take_string(key); }
@@ -214,11 +214,11 @@ public:
 	{ return (TQCacheItem*)TQGDict::take_int(key); }
 
     bool  insert_string( const TQString &key, const TQCacheItem *ci )
-	{ return TQGDict::look_string(key,(Item)ci,1)!=0;}
+	{ return TQGDict::look_string(key,(Item)ci,1);}
     bool  insert_ascii( const char *key, const TQCacheItem *ci )
-	{ return TQGDict::look_ascii(key,(Item)ci,1)!=0;}
+	{ return TQGDict::look_ascii(key,(Item)ci,1);}
     bool  insert_int( long key, const TQCacheItem *ci )
-	{ return TQGDict::look_int(key,(Item)ci,1)!=0;}
+	{ return TQGDict::look_int(key,(Item)ci,1);}
 
     bool  remove_string( TQCacheItem *item )
 	{ return TQGDict::remove_string(*((TQString*)(item->key)),item); }
@@ -441,7 +441,7 @@ bool TQGCache::remove_string( const TQString &key )
     Item d = take_string( key );
     if ( d )
 	deleteItem( d );
-    return d != 0;
+    return d;
 }
 
 bool TQGCache::remove_other( const char *key )
@@ -449,7 +449,7 @@ bool TQGCache::remove_other( const char *key )
     Item d = take_other( key );
     if ( d )
 	deleteItem( d );
-    return d != 0;
+    return d;
 }
 
 
@@ -469,7 +469,7 @@ TQPtrCollection::Item TQGCache::take_string( const TQString &key )
 	delete (TQString*)ci->key;
 	delete ci;
     } else {
-	d = 0;
+	d = nullptr;
     }
     return d;
 }
@@ -495,7 +495,7 @@ TQPtrCollection::Item TQGCache::take_other( const char *key )
 	    delete [] (char *)ci->key;
 	delete ci;
     } else {
-	d = 0;
+	d = nullptr;
     }
     return d;
 }
@@ -551,7 +551,7 @@ TQPtrCollection::Item TQGCache::find_string( const TQString &key, bool ref ) con
 	    lruList->reference( ci );
 	return ci->data;
     }
-    return 0;
+    return nullptr;
 }
 
 
@@ -575,7 +575,7 @@ TQPtrCollection::Item TQGCache::find_other( const char *key, bool ref ) const
 	    lruList->reference( ci );
 	return ci->data;
     }
-    return 0;
+    return nullptr;
 }
 
 
@@ -693,7 +693,7 @@ TQGCacheIterator::TQGCacheIterator( const TQGCache &c )
 {
     it = new TQCListIt( c.lruList );
 #if defined(QT_DEBUG)
-    Q_ASSERT( it != 0 );
+    Q_ASSERT( it );
 #endif
 }
 
@@ -705,7 +705,7 @@ TQGCacheIterator::TQGCacheIterator( const TQGCacheIterator &ci )
 {
     it = new TQCListIt( ci.it );
 #if defined(QT_DEBUG)
-    Q_ASSERT( it != 0 );
+    Q_ASSERT( it );
 #endif
 }
 
@@ -762,7 +762,7 @@ bool TQGCacheIterator::atLast() const
 TQPtrCollection::Item TQGCacheIterator::toFirst()
 {
     TQCacheItem *item = it->toFirst();
-    return item ? item->data : 0;
+    return item ? item->data : nullptr;
 }
 
 /*!
@@ -772,7 +772,7 @@ TQPtrCollection::Item TQGCacheIterator::toFirst()
 TQPtrCollection::Item TQGCacheIterator::toLast()
 {
     TQCacheItem *item = it->toLast();
-    return item ? item->data : 0;
+    return item ? item->data : nullptr;
 }
 
 /*!
@@ -782,7 +782,7 @@ TQPtrCollection::Item TQGCacheIterator::toLast()
 TQPtrCollection::Item TQGCacheIterator::get() const
 {
     TQCacheItem *item = it->current();
-    return item ? item->data : 0;
+    return item ? item->data : nullptr;
 }
 
 /*!
@@ -802,7 +802,7 @@ TQString TQGCacheIterator::getKeyString() const
 const char *TQGCacheIterator::getKeyAscii() const
 {
     TQCacheItem *item = it->current();
-    return item ? (const char *)item->key : 0;
+    return item ? (const char *)item->key : nullptr;
 }
 
 /*!
@@ -822,7 +822,7 @@ long TQGCacheIterator::getKeyInt() const
 TQPtrCollection::Item TQGCacheIterator::operator()()
 {
     TQCacheItem *item = it->operator()();
-    return item ? item->data : 0;
+    return item ? item->data : nullptr;
 }
 
 /*!
@@ -832,7 +832,7 @@ TQPtrCollection::Item TQGCacheIterator::operator()()
 TQPtrCollection::Item TQGCacheIterator::operator++()
 {
     TQCacheItem *item = it->operator++();
-    return item ? item->data : 0;
+    return item ? item->data : nullptr;
 }
 
 /*!
@@ -842,7 +842,7 @@ TQPtrCollection::Item TQGCacheIterator::operator++()
 TQPtrCollection::Item TQGCacheIterator::operator+=( uint jump )
 {
     TQCacheItem *item = it->operator+=(jump);
-    return item ? item->data : 0;
+    return item ? item->data : nullptr;
 }
 
 /*!
@@ -852,7 +852,7 @@ TQPtrCollection::Item TQGCacheIterator::operator+=( uint jump )
 TQPtrCollection::Item TQGCacheIterator::operator--()
 {
     TQCacheItem *item = it->operator--();
-    return item ? item->data : 0;
+    return item ? item->data : nullptr;
 }
 
 /*!
@@ -862,5 +862,5 @@ TQPtrCollection::Item TQGCacheIterator::operator--()
 TQPtrCollection::Item TQGCacheIterator::operator-=( uint jump )
 {
     TQCacheItem *item = it->operator-=(jump);
-    return item ? item->data : 0;
+    return item ? item->data : nullptr;
 }

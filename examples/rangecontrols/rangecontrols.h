@@ -19,7 +19,7 @@ class RangeControls : public TQVBox
     TQ_OBJECT
 
 public:
-    RangeControls( TQWidget *parent = 0, const char *name = 0 );
+    RangeControls( TQWidget *parent = nullptr, const char *name = nullptr );
 
 private:
     TQCheckBox *notches, *wrapping;

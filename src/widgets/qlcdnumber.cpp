@@ -192,7 +192,7 @@ static TQString double2string( double num, int base, int ndigits, bool *oflow )
                 *oflow = true;
             return s;
         }
-        s = int2string( (int)num, base, ndigits, 0 );
+        s = int2string( (int)num, base, ndigits, nullptr );
     } else {                                    // decimal base
         int nd = ndigits;
         do {
@@ -347,7 +347,7 @@ void TQLCDNumber::init()
     smallPoint = false;
     setNumDigits( ndigits );
     setSegmentStyle( Outline );
-    d = 0;
+    d = nullptr;
     setSizePolicy( TQSizePolicy( TQSizePolicy::Minimum, TQSizePolicy::Minimum ) );
 }
 
@@ -653,7 +653,7 @@ void TQLCDNumber::drawContents( TQPainter *p )
     if ( smallPoint )
         drawString( digitStr, *p, &points, false );
     else
-        drawString( digitStr, *p, 0, false );
+        drawString( digitStr, *p, nullptr, false );
 }
 
 

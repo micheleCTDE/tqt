@@ -71,10 +71,10 @@ typedef void (*VFPTR)();
 typedef TQValueList<VFPTR> TQVFuncList;
 void tqt_install_preselect_handler( VFPTR );
 void tqt_remove_preselect_handler( VFPTR );
-static TQVFuncList *tqt_preselect_handler = 0;
+static TQVFuncList *tqt_preselect_handler = nullptr;
 void tqt_install_postselect_handler( VFPTR );
 void tqt_remove_postselect_handler( VFPTR );
-static TQVFuncList *tqt_postselect_handler = 0;
+static TQVFuncList *tqt_postselect_handler = nullptr;
 
 void tqt_install_preselect_handler( VFPTR handler )
 {
@@ -218,7 +218,7 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
 
     // return the maximum time we can wait for an event.
     static timeval zerotm;
-    timeval *tm = 0;
+    timeval *tm = nullptr;
     if ( ! ( flags & ExcludeTimers ) ) {
 	if (TQApplication::isGuiThread()) {
 	    tm = tqt_wait_timer();			// wait for TQt timers
@@ -330,13 +330,13 @@ bool TQEventLoop::processEvents( ProcessEventsFlags flags )
 		    do {
 			switch (type) {
 			case 0: // read
-			    ret = select(sn->fd + 1, &fdset, 0, 0, &zerotm);
+			    ret = select(sn->fd + 1, &fdset, nullptr, nullptr, &zerotm);
 			    break;
 			case 1: // write
-			    ret = select(sn->fd + 1, 0, &fdset, 0, &zerotm);
+			    ret = select(sn->fd + 1, nullptr, &fdset, nullptr, &zerotm);
 			    break;
 			case 2: // except
-			    ret = select(sn->fd + 1, 0, 0, &fdset, &zerotm);
+			    ret = select(sn->fd + 1, nullptr, nullptr, &fdset, &zerotm);
 			    break;
 			}
 		    } while (ret == -1 && (errno == EINTR || errno == EAGAIN));

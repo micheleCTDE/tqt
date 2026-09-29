@@ -71,7 +71,7 @@ public:
     bool  remove( const char *k )	{ return TQGDict::remove_ascii(k); }
     type *take( const char *k )		{ return (type *)TQGDict::take_ascii(k); }
     type *find( const char *k ) const
-		{ return (type *)((TQGDict*)this)->TQGDict::look_ascii(k,0,0); }
+		{ return (type *)((TQGDict*)this)->TQGDict::look_ascii(k,nullptr,0); }
     type *operator[]( const char *k ) const
 		{ return (type *)((TQGDict*)this)->TQGDict::look_ascii(k,0,0); }
 

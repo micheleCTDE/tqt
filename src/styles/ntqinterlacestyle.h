@@ -62,14 +62,14 @@ public:
     int defaultFrameWidth() const;
     TQRect pushButtonContentsRect( TQPushButton *btn );
 
-    void drawFocusRect ( TQPainter *, const TQRect &, const TQColorGroup &, const TQColor * bg = 0, bool = false );
+    void drawFocusRect ( TQPainter *, const TQRect &, const TQColorGroup &, const TQColor * bg = nullptr, bool = false );
     void drawButton( TQPainter *p, int x, int y, int w, int h,
 			     const TQColorGroup &g, bool sunken = false,
-			     const TQBrush *fill = 0 );
+			     const TQBrush *fill = nullptr );
     void drawButtonMask ( TQPainter * p, int x, int y, int w, int h );
     void drawBevelButton( TQPainter *p, int x, int y, int w, int h,
 			  const TQColorGroup &g, bool sunken = false,
-			  const TQBrush *fill = 0 );
+			  const TQBrush *fill = nullptr );
 
     void drawPushButton( TQPushButton* btn, TQPainter *p);
     TQSize indicatorSize () const;

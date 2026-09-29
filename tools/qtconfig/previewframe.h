@@ -44,7 +44,7 @@ class Workspace : public TQWorkspace
     TQ_OBJECT
 
 public:
-    Workspace( TQWidget* parent = 0, const char* name = 0 )
+    Workspace( TQWidget* parent = nullptr, const char* name = nullptr )
         : TQWorkspace( parent, name ) {}
     ~Workspace() {}
 
@@ -57,7 +57,7 @@ class PreviewFrame : public TQVBox
     TQ_OBJECT
 
 public:
-    PreviewFrame( TQWidget *parent = 0, const char *name = 0 );
+    PreviewFrame( TQWidget *parent = nullptr, const char *name = nullptr );
     void setPreviewPalette(TQPalette);
 
 private:

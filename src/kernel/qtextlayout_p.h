@@ -49,7 +49,7 @@ class TQFont;
 class TQ_EXPORT TQTextItem
 {
 public:
-    inline TQTextItem() : item(0), engine(0) {}
+    inline TQTextItem() : item(0), engine(nullptr) {}
     inline bool isValid() const { return (bool)engine; }
 
     TQRect rect() const;
@@ -102,7 +102,7 @@ class TQ_EXPORT TQTextLayout
 public:
     // does itemization
     TQTextLayout();
-    TQTextLayout( const TQString& string, TQPainter * = 0 );
+    TQTextLayout( const TQString& string, TQPainter * = nullptr );
     TQTextLayout( const TQString& string, const TQFont& fnt );
     ~TQTextLayout();
 
@@ -149,7 +149,7 @@ public:
     /* Note: if ascent and descent are used they must be initialized to the minimum ascent/descent
        acceptable for the line. TQFontMetrics::ascent/descent() is usually the right choice */
     Result endLine( int x = 0, int y = 0, int alignment = TQt::AlignLeft,
-		    int *ascent = 0, int *descent = 0, int *left = 0, int *right = 0 );
+		    int *ascent = nullptr, int *descent = nullptr, int *left = nullptr, int *right = nullptr );
     void endLayout();
 
     enum CursorMode {

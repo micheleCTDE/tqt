@@ -52,7 +52,7 @@ class TQInputContextPrivate
 {
 public:
     TQInputContextPrivate()
-	: holderWidget( 0 ), composingWidget( 0 ), hasFocus( false ),
+	: holderWidget( nullptr ), composingWidget( nullptr ), hasFocus( false ),
 	  isComposing( false ) 
 #if !defined(TQT_NO_IM_PREEDIT_RELOCATION)
 	  , preeditString( TQString::null ),
@@ -356,7 +356,7 @@ void TQInputContext::setHolderWidget( TQWidget *w )
 */
 TQWidget *TQInputContext::focusWidget() const
 {
-    return d->hasFocus ? d->composingWidget : 0;
+    return d->hasFocus ? d->composingWidget : nullptr;
 }
 
 
@@ -412,7 +412,7 @@ void TQInputContext::setFocusWidget( TQWidget *w )
 void TQInputContext::releaseComposingWidget( TQWidget *w )
 {
     if ( d->composingWidget == w ) {
-	d->composingWidget = 0;
+	d->composingWidget = nullptr;
 	d->hasFocus = false;
     }
 }
@@ -515,8 +515,8 @@ void TQInputContext::sendIMEventInternal( TQEvent::Type type,
 					 const TQString &text,
 					 int cursorPosition, int selLength )
 {
-    TQObject *receiver = 0;
-    TQIMEvent *event = 0;
+    TQObject *receiver = nullptr;
+    TQIMEvent *event = nullptr;
 
 #if defined(TQ_WS_X11)
     receiver = d->composingWidget;
@@ -824,7 +824,7 @@ TQPtrList<TQAction *> TQInputContext::actions()
 */
 TQPtrList<TQInputContextMenu> *TQInputContext::menus()
 {
-    return 0;
+    return nullptr;
 }
 #endif
 

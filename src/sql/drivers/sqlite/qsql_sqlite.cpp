@@ -48,7 +48,7 @@ public:
     bool utf8;
 };
 
-TQSQLiteDriverPrivate::TQSQLiteDriverPrivate() : access(0)
+TQSQLiteDriverPrivate::TQSQLiteDriverPrivate() : access(nullptr)
 {
     utf8 = (qstrcmp(sqlite_encoding, "UTF-8") == 0);
 }
@@ -61,7 +61,7 @@ public:
     bool fetchNext(TQtSqlCachedResult::RowCache *row);
     bool isSelect();
     // initializes the recordInfo and the cache
-    void init(const char **cnames, int numCols, TQtSqlCachedResult::RowCache **row = 0);
+    void init(const char **cnames, int numCols, TQtSqlCachedResult::RowCache **row = nullptr);
     void finalize();
 
     TQSQLiteResult* q;
@@ -81,8 +81,8 @@ public:
 
 static const uint initial_cache_size = 128;
 
-TQSQLiteResultPrivate::TQSQLiteResultPrivate(TQSQLiteResult* res) : q(res), access(0), currentTail(0),
-    currentMachine(0), skippedStatus(false), skipRow(0), utf8(false)
+TQSQLiteResultPrivate::TQSQLiteResultPrivate(TQSQLiteResult* res) : q(res), access(nullptr), currentTail(nullptr),
+    currentMachine(nullptr), skippedStatus(false), skipRow(nullptr), utf8(false)
 {
 }
 
@@ -90,11 +90,11 @@ void TQSQLiteResultPrivate::cleanup()
 {
     finalize();
     rInf.clear();
-    currentTail = 0;
-    currentMachine = 0;
+    currentTail = nullptr;
+    currentMachine = nullptr;
     skippedStatus = false;
     delete skipRow;
-    skipRow = 0;
+    skipRow = nullptr;
     q->setAt(TQSql::BeforeFirst);
     q->setActive(false);
     q->cleanup();
@@ -105,13 +105,13 @@ void TQSQLiteResultPrivate::finalize()
     if (!currentMachine)
         return;
 
-    char* err = 0;
+    char* err = nullptr;
     int res = sqlite_finalize(currentMachine, &err);
     if (err) {
         q->setLastError(TQSqlError("Unable to fetch results", err, TQSqlError::Statement, res));
         sqlite_freemem(err);
     }
-    currentMachine = 0;
+    currentMachine = nullptr;
 }
 
 // called on first fetch
@@ -150,7 +150,7 @@ bool TQSQLiteResultPrivate::fetchNext(TQtSqlCachedResult::RowCache* row)
 	if (row)
 	    *row = *skipRow;
 	delete skipRow;
-	skipRow = 0;
+	skipRow = nullptr;
 	return skippedStatus;
     }
 
@@ -226,7 +226,7 @@ bool TQSQLiteResult::reset (const TQString& query)
 
     // Um, ok.  callback based so.... pass private static function for this.
     setSelect(false);
-    char *err = 0;
+    char *err = nullptr;
     int res = sqlite_compile(d->access,
                                 d->utf8 ? (const char*)query.utf8().data() : query.ascii(),
                                 &(d->currentTail),
@@ -243,7 +243,7 @@ bool TQSQLiteResult::reset (const TQString& query)
     }
     // we have to fetch one row to find out about
     // the structure of the result set
-    d->skippedStatus = d->fetchNext(0);
+    d->skippedStatus = d->fetchNext(nullptr);
     setSelect(!d->rInf.isEmpty());
     if (isSelect())
 	init(d->rInf.count());
@@ -316,12 +316,12 @@ bool TQSQLiteDriver::open(const TQString & db, const TQString &, const TQString 
     if (db.isEmpty())
 	return false;
 
-    char* err = 0;
+    char* err = nullptr;
     d->access = sqlite_open(TQFile::encodeName(db), 0, &err);
     if (err) {
         setLastError(TQSqlError("Error to open database", err, TQSqlError::Connection));
         sqlite_freemem(err);
-        err = 0;
+        err = nullptr;
     }
 
     if (d->access) {
@@ -337,7 +337,7 @@ void TQSQLiteDriver::close()
 {
     if (isOpen()) {
         sqlite_close(d->access);
-        d->access = 0;
+        d->access = nullptr;
         setOpen(false);
         setOpenError(false);
     }
@@ -365,7 +365,7 @@ bool TQSQLiteDriver::beginTransaction()
         return false;
 
     char* err;
-    int res = sqlite_exec(d->access, "BEGIN", 0, this, &err);
+    int res = sqlite_exec(d->access, "BEGIN", nullptr, this, &err);
 
     if (res == SQLITE_OK)
         return true;
@@ -381,7 +381,7 @@ bool TQSQLiteDriver::commitTransaction()
         return false;
 
     char* err;
-    int res = sqlite_exec(d->access, "COMMIT", 0, this, &err);
+    int res = sqlite_exec(d->access, "COMMIT", nullptr, this, &err);
 
     if (res == SQLITE_OK)
         return true;
@@ -397,7 +397,7 @@ bool TQSQLiteDriver::rollbackTransaction()
         return false;
 
     char* err;
-    int res = sqlite_exec(d->access, "ROLLBACK", 0, this, &err);
+    int res = sqlite_exec(d->access, "ROLLBACK", nullptr, this, &err);
 
     if (res == SQLITE_OK)
         return true;

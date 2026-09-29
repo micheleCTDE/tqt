@@ -25,7 +25,7 @@ class TellMe : public TQWidget
 {
     TQ_OBJECT
 public:
-    TellMe( TQWidget * parent = 0, const char * name = 0 );
+    TellMe( TQWidget * parent = nullptr, const char * name = nullptr );
     ~TellMe();
 
     TQRect tip( const TQPoint & );

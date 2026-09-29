@@ -91,13 +91,13 @@ struct TimerInfo {				// internal timer info
 typedef TQPtrList<TimerInfo> TimerList;	// list of TimerInfo structs
 
 static TQBitArray *timerBitVec;			// timer bit vector
-static TimerList *timerList	= 0;		// timer list
+static TimerList *timerList	= nullptr;		// timer list
 
 static void	initTimers();
 void cleanupTimers();
 static timeval	watchtime;			// watch if time is turned back
 timeval		*tqt_wait_timer();
-timeval	*tqt_wait_timer_max = 0;
+timeval	*tqt_wait_timer_max = nullptr;
 
 //
 // Internal operator functions for timevals
@@ -192,7 +192,7 @@ static void insertTimer( const TimerInfo *ti )	// insert timer info into list
 
 static inline void getTime( timeval &t )	// get time of day
 {
-    gettimeofday( &t, 0 );
+    gettimeofday( &t, nullptr );
     while ( t.tv_usec >= 1000000 ) {		// NTP-related fix
 	t.tv_usec -= 1000000;
 	t.tv_sec++;
@@ -257,7 +257,7 @@ timeval *tqt_wait_timer()
 	tm = *tqt_wait_timer_max;
 	return &tm;
     }
-    return 0;					// no timers
+    return nullptr;					// no timers
 }
 
 // Timer initialization
@@ -271,16 +271,16 @@ static void initTimers()			// initialize timers
     timerList = new TimerList;
     TQ_CHECK_PTR( timerList );
     timerList->setAutoDelete( true );
-    gettimeofday( &watchtime, 0 );
+    gettimeofday( &watchtime, nullptr );
 }
 
 // Timer cleanup
 void cleanupTimers()
 {
     delete timerList;
-    timerList = 0;
+    timerList = nullptr;
     delete timerBitVec;
-    timerBitVec = 0;
+    timerBitVec = nullptr;
 }
 
 // Main timer functions for starting and killing timers
@@ -345,7 +345,7 @@ bool qKillTimer( TQObject *obj )
  Socket notifier type
  *****************************************************************************/
 TQSockNotType::TQSockNotType()
-    : list( 0 )
+    : list( nullptr )
 {
     FD_ZERO( &select_fds );
     FD_ZERO( &enabled_fds );
@@ -356,7 +356,7 @@ TQSockNotType::~TQSockNotType()
 {
     if ( list )
 	delete list;
-    list = 0;
+    list = nullptr;
 }
 
 /*****************************************************************************
@@ -366,7 +366,7 @@ void TQEventLoop::registerSocketNotifier( TQSocketNotifier *notifier )
 {
     int sockfd = notifier->socket();
     int type = notifier->type();
-    if ( sockfd < 0 || sockfd >= FD_SETSIZE || type < 0 || type > 2 || notifier == 0 ) {
+    if ( sockfd < 0 || sockfd >= FD_SETSIZE || type < 0 || type > 2 || !notifier ) {
 #if defined(QT_CHECK_RANGE)
 	tqWarning( "TQSocketNotifier: Internal error" );
 #endif
@@ -418,7 +418,7 @@ void TQEventLoop::unregisterSocketNotifier( TQSocketNotifier *notifier )
 {
     int sockfd = notifier->socket();
     int type = notifier->type();
-    if ( sockfd < 0 || type < 0 || type > 2 || notifier == 0 ) {
+    if ( sockfd < 0 || type < 0 || type > 2 || !notifier ) {
 #if defined(QT_CHECK_RANGE)
 	tqWarning( "TQSocketNotifier: Internal error" );
 #endif
@@ -455,7 +455,7 @@ void TQEventLoop::setSocketNotifierPending( TQSocketNotifier *notifier )
 {
     int sockfd = notifier->socket();
     int type = notifier->type();
-    if ( sockfd < 0 || type < 0 || type > 2 || notifier == 0 ) {
+    if ( sockfd < 0 || type < 0 || type > 2 || !notifier ) {
 #if defined(QT_CHECK_RANGE)
 	tqWarning( "TQSocketNotifier: Internal error" );
 #endif
@@ -529,7 +529,7 @@ int TQEventLoop::activateTimers()
     bool first = true;
     timeval currentTime;
     int n_act = 0, maxCount = timerList->count();
-    TimerInfo *begin = 0;
+    TimerInfo *begin = nullptr;
     TimerInfo *t;
 
     for ( ;; ) {
@@ -565,7 +565,7 @@ int TQEventLoop::activateTimers()
 	if ( !timerList )	// sendEvent allows other threads to execute, therefore we must check for list existence when it returns!
 	    return 0;
 	if ( timerList->findRef( begin ) == -1 )
-	    begin = 0;
+	    begin = nullptr;
     }
     return n_act;
 }

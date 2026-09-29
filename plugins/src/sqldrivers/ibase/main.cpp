@@ -61,7 +61,7 @@ TQSqlDriver* TQIBaseDriverPlugin::create( const TQString &name )
 	TQIBaseDriver* driver = new TQIBaseDriver();
 	return driver;
     }
-    return 0;
+    return nullptr;
 }
 
 TQStringList TQIBaseDriverPlugin::keys() const

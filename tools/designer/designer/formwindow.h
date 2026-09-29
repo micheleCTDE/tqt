@@ -70,8 +70,8 @@ class FormWindow : public TQWidget
     TQ_PROPERTY( TQString fileName READ fileName WRITE setFileName )
 
 public:
-    FormWindow( FormFile *f, MainWindow *mw, TQWidget *parent, const char *name = 0 );
-    FormWindow( FormFile *f, TQWidget *parent, const char *name = 0 );
+    FormWindow( FormFile *f, MainWindow *mw, TQWidget *parent, const char *name = nullptr );
+    FormWindow( FormFile *f, TQWidget *parent, const char *name = nullptr );
     ~FormWindow();
 
     void init();
@@ -117,7 +117,7 @@ public:
     virtual void raiseChildSelections( TQWidget *w );
 
     virtual void emitUpdateProperties( TQObject *w );
-    virtual void emitShowProperties( TQObject *w = 0 );
+    virtual void emitShowProperties( TQObject *w = nullptr );
     virtual void emitSelectionChanged();
 
     virtual void setPropertyShowingBlocked( bool b );
@@ -155,7 +155,7 @@ public:
 
     virtual bool hasInsertedChildren( TQWidget *w ) const;
 
-    virtual TQWidget *currentWidget() const { return propertyWidget && propertyWidget->isWidgetType() ? (TQWidget*)propertyWidget : 0; } // #####
+    virtual TQWidget *currentWidget() const { return propertyWidget && propertyWidget->isWidgetType() ? (TQWidget*)propertyWidget : nullptr; } // #####
     virtual bool unify( TQObject *w, TQString &s, bool changeIt );
 
     virtual bool isCustomWidgetUsed( MetaDataBase::CustomWidget *w );

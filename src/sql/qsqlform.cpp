@@ -52,7 +52,7 @@
 class TQSqlFormPrivate
 {
 public:
-    TQSqlFormPrivate() : propertyMap( 0 ), buf( 0 ), dirty( false ) {}
+    TQSqlFormPrivate() : propertyMap( nullptr ), buf( nullptr ), dirty( false ) {}
     ~TQSqlFormPrivate() { if ( propertyMap ) delete propertyMap; }
     TQStringList fld;
     TQDict<TQWidget> wgt;
@@ -270,12 +270,12 @@ TQWidget * TQSqlForm::widget( uint i ) const
     TQMap< TQWidget *, TQSqlField * >::ConstIterator it;
     uint cnt = 0;
 
-    if( i > d->map.count() ) return 0;
+    if( i > d->map.count() ) return nullptr;
     for( it = d->map.begin(); it != d->map.end(); ++it ){
 	if( cnt++ == i )
 	    return it.key();
     }
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -288,7 +288,7 @@ TQWidget * TQSqlForm::fieldToWidget( TQSqlField * field ) const
 	if( *it == field )
 	    return it.key();
     }
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -299,7 +299,7 @@ TQSqlField * TQSqlForm::widgetToField( TQWidget * widget ) const
     if( d->map.contains( widget ) )
 	return d->map[widget];
     else
-	return 0;
+	return nullptr;
 }
 
 /*!
@@ -311,7 +311,7 @@ void TQSqlForm::readFields()
     sync();
     TQSqlField * f;
     TQMap< TQWidget *, TQSqlField * >::Iterator it;
-    TQSqlPropertyMap * pmap = (d->propertyMap == 0) ?
+    TQSqlPropertyMap * pmap = (!d->propertyMap) ?
 			     TQSqlPropertyMap::defaultMap() : d->propertyMap;
     for(it = d->map.begin() ; it != d->map.end(); ++it ){
 	f = widgetToField( it.key() );
@@ -332,7 +332,7 @@ void TQSqlForm::writeFields()
     sync();
     TQSqlField * f;
     TQMap< TQWidget *, TQSqlField * >::Iterator it;
-    TQSqlPropertyMap * pmap = (d->propertyMap == 0) ?
+    TQSqlPropertyMap * pmap = (!d->propertyMap) ?
 			     TQSqlPropertyMap::defaultMap() : d->propertyMap;
 
     for(it = d->map.begin() ; it != d->map.end(); ++it ){
@@ -351,8 +351,8 @@ void TQSqlForm::writeFields()
 void TQSqlForm::readField( TQWidget * widget )
 {
     sync();
-    TQSqlField * field = 0;
-    TQSqlPropertyMap * pmap = (d->propertyMap == 0) ?
+    TQSqlField * field = nullptr;
+    TQSqlPropertyMap * pmap = (!d->propertyMap) ?
 			     TQSqlPropertyMap::defaultMap() : d->propertyMap;
     field = widgetToField( widget );
     if( field )
@@ -367,8 +367,8 @@ void TQSqlForm::readField( TQWidget * widget )
 void TQSqlForm::writeField( TQWidget * widget )
 {
     sync();
-    TQSqlField * field = 0;
-    TQSqlPropertyMap * pmap = (d->propertyMap == 0) ?
+    TQSqlField * field = nullptr;
+    TQSqlPropertyMap * pmap = (!d->propertyMap) ?
 			     TQSqlPropertyMap::defaultMap() : d->propertyMap;
     field = widgetToField( widget );
     if( field )

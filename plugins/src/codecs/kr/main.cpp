@@ -29,7 +29,7 @@ TQTextCodec *KRTextCodecs::createForMib( int mib )
 	;
     }
 
-    return 0;
+    return nullptr;
 }
 
 
@@ -40,7 +40,7 @@ TQTextCodec *KRTextCodecs::createForName( const TQString &name )
     if (name == "ksc5601.1987-0")
 	return new TQFontKsc5601Codec;
 
-    return 0;
+    return nullptr;
 }
 
 

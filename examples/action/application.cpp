@@ -36,7 +36,7 @@
 
 
 ApplicationWindow::ApplicationWindow()
-    : TQMainWindow( 0, "example application main window", WDestructiveClose )
+    : TQMainWindow( nullptr, "example application main window", WDestructiveClose )
 {
     printer = new TQPrinter( TQPrinter::HighResolution );
 

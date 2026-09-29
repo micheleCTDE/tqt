@@ -185,18 +185,18 @@ const int XKeyRelease = KeyRelease;
  *****************************************************************************/
 static const char *appName;			// application name
 static const char *appClass;			// application class
-static const char *appFont	= 0;		// application font
-static const char *appBGCol	= 0;		// application bg color
-static const char *appFGCol	= 0;		// application fg color
-static const char *appBTNCol	= 0;		// application btn color
-static const char *mwGeometry	= 0;		// main widget geometry
-static const char *mwTitle	= 0;		// main widget title
+static const char *appFont	= nullptr;		// application font
+static const char *appBGCol	= nullptr;		// application bg color
+static const char *appFGCol	= nullptr;		// application fg color
+static const char *appBTNCol	= nullptr;		// application btn color
+static const char *mwGeometry	= nullptr;		// main widget geometry
+static const char *mwTitle	= nullptr;		// main widget title
 //Ming-Che 10/10
-TQ_EXPORT char    *tqt_ximServer	= 0;		// XIM Server will connect to
+TQ_EXPORT char    *tqt_ximServer	= nullptr;		// XIM Server will connect to
 static bool	mwIconic	= false;	// main widget iconified
 //Ming-Che 10/10
-static Display *appDpy		= 0;		// X11 application display
-static char    *appDpyName	= 0;		// X11 display name
+static Display *appDpy		= nullptr;		// X11 application display
+static char    *appDpyName	= nullptr;		// X11 display name
 static bool	appForeignDpy	= false;        // we didn't create display
 static bool	appSync		= false;	// X11 synchronization
 #if defined(QT_DEBUG)
@@ -209,10 +209,10 @@ static bool	app_save_rootinfo = false;	// save root info
 static bool	app_do_modal	= false;	// modal mode
 static Window	curWin = 0;			// current window
 
-static GC*	app_gc_ro	= 0;		// read-only GC
-static GC*	app_gc_tmp	= 0;		// temporary GC
-static GC*	app_gc_ro_m	= 0;		// read-only GC (monochrome)
-static GC*	app_gc_tmp_m	= 0;		// temporary GC (monochrome)
+static GC*	app_gc_ro	= nullptr;		// read-only GC
+static GC*	app_gc_tmp	= nullptr;		// temporary GC
+static GC*	app_gc_ro_m	= nullptr;		// read-only GC (monochrome)
+static GC*	app_gc_tmp_m	= nullptr;		// temporary GC (monochrome)
 // symbols needed by extern TQXEmbed class
 TQ_EXPORT Atom	tqt_wm_protocols	= 0;	// window manager protocols
 TQ_EXPORT Atom	tqt_wm_delete_window	= 0;	// delete window protocol
@@ -296,9 +296,9 @@ Atom            tqt_net_wm_full_placement = 0; // KDE extension
 Atom		tqt_enlightenment_desktop	= 0;
 
 // window managers list of supported "stuff"
-Atom		*tqt_net_supported_list	= 0;
+Atom		*tqt_net_supported_list	= nullptr;
 // list of virtual root windows
-Window		*tqt_net_virtual_root_list	= 0;
+Window		*tqt_net_virtual_root_list	= nullptr;
 
 
 // X11 SYNC support
@@ -361,8 +361,8 @@ static bool	    ignoreNextMouseReleaseEvent = false; // ignore the next mouse re
 							 // event if return from a modal
 							 // widget
 
-static TQWidget     *popupButtonFocus = 0;
-static TQWidget     *popupOfPopupButtonFocus = 0;
+static TQWidget     *popupButtonFocus = nullptr;
+static TQWidget     *popupOfPopupButtonFocus = nullptr;
 static bool	    popupCloseDownMode = false;
 static bool	    popupGrabOk;
 
@@ -405,7 +405,7 @@ static uint appliedstamp = 0;
 typedef int (*QX11EventFilter) (XEvent*);
 QX11EventFilter tqt_set_x11_event_filter(QX11EventFilter filter);
 
-static QX11EventFilter tqt_x11_event_filter = 0;
+static QX11EventFilter tqt_x11_event_filter = nullptr;
 TQ_EXPORT QX11EventFilter tqt_set_x11_event_filter(QX11EventFilter filter)
 {
     QX11EventFilter old_filter = tqt_x11_event_filter;
@@ -431,7 +431,7 @@ static XIMStyle xim_default_style	= XIMPreeditCallbacks | XIMStatusNothing;
 #endif
 
 TQ_EXPORT int tqt_ximComposingKeycode=0;
-TQ_EXPORT TQTextCodec * tqt_input_mapper = 0;
+TQ_EXPORT TQTextCodec * tqt_input_mapper = nullptr;
 
 TQ_EXPORT Time	tqt_x_time = CurrentTime;
 TQ_EXPORT Time	tqt_x_user_time = CurrentTime;
@@ -444,7 +444,7 @@ bool	tqt_try_modal( TQWidget *, XEvent * );
 int		tqt_ncols_option  = 216;		// used in qcolor_x11.cpp
 int		tqt_visual_option = -1;
 bool		tqt_cmap_option	 = false;
-TQWidget	       *tqt_button_down	 = 0;		// widget got last button-down
+TQWidget	       *tqt_button_down	 = nullptr;		// widget got last button-down
 
 extern bool tqt_tryAccelEvent( TQWidget*, TQKeyEvent* ); // def in qaccel.cpp
 
@@ -457,7 +457,7 @@ struct TQScrollInProgress {
     int dx, dy;
 };
 long TQScrollInProgress::serial=0;
-static TQPtrList<TQScrollInProgress> *sip_list = 0;
+static TQPtrList<TQScrollInProgress> *sip_list = nullptr;
 
 
 // stuff in qt_xdnd.cpp
@@ -507,11 +507,11 @@ extern void tqt_create_std_palette();
 
 void tqt_x11_intern_atom( const char *, Atom * );
 
-static TQPtrList<TQWidget>* deferred_map_list = 0;
+static TQPtrList<TQWidget>* deferred_map_list = nullptr;
 static void tqt_deferred_map_cleanup()
 {
     delete deferred_map_list;
-    deferred_map_list = 0;
+    deferred_map_list = nullptr;
 }
 void tqt_deferred_map_add( TQWidget* w)
 {
@@ -708,7 +708,7 @@ void TQApplication::create_xim()
     TQWidgetList *list= tqApp->topLevelWidgets();
     TQWidgetListIt it(*list);
     TQWidget * w;
-    while( (w=it.current()) != 0 ) {
+    while( (w=it.current()) ) {
 	++it;
 	w->createTLSysExtra();
     }
@@ -804,7 +804,7 @@ static int tqt_x_errhandler( Display *dpy, XErrorEvent *err )
 static int tqt_xio_errhandler( Display * )
 {
     tqWarning( "%s: Fatal IO error: client killed", appName );
-    tqApp = 0;
+    tqApp = nullptr;
     exit( 1 );
     //### give the application a chance for a proper shutdown instead,
     //### exit(1) doesn't help.
@@ -818,7 +818,7 @@ static int tqt_xio_errhandler( Display * )
 
 // Memory leak: if the app exits before tqt_init_internal(), this dict
 // isn't released correctly.
-static TQAsciiDict<Atom> *atoms_to_be_created = 0;
+static TQAsciiDict<Atom> *atoms_to_be_created = nullptr;
 static bool create_atoms_now = 0;
 
 /*****************************************************************************
@@ -888,7 +888,7 @@ static void qt_x11_process_intern_atoms()
 	}
 #endif
 	delete atoms_to_be_created;
-	atoms_to_be_created = 0;
+	atoms_to_be_created = nullptr;
 	create_atoms_now = true;
     }
 }
@@ -906,7 +906,7 @@ bool TQApplication::x11_apply_settings()
     int format;
     long offset = 0;
     unsigned long nitems, after = 1;
-    unsigned char *data = 0;
+    unsigned char *data = nullptr;
     TQDateTime timestamp, settingsstamp;
     bool update_timestamp = false;
 
@@ -1197,8 +1197,8 @@ static void tqt_set_input_encoding()
 
 // set font, foreground and background from x11 resources. The
 // arguments may override the resource settings.
-static void tqt_set_x11_resources( const char* font = 0, const char* fg = 0,
-				  const char* bg = 0, const char* button = 0 )
+static void tqt_set_x11_resources( const char* font = nullptr, const char* fg = nullptr,
+				  const char* bg = nullptr, const char* button = nullptr )
 {
     if ( !tqt_std_pal )
 	tqt_create_std_palette();
@@ -1404,7 +1404,7 @@ static void tqt_detect_broken_window_manager()
     Atom type;
     int format;
     ulong nitems, after;
-    uchar *data = 0;
+    uchar *data = nullptr;
 
     // look for SGI's 4Dwm
     int e = XGetWindowProperty(appDpy, TQPaintDevice::x11AppRootWindow(),
@@ -1427,7 +1427,7 @@ void tqt_get_net_supported()
     int format;
     long offset = 0;
     unsigned long nitems, after;
-    unsigned char *data = 0;
+    unsigned char *data = nullptr;
 
     int e = XGetWindowProperty(appDpy, TQPaintDevice::x11AppRootWindow(),
 			       tqt_net_supported, 0, 0,
@@ -1437,7 +1437,7 @@ void tqt_get_net_supported()
 
     if (tqt_net_supported_list)
 	delete [] tqt_net_supported_list;
-    tqt_net_supported_list = 0;
+    tqt_net_supported_list = nullptr;
 
     if (e == Success && type == XA_ATOM && format == 32) {
 	TQBuffer ts;
@@ -1493,7 +1493,7 @@ void tqt_get_net_virtual_roots()
 {
     if (tqt_net_virtual_root_list)
 	delete [] tqt_net_virtual_root_list;
-    tqt_net_virtual_root_list = 0;
+    tqt_net_virtual_root_list = nullptr;
 
     if (! tqt_net_supports(tqt_net_virtual_roots))
 	return;
@@ -1672,7 +1672,7 @@ void tqt_init_internal( int *argcptr, char **argv,
 
 	// Set application name and class
 	appName = tqstrdup( "TQt-subapplication" );
-	char *app_class = 0;
+	char *app_class = nullptr;
 	if (argv) {
 	    const char* p = strrchr( argv[0], '/' );
 	    app_class = tqstrdup(p ? p + 1 : argv[0]);
@@ -1695,7 +1695,7 @@ void tqt_init_internal( int *argcptr, char **argv,
 	original_xio_errhandler = XSetIOErrorHandler( tqt_xio_errhandler );
 
 	// Set application name and class
-	char *app_class = 0;
+	char *app_class = nullptr;
 	if (argv) {
 	    const char *p = strrchr( argv[0], '/' );
 	    appName = p ? p + 1 : argv[0];
@@ -1825,10 +1825,10 @@ void tqt_init_internal( int *argcptr, char **argv,
 		// Connect to X server
 	
 		if( tqt_is_gui_used ) {
-		if ( ( appDpy = XOpenDisplay(appDpyName) ) == 0 ) {
+		if ( !( appDpy = XOpenDisplay(appDpyName) ) ) {
 			tqWarning( "%s: cannot connect to X server %s", appName,
 				XDisplayName(appDpyName) );
-			tqApp = 0;
+			tqApp = nullptr;
 			exit( 1 );
 		}
 	
@@ -1875,7 +1875,7 @@ void tqt_init_internal( int *argcptr, char **argv,
 	    TQPaintDevice::x_approotwindow_arr[ screen ] = RootWindow(appDpy, screen);
 
 	    // setup the visual and colormap for each screen
-	    Visual *vis = 0;
+	    Visual *vis = nullptr;
 	    if ( visual && screen == appScreen ) {
 		// use the provided visual on the default screen only
 		vis = (Visual *) visual;
@@ -1894,7 +1894,7 @@ void tqt_init_internal( int *argcptr, char **argv,
 		    XFree(vi);
 		} else {
 		    // couldn't get info about the visual, use the default instead
-		    vis = 0;
+		    vis = nullptr;
 		}
 	    }
 
@@ -2086,7 +2086,7 @@ void tqt_init_internal( int *argcptr, char **argv,
 	    XRenderPictFormat *format =
 		XRenderFindVisualFormat(appDpy,
 					(Visual *) TQPaintDevice::x_appvisual);
-	    tqt_use_xrender = (format != 0) && (TQPaintDevice::x_appdepth != 8);
+	    tqt_use_xrender = (format) && (TQPaintDevice::x_appdepth != 8);
 	}
 #endif // TQT_NO_XRENDER
 
@@ -2109,13 +2109,13 @@ void tqt_init_internal( int *argcptr, char **argv,
 #if !defined(TQT_NO_XFTFREETYPE)
 	// defined in qfont_x11.cpp
 	extern bool tqt_has_xft;
-        tqt_has_xft = XftInit(0) && XftInitFtLibrary();
+        tqt_has_xft = XftInit(nullptr) && XftInitFtLibrary();
 
         if (tqt_has_xft) {
             char *dpi_str = XGetDefault(appDpy, "Xft", "dpi");
             if (dpi_str) {
                 // use a custom DPI
-                char *end = 0;
+                char *end = nullptr;
                 int dpi = strtol(dpi_str, &end, 0);
                 if (dpi_str != end) {
                     for (int s = 0; s < ScreenCount(appDpy); ++s) {
@@ -2395,7 +2395,7 @@ void TQApplication::x11_initialize_style()
 	if ( data ) XFree( (char *)data );
 	// twin is there. check if KDE's styles are available,
 	// otherwise use windows style
-	if ( (app_style = TQStyleFactory::create("highcolor") ) == 0 )
+	if ( !(app_style = TQStyleFactory::create("highcolor") ) )
 	    app_style = TQStyleFactory::create("windows");
     }
     if ( !app_style &&
@@ -2428,12 +2428,12 @@ void TQApplication::x11_initialize_style()
 
 void tqt_init( int *argcptr, char **argv, TQApplication::Type )
 {
-    tqt_init_internal( argcptr, argv, 0, 0, 0 );
+    tqt_init_internal( argcptr, argv, nullptr, 0, 0 );
 }
 
 void tqt_init( Display *display, TQt::HANDLE visual, TQt::HANDLE colormap )
 {
-    tqt_init_internal( 0, 0, display, visual, colormap );
+    tqt_init_internal( nullptr, nullptr, display, visual, colormap );
 }
 
 void tqt_init( int *argcptr, char **argv, Display *display, TQt::HANDLE visual, TQt::HANDLE colormap )
@@ -2489,7 +2489,7 @@ void tqt_cleanup()
 	}
     }
 
-#define QT_CLEANUP_GC(g) if (g) { for (int i=0;i<appScreenCount;i++){if(g[i])XFreeGC(appDpy,g[i]);} delete [] g; g = 0; }
+#define QT_CLEANUP_GC(g) if (g) { for (int i=0;i<appScreenCount;i++){if(g[i])XFreeGC(appDpy,g[i]);} delete [] g; g = nullptr; }
     QT_CLEANUP_GC(app_gc_ro);
     QT_CLEANUP_GC(app_gc_ro_m);
     QT_CLEANUP_GC(app_gc_tmp);
@@ -2497,7 +2497,7 @@ void tqt_cleanup()
 #undef QT_CLEANUP_GC
 
     delete sip_list;
-    sip_list = 0;
+    sip_list = nullptr;
 
     // Reset the error handlers
     XSetErrorHandler( original_x_errhandler );
@@ -2505,7 +2505,7 @@ void tqt_cleanup()
 
     if ( tqt_is_gui_used && !appForeignDpy )
 	XCloseDisplay( appDpy );		// close X display
-    appDpy = 0;
+    appDpy = nullptr;
 
     tqt_x11_wm_client_leader = 0;
 
@@ -2524,18 +2524,18 @@ void tqt_cleanup()
 
     if ( appForeignDpy ) {
 	delete [] (char *)appName;
-	appName = 0;
+	appName = nullptr;
 	delete [] (char *)appClass;
-	appClass = 0;
+	appClass = nullptr;
     }
 
     if (tqt_net_supported_list)
 	delete [] tqt_net_supported_list;
-    tqt_net_supported_list = 0;
+    tqt_net_supported_list = nullptr;
 
     if (tqt_net_virtual_root_list)
 	delete [] tqt_net_virtual_root_list;
-    tqt_net_virtual_root_list = 0;
+    tqt_net_virtual_root_list = nullptr;
 }
 
 
@@ -2640,11 +2640,11 @@ static GC create_gc( int scrn, bool monochrome )
     GC gc;
     if ( monochrome ) {
 	Pixmap pm = XCreatePixmap( appDpy, RootWindow( appDpy, scrn ), 8, 8, 1 );
-	gc = XCreateGC( appDpy, pm, 0, 0 );
+	gc = XCreateGC( appDpy, pm, 0, nullptr );
 	XFreePixmap( appDpy, pm );
     } else {
 	if ( TQPaintDevice::x11AppDefaultVisual( scrn ) ) {
-	    gc = XCreateGC( appDpy, RootWindow( appDpy, scrn ), 0, 0 );
+	    gc = XCreateGC( appDpy, RootWindow( appDpy, scrn ), 0, nullptr );
 	} else {
 	    Window w;
 	    XSetWindowAttributes a;
@@ -2655,7 +2655,7 @@ static GC create_gc( int scrn, bool monochrome )
 			       0, TQPaintDevice::x11AppDepth( scrn ), InputOutput,
 			       (Visual*)TQPaintDevice::x11AppVisual( scrn ),
 			       CWBackPixel|CWBorderPixel|CWColormap, &a );
-	    gc = XCreateGC( appDpy, w, 0, 0 );
+	    gc = XCreateGC( appDpy, w, 0, nullptr );
 	    XDestroyWindow( appDpy, w );
 	}
     }
@@ -2753,7 +2753,7 @@ void TQApplication::setMainWidget( TQWidget *mainWidget )
     main_widget = mainWidget;
     if ( main_widget ) {			// give WM command line
 	XSetWMProperties( main_widget->x11Display(), main_widget->winId(),
-			  0, 0, app_argv, app_argc, 0, 0, 0 );
+			  nullptr, nullptr, app_argv, app_argc, nullptr, nullptr, nullptr );
 	if ( mwTitle )
 	    XStoreName( main_widget->x11Display(), main_widget->winId(), (char*)mwTitle );
 	if ( mwGeometry ) {			// parse geometry
@@ -2797,7 +2797,7 @@ extern void tqt_x11_enforce_cursor( TQWidget * w );
 
 typedef TQPtrList<TQCursor> TQCursorList;
 
-static TQCursorList *cursorStack = 0;
+static TQCursorList *cursorStack = nullptr;
 
 /*!
     \fn TQCursor *TQApplication::overrideCursor()
@@ -2882,7 +2882,7 @@ void TQApplication::restoreOverrideCursor()
 	return;
     cursorStack->removeLast();
     app_cursor = cursorStack->last();
-    if ( TQWidget::mapper != 0 && !closingDown() ) {
+    if ( TQWidget::mapper && !closingDown() ) {
 	TQWidgetIntDictIt it( *((TQWidgetIntDict*)TQWidget::mapper) );
 	TQWidget *w;
 	while ( (w=it.current()) ) {		// set back to original cursors
@@ -2894,7 +2894,7 @@ void TQApplication::restoreOverrideCursor()
     }
     if ( !app_cursor ) {
 	delete cursorStack;
-	cursorStack = 0;
+	cursorStack = nullptr;
     }
 }
 
@@ -2977,7 +2977,7 @@ Window tqt_x11_findClientWindow( Window win, Atom property, bool leaf )
     int	   format, i;
     ulong  nitems, after;
     uchar *data;
-    Window root, parent, target=0, *children=0;
+    Window root, parent, target=0, *children=nullptr;
     uint   nchildren;
     if ( XGetWindowProperty( appDpy, win, property, 0, 0, false, AnyPropertyType,
 			     &type, &format, &nitems, &after, &data ) == Success ) {
@@ -3022,10 +3022,10 @@ TQWidget *TQApplication::widgetAt( int x, int y, bool child )
 				TQPaintDevice::x11AppRootWindow(screen),
 				TQPaintDevice::x11AppRootWindow(screen),
 				x, y, &lx, &ly, &target) ) {
-	return 0;
+	return nullptr;
     }
     if ( !target || target == TQPaintDevice::x11AppRootWindow(screen) )
-	return 0;
+	return nullptr;
     TQWidget *w, *c;
     w = TQWidget::find( (WId)target );
 
@@ -3033,7 +3033,7 @@ TQWidget *TQApplication::widgetAt( int x, int y, bool child )
 	tqt_ignore_badwindow();
 	target = tqt_x11_findClientWindow( target, tqt_wm_state, true );
 	if (tqt_badwindow() )
-	    return 0;
+	    return nullptr;
 	w = TQWidget::find( (WId)target );
 #if 0
 	if ( !w ) {
@@ -3143,7 +3143,7 @@ void TQApplication::beep()
   Special lookup functions for windows that have been reparented recently
  *****************************************************************************/
 
-static TQWidgetIntDict *wPRmapper = 0;		// alternative widget mapper
+static TQWidgetIntDict *wPRmapper = nullptr;		// alternative widget mapper
 
 void qPRCreate( const TQWidget *widget, Window oldwin )
 {						// TQWidget::reparent mechanism
@@ -3171,7 +3171,7 @@ void qPRCleanup( TQWidget *widget )
 	    wPRmapper->remove( key );// old window no longer needed
 	    if ( wPRmapper->count() == 0 ) {	// became empty
 		delete wPRmapper;		// then reset alt mapper
-		wPRmapper = 0;
+		wPRmapper = nullptr;
 		return;
 	    }
 	}
@@ -3180,7 +3180,7 @@ void qPRCleanup( TQWidget *widget )
 
 static TQETWidget *qPRFindWidget( Window oldwin )
 {
-    return wPRmapper ? (TQETWidget*)wPRmapper->find((long)oldwin) : 0;
+    return wPRmapper ? (TQETWidget*)wPRmapper->find((long)oldwin) : nullptr;
 }
 
 /*!
@@ -3303,7 +3303,7 @@ int TQApplication::x11ProcessEvent( XEvent* event )
     TQETWidget *widget = (TQETWidget*)TQWidget::find( (WId)event->xany.window );
 
     if ( wPRmapper ) {				// just did a widget reparent?
-	if ( widget == 0 ) {			// not in std widget mapper
+	if ( !widget ) {			// not in std widget mapper
 	    switch ( event->type ) {		// only for mouse/key events
 	    case ButtonPress:
 	    case ButtonRelease:
@@ -3318,7 +3318,7 @@ int TQApplication::x11ProcessEvent( XEvent* event )
 	    qPRCleanup( widget );		// remove from alt mapper
     }
 
-    TQETWidget *keywidget=0;
+    TQETWidget *keywidget=nullptr;
     bool grabbed=false;
     if ( event->type==XKeyPress || event->type==XKeyRelease ) {
 	keywidget = (TQETWidget*)TQWidget::keyboardGrabber();
@@ -3606,7 +3606,7 @@ int TQApplication::x11ProcessEvent( XEvent* event )
 	     event->xfocus.detail != NotifyNonlinear )
 	    break;
 	if ( !inPopupMode() && widget == active_window )
-	    setActiveWindow( 0 );
+	    setActiveWindow( nullptr );
 	break;
 
     case EnterNotify: {			// enter window
@@ -3641,7 +3641,7 @@ int TQApplication::x11ProcessEvent( XEvent* event )
 	if ( !widget->isDesktop() )
 	    widget->translateMouseEvent( event ); //we don't get MotionNotify, emulate it
 
-	TQWidget* enter = 0;
+	TQWidget* enter = nullptr;
 	XEvent ev;
 	while ( XCheckMaskEvent( widget->x11Display(), EnterWindowMask | LeaveWindowMask , &ev )
 		&& !tqt_x11EventFilter( &ev )) {
@@ -3672,11 +3672,11 @@ int TQApplication::x11ProcessEvent( XEvent* event )
 	     event->xcrossing.focus && widget == active_window &&
 	     tqt_focus_model == FocusModel_PointerRoot // PointerRoot mode
 	     ) {
-	    setActiveWindow( 0 );
+	    setActiveWindow( nullptr );
 	}
 
 	if ( !curWin )
-	    tqt_dispatchEnterLeave( widget, 0 );
+	    tqt_dispatchEnterLeave( widget, nullptr );
 
 	tqt_dispatchEnterLeave( enter, widget );
 	curWin = enter ? enter->winId() : 0;
@@ -3840,7 +3840,7 @@ void tqt_enter_modal( TQWidget *widget )
 	TQApplication::sendEvent(widget->parentWidget(), &e);
     }
 
-    tqt_dispatchEnterLeave( 0, TQWidget::find((WId)curWin) );
+    tqt_dispatchEnterLeave( nullptr, TQWidget::find((WId)curWin) );
     tqt_modal_stack->insert( 0, widget );
     app_do_modal = true;
     curWin = 0;
@@ -3853,14 +3853,14 @@ void tqt_leave_modal( TQWidget *widget )
     if ( tqt_modal_stack && tqt_modal_stack->removeRef(widget) ) {
 	if ( tqt_modal_stack->isEmpty() ) {
 	    delete tqt_modal_stack;
-	    tqt_modal_stack = 0;
+	    tqt_modal_stack = nullptr;
 	    TQPoint p( TQCursor::pos() );
 	    TQWidget* w = TQApplication::widgetAt( p.x(), p.y(), true );
 	    tqt_dispatchEnterLeave( w, TQWidget::find( curWin ) ); // send synthetic enter event
 	    curWin = w? w->winId() : 0;
 	}
     }
-    app_do_modal = tqt_modal_stack != 0;
+    app_do_modal = tqt_modal_stack;
     ignoreNextMouseReleaseEvent = true;
 
     if (widget->parentWidget()) {
@@ -3969,13 +3969,13 @@ void TQApplication::closePopup( TQWidget *popup )
 	return;
     popupWidgets->removeRef( popup );
     if (popup == popupOfPopupButtonFocus) {
-	popupButtonFocus = 0;
-	popupOfPopupButtonFocus = 0;
+	popupButtonFocus = nullptr;
+	popupOfPopupButtonFocus = nullptr;
     }
     if ( popupWidgets->count() == 0 ) {		// this was the last popup
 	popupCloseDownMode = true;		// control mouse events
 	delete popupWidgets;
-	popupWidgets = 0;
+	popupWidgets = nullptr;
 	if ( !tqt_nograb() && popupGrabOk ) {	// grabbing not disabled
 	    if ( mouseButtonState != 0
 		 || popup->geometry(). contains(TQPoint(mouseGlobalXPos, mouseGlobalYPos) ) )
@@ -4112,7 +4112,7 @@ bool TQETWidget::translateMouseEvent( const XEvent *event )
 	if ( tqt_button_down && (state & (LeftButton |
 					 MidButton |
 					 RightButton ) ) == 0 )
-	    tqt_button_down = 0;
+	    tqt_button_down = nullptr;
 
 	// throw away mouse move events that are sent multiple times to the same
 	// position
@@ -4136,7 +4136,7 @@ bool TQETWidget::translateMouseEvent( const XEvent *event )
 	if ( tqt_button_down && (state & (LeftButton |
 					 MidButton |
 					 RightButton ) ) == 0 )
-	    tqt_button_down = 0;
+	    tqt_button_down = nullptr;
 	if ( !tqt_button_down )
 	    state = state & ~(LeftButton | MidButton | RightButton );
     } else {					// button press or release
@@ -4244,8 +4244,8 @@ bool TQETWidget::translateMouseEvent( const XEvent *event )
 	TQWidget *popupTarget = popupChild ? popupChild : popup;
 
 	if (popup != popupOfPopupButtonFocus){
-	    popupButtonFocus = 0;
-	    popupOfPopupButtonFocus = 0;
+	    popupButtonFocus = nullptr;
+	    popupOfPopupButtonFocus = nullptr;
 	}
 
 	if ( !popupTarget->isEnabled() ) {
@@ -4276,8 +4276,8 @@ bool TQETWidget::translateMouseEvent( const XEvent *event )
 			   globalPos, button, state );
 	    TQApplication::sendSpontaneousEvent( popupButtonFocus, &e );
 	    if ( releaseAfter ) {
-		popupButtonFocus = 0;
-		popupOfPopupButtonFocus = 0;
+		popupButtonFocus = nullptr;
+		popupOfPopupButtonFocus = nullptr;
 	    }
 	} else if ( popupChild ) {
 	    TQMouseEvent e( type, popupChild->mapFromGlobal(globalPos),
@@ -4299,7 +4299,7 @@ bool TQETWidget::translateMouseEvent( const XEvent *event )
 	}
 
 	if ( releaseAfter )
-	    tqt_button_down = 0;
+	    tqt_button_down = nullptr;
 
 	if ( tqApp->inPopupMode() ) { // still in popup mode
 	    if ( popupGrabOk )
@@ -4337,7 +4337,7 @@ bool TQETWidget::translateMouseEvent( const XEvent *event )
 	     (state & (~button) & ( LeftButton |
 				    MidButton |
 				    RightButton)) == 0 ) {
-	    tqt_button_down = 0;
+	    tqt_button_down = nullptr;
 	}
 
 	int oldOpenPopupCount = openPopupCount;
@@ -4401,8 +4401,8 @@ bool TQETWidget::translateXinputEvent( const XEvent *ev )
     TQPair<int, int> tId;
     XEvent xinputMotionEvent;
     XEvent mouseMotionEvent;
-    const XDeviceMotionEvent *motion = 0;
-    XDeviceButtonEvent *button = 0;
+    const XDeviceMotionEvent *motion = nullptr;
+    XDeviceButtonEvent *button = nullptr;
     TQEvent::Type t;
 
     if ( ev->type == xinput_motion ) {
@@ -4507,7 +4507,7 @@ bool TQETWidget::translatePropertyEvent(const XEvent *event)
 
     Atom ret;
     int format, e;
-    unsigned char *data = 0;
+    unsigned char *data = nullptr;
     unsigned long nitems, after;
 
     if (event->xproperty.atom == tqt_net_wm_frame_strut) {
@@ -4912,17 +4912,17 @@ static const KeySym KeyTbl[] = {		// keyboard mapping table
 };
 
 
-static TQIntDict<void>    *keyDict  = 0;
-static TQIntDict<void>    *textDict = 0;
+static TQIntDict<void>    *keyDict  = nullptr;
+static TQIntDict<void>    *textDict = nullptr;
 
 static void deleteKeyDicts()
 {
     if ( keyDict )
 	delete keyDict;
-    keyDict = 0;
+    keyDict = nullptr;
     if ( textDict )
 	delete textDict;
-    textDict = 0;
+    textDict = nullptr;
 }
 
 #if !defined(TQT_NO_XIM)
@@ -5142,7 +5142,7 @@ bool TQETWidget::translateKeyEventInternal( const XEvent *event, int& count,
 #endif
 	if ( !mb ) {
 	    count = XLookupString( &xkeyevent,
-				   chars.data(), chars.size(), &key, 0 );
+				   chars.data(), chars.size(), &key, nullptr );
 	}
 	if ( count && !keycode ) {
 	    keycode = tqt_ximComposingKeycode;
@@ -5176,13 +5176,13 @@ bool TQETWidget::translateKeyEventInternal( const XEvent *event, int& count,
 	    case 11: // APL
 	    case 14: // Korean, no mapping
 		mib = -1; // manual conversion
-		mapper = 0;
+		mapper = nullptr;
 		converted = keysymToUnicode( byte3, key & 0xff );
 	    case 0x20:
 		// currency symbols
 		if ( key >= 0x20a0 && key <= 0x20ac ) {
 		    mib = -1; // manual conversion
-		    mapper = 0;
+		    mapper = nullptr;
 		    converted = (uint)key;
 		}
 		break;
@@ -5196,7 +5196,7 @@ bool TQETWidget::translateKeyEventInternal( const XEvent *event, int& count,
 	    }
 	} else if ( key >= 0x1000000 && key <= 0x100ffff ) {
 	    converted = (ushort) (key - 0x1000000);
-	    mapper = 0;
+	    mapper = nullptr;
 	}
 	if ( count < (int)chars.size()-1 )
 	    chars[count] = '\0';
@@ -6137,7 +6137,7 @@ class TQSmSocketReceiver : public TQObject
     TQ_OBJECT
 public:
     TQSmSocketReceiver( int socket )
-	: TQObject(0,0)
+	: TQObject(nullptr,nullptr)
 	{
 	    TQSocketNotifier* sn = new TQSocketNotifier( socket, TQSocketNotifier::Read, this );
 	    connect( sn, TQ_SIGNAL( activated(int) ), this, TQ_SLOT( socketActivated(int) ) );
@@ -6148,7 +6148,7 @@ public slots:
 };
 
 
-static SmcConn smcConnection = 0;
+static SmcConn smcConnection = nullptr;
 static bool sm_interactionActive;
 static bool sm_smActive;
 static int sm_interactStyle;
@@ -6161,7 +6161,7 @@ static bool sm_isshutdown;
 static bool sm_phase2;
 static bool sm_in_phase2;
 
-static TQSmSocketReceiver* sm_receiver = 0;
+static TQSmSocketReceiver* sm_receiver = nullptr;
 
 static void resetSmState();
 static void sm_setProperty( const char* name, const char* type,
@@ -6273,7 +6273,7 @@ static void sm_performSaveYourself( TQSessionManagerData* smd )
 
     // generate a new session key
     timeval tv;
-    gettimeofday( &tv, 0 );
+    gettimeofday( &tv, nullptr );
     smd->sessionKey  = TQString::number( tv.tv_sec ) + "_" + TQString::number(tv.tv_usec);
 
     // tell the session manager about our program in best POSIX style
@@ -6387,7 +6387,7 @@ static void sm_saveYourselfPhase2Callback( SmcConn smcConn, SmPointer clientData
 
 void TQSmSocketReceiver::socketActivated(int)
 {
-    IceProcessMessages( SmcGetIceConnection( smcConnection ), 0, 0);
+    IceProcessMessages( SmcGetIceConnection( smcConnection ), nullptr, nullptr);
 }
 
 
@@ -6402,7 +6402,7 @@ TQSessionManager::TQSessionManager( TQApplication * app, TQString &id, TQString&
 
     resetSmState();
     char cerror[256];
-    char* myId = 0;
+    char* myId = nullptr;
     char* prevId = (char*)id.latin1(); // we know what we are doing
 
     SmcCallbacks cb;
@@ -6420,7 +6420,7 @@ TQSessionManager::TQSessionManager( TQApplication * app, TQString &id, TQString&
     if ( !session_manager || !session_manager[0] )
 	return;
 
-    smcConnection = SmcOpenConnection( 0, 0, 1, 0,
+    smcConnection = SmcOpenConnection( nullptr, nullptr, 1, 0,
 				       SmcSaveYourselfProcMask |
 				       SmcDieProcMask |
 				       SmcSaveCompleteProcMask |
@@ -6445,8 +6445,8 @@ TQSessionManager::TQSessionManager( TQApplication * app, TQString &id, TQString&
 TQSessionManager::~TQSessionManager()
 {
     if ( smcConnection )
-      SmcCloseConnection( smcConnection, 0, 0 );
-    smcConnection = 0;
+      SmcCloseConnection( smcConnection, 0, nullptr );
+    smcConnection = nullptr;
     delete sm_receiver;
     delete d;
 }

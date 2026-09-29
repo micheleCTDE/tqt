@@ -62,7 +62,7 @@ public:
     TQCDEStyle( bool useHighlightCols = false );
     virtual ~TQCDEStyle();
 
-    int pixelMetric( PixelMetric metric, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget *widget = 0 ) const;
+    int pixelMetric( PixelMetric metric, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget *widget = nullptr ) const;
 
     void drawControl( ControlElement element,
 		      TQPainter *p,
@@ -72,7 +72,7 @@ public:
 		      const TQColorGroup &cg,
 		      SFlags how = Style_Default,
 		      const TQStyleOption& = TQStyleOption::Default,
-		      const TQWidget *widget = 0 ) const;
+		      const TQWidget *widget = nullptr ) const;
 
     void drawPrimitive( PrimitiveElement pe,
 			TQPainter *p,

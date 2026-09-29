@@ -272,9 +272,9 @@ TQMenuBar::TQMenuBar( TQWidget *parent, const char *name )
 #endif
     isMenuBar = true;
 #ifndef TQT_NO_ACCEL
-    autoaccel = 0;
+    autoaccel = nullptr;
 #endif
-    irects    = 0;
+    irects    = nullptr;
     rightSide = 0; // Right of here is rigth-aligned content
     mseparator = 0;
     waitforalt = 0;
@@ -603,7 +603,7 @@ bool TQMenuBar::eventFilter( TQObject *object, TQEvent *event )
 #endif
     // look for Alt release
     if ( ((TQWidget*)object)->focusWidget() == object ||
-	 (object->parent() == 0 && ((TQWidget*)object)->focusWidget() == 0) ) {
+	 (!object->parent() && !((TQWidget*)object)->focusWidget()) ) {
 	if ( waitforalt && event->type() == TQEvent::KeyRelease &&
 	    ( ke->key() == Key_Alt || ke->key() == Key_Meta )
 #if defined(TQ_WS_X11)
@@ -683,7 +683,7 @@ void TQMenuBar::accelActivated( int id )
 #ifndef TQT_NO_ACCEL
 void TQMenuBar::accelDestroyed()
 {
-    autoaccel = 0;				// don't delete it twice!
+    autoaccel = nullptr;				// don't delete it twice!
 }
 #endif
 
@@ -766,7 +766,7 @@ void TQMenuBar::openActPopup()
     if ( popup->isVisible() )
 	return;
 
-    Q_ASSERT( popup->parentMenu == 0 );
+    Q_ASSERT( !popup->parentMenu );
     popup->parentMenu = this;			// set parent menu
 
     popup->snapToMouse = false;
@@ -905,7 +905,7 @@ int TQMenuBar::calculateRects( int max_width )
 	delete [] irects;
 	int i = mitems->count();
 	if ( i == 0 ) {
-	    irects = 0;
+	    irects = nullptr;
 	} else {
 	    irects = new TQRect[ i ];
 	    TQ_CHECK_PTR( irects );
@@ -1303,7 +1303,7 @@ void TQMenuBar::keyPressEvent( TQKeyEvent *e )
     if ( actItem < 0 )
 	return;
 
-    TQMenuItem  *mi = 0;
+    TQMenuItem  *mi = nullptr;
     int dx = 0;
 
     if ( e->state() & TQt::ControlButton &&
@@ -1358,9 +1358,9 @@ void TQMenuBar::keyPressEvent( TQKeyEvent *e )
 	TQChar c = e->text()[0].upper();
 
 	TQMenuItemListIt it(*mitems);
-	TQMenuItem* first = 0;
-	TQMenuItem* currentSelected = 0;
-	TQMenuItem* firstAfterCurrent = 0;
+	TQMenuItem* first = nullptr;
+	TQMenuItem* currentSelected = nullptr;
+	TQMenuItem* firstAfterCurrent = nullptr;
 
 	TQMenuItem *m;
 	int indx = 0;
@@ -1427,7 +1427,7 @@ void TQMenuBar::setActiveItem( int i, bool show, bool activate_first_item )
     if ( i == actItem && (uint)show == popupvisible )
 	return;
 
-    TQMenuItem* mi = 0;
+    TQMenuItem* mi = nullptr;
     if ( i >= 0 )
 	mi = mitems->at( i );
     if ( mi && !mi->isEnabledAndVisible() )
@@ -1519,7 +1519,7 @@ void TQMenuBar::setAltMode( bool enable )
 	int actId = idAt( actItem );
 	actItem = -1;
 	updateItem( actId );
-	TQMenuData::d->aWidget = 0;
+	TQMenuData::d->aWidget = nullptr;
     }
 }
 
@@ -1531,7 +1531,7 @@ void TQMenuBar::setAltMode( bool enable )
 void TQMenuBar::setupAccelerators()
 {
     delete autoaccel;
-    autoaccel = 0;
+    autoaccel = nullptr;
 
     TQMenuItemListIt it(*mitems);
     TQMenuItem *mi;

@@ -22,7 +22,7 @@ class ImageTextEditor : public TQDialog
 {
     TQ_OBJECT
 public:
-    ImageTextEditor( TQImage& i, TQWidget *parent=0, const char *name=0, WFlags f=0 );
+    ImageTextEditor( TQImage& i, TQWidget *parent=nullptr, const char *name=nullptr, WFlags f=0 );
     ~ImageTextEditor();
     void accept();
 public slots:

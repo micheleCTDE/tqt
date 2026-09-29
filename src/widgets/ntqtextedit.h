@@ -101,7 +101,7 @@ public:
 	selStart.line = selStart.index = -1;
 	selEnd.line = selEnd.index = -1;
 	search.line = search.index = 0;
-	tags = lastTag = 0;
+	tags = lastTag = nullptr;
     }
     void clearTags()
     {
@@ -111,7 +111,7 @@ public:
 	    tags = tags->next;
 	    delete itr;
 	}
-	tags = lastTag = 0;
+	tags = lastTag = nullptr;
 	tagIndex.clear();
     }
     ~TQTextEditOptimPrivate()
@@ -220,8 +220,8 @@ public:
     };
 
     TQTextEdit( const TQString& text, const TQString& context = TQString::null,
-	       TQWidget* parent=0, const char* name=0);
-    TQTextEdit( TQWidget* parent=0, const char* name=0 );
+	       TQWidget* parent=nullptr, const char* name=nullptr);
+    TQTextEdit( TQWidget* parent=nullptr, const char* name=nullptr );
     virtual ~TQTextEdit();
     void setPalette( const TQPalette & );
 
@@ -234,7 +234,7 @@ public:
     void getSelection( int *paraFrom, int *indexFrom,
 		    int *paraTo, int *indexTo, int selNum = 0 ) const;
     virtual bool find( const TQString &expr, bool cs, bool wo, bool forward = true,
-		       int *para = 0, int *index = 0 );
+		       int *para = nullptr, int *index = nullptr );
 
     int paragraphs() const;
     int lines() const;
@@ -371,7 +371,7 @@ public slots:
     virtual void setUndoDepth( int d );
     virtual void setFormat( TQTextFormat *f, int flags );
     virtual void ensureCursorVisible();
-    virtual void placeCursor( const TQPoint &pos, TQTextCursor *c = 0 );
+    virtual void placeCursor( const TQPoint &pos, TQTextCursor *c = nullptr );
     virtual void moveCursor( CursorAction action, bool select );
     virtual void doKeyboardAction( KeyboardAction action );
     virtual void removeSelectedText( int selNum = 0 );
@@ -507,7 +507,7 @@ private:
     void copyToClipboard();
 #ifndef TQT_NO_MIME
     TQCString pickSpecial(TQMimeSource* ms, bool always_ask, const TQPoint&);
-    TQTextDrag *dragObject( TQWidget *parent = 0 ) const;
+    TQTextDrag *dragObject( TQWidget *parent = nullptr ) const;
 #endif
 #ifndef TQT_NO_MIMECLIPBOARD
     void pasteSpecial(const TQPoint&);

@@ -63,10 +63,10 @@ class TQ_EXPORT TQScrollBar : public TQWidget, public TQRangeControl
     TQ_PROPERTY( Orientation orientation READ orientation WRITE setOrientation )
 
 public:
-    TQScrollBar( TQWidget *parent, const char* name = 0 );
-    TQScrollBar( Orientation, TQWidget *parent, const char* name = 0 );
+    TQScrollBar( TQWidget *parent, const char* name = nullptr );
+    TQScrollBar( Orientation, TQWidget *parent, const char* name = nullptr );
     TQScrollBar( int minValue, int maxValue, int lineStep, int pageStep,
-		int value, Orientation, TQWidget *parent, const char* name = 0 );
+		int value, Orientation, TQWidget *parent, const char* name = nullptr );
     ~TQScrollBar();
 
     virtual void setOrientation( Orientation );

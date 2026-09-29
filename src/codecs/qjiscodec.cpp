@@ -181,7 +181,7 @@ TQJisCodec::TQJisCodec() : conv(TQJpUnicodeConv::newConverter(TQJpUnicodeConv::D
 TQJisCodec::~TQJisCodec()
 {
     delete (TQJpUnicodeConv*)conv;
-    conv = 0;
+    conv = nullptr;
 }
 
 
@@ -404,7 +404,7 @@ int TQJisCodec::heuristicNameMatch(const char* hint) const
     const char *p;
     if (ja) {
 	p = strchr(hint, '.');
-	if (p == 0) {
+	if (!p) {
 	    return score - 2;
 	}
 	p++;

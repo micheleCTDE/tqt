@@ -74,7 +74,7 @@ TQCursorData::TQCursorData( int s )
 {
     cshape = s;
     hcurs = 0;
-    bm = bmm = 0;
+    bm = bmm = nullptr;
     hx = hy  = 0;
     pm = pmm = 0;
 }
@@ -126,7 +126,7 @@ const TQCursor & TQt::busyCursor = cursorTable[16];
 
 TQCursor *TQCursor::find_cur( int shape )		// find predefined cursor
 {
-    return (uint)shape <= LastCursor ? &cursorTable[shape] : 0;
+    return (uint)shape <= LastCursor ? &cursorTable[shape] : nullptr;
 }
 
 
@@ -147,7 +147,7 @@ void TQCursor::cleanup()
     for( shape = 0; shape <= LastCursor; shape++ ) {
 	if ( cursorTable[shape].data && cursorTable[shape].data->deref() )
 	    delete cursorTable[shape].data;
-	cursorTable[shape].data = 0;
+	cursorTable[shape].data = nullptr;
     }
     initialized = false;
 }
@@ -177,7 +177,7 @@ TQCursor::TQCursor()
 {
     if ( !initialized ) {
 	if ( tqApp->startingUp() ) {
-	    data = 0;
+	    data = nullptr;
 	    return;
 	}
 	initialize();
@@ -584,7 +584,7 @@ void TQCursor::update() const
     static const uchar *cursor_bits16[] = {
 	cur_ver_bits, mcur_ver_bits, cur_hor_bits, mcur_hor_bits,
 	cur_bdiag_bits, mcur_bdiag_bits, cur_fdiag_bits, mcur_fdiag_bits,
-	0, 0, cur_blank_bits, cur_blank_bits };
+	nullptr, nullptr, cur_blank_bits, cur_blank_bits };
 
     static const uchar vsplit_bits[] = {
 	0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00,
@@ -685,7 +685,7 @@ void TQCursor::update() const
 
     static const uchar * const cursor_bits32[] = {
 	vsplit_bits, vsplitm_bits, hsplit_bits, hsplitm_bits,
-	0, 0, 0, 0, whatsthis_bits, whatsthism_bits, busy_bits, busym_bits
+	nullptr, nullptr, nullptr, nullptr, whatsthis_bits, whatsthism_bits, busy_bits, busym_bits
     };
 
     static const uchar forbidden_bits[] = {

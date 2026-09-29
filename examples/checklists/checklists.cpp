@@ -50,7 +50,7 @@ CheckLists::CheckLists( TQWidget *parent, const char *name )
     parentList.append( new TQCheckListItem( lv1, "Parent Item 3", TQCheckListItem::CheckBoxController ) );
     parentList.append( new TQCheckListItem( lv1, "Parent Item 4", TQCheckListItem::CheckBoxController ) );
 
-    TQListViewItem *item = 0;
+    TQListViewItem *item = nullptr;
     unsigned int num = 1;
     // go through the list of parent items...
     for ( TQValueList<TQListViewItem*>::Iterator it = parentList.begin(); it != parentList.end();

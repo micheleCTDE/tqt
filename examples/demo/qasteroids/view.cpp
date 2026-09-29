@@ -428,7 +428,7 @@ void KAsteroidsView::wrapSprite( TQCanvasItem *s )
 
 void KAsteroidsView::rockHit( TQCanvasItem *hit )
 {
-    KPowerup *nPup = 0;
+    KPowerup *nPup = nullptr;
     int rnd = int(randDouble()*30.0) % 30;
     switch( rnd )
     {

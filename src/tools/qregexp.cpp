@@ -991,7 +991,7 @@ private:
 
 #ifndef TQT_NO_REGEXP_CAPTURE
 	State( int a, int m )
-	    : atom( a ), match( m ), reenter( 0 ), anchors( 0 ) { }
+	    : atom( a ), match( m ), reenter( nullptr ), anchors( nullptr ) { }
 #else
 	State( int m )
 	    : match( m ), reenter( 0 ), anchors( 0 ) { }
@@ -1292,7 +1292,7 @@ void TQRegExpEngine::match( const TQString& str, int pos, bool minimal,
     {
 	mmStr = &str;
 	mmIn = str.unicode();
-	if ( mmIn == 0 )
+	if ( !mmIn )
 	    mmIn = &TQChar::null;
 	mmPos = pos;
 	mmCaretPos = caretIndex;
@@ -1402,7 +1402,7 @@ void TQRegExpEngine::addPlusTransitions( const TQMemArray<int>& from,
 	TQMemArray<int> oldOuts = st->outs.copy();
 	mergeInto( &st->outs, to );
 	if ( f[atom].capture >= 0 ) {
-	    if ( st->reenter == 0 )
+	    if ( !st->reenter )
 		st->reenter = new TQMap<int, int>;
 	    for ( int j = 0; j < (int) to.size(); j++ ) {
 		if ( !st->reenter->contains(to[j]) &&
@@ -1458,7 +1458,7 @@ int TQRegExpEngine::anchorConcatenation( int a, int b )
 void TQRegExpEngine::addAnchors( int from, int to, int a )
 {
     State *st = s[from];
-    if ( st->anchors == 0 )
+    if ( !st->anchors )
 	st->anchors = new TQMap<int, int>;
     if ( st->anchors->contains(to) )
 	a = anchorAlternation( (*st->anchors)[to], a );
@@ -1543,9 +1543,9 @@ void TQRegExpEngine::dump() const
 	for ( j = 0; j < (int) s[i]->outs.size(); j++ ) {
 	    int next = s[i]->outs[j];
 	    tqDebug( "    -> %d", next );
-	    if ( s[i]->reenter != 0 && s[i]->reenter->contains(next) )
+	    if ( s[i]->reenter && s[i]->reenter->contains(next) )
 		tqDebug( "       [reenter %d]", (*s[i]->reenter)[next] );
-	    if ( s[i]->anchors != 0 && at(*s[i]->anchors, next) != 0 )
+	    if ( s[i]->anchors && at(*s[i]->anchors, next) != 0 )
 		tqDebug( "       [anchors 0x%.8x]", (*s[i]->anchors)[next] );
 	}
     }
@@ -1853,7 +1853,7 @@ bool TQRegExpEngine::matchHere()
 #endif
 
 #ifndef TQT_NO_REGEXP_BACKREF
-    int *zzZ = 0;
+    int *zzZ = nullptr;
 
     while ( (ncur > 0 || !mmSleeping.isEmpty()) && i <= mmLen - mmPos &&
 	    !stop )
@@ -1877,7 +1877,7 @@ bool TQRegExpEngine::matchHere()
 		/*
 		  First, check if the anchors are anchored properly.
 		*/
-		if ( scur->anchors != 0 ) {
+		if ( scur->anchors ) {
 		    int a = at( *scur->anchors, next );
 		    if ( a != 0 && !testAnchor(i, a, mmCurCapBegin + j * ncap) )
 			in = false;
@@ -2018,7 +2018,7 @@ bool TQRegExpEngine::matchHere()
 			  If we are reentering an atom, we empty all
 			  capture zones inside it.
 			*/
-			if ( scur->reenter != 0 &&
+			if ( scur->reenter &&
 			     (q = at(*scur->reenter, next)) != 0 ) {
 			    TQBitArray b;
 			    b.fill( false, nf );
@@ -2134,7 +2134,7 @@ bool TQRegExpEngine::matchHere()
 	  It's time to wake up the sleepers.
 	*/
 	if ( !mmSleeping.isEmpty() ) {
-	    while ( (zzZ = mmSleeping.take(i)) != 0 ) {
+	    while ( (zzZ = mmSleeping.take(i)) ) {
 		int next = zzZ[0];
 		int *capBegin = zzZ + 1;
 		int *capEnd = zzZ + 1 + ncap;
@@ -2613,7 +2613,7 @@ int TQRegExpEngine::getEscape()
 #ifndef TQT_NO_REGEXP_ESCAPE
     if ( (prevCh & ~0xff) == 0 ) {
 	const char *p = strchr( tab, prevCh );
-	if ( p != 0 )
+	if ( p )
 	    return Tok_Char | backTab[p - tab];
     }
 #endif
@@ -2951,7 +2951,7 @@ int TQRegExpEngine::parse( const TQChar *pattern, int len )
     box.cat( middleBox );
     box.cat( rightBox );
     delete yyCharClass;
-    yyCharClass = 0;
+    yyCharClass = nullptr;
 
     officialncap = ncap;
 #ifndef TQT_NO_REGEXP_BACKREF
@@ -2992,7 +2992,7 @@ int TQRegExpEngine::parse( const TQChar *pattern, int len )
 
 #ifndef TQT_NO_REGEXP_OPTIM
     State *sinit = s[InitialState];
-    caretAnchored = ( sinit->anchors != 0 );
+    caretAnchored = ( sinit->anchors );
     if ( caretAnchored ) {
 	TQMap<int, int>& anchors = *sinit->anchors;
 	TQMap<int, int>::ConstIterator a;
@@ -3014,7 +3014,7 @@ int TQRegExpEngine::parse( const TQChar *pattern, int len )
 void TQRegExpEngine::parseAtom( Box *box )
 {
 #ifndef TQT_NO_REGEXP_LOOKAHEAD
-    TQRegExpEngine *eng = 0;
+    TQRegExpEngine *eng = nullptr;
     bool neg;
     int len;
 #endif
@@ -3213,7 +3213,7 @@ struct TQRegExpPrivate
 #ifndef TQT_NO_REGEXP_OPTIM
 static TQSingleCleanupHandler<TQCache<TQRegExpEngine> > cleanup_cache;
 #  ifndef TQT_THREAD_SUPPORT
-static TQCache<TQRegExpEngine> *engineCache = 0;
+static TQCache<TQRegExpEngine> *engineCache = nullptr;
 #  endif // TQT_THREAD_SUPPORT
 #endif // TQT_NO_REGEXP_OPTIM
 
@@ -3222,7 +3222,7 @@ static void regexpEngine( TQRegExpEngine *&eng, const TQString &pattern,
 {
 #  ifdef TQT_THREAD_SUPPORT
     static TQThreadStorage<TQCache<TQRegExpEngine> *> engineCaches;
-    TQCache<TQRegExpEngine> *engineCache = 0;
+    TQCache<TQRegExpEngine> *engineCache = nullptr;
     TQThreadInstance *currentThread = TQThreadInstance::current();
     if (currentThread)
         engineCache = engineCaches.localData();
@@ -3234,9 +3234,9 @@ static void regexpEngine( TQRegExpEngine *&eng, const TQString &pattern,
         if ( currentThread )
 #  endif
             {
-                if ( engineCache != 0 ) {
+                if ( engineCache ) {
                     eng = engineCache->take( pattern );
-                    if ( eng == 0 || eng->caseSensitive() != caseSensitive ) {
+                    if ( !eng || eng->caseSensitive() != caseSensitive ) {
                         delete eng;
                     } else {
                         eng->ref();
@@ -3255,7 +3255,7 @@ static void regexpEngine( TQRegExpEngine *&eng, const TQString &pattern,
         if ( currentThread )
 #  endif
             {
-                if ( engineCache == 0 ) {
+                if ( !engineCache ) {
                     engineCache = new TQCache<TQRegExpEngine>;
                     engineCache->setAutoDelete( true );
 #  ifdef TQT_THREAD_SUPPORT
@@ -3272,7 +3272,7 @@ static void regexpEngine( TQRegExpEngine *&eng, const TQString &pattern,
 	Q_UNUSED( pattern );
 #endif // TQT_NO_REGEXP_OPTIM
 	delete eng;
-	eng = 0;
+	eng = nullptr;
     }
 }
 
@@ -3298,7 +3298,7 @@ static void regexpEngine( TQRegExpEngine *&eng, const TQString &pattern,
     \sa isValid() errorString()
 */
 TQRegExp::TQRegExp()
-    : eng( 0 )
+    : eng( nullptr )
 {
     priv = new TQRegExpPrivate;
 #ifndef TQT_NO_REGEXP_WILDCARD
@@ -3318,7 +3318,7 @@ TQRegExp::TQRegExp()
     \sa setPattern() setCaseSensitive() setWildcard() setMinimal()
 */
 TQRegExp::TQRegExp( const TQString& pattern, bool caseSensitive, bool wildcard )
-    : eng( 0 )
+    : eng( nullptr )
 {
     priv = new TQRegExpPrivate;
     priv->pattern = pattern;
@@ -3335,7 +3335,7 @@ TQRegExp::TQRegExp( const TQString& pattern, bool caseSensitive, bool wildcard )
     \sa operator=()
 */
 TQRegExp::TQRegExp( const TQRegExp& rx )
-    : eng( 0 )
+    : eng( nullptr )
 {
     priv = new TQRegExpPrivate;
     operator=( rx );
@@ -3358,7 +3358,7 @@ TQRegExp::~TQRegExp()
 TQRegExp& TQRegExp::operator=( const TQRegExp& rx )
 {
     TQRegExpEngine *otherEng = rx.eng;
-    if ( otherEng != 0 )
+    if ( otherEng )
 	otherEng->ref();
     invalidateEngine();
     eng = otherEng;
@@ -3621,7 +3621,7 @@ int TQRegExp::match( const TQString& str, int index, int *len,
 		    bool indexIsStart ) const
 {
     int pos = search( str, index, indexIsStart ? CaretAtOffset : CaretAtZero );
-    if ( len != 0 )
+    if ( len )
 	*len = matchedLength();
     return pos;
 }
@@ -3937,7 +3937,7 @@ TQString TQRegExp::escape( const TQString& str )
     int i = 0;
 
     while ( i < (int) quoted.length() ) {
-	if ( strchr(meta, quoted[i].latin1()) != 0 )
+	if ( strchr(meta, quoted[i].latin1()) )
 	    quoted.insert( i++, "\\" );
 	i++;
     }
@@ -3946,7 +3946,7 @@ TQString TQRegExp::escape( const TQString& str )
 
 void TQRegExp::prepareEngine() const
 {
-    if ( eng == 0 ) {
+    if ( !eng ) {
 #ifndef TQT_NO_REGEXP_WILDCARD
 	if ( priv->wc )
 	    priv->rxpattern = wc2rx( priv->pattern );
@@ -3975,10 +3975,10 @@ void TQRegExp::prepareEngineForMatch( const TQString& str ) const
 
 void TQRegExp::invalidateEngine()
 {
-    if ( eng != 0 ) {
+    if ( eng ) {
 	regexpEngine( eng, priv->rxpattern, priv->cs, true );
 	priv->rxpattern = TQString();
-	eng = 0;
+	eng = nullptr;
     }
 }
 

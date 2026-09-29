@@ -44,13 +44,13 @@
 #include <stdio.h>
 #include <ntqpainter.h>
 
-static TQTextEdit *debugoutput = 0;
+static TQTextEdit *debugoutput = nullptr;
 TQ_EXPORT bool debugToStderr = false;
 
-TQtMsgHandler OutputWindow::oldMsgHandler = 0;
+TQtMsgHandler OutputWindow::oldMsgHandler = nullptr;
 
 OutputWindow::OutputWindow( TQWidget *parent )
-    : TQTabWidget( parent, "output_window" ), debugView( 0 ), errorView( 0 )
+    : TQTabWidget( parent, "output_window" ), debugView( nullptr ), errorView( nullptr )
 {
     setupDebug();
     setupError();
@@ -59,8 +59,8 @@ OutputWindow::OutputWindow( TQWidget *parent )
 
 OutputWindow::~OutputWindow()
 {
-    debugoutput = debugView = 0;
-    errorView = 0;
+    debugoutput = debugView = nullptr;
+    errorView = nullptr;
     if ( !debugToStderr )
 	qInstallMsgHandler( oldMsgHandler );
     delete iface;
@@ -138,7 +138,7 @@ void OutputWindow::setErrorMessages( const TQStringList &errors, const TQValueLi
     TQStringList::ConstIterator it = locations.begin();
     TQObjectList objects = (TQObjectList)locationObjects;
     TQObject *o = objects.first();
-    TQListViewItem *after = 0;
+    TQListViewItem *after = nullptr;
     for ( ; lit != lines.end() && mit != errors.end(); ++lit, ++mit, ++it, o = objects.next() )
 	after = new ErrorItem( errorView, after, *mit, *lit, *it, o );
     setCurrentPage( 1 );

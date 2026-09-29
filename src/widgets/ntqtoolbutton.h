@@ -81,14 +81,14 @@ public:
 	Right = BesideIcon, // obsolete
 	Under = BelowIcon // obsolete
     };
-    TQToolButton( TQWidget * parent, const char* name=0 );
+    TQToolButton( TQWidget * parent, const char* name=nullptr );
 #ifndef TQT_NO_TOOLBAR
     TQToolButton( const TQIconSet& s, const TQString &textLabel,
 		 const TQString& grouptext,
 		 TQObject * receiver, const char* slot,
-		 TQToolBar * parent, const char* name=0 );
+		 TQToolBar * parent, const char* name=nullptr );
 #endif
-    TQToolButton( ArrowType type, TQWidget *parent, const char* name=0 );
+    TQToolButton( ArrowType type, TQWidget *parent, const char* name=nullptr );
     ~TQToolButton();
 
     TQSize sizeHint() const;

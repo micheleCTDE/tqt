@@ -104,7 +104,7 @@ void DatabaseConnection::remove()
     else
 	TQSqlDatabase::removeDatabase( nm );
     // the above will effectively delete the current connection
-    conn = 0;
+    conn = nullptr;
 }
 #endif
 
@@ -132,7 +132,7 @@ bool DatabaseConnection::open( bool suppressDialog )
     for( ; suppressDialog == false ; ) {
 	bool done = false;
 	if ( !success ) {
-	    DatabaseConnectionEditor dia( this, 0  , 0 , true );
+	    DatabaseConnectionEditor dia( this, nullptr  , nullptr , true );
 	    switch( dia.exec() ) {
 	    case TQDialog::Accepted:
 		done = false;
@@ -213,7 +213,7 @@ Project::Project( const TQString &fn, const TQString &pName,
 {
     modified = true;
     pixCollection = new PixmapCollection( this );
-    iface = 0;
+    iface = nullptr;
     lang = l;
     is_cpp = lang == "C++";
     cfg.insert( "(all)", "qt warn_on release" );
@@ -250,7 +250,7 @@ DatabaseConnection *Project::databaseConnection( const TQString &name )
 	if ( conn->name() == name )
 	    return conn;
     }
-    return 0;
+    return nullptr;
 }
 #endif
 
@@ -339,7 +339,7 @@ static TQString parse_part( const TQString &part )
     return res;
 }
 
-TQStringList parse_multiline_part( const TQString &contents, const TQString &key, int *start = 0 )
+TQStringList parse_multiline_part( const TQString &contents, const TQString &key, int *start = nullptr )
 {
     if ( start )
 	*start = -1;
@@ -611,7 +611,7 @@ static void remove_contents( TQString &contents, const TQString &s )
     }
 }
 
-static void remove_multiline_contents( TQString &contents, const TQString &s, int *strt = 0 )
+static void remove_multiline_contents( TQString &contents, const TQString &s, int *strt = nullptr )
 {
     int i = contents.find( s );
     int startBrace = contents.findRev("{", i);
@@ -1106,7 +1106,7 @@ TQObjectList *Project::formList( bool resolveFakeObjects ) const
 	    if ( resolveFakeObjects && f->formWindow()->isFake() )
 		l->append( objectForFakeForm( f->formWindow() ) );
 	    else
-		l->append( f->formWindow()->child( 0, "TQWidget" ) );
+		l->append( f->formWindow()->child( nullptr, "TQWidget" ) );
 	} else if ( f->isFake() ) {
 	    l->append( objectForFakeFormFile( f ) );
 	}
@@ -1192,7 +1192,7 @@ SourceFile* Project::findSourceFile( const TQString& filename, SourceFile *ignor
 	    return it.current();
 	++it;
     }
-    return 0;
+    return nullptr;
 }
 
 FormFile* Project::findFormFile( const TQString& filename, FormFile *ignore ) const
@@ -1203,7 +1203,7 @@ FormFile* Project::findFormFile( const TQString& filename, FormFile *ignore ) co
 	    return it.current();
 	++it;
     }
-    return 0;
+    return nullptr;
 }
 
 void Project::setIncludePath( const TQString &platform, const TQString &path )
@@ -1340,7 +1340,7 @@ void Project::addObject( TQObject *o )
     fakeFormFiles.insert( (void*)o, ff );
     MetaDataBase::addEntry( o );
     if ( hasGUI() ) {
-	TQWidget *parent = MainWindow::self ? MainWindow::self->qWorkspace() : 0;
+	TQWidget *parent = MainWindow::self ? MainWindow::self->qWorkspace() : nullptr;
 	FormWindow *fw = new FormWindow( ff, MainWindow::self, parent, "qt_fakewindow" );
 	fw->setProject( this );
 	if ( TQFile::exists( ff->absFileName() ) )
@@ -1402,7 +1402,7 @@ TQObject *Project::objectForFakeForm( FormWindow *fw ) const
 	    it.current() == fw->formFile() )
 	    return (TQObject*)it.currentKey();
     }
-    return 0;
+    return nullptr;
 }
 
 TQObject *Project::objectForFakeFormFile( FormFile *ff ) const
@@ -1411,7 +1411,7 @@ TQObject *Project::objectForFakeFormFile( FormFile *ff ) const
 	if ( it.current() == ff )
 	    return (TQObject*)it.currentKey();
     }
-    return 0;
+    return nullptr;
 }
 
 void Project::removeTempProject()

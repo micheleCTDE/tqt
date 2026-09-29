@@ -54,7 +54,7 @@ class TQ_EXPORT TQPopupMenu : public TQFrame, public TQMenuData
     TQ_OBJECT
     TQ_PROPERTY( bool checkable READ isCheckable WRITE setCheckable )
 public:
-    TQPopupMenu( TQWidget* parent=0, const char* name=0 );
+    TQPopupMenu( TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQPopupMenu();
 
     void	popup( const TQPoint & pos, int indexAtPoint = -1 ); // open

@@ -45,7 +45,7 @@ class ListBoxDnd : public ListDnd
     TQ_OBJECT
 public:
     // dragModes are enumerated in ListDnd
-    ListBoxDnd( TQListBox * eventSource, const char * name = 0 );
+    ListBoxDnd( TQListBox * eventSource, const char * name = nullptr );
     
 signals:
     void dropped( TQListBoxItem * );

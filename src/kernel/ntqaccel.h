@@ -54,8 +54,8 @@ class TQ_EXPORT TQAccel : public TQObject			// accelerator class
 {
     TQ_OBJECT
 public:
-    TQAccel( TQWidget *parent, const char *name=0 );
-    TQAccel( TQWidget* watch, TQObject *parent, const char *name=0 );
+    TQAccel( TQWidget *parent, const char *name=nullptr );
+    TQAccel( TQWidget* watch, TQObject *parent, const char *name=nullptr );
     ~TQAccel();
 
     bool isEnabled() const;

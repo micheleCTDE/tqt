@@ -89,7 +89,7 @@ public:
 		      const TQColorGroup &cg,
 		      SFlags flags = Style_Default,
 		      const TQStyleOption& = TQStyleOption::Default,
-		      const TQWidget *widget = 0 ) const;
+		      const TQWidget *widget = nullptr ) const;
 
     void drawComplexControl( ComplexControl control,
 			     TQPainter* p,
@@ -105,28 +105,28 @@ public:
 #endif
 			     SCFlags subActive = SC_None,
 			     const TQStyleOption& = TQStyleOption::Default,
-			     const TQWidget* widget = 0 ) const;
+			     const TQWidget* widget = nullptr ) const;
 
     int pixelMetric( PixelMetric metric,
 		     const TQStyleControlElementData &ceData,
 		     ControlElementFlags elementFlags,
-		     const TQWidget *widget = 0 ) const;
+		     const TQWidget *widget = nullptr ) const;
 
     TQSize sizeFromContents( ContentsType contents,
 			    const TQStyleControlElementData &ceData,
 			    ControlElementFlags elementFlags,
 			    const TQSize &contentsSize,
 			    const TQStyleOption& = TQStyleOption::Default,
-			    const TQWidget *widget = 0 ) const;
+			    const TQWidget *widget = nullptr ) const;
 
     int styleHint(StyleHint sh, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQStyleOption & = TQStyleOption::Default,
-		  TQStyleHintReturn* = 0, const TQWidget* = 0) const;
+		  TQStyleHintReturn* = nullptr, const TQWidget* = nullptr) const;
 
     TQPixmap stylePixmap( StylePixmap stylepixmap,
 			 const TQStyleControlElementData &ceData,
 			 ControlElementFlags elementFlags,
 			 const TQStyleOption& = TQStyleOption::Default,
-			 const TQWidget *widget = 0 ) const;
+			 const TQWidget *widget = nullptr ) const;
 
     TQRect subRect( SubRect r, const TQStyleControlElementData &ceData, const ControlElementFlags elementFlags, const TQWidget *widget ) const;
 

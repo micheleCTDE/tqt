@@ -238,7 +238,7 @@ WidgetView::WidgetView( TQWidget *parent, const char *name )
     TQPixmap pm;
     bool pix = pm.load("qt.png");
     if ( !pix ) {
-	TQMessageBox::information( 0, "TQt Widgets Example",
+	TQMessageBox::information( nullptr, "TQt Widgets Example",
 				  "Could not load the file \"qt.png\", which\n"
 				  "contains an icon used...\n\n"
 				  "The text \"line 42\" will be substituted.",

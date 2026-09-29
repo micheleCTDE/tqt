@@ -28,7 +28,7 @@ class ClientSocket : public TQSocket
 {
     TQ_OBJECT
 public:
-    ClientSocket( int sock, TQObject *parent=0, const char *name=0 ) :
+    ClientSocket( int sock, TQObject *parent=nullptr, const char *name=nullptr ) :
 	TQSocket( parent, name )
     {
 	line = 0;
@@ -75,7 +75,7 @@ class SimpleServer : public TQServerSocket
 {
     TQ_OBJECT
 public:
-    SimpleServer( TQObject* parent=0 ) :
+    SimpleServer( TQObject* parent=nullptr ) :
 	TQServerSocket( 4242, 1, parent )
     {
 	if ( !ok() ) {

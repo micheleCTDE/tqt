@@ -88,8 +88,8 @@ public:
 	Version73 = 9
     };
 
-    TQPSQLDriver( TQObject * parent=0, const char * name=0 );
-    TQPSQLDriver( PGconn * conn, TQObject * parent=0, const char * name=0 );
+    TQPSQLDriver( TQObject * parent=nullptr, const char * name=nullptr );
+    TQPSQLDriver( PGconn * conn, TQObject * parent=nullptr, const char * name=nullptr );
     ~TQPSQLDriver();
     bool		hasFeature( DriverFeature f ) const;
     bool		open( const TQString & db,

@@ -418,7 +418,7 @@ void TQUType_charstar::set( TQUObject *o, const char* v, bool take )
 	    o->payload.charstar.ptr = new char[ strlen(v) + 1 ];
 	    strcpy( o->payload.charstar.ptr, v );
 	} else {
-	    o->payload.charstar.ptr = 0;
+	    o->payload.charstar.ptr = nullptr;
 	}
 	o->payload.charstar.owner = true;
     } else {
@@ -452,7 +452,7 @@ void TQUType_charstar::clear( TQUObject *o )
 {
     if ( o->payload.charstar.owner )
 	delete [] o->payload.charstar.ptr;
-    o->payload.charstar.ptr = 0;
+    o->payload.charstar.ptr = nullptr;
 }
 
 int TQUType_charstar::serializeTo( TQUObject *, TQUBuffer * )
@@ -499,7 +499,7 @@ bool TQUType_TQString::canConvertTo( TQUObject * /*o*/, TQUType *t )
 
 bool TQUType_TQString::convertFrom( TQUObject *o, TQUType *t )
 {
-    TQString *str = 0;
+    TQString *str = nullptr;
     if ( isEqual( t, &static_QUType_charstar ) )
 	str = new TQString( o->payload.charstar.ptr );
     else if ( isEqual( t, &static_QUType_double ) )
@@ -548,7 +548,7 @@ int TQUType_TQString::serializeFrom( TQUObject *, TQUBuffer * )
 void TQUType_TQString::clear( TQUObject *o )
 {
     delete (TQString*)o->payload.ptr;
-    o->payload.ptr = 0;
+    o->payload.ptr = nullptr;
 }
 
 TQUObject* TQUObject::deepCopy(TQUObject* newLocation) {

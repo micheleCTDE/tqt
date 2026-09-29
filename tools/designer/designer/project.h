@@ -62,9 +62,9 @@ class DatabaseConnection
 public:
     DatabaseConnection( Project *p ) :
 #ifndef TQT_NO_SQL
-	conn( 0 ),
+	conn( nullptr ),
 #endif
-	project( p ), loaded( false ), iface( 0 ) {}
+	project( p ), loaded( false ), iface( nullptr ) {}
     ~DatabaseConnection();
 
     bool refreshCatalog();
@@ -122,7 +122,7 @@ class Project : public TQObject
 
 public:
     Project( const TQString &fn, const TQString &pName = TQString::null,
-	     TQPluginManager<ProjectSettingsInterface> *pm = 0, bool isDummy = false,
+	     TQPluginManager<ProjectSettingsInterface> *pm = nullptr, bool isDummy = false,
 	     const TQString &l = "C++" );
     ~Project();
 
@@ -180,12 +180,12 @@ public:
     TQPtrListIterator<SourceFile> sourceFiles() const { return TQPtrListIterator<SourceFile>(sourcefiles); }
     void addSourceFile( SourceFile *sf );
     bool removeSourceFile( SourceFile *sf );
-    SourceFile* findSourceFile( const TQString& filename, SourceFile *ignore = 0 ) const;
+    SourceFile* findSourceFile( const TQString& filename, SourceFile *ignore = nullptr ) const;
 
     TQPtrListIterator<FormFile> formFiles() const { return TQPtrListIterator<FormFile>(formfiles); }
     void addFormFile( FormFile *ff );
     bool removeFormFile( FormFile *ff );
-    FormFile* findFormFile( const TQString& filename, FormFile *ignore = 0 ) const;
+    FormFile* findFormFile( const TQString& filename, FormFile *ignore = nullptr ) const;
 
     void setIncludePath( const TQString &platform, const TQString &path );
     void setLibs( const TQString &platform, const TQString &path );

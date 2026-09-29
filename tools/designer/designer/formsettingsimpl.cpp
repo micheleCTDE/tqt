@@ -48,7 +48,7 @@
 #include <ntqcheckbox.h>
 
 FormSettings::FormSettings( TQWidget *parent, FormWindow *fw )
-    : FormSettingsBase( parent, 0, true ), formwindow( fw )
+    : FormSettingsBase( parent, nullptr, true ), formwindow( fw )
 {
     connect( buttonHelp, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
     MetaDataBase::MetaInfo info = MetaDataBase::metaInfo( fw );

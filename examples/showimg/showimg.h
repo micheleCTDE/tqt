@@ -22,7 +22,7 @@ class ImageViewer : public TQWidget
 {
     TQ_OBJECT
 public:
-    ImageViewer( TQWidget *parent=0, const char *name=0, int wFlags=0 );
+    ImageViewer( TQWidget *parent=nullptr, const char *name=nullptr, int wFlags=0 );
     ~ImageViewer();
     bool	loadImage( const TQString& );
 protected:

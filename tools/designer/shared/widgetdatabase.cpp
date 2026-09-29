@@ -50,13 +50,13 @@ const int dbsize = 300;
 const int dbcustom = 200;
 const int dbdictsize = 211;
 static WidgetDatabaseRecord* db[ dbsize ];
-static TQDict<int> *className2Id = 0;
+static TQDict<int> *className2Id = nullptr;
 static int dbcount  = 0;
 static int dbcustomcount = 200;
 static TQStrList *wGroups;
 static TQStrList *invisibleGroups;
 static bool whatsThisLoaded = false;
-static TQPluginManager<WidgetInterface> *widgetPluginManager = 0;
+static TQPluginManager<WidgetInterface> *widgetPluginManager = nullptr;
 static bool plugins_set_up = false;
 static bool was_in_setup = false;
 
@@ -66,7 +66,7 @@ WidgetDatabaseRecord::WidgetDatabaseRecord()
 {
     isForm = false;
     isContainer = false;
-    icon = 0;
+    icon = nullptr;
     nameCounter = 0;
     isCommon = false;
     isPlugin = false;
@@ -131,7 +131,7 @@ void WidgetDatabase::setupDataBase( int id )
     className2Id = new TQDict<int>( dbdictsize );
     className2Id->setAutoDelete( true );
 
-    WidgetDatabaseRecord *r = 0;
+    WidgetDatabaseRecord *r = nullptr;
 
     r = new WidgetDatabaseRecord;
     r->iconSet = "designer_pushbutton.png";
@@ -587,7 +587,7 @@ void WidgetDatabase::setupPlugins()
 	if ( hasWidget( *it ) )
 	    continue;
 	WidgetDatabaseRecord *r = new WidgetDatabaseRecord;
-	WidgetInterface *iface = 0;
+	WidgetInterface *iface = nullptr;
 	widgetManager()->queryInterface( *it, &iface );
 	if ( !iface )
 	    continue;
@@ -803,18 +803,18 @@ int WidgetDatabase::idFromClassName( const TQString &name )
 
 bool WidgetDatabase::hasWidget( const TQString &name )
 {
-    return className2Id->find( name ) != 0;
+    return className2Id->find( name );
 }
 
 WidgetDatabaseRecord *WidgetDatabase::at( int index )
 {
     if ( index < 0 )
-	return 0;
+	return nullptr;
     if ( index >= dbcustom && index < dbcustomcount )
 	return db[ index ];
     if ( index < dbcount )
 	return db[ index ];
-    return 0;
+    return nullptr;
 }
 
 void WidgetDatabase::insert( int index, WidgetDatabaseRecord *r )
@@ -843,7 +843,7 @@ TQString WidgetDatabase::widgetGroup( const TQString &g )
 
 bool WidgetDatabase::isGroupEmpty( const TQString &grp )
 {
-    WidgetDatabaseRecord *r = 0;
+    WidgetDatabaseRecord *r = nullptr;
     for ( int i = 0; i < dbcount; ++i ) {
 	if ( !( r = db[ i ] ) )
 	    continue;
@@ -934,7 +934,7 @@ void WidgetDatabase::loadWhatsThis( const TQString &docPath )
 // ### TQt 3.1: make these publically accessible via TQWidgetDatabase API
 #if defined(UIC)
 bool dbnounload = false;
-TQStringList *dbpaths = 0;
+TQStringList *dbpaths = nullptr;
 #else
 extern TQString *qwf_plugin_dir;
 #endif

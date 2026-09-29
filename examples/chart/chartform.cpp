@@ -39,7 +39,7 @@ const TQString APP_KEY = "/Chart/";
 
 
 ChartForm::ChartForm( const TQString& filename )
-    : TQMainWindow( 0, 0, WDestructiveClose )
+    : TQMainWindow( nullptr, nullptr, WDestructiveClose )
 {
     setIcon( TQPixmap( options_piechart ) );
 
@@ -184,7 +184,7 @@ ChartForm::ChartForm( const TQString& filename )
     helpMenu->insertItem( "About &TQt", this, TQ_SLOT(helpAboutTQt()) );
 
 
-    m_printer = 0;
+    m_printer = nullptr;
     m_elements.resize( MAX_ELEMENTS );
 
     TQSettings settings;

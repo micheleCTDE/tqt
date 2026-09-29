@@ -13,7 +13,7 @@ class ArrowPad : public TQGrid
 {
     TQ_OBJECT
 public:
-    ArrowPad( TQWidget *parent = 0, const char *name = 0 );
+    ArrowPad( TQWidget *parent = nullptr, const char *name = nullptr );
 
 private:
     void skip();

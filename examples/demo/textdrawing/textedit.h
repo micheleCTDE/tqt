@@ -23,7 +23,7 @@ class TextEdit : public TQMainWindow
     TQ_OBJECT
 
 public:
-    TextEdit( TQWidget *parent = 0, const char *name = 0 );
+    TextEdit( TQWidget *parent = nullptr, const char *name = nullptr );
 
     TQTextEdit *currentEditor() const;
     void load( const TQString &f );

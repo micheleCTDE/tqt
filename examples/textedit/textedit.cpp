@@ -207,7 +207,7 @@ TQTextEdit *TextEdit::currentEditor() const
     if ( tabWidget->currentPage() &&
 	 tabWidget->currentPage()->inherits( "TQTextEdit" ) )
 	return (TQTextEdit*)tabWidget->currentPage();
-    return 0;
+    return nullptr;
 }
 
 void TextEdit::doConnections( TQTextEdit *e )

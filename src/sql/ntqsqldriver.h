@@ -73,7 +73,7 @@ public:
     enum DriverFeature { Transactions, QuerySize, BLOB, Unicode, PreparedQueries,
 			 NamedPlaceholders, PositionalPlaceholders };
 
-    TQSqlDriver( TQObject * parent=0, const char * name=0 );
+    TQSqlDriver( TQObject * parent=nullptr, const char * name=nullptr );
     ~TQSqlDriver();
     bool			isOpen() const;
     bool			isOpenError() const;

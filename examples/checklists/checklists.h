@@ -20,7 +20,7 @@ class CheckLists : public TQWidget
     TQ_OBJECT
 
 public:
-    CheckLists( TQWidget *parent = 0, const char *name = 0 );
+    CheckLists( TQWidget *parent = nullptr, const char *name = nullptr );
 
 protected:
     TQListView *lv1, *lv2;

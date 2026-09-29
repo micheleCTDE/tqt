@@ -171,9 +171,9 @@ public:
 };
 
 TQTabDialogPrivate::TQTabDialogPrivate()
-	: tw(0),
-	  ok(0), cb(0), db(0), hb(0), ab(0),
-	  tll(0)
+	: tw(nullptr),
+	  ok(nullptr), cb(nullptr), db(nullptr), hb(nullptr), ab(nullptr),
+	  tll(nullptr)
 { }
 
 /*!
@@ -251,7 +251,7 @@ void TQTabDialog::setFont( const TQFont & font )
 
 bool TQTabDialog::hasDefaultButton() const
 {
-     return d->db != 0;
+     return d->db;
 }
 
 
@@ -265,7 +265,7 @@ bool TQTabDialog::hasDefaultButton() const
 
 bool TQTabDialog::hasHelpButton() const
 {
-     return d->hb != 0;
+     return d->hb;
 }
 
 
@@ -293,7 +293,7 @@ bool TQTabDialog::hasHelpButton() const
 
 bool TQTabDialog::hasCancelButton() const
 {
-     return d->cb != 0;
+     return d->cb;
 }
 
 
@@ -331,7 +331,7 @@ bool TQTabDialog::hasCancelButton() const
 
 bool TQTabDialog::hasApplyButton() const
 {
-    return d->ab != 0;
+    return d->ab;
 }
 
 
@@ -345,7 +345,7 @@ bool TQTabDialog::hasApplyButton() const
 
 bool TQTabDialog::hasOkButton() const
 {
-    return d->ok != 0;
+    return d->ok;
 }
 
 
@@ -681,7 +681,7 @@ void TQTabDialog::setApplyButton( const TQString &text )
 {
     if ( !text && d->ab ) {
 	delete d->ab;
-	d->ab = 0;
+	d->ab = nullptr;
 	setSizes();
     } else {
 	if ( !d->ab ) {
@@ -725,7 +725,7 @@ void TQTabDialog::setHelpButton( const TQString &text )
 {
     if ( !text ) {
 	delete d->hb;
-	d->hb = 0;
+	d->hb = nullptr;
 	setSizes();
     } else {
 	if ( !d->hb ) {
@@ -772,7 +772,7 @@ void TQTabDialog::setDefaultButton( const TQString &text )
 {
     if ( !text ) {
 	delete d->db;
-	d->db = 0;
+	d->db = nullptr;
 	setSizes();
     } else {
 	if ( !d->db ) {
@@ -821,7 +821,7 @@ void TQTabDialog::setCancelButton( const TQString &text )
 {
     if ( !text ) {
 	delete d->cb;
-	d->cb = 0;
+	d->cb = nullptr;
 	setSizes();
     } else {
 	if ( !d->cb ) {
@@ -1046,7 +1046,7 @@ void TQTabDialog::setOkButton( const TQString &text )
 {
     if ( !text ) {
 	delete d->ok;
-	d->ok = 0;
+	d->ok = nullptr;
 	setSizes();
     } else {
 	if ( !d->ok ) {

@@ -20,7 +20,7 @@
 class ExampleWidget : public TQWidget
 {
 public:
-    ExampleWidget( TQWidget *parent = 0, const char *name = 0 );
+    ExampleWidget( TQWidget *parent = nullptr, const char *name = nullptr );
     ~ExampleWidget();
 };
 

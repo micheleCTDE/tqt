@@ -56,7 +56,7 @@ class TQLabelPrivate
 {
 public:
     TQLabelPrivate()
-	:img(0), pix(0), valid_hints( -1 )
+	:img(nullptr), pix(nullptr), valid_hints( -1 )
     {}
     TQImage* img; // for scaled contents
     TQPixmap* pix; // for scaled contents
@@ -215,17 +215,17 @@ TQLabel::~TQLabel()
 
 void TQLabel::init()
 {
-    lpixmap = 0;
+    lpixmap = nullptr;
 #ifndef TQT_NO_MOVIE
-    lmovie = 0;
+    lmovie = nullptr;
 #endif
 #ifndef TQT_NO_ACCEL
-    lbuddy = 0;
-    accel = 0;
+    lbuddy = nullptr;
+    accel = nullptr;
 #endif
-    lpixmap = 0;
+    lpixmap = nullptr;
 #ifndef TQT_NO_PICTURE
-    lpicture = 0;
+    lpicture = nullptr;
 #endif
     align = AlignAuto | AlignVCenter | ExpandTabs;
     extraMargin = -1;
@@ -233,7 +233,7 @@ void TQLabel::init()
     scaledcontents = false;
     textformat = TQt::AutoText;
 #ifndef TQT_NO_RICHTEXT
-    doc = 0;
+    doc = nullptr;
 #endif
 
     setSizePolicy( TQSizePolicy( TQSizePolicy::Preferred, TQSizePolicy::Preferred ) );
@@ -274,7 +274,7 @@ void TQLabel::setText( const TQString &text )
 	return;
     TQSize osh = sizeHint();
 #ifndef TQT_NO_RICHTEXT
-    bool hadRichtext = doc != 0;
+    bool hadRichtext = doc;
 #endif
     clearContents();
     ltext = text;
@@ -782,7 +782,7 @@ void TQLabel::drawContents( TQPainter *p )
 	    style().styleHint(TQStyle::SH_EtchDisabledText, this)) {
 	    TQColorGroup cg = colorGroup();
 	    cg.setColor( TQColorGroup::Text, cg.light() );
-	    doc->draw(p, cr.x()+1, cr.y()+yo+1, cr, cg, 0);
+	    doc->draw(p, cr.x()+1, cr.y()+yo+1, cr, cg, nullptr);
 	}
 
 	// TQSimpleRichText always draws with TQColorGroup::Text as with
@@ -793,7 +793,7 @@ void TQLabel::drawContents( TQPainter *p )
 	if ( backgroundMode() != PaletteBase && isEnabled() )
 	    cg.setColor( TQColorGroup::Text, paletteForegroundColor() );
 
-	doc->draw(p, cr.x(), cr.y()+yo, cr, cg, 0);
+	doc->draw(p, cr.x(), cr.y()+yo, cr, cg, nullptr);
     } else
 #endif
 #ifndef TQT_NO_PICTURE
@@ -903,7 +903,7 @@ void TQLabel::acceleratorSlot()
 #ifndef TQT_NO_ACCEL
 void TQLabel::buddyDied() // I can't remember if I cried.
 {
-    lbuddy = 0;
+    lbuddy = nullptr;
 }
 
 /*!
@@ -992,12 +992,12 @@ void TQLabel::movieUpdated(const TQRect& rect)
     TQMovie *mov = movie();
     if ( mov && !mov->isNull() ) {
 	TQRect r = contentsRect();
-	r = style().itemRect( 0, r, align, isEnabled(), &(mov->framePixmap()),
+	r = style().itemRect( nullptr, r, align, isEnabled(), &(mov->framePixmap()),
 			      TQString::null );
 	r.moveBy(rect.x(), rect.y());
 	r.setWidth(TQMIN(r.width(), rect.width()));
 	r.setHeight(TQMIN(r.height(), rect.height()));
-	repaint( r, mov->framePixmap().mask() != 0 );
+	repaint( r, mov->framePixmap().mask() );
     }
 }
 
@@ -1046,19 +1046,19 @@ void TQLabel::clearContents()
 {
 #ifndef TQT_NO_RICHTEXT
     delete doc;
-    doc = 0;
+    doc = nullptr;
 #endif
 
     delete lpixmap;
-    lpixmap = 0;
+    lpixmap = nullptr;
 #ifndef TQT_NO_PICTURE
     delete lpicture;
-    lpicture = 0;
+    lpicture = nullptr;
 #endif
     delete d->img;
-    d->img = 0;
+    d->img = nullptr;
     delete d->pix;
-    d->pix = 0;
+    d->pix = nullptr;
 
     ltext = TQString::null;
 #ifndef TQT_NO_ACCEL
@@ -1070,7 +1070,7 @@ void TQLabel::clearContents()
 	lmovie->disconnectResize(this, TQ_SLOT(movieResized(const TQSize&)));
 	lmovie->disconnectUpdate(this, TQ_SLOT(movieUpdated(const TQRect&)));
 	delete lmovie;
-	lmovie = 0;
+	lmovie = nullptr;
     }
 #endif
 }
@@ -1170,9 +1170,9 @@ void TQLabel::setScaledContents( bool enable )
     scaledcontents = enable;
     if ( !enable ) {
 	delete d->img;
-	d->img = 0;
+	d->img = nullptr;
 	delete d->pix;
-	d->pix = 0;
+	d->pix = nullptr;
     }
     update( contentsRect() );
 }

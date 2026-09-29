@@ -54,9 +54,9 @@ class TQ_EXPORT TQColorDialog : public TQDialog
     TQ_OBJECT
 
 public:
-    static TQColor getColor( const TQColor& init = white, TQWidget* parent=0, const char* name=0 );
-    static TQRgb getRgba( TQRgb, bool* ok = 0,
-			 TQWidget* parent=0, const char* name=0 );
+    static TQColor getColor( const TQColor& init = white, TQWidget* parent=nullptr, const char* name=nullptr );
+    static TQRgb getRgba( TQRgb, bool* ok = nullptr,
+			 TQWidget* parent=nullptr, const char* name=nullptr );
 
     static int customCount();
     static TQRgb customColor( int );
@@ -65,7 +65,7 @@ public:
 
 private:
     ~TQColorDialog();
-    TQColorDialog( TQWidget* parent=0, const char* name=0, bool modal=false );
+    TQColorDialog( TQWidget* parent=nullptr, const char* name=nullptr, bool modal=false );
 
     void setColor( const TQColor& );
     TQColor color() const;

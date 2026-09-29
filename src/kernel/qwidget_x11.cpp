@@ -82,8 +82,8 @@ extern void tqt_deferred_map_add( TQWidget* );
 extern void tqt_deferred_map_take( TQWidget* );
 extern bool tqt_deferred_map_contains(TQWidget *);
 
-static TQWidget *mouseGrb    = 0;
-static TQWidget *keyboardGrb = 0;
+static TQWidget *mouseGrb    = nullptr;
+static TQWidget *keyboardGrb = nullptr;
 
 // defined in qapplication_x11.cpp
 extern Time tqt_x_time;
@@ -264,9 +264,9 @@ static void tqt_net_change_wm_state(const TQWidget* w, bool set, Atom one, Atom 
     } else {
         Atom ret;
 	int format = 0, status;
-	unsigned char *data = 0;
+	unsigned char *data = nullptr;
 	unsigned long nitems = 0, after = 0;
-	Atom *old_states = 0;
+	Atom *old_states = nullptr;
 	status = XGetWindowProperty(w->x11Display(), w->winId(),
 				    tqt_net_wm_state, 0, 1024, False,
 				    XA_ATOM, &ret, &format, &nitems,
@@ -674,7 +674,7 @@ void TQWidget::create( WId window, bool initializeWindow, bool destroyOldWindow)
 	class_hint.res_name = (char *) tqAppName(); // application name
 	class_hint.res_class = (char *) tqAppClass();	// application class
 
-       	XSetWMProperties( dpy, id, 0, 0, 0, 0, &size_hints, &wm_hints, &class_hint );
+       	XSetWMProperties( dpy, id, nullptr, nullptr, nullptr, 0, &size_hints, &wm_hints, &class_hint );
 
 	XResizeWindow( dpy, id, crect.width(), crect.height() );
 	XStoreName( dpy, id, tqAppName() );
@@ -1150,7 +1150,7 @@ void TQWidget::setBackgroundColorDirect( const TQColor &color )
     bg_col = color;
     if ( extra && extra->bg_pix ) {		// kill the background pixmap
 	delete extra->bg_pix;
-	extra->bg_pix = 0;
+	extra->bg_pix = nullptr;
     }
     XSetWindowBackground( x11Display(), winId(), bg_col.pixel(x11Screen()) );
 }
@@ -1167,7 +1167,7 @@ void TQWidget::setBackgroundPixmapDirect( const TQPixmap &pixmap )
 	XSetWindowBackground( x11Display(), winId(), bg_col.pixel(x11Screen()) );
 	if ( extra && extra->bg_pix ) {
 	    delete extra->bg_pix;
-	    extra->bg_pix = 0;
+	    extra->bg_pix = nullptr;
 	}
     } else {
 	TQPixmap pm = pixmap;
@@ -1229,7 +1229,7 @@ void TQWidget::unsetCursor()
 {
     if ( extra ) {
 	delete extra->curs;
-	extra->curs = 0;
+	extra->curs = nullptr;
     }
     if ( !isTopLevel() )
 	clearWState( WState_OwnCursor );
@@ -1240,13 +1240,13 @@ void TQWidget::unsetCursor()
 static XTextProperty*
 qstring_to_xtp( const TQString& s )
 {
-    static XTextProperty tp = { 0, 0, 0, 0 };
+    static XTextProperty tp = { nullptr, 0, 0, 0 };
     static bool free_prop = true; // we can't free tp.value in case it references
     // the data of the static TQCString below.
     if ( tp.value ) {
 	if ( free_prop )
 	    XFree( tp.value );
-	tp.value = 0;
+	tp.value = nullptr;
 	free_prop = true;
     }
 
@@ -1256,7 +1256,7 @@ qstring_to_xtp( const TQString& s )
 	TQCString mapped = mapper->fromUnicode(s);
 	char* tl[2];
 	tl[0] = mapped.data();
-	tl[1] = 0;
+	tl[1] = nullptr;
 	errCode = XmbTextListToTextProperty( TQPaintDevice::x11AppDisplay(),
 					     tl, 1, XStdICCTextStyle, &tp );
 #if defined(QT_DEBUG)
@@ -1307,7 +1307,7 @@ void TQWidget::setIcon( const TQPixmap &pixmap )
 {
     if ( extra && extra->topextra ) {
 	delete extra->topextra->icon;
-	extra->topextra->icon = 0;
+	extra->topextra->icon = nullptr;
     } else {
 	createTLExtra();
     }
@@ -1330,7 +1330,7 @@ void TQWidget::setIcon( const TQPixmap &pixmap )
 	    GC gc;
 	    pm->detach();
 	    TQt::HANDLE pmHandle = pm->handle();
-	    gc = XCreateGC(x11Display(), pmHandle, 0, 0);
+	    gc = XCreateGC(x11Display(), pmHandle, 0, nullptr);
 	    for (int y = 0; y < h; ++y) {
 		TQRgb *ls = (TQRgb *)iconImage.scanLine( y );
 		for (int x = 0; x < w; ++x) {
@@ -1356,7 +1356,7 @@ void TQWidget::setIcon( const TQPixmap &pixmap )
     }
     XWMHints *h = XGetWMHints( x11Display(), winId() );
     XWMHints  wm_hints;
-    bool got_hints = h != 0;
+    bool got_hints = h;
     if ( !got_hints ) {
 	h = &wm_hints;
 	h->flags = 0;
@@ -1528,7 +1528,7 @@ void TQWidget::releaseMouse()
     if ( !tqt_nograb() && mouseGrb == this ) {
 	XUngrabPointer( x11Display(),  tqt_x_time );
 	XFlush( x11Display() );
-	mouseGrb = 0;
+	mouseGrb = nullptr;
     }
 }
 
@@ -1573,7 +1573,7 @@ void TQWidget::releaseKeyboard()
 {
     if ( !tqt_nograb() && keyboardGrb == this ) {
 	XUngrabKeyboard( x11Display(), tqt_x_time );
-	keyboardGrb = 0;
+	keyboardGrb = nullptr;
     }
 }
 
@@ -1868,7 +1868,7 @@ void TQWidget::setWindowState(uint newstate)
                     const TQRect normalGeometry = TQRect(pos(), size());
 
 		    top->savedFlags = getWFlags();
-                    reparent(0, WType_TopLevel | WStyle_Customize | WStyle_NoBorder |
+                    reparent(nullptr, WType_TopLevel | WStyle_Customize | WStyle_NoBorder |
 			     // preserve some widget flags
 			     (getWFlags() & 0xffff0000),
 			     mapToGlobal(TQPoint(0, 0)));
@@ -1879,7 +1879,7 @@ void TQWidget::setWindowState(uint newstate)
                     if ( top->normalGeometry.width() < 0 )
 			top->normalGeometry = normalGeometry;
                 } else {
-		    reparent( 0, top->savedFlags, mapToGlobal(TQPoint(0, 0)) );
+		    reparent( nullptr, top->savedFlags, mapToGlobal(TQPoint(0, 0)) );
 
                     if (newstate & WindowMaximized) {
                         // from fullscreen to maximized
@@ -1952,7 +1952,7 @@ void TQWidget::showWindow()
     if ( isTopLevel()  ) {
 	XWMHints *h = XGetWMHints( x11Display(), winId() );
 	XWMHints  wm_hints;
-	bool got_hints = h != 0;
+	bool got_hints = h;
 	if ( !got_hints ) {
 	    h = &wm_hints;
 	    h->flags = 0;
@@ -2616,7 +2616,7 @@ void TQWidget::createTLSysExtra()
 {
 #if defined(TQT_NO_IM_EXTENSIONS)
     // created lazily
-    extra->topextra->xic = 0;
+    extra->topextra->xic = nullptr;
 #endif
 #ifndef TQT_NO_XSYNC
     extra->topextra->syncCounter = 0;
@@ -2854,7 +2854,7 @@ void TQWidget::updateFrameStrut() const
 
 	// if the parent window is the root window, an Enlightenment virtual root or
 	// a NET WM virtual root window, stop here
-	data_ret = 0;
+	data_ret = nullptr;
 	if (p == r ||
 	    (XGetWindowProperty(TQPaintDevice::x11AppDisplay(), p,
 				tqt_enlightenment_desktop, 0, 1, False, XA_CARDINAL,
@@ -2932,7 +2932,7 @@ TQWidget *TQWidget::icHolderWidget()
 */
 TQInputContext *TQWidget::getInputContext()
 {
-    TQInputContext *qic = 0;
+    TQInputContext *qic = nullptr;
 
 #ifndef TQT_NO_IM
 // #if !defined(TQT_NO_IM_EXTENSIONS)
@@ -3048,7 +3048,7 @@ void TQWidget::destroyInputContext()
     if( *qicp )
 	delete *qicp;
 
-    *qicp = 0;
+    *qicp = nullptr;
 #endif // TQT_NO_IM
 }
 
@@ -3131,7 +3131,7 @@ void TQWidget::unfocusInputContext()
     if ( qic ) {
 	// may be caused reset() in some input methods
 	qic->unsetFocus();
-	qic->setFocusWidget( 0 );
+	qic->setFocusWidget( nullptr );
     }
 #endif // TQT_NO_IM
 }

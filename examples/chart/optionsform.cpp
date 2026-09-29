@@ -25,7 +25,7 @@ OptionsForm::OptionsForm( TQWidget* parent, const char* name,
 
     optionsFormLayout = new TQVBoxLayout( this, 11, 6 );
 
-    chartTypeLayout = new TQHBoxLayout( 0, 0, 6 );
+    chartTypeLayout = new TQHBoxLayout( nullptr, 0, 6 );
 
     chartTypeTextLabel = new TQLabel( "&Chart Type", this );
     chartTypeLayout->addWidget( chartTypeTextLabel );
@@ -39,7 +39,7 @@ OptionsForm::OptionsForm( TQWidget* parent, const char* name,
     chartTypeLayout->addWidget( chartTypeComboBox );
     optionsFormLayout->addLayout( chartTypeLayout );
 
-    fontLayout = new TQHBoxLayout( 0, 0, 6 );
+    fontLayout = new TQHBoxLayout( nullptr, 0, 6 );
 
     fontPushButton = new TQPushButton( "&Font...", this );
     fontLayout->addWidget( fontPushButton );
@@ -77,7 +77,7 @@ OptionsForm::OptionsForm( TQWidget* parent, const char* name,
     addValuesButtonGroupLayout->addWidget( asPercentageRadioButton );
     addValuesFrameLayout->addWidget( addValuesButtonGroup );
 
-    decimalPlacesLayout = new TQHBoxLayout( 0, 0, 6 );
+    decimalPlacesLayout = new TQHBoxLayout( nullptr, 0, 6 );
 
     decimalPlacesTextLabel = new TQLabel( "&Decimal Places", addValuesFrame );
     decimalPlacesLayout->addWidget( decimalPlacesTextLabel );
@@ -91,7 +91,7 @@ OptionsForm::OptionsForm( TQWidget* parent, const char* name,
 
     optionsFormLayout->addWidget( addValuesFrame );
 
-    buttonsLayout = new TQHBoxLayout( 0, 0, 6 );
+    buttonsLayout = new TQHBoxLayout( nullptr, 0, 6 );
     spacer = new TQSpacerItem( 0, 0,
 			      TQSizePolicy::Expanding, TQSizePolicy::Minimum );
     buttonsLayout->addItem( spacer );

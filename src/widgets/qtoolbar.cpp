@@ -102,7 +102,7 @@ class TQToolBarSeparator : public TQWidget
 {
     TQ_OBJECT
 public:
-    TQToolBarSeparator( Orientation, TQToolBar *parent, const char* name=0 );
+    TQToolBarSeparator( Orientation, TQToolBar *parent, const char* name=nullptr );
 
     TQSize sizeHint() const;
     Orientation orientation() const { return orient; }
@@ -375,9 +375,9 @@ TQToolBar::TQToolBar( TQMainWindow * parent, const char * name )
 void TQToolBar::init()
 {
     d = new TQToolBarPrivate;
-    d->extension = 0;
-    d->extensionPopup = 0;
-    sw = 0;
+    d->extension = nullptr;
+    d->extensionPopup = nullptr;
+    sw = nullptr;
 
     setBackgroundMode( PaletteButton);
     setFocusPolicy( NoFocus );
@@ -392,7 +392,7 @@ void TQToolBar::init()
 TQToolBar::~TQToolBar()
 {
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 /*!
@@ -406,7 +406,7 @@ void TQToolBar::setOrientation( Orientation o )
 	d->extension->setOrientation( o );
     TQObjectList *childs = queryList( "TQToolBarSeparator" );
     if ( childs ) {
-        TQObject *ob = 0;
+        TQObject *ob = nullptr;
 	for ( ob = childs->first(); ob; ob = childs->next() ) {
 	    TQToolBarSeparator* w = (TQToolBarSeparator*)ob;
 	    w->setOrientation( o );
@@ -432,7 +432,7 @@ void TQToolBar::styleChange( TQStyle& )
 {
     TQObjectList *childs = queryList( "TQWidget" );
     if ( childs ) {
-        TQObject *ob = 0;
+        TQObject *ob = nullptr;
 	for ( ob = childs->first(); ob; ob = childs->next() ) {
 	    TQWidget *w = (TQWidget*)ob;
             if ( ::tqt_cast<TQToolButton*>(w) || ::tqt_cast<TQToolBarSeparator*>(w) )
@@ -568,7 +568,7 @@ void TQToolBar::clear()
 	return;
     TQObjectListIt it( *children() );
     TQObject * obj;
-    while( (obj=it.current()) != 0 ) {
+    while( (obj=it.current()) ) {
 	++it;
 	if ( obj->isWidgetType() &&
 	     qstrcmp( "qt_dockwidget_internal", obj->name() ) != 0 )
@@ -614,11 +614,11 @@ void TQToolBar::createPopup()
 
     d->extensionPopup->clear();
     // clear doesn't delete submenus, so do this explicitly
-    TQObjectList *childlist = d->extensionPopup->queryList( "TQPopupMenu", 0, false, true );
+    TQObjectList *childlist = d->extensionPopup->queryList( "TQPopupMenu", nullptr, false, true );
     childlist->setAutoDelete(true);
     delete childlist;
 
-    childlist = queryList( "TQWidget", 0, false, true );
+    childlist = queryList( "TQWidget", nullptr, false, true );
     TQObjectListIt it( *childlist );
     bool hide = false;
     bool doHide = false;
@@ -746,15 +746,15 @@ void TQToolBar::checkForExtension( const TQSize &sz )
 	    d->extension->raise();
 	} else {
 	    delete d->extension;
-	    d->extension = 0;
+	    d->extension = nullptr;
 	    delete d->extensionPopup;
-	    d->extensionPopup = 0;
+	    d->extensionPopup = nullptr;
 	}
     } else {
 	delete d->extension;
-	d->extension = 0;
+	d->extension = nullptr;
 	delete d->extensionPopup;
-	d->extensionPopup = 0;
+	d->extensionPopup = nullptr;
     }
 }
 

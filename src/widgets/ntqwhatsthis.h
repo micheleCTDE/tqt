@@ -71,9 +71,9 @@ public:
 
     static void enterWhatsThisMode();
     static bool inWhatsThisMode();
-    static void leaveWhatsThisMode( const TQString& = TQString::null, const TQPoint& pos = TQCursor::pos(), TQWidget* w = 0 );
+    static void leaveWhatsThisMode( const TQString& = TQString::null, const TQPoint& pos = TQCursor::pos(), TQWidget* w = nullptr );
 
-    static void display( const TQString& text, const TQPoint& pos = TQCursor::pos(), TQWidget* w = 0 );
+    static void display( const TQString& text, const TQPoint& pos = TQCursor::pos(), TQWidget* w = nullptr );
 };
 
 #endif // TQT_NO_WHATSTHIS

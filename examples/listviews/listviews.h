@@ -141,7 +141,7 @@ class ListViews : public TQSplitter
     TQ_OBJECT
 
 public:
-    ListViews( TQWidget *parent = 0, const char *name = 0 );
+    ListViews( TQWidget *parent = nullptr, const char *name = nullptr );
     ~ListViews()
     {}
 

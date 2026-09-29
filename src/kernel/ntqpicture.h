@@ -63,10 +63,10 @@ public:
 
     bool	play( TQPainter * );
 
-    bool	load( TQIODevice *dev, const char *format = 0 );
-    bool	load( const TQString &fileName, const char *format = 0 );
-    bool	save( TQIODevice *dev, const char *format = 0 );
-    bool	save( const TQString &fileName, const char *format = 0 );
+    bool	load( TQIODevice *dev, const char *format = nullptr );
+    bool	load( const TQString &fileName, const char *format = nullptr );
+    bool	save( TQIODevice *dev, const char *format = nullptr );
+    bool	save( const TQString &fileName, const char *format = nullptr );
 
     TQRect boundingRect() const;
     void setBoundingRect( const TQRect &r );

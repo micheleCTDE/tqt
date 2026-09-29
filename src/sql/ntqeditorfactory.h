@@ -57,7 +57,7 @@
 class TQM_EXPORT_SQL TQEditorFactory : public TQObject
 {
 public:
-    TQEditorFactory ( TQObject * parent = 0, const char * name = 0 );
+    TQEditorFactory ( TQObject * parent = nullptr, const char * name = nullptr );
     ~TQEditorFactory();
     
     virtual TQWidget * createEditor( TQWidget * parent, const TQVariant & v );

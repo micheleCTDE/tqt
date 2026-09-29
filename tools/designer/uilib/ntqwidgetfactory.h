@@ -61,8 +61,8 @@ public:
     TQWidgetFactory();
     virtual ~TQWidgetFactory();
 
-    static TQWidget *create( const TQString &uiFile, TQObject *connector = 0, TQWidget *parent = 0, const char *name = 0 );
-    static TQWidget *create( TQIODevice *dev, TQObject *connector = 0, TQWidget *parent = 0, const char *name = 0 );
+    static TQWidget *create( const TQString &uiFile, TQObject *connector = nullptr, TQWidget *parent = nullptr, const char *name = nullptr );
+    static TQWidget *create( TQIODevice *dev, TQObject *connector = nullptr, TQWidget *parent = nullptr, const char *name = nullptr );
     static void addWidgetFactory( TQWidgetFactory *factory );
     static void loadImages( const TQString &dir );
 
@@ -95,7 +95,7 @@ private:
 #endif
     void createColumn( const TQDomElement &e, TQWidget *widget );
     void loadItem( const TQDomElement &e, TQPixmap &pix, TQString &txt, bool &hasPixmap );
-    void createItem( const TQDomElement &e, TQWidget *widget, TQListViewItem *i = 0 );
+    void createItem( const TQDomElement &e, TQWidget *widget, TQListViewItem *i = nullptr );
     void loadChildAction( TQObject *parent, const TQDomElement &e );
     void loadActions( const TQDomElement &e );
     void loadToolBars( const TQDomElement &e );
@@ -123,7 +123,7 @@ private:
     void inputColumnOrRow( const UibStrTable& strings, TQDataStream& in,
 			   TQObject *parent, bool isRow );
     void inputItem( const UibStrTable& strings, TQDataStream& in,
-		    TQObject *parent, TQListViewItem *parentItem = 0 );
+		    TQObject *parent, TQListViewItem *parentItem = nullptr );
     void inputMenuItem( TQObject **objects, const UibStrTable& strings,
 			TQDataStream& in, TQMenuBar *menuBar );
     TQObject *inputObject( TQObject **objects, int& numObjects,

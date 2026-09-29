@@ -140,7 +140,7 @@ void Index::insertInDict( const TQString &str, int docNum )
 {
     if ( strcmp( str, "amp" ) == 0 || strcmp( str, "nbsp" ) == 0 )
 	return;
-    Entry *e = 0;
+    Entry *e = nullptr;
     if ( dict.count() )
 	e = dict[ str ];
 
@@ -265,7 +265,7 @@ TQStringList Index::query( const TQStringList &terms, const TQStringList &termSe
 
     TQStringList::ConstIterator it = terms.begin();
     for ( it = terms.begin(); it != terms.end(); ++it ) {
-	Entry *e = 0;
+	Entry *e = nullptr;
 	if ( (*it).contains( '*' ) ) {
 	    TQValueList<Document> wcts = setupDummyTerm( getWildcardTerms( *it ) );
 	    termList.append( new Term( "dummy", wcts.count(), wcts ) );
@@ -411,7 +411,7 @@ TQValueList<Document> Index::setupDummyTerm( const TQStringList &terms )
     TermList termList;
     TQStringList::ConstIterator it = terms.begin();
     for ( ; it != terms.end(); ++it ) {
-	Entry *e = 0;
+	Entry *e = nullptr;
 	if ( dict[ *it ] ) {
 	    e = dict[ *it ];
 	    termList.append( new Term( *it, e->documents.count(), e->documents ) );

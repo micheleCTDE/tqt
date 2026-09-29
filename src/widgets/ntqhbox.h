@@ -52,7 +52,7 @@ class TQ_EXPORT TQHBox : public TQFrame
 {
     TQ_OBJECT
 public:
-    TQHBox( TQWidget* parent=0, const char* name=0, WFlags f=0 );
+    TQHBox( TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0 );
 
     void setSpacing( int );
     bool setStretchFactor( TQWidget*, int stretch );

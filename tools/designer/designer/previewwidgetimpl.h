@@ -41,7 +41,7 @@ class PreviewWidget : public PreviewWidgetBase
     TQ_OBJECT
 
 public:
-    PreviewWidget( TQWidget *parent = 0, const char *name = 0 );
+    PreviewWidget( TQWidget *parent = nullptr, const char *name = nullptr );
 
     void closeEvent(TQCloseEvent *);
     bool eventFilter(TQObject *, TQEvent *);

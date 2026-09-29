@@ -512,7 +512,7 @@ TQString TQProcess::readLineStdout()
     }
 
     uint size = a.size();
-    buf->consumeBytes( size, 0 );
+    buf->consumeBytes( size, nullptr );
 
     // get rid of terminating \n or \r\n
     if ( size>0 && a.at( size - 1 ) == '\n' ) {
@@ -548,7 +548,7 @@ TQString TQProcess::readLineStderr()
     }
 
     uint size = a.size();
-    buf->consumeBytes( size, 0 );
+    buf->consumeBytes( size, nullptr );
 
     // get rid of terminating \n or \r\n
     if ( size>0 && a.at( size - 1 ) == '\n' ) {
@@ -781,21 +781,21 @@ void TQProcess::connectNotify( const char * signal )
 void TQProcess::disconnectNotify( const char * )
 {
     if ( ioRedirection &&
-	    receivers( TQ_SIGNAL(readyReadStdout()) ) ==0 &&
-	    receivers( TQ_SIGNAL(readyReadStderr()) ) ==0
+	    !receivers( TQ_SIGNAL(readyReadStdout()) ) &&
+	    !receivers( TQ_SIGNAL(readyReadStderr()) )
 	    ) {
 #if defined(QT_QPROCESS_DEBUG)
 	tqDebug( "TQProcess::disconnectNotify(): set ioRedirection to false" );
 #endif
 	setIoRedirection( false );
     }
-    if ( notifyOnExit && receivers( TQ_SIGNAL(processExited()) ) == 0 ) {
+    if ( notifyOnExit && !receivers( TQ_SIGNAL(processExited()) ) ) {
 #if defined(QT_QPROCESS_DEBUG)
 	tqDebug( "TQProcess::disconnectNotify(): set notifyOnExit to false" );
 #endif
 	setNotifyOnExit( false );
     }
-    if ( wroteToStdinConnected && receivers( TQ_SIGNAL(wroteToStdin()) ) == 0 ) {
+    if ( wroteToStdinConnected && !receivers( TQ_SIGNAL(wroteToStdin()) ) ) {
 #if defined(QT_QPROCESS_DEBUG)
 	tqDebug( "TQProcess::disconnectNotify(): set wroteToStdinConnected to false" );
 #endif

@@ -29,7 +29,7 @@
 ImageViewer::ImageViewer( TQWidget *parent, const char *name, int wFlags )
     : TQWidget( parent, name, wFlags ),
       conversion_flags( PreferDither ),
-      helpmsg( 0 )
+      helpmsg( nullptr )
 {
     pickx = -1;
     picky = -1;
@@ -118,7 +118,7 @@ ImageViewer::~ImageViewer()
     if ( alloc_context )
 	TQColor::destroyAllocContext( alloc_context );
     if ( other == this )
-	other = 0;
+	other = nullptr;
 }
 
 /*
@@ -311,7 +311,7 @@ void ImageViewer::savePixmap( int item )
 
 void ImageViewer::newWindow()
 {
-    ImageViewer* that = new ImageViewer(0, "new window", WDestructiveClose);
+    ImageViewer* that = new ImageViewer(nullptr, "new window", WDestructiveClose);
     that->options->setItemChecked( that->cc, useColorContext() );
     that->show();
 }
@@ -345,7 +345,7 @@ bool ImageViewer::loadImage( const TQString& fileName )
     bool ok = false;
     if ( !filename.isEmpty() ) {
 	TQApplication::setOverrideCursor( waitCursor ); // this might take time
-	ok = image.load(filename, 0);
+	ok = image.load(filename, nullptr);
 	pickx = -1;
 	clickx = -1;
 	if ( ok )
@@ -550,7 +550,7 @@ void ImageViewer::giveHelp()
 	helptext += "</blockquote>";
 
 	helpmsg = new TQMessageBox( "Help", helptext,
-	    TQMessageBox::Information, TQMessageBox::Ok, 0, 0, 0, 0, false );
+	    TQMessageBox::Information, TQMessageBox::Ok, 0, 0, nullptr, nullptr, false );
     }
     helpmsg->show();
     helpmsg->raise();
@@ -578,7 +578,7 @@ void ImageViewer::copyFrom(ImageViewer* s)
 	repaint( image.hasAlphaBuffer() );
     }
 }
-ImageViewer* ImageViewer::other = 0;
+ImageViewer* ImageViewer::other = nullptr;
 
 void ImageViewer::hFlip()
 {

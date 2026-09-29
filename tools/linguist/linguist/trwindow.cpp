@@ -111,10 +111,10 @@ typedef TQValueList<MetaTranslatorMessage> TML;
 static const int ErrorMS = 600000; // for error messages
 static const int MessageMS = 2500;
 
-TQPixmap * TrWindow::pxOn = 0;
-TQPixmap * TrWindow::pxOff = 0;
-TQPixmap * TrWindow::pxObsolete = 0;
-TQPixmap * TrWindow::pxDanger = 0;
+TQPixmap * TrWindow::pxOn = nullptr;
+TQPixmap * TrWindow::pxOff = nullptr;
+TQPixmap * TrWindow::pxObsolete = nullptr;
+TQPixmap * TrWindow::pxDanger = nullptr;
 
 enum Ending { End_None, End_FullStop, End_Interrobang, End_Colon,
 	      End_Ellipsis };
@@ -228,7 +228,7 @@ const TQPixmap TrWindow::pageCurl()
 }
 
 TrWindow::TrWindow()
-    : TQMainWindow( 0, "translation window", WType_TopLevel | WDestructiveClose )
+    : TQMainWindow( nullptr, "translation window", WType_TopLevel | WDestructiveClose )
 {
 
 #ifndef TQ_WS_MACX
@@ -296,7 +296,7 @@ TrWindow::TrWindow()
     findMatchCase = false;
     findWhere = 0;
     foundItem = 0;
-    foundScope = 0;
+    foundScope = nullptr;
     foundWhere = 0;
     foundOffset = 0;
 
@@ -327,13 +327,13 @@ TrWindow::TrWindow()
     TQWhatsThis::add( slv, tr("This panel lists the source texts. "
 			    "Items that violate validation rules "
 			    "are marked with a warning.") );
-    showNewCurrent( 0 );
+    showNewCurrent( nullptr );
 
     TQSize as( tqApp->desktop()->size() );
     as -= TQSize( 30, 30 );
     resize( TQSize( 1000, 800 ).boundedTo( as ) );
     readConfig();
-    stats = 0;
+    stats = nullptr;
     srcWords = 0;
     srcChars = 0;
     srcCharsSpc = 0;
@@ -366,7 +366,7 @@ void TrWindow::openFile( const TQString& name )
 	    numFinished = 0;
 	    numNonobsolete = 0;
 	    numMessages = 0;
-	    foundScope = 0;
+	    foundScope = nullptr;
 
 	    TML all = tor.messages();
 	    TML::Iterator it;
@@ -378,7 +378,7 @@ void TrWindow::openFile( const TQString& name )
 	    for ( it = all.begin(); it != all.end(); ++it ) {
 		tqApp->processEvents();
 		ContextLVI *c = contexts.find( TQString((*it).context()) );
-		if ( c == 0 ) {
+		if ( !c ) {
 		    c = new ContextLVI( lv, tor.toUnicode((*it).context(),
 							  (*it).utf8()) );
 		    contexts.insert( TQString((*it).context()), c );
@@ -519,7 +519,7 @@ void TrWindow::print()
 	statusBar()->message( tr("Printing...") );
 	PrintOut pout( &printer );
 	ContextLVI *c = (ContextLVI *) lv->firstChild();
-	while ( c != 0 ) {
+	while ( c ) {
 	    setCurrentContextItem( c );
 	    pout.vskip();
 	    pout.setRule( PrintOut::ThickRule );
@@ -533,7 +533,7 @@ void TrWindow::print()
 	    pout.setRule( PrintOut::ThickRule );
 
 	    MessageLVI *m = (MessageLVI *) slv->firstChild();
-	    while ( m != 0 ) {
+	    while ( m ) {
 		pout.setRule( PrintOut::ThinRule );
 
 		TQString type;
@@ -610,13 +610,13 @@ void TrWindow::findAgain()
     slv->setUpdatesEnabled( false );
     do {
 	// Iterate through every item in all contexts
-	if ( j == 0 ) {
+	if ( !j ) {
 	    j = lv->firstChild();
 	    setCurrentContextItem( j );
-	    if ( foundScope != 0 )
+	    if ( foundScope )
 		delayedMsg = tr("Search wrapped.");
 	}
-	if ( k == 0 )
+	if ( !k )
 	    k = slv->firstChild();
 
 	while ( k ) {
@@ -704,7 +704,7 @@ int TrWindow::itemToIndex( TQListView * view, TQListViewItem * item )
     TQListViewItem * tmp;
 
     if( view && item ){
-	if( (tmp = view->firstChild()) != 0 )
+	if( (tmp = view->firstChild()) )
 	    do {
 		no++;
 		tmp = tmp->nextSibling();
@@ -715,7 +715,7 @@ int TrWindow::itemToIndex( TQListView * view, TQListViewItem * item )
 
 TQListViewItem * TrWindow::indexToItem( TQListView * view, int index )
 {
-    TQListViewItem * item = 0;
+    TQListViewItem * item = nullptr;
 
     if ( view && index > 0 ) {
 	item = view->firstChild();
@@ -858,7 +858,7 @@ void TrWindow::manual()
 
 void TrWindow::about()
 {
-    AboutDialog about( this, 0, true );
+    AboutDialog about( this, nullptr, true );
     about.versionLabel->setText( tr("Version %1").arg(TQT_VERSION_STR) );
     about.exec();
 }
@@ -934,17 +934,17 @@ void TrWindow::updateCaption()
 //
 void TrWindow::showNewScope( TQListViewItem *item )
 {
-    static ContextLVI * oldContext = 0;
+    static ContextLVI * oldContext = nullptr;
 
-    if( item != 0 ) {
+    if( item ) {
 	ContextLVI * c = (ContextLVI *) item;
 	bool upe = slv->isUpdatesEnabled();
 	slv->setUpdatesEnabled( false );
 	slv->viewport()->setUpdatesEnabled( false );
-	if ( oldContext != 0 ) {
+	if ( oldContext ) {
 	    MessageLVI * tmp;
 	    slv->blockSignals( true );
-	    while ( (tmp = (MessageLVI *) slv->firstChild()) != 0 )
+	    while ( (tmp = (MessageLVI *) slv->firstChild()) )
 		oldContext->appendMessageItem( slv, tmp );
 	    slv->blockSignals( false );
 	}
@@ -970,9 +970,9 @@ void TrWindow::showNewScope( TQListViewItem *item )
 
 void TrWindow::showNewCurrent( TQListViewItem *item )
 {
-    messageIsShown = (item != 0);
+    messageIsShown = (item);
     MessageLVI *m = (MessageLVI *) item;
-    ContextLVI *c = (ContextLVI *) m ? m->contextLVI() : 0;
+    ContextLVI *c = (ContextLVI *) m ? m->contextLVI() : nullptr;
 
     if ( messageIsShown ) {
 	me->showMessage( m->sourceText(), m->comment(), c->fullContext(),
@@ -987,7 +987,7 @@ void TrWindow::showNewCurrent( TQListViewItem *item )
 	doneAndNextAct->setEnabled( m->message().type() !=
 				    MetaTranslatorMessage::Obsolete );
     } else {
-	if ( item == 0 )
+	if ( !item )
 	    me->showNothing();
 	else
 	    me->showContext( c->fullContext(), c->finished() );
@@ -1001,7 +1001,7 @@ void TrWindow::showNewCurrent( TQListViewItem *item )
 void TrWindow::updateTranslation( const TQString& translation )
 {
     TQListViewItem *item = slv->currentItem();
-    if ( item != 0 ) {
+    if ( item ) {
 	MessageLVI *m = (MessageLVI *) item;
 	if ( translation != m->translation() ) {
 	    bool dngr;
@@ -1027,7 +1027,7 @@ void TrWindow::updateTranslation( const TQString& translation )
 void TrWindow::updateFinished( bool finished )
 {
     TQListViewItem *item = slv->currentItem();
-    if ( item != 0 ) {
+    if ( item ) {
 	MessageLVI *m = (MessageLVI *) item;
 	if ( finished != m->finished() ) {
 	    numFinished += finished ? +1 : -1;
@@ -1074,7 +1074,7 @@ void TrWindow::doneAndNext()
 void TrWindow::toggleFinished( TQListViewItem *item, const TQPoint& /* p */,
 			       int column )
 {
-    if ( item != 0 && column == 0 ) {
+    if ( item && column == 0 ) {
 	MessageLVI *m = (MessageLVI *) item;
 	bool dngr = false;
 
@@ -1111,8 +1111,8 @@ void TrWindow::nextUnfinished()
 
 	// Make sure an item is selected from both the context and the
 	// message list.
-	if( (mItem == 0) && !(mItem = slv->firstChild()) ) {
-	    if( (cItem == 0) && !(cItem = lv->firstChild()) ) {
+	if( (!mItem) && !(mItem = slv->firstChild()) ) {
+	    if( (!cItem) && !(cItem = lv->firstChild()) ) {
 		statusBar()->message( tr("No phrase to translate."),
 				      MessageMS );
 		tqApp->beep();
@@ -1147,7 +1147,7 @@ void TrWindow::nextUnfinished()
 	m = (MessageLVI *) mItem->nextSibling();
 	n = m;
 	do {
-	    if ( n == 0 )
+	    if ( !n )
 		break;
 	    if ( n && !n->finished() && n != mItem ) {
 		setCurrentMessageItem( n );
@@ -1161,7 +1161,7 @@ void TrWindow::nextUnfinished()
 	p = (ContextLVI *) p->nextSibling();
 	q = p;
 	do {
-	    if ( q == 0 )
+	    if ( !q )
 		q = (ContextLVI *) lv->firstChild();
 	    if ( q && !q->finished() ) {
 		showNewScope( q );
@@ -1192,12 +1192,12 @@ static TQListViewItem * lastChild( TQListView * view )
 	ret = view->firstChild();
 	while ( ret ) {
 	    tmp = ret->nextSibling();
-	    if ( tmp == 0 )
+	    if ( !tmp )
 		return ret;
 	    ret = tmp;
 	}
     }
-    return 0;
+    return nullptr;
 }
 
 void TrWindow::prevUnfinished()
@@ -1210,8 +1210,8 @@ void TrWindow::prevUnfinished()
 
 	// Make sure an item is selected from both the context and the
 	// message list.
-	if( (mItem == 0) && !(mItem = slv->firstChild()) ) {
-	    if( (cItem == 0) && !(cItem = lv->firstChild()) ) {
+	if( (!mItem) && !(mItem = slv->firstChild()) ) {
+	    if( (!cItem) && !(cItem = lv->firstChild()) ) {
 		statusBar()->message( tr("No phrase to translate."),
 				      MessageMS );
 		tqApp->beep();
@@ -1246,20 +1246,20 @@ void TrWindow::prevUnfinished()
 	n = m;
 	do {
 	    n = (MessageLVI * ) n->itemAbove();
-	    if ( n == 0 )
+	    if ( !n )
 		break;
 	    if ( n && !n->finished() ) {
 		setCurrentMessageItem( n );
 		return;
 	    }
-	} while ( !((ContextLVI *) cItem)->finished() && n != 0 );
+	} while ( !((ContextLVI *) cItem)->finished() && n );
 
 	// If all siblings are Finished or Obsolete, look in the prev
 	// Unfinished context.
 	q = p;
 	do {
 	    q = (ContextLVI *) q->itemAbove();
-	    if ( q == 0 )
+	    if ( !q )
 		q = (ContextLVI *) lastChild( lv );
 	    if ( q && !q->finished() ) {
 		showNewScope( q );
@@ -1272,7 +1272,7 @@ void TrWindow::prevUnfinished()
 		    return;
 		}
 	    }
-	} while ( q != 0 );
+	} while ( q );
     }
     statusBar()->message( tr("No untranslated phrases left."), MessageMS );
     tqApp->beep();
@@ -1295,11 +1295,11 @@ void TrWindow::prev()
 	if ( !mItem ) return;
 	setCurrentMessageItem( mItem );
     } else {
-	if ( (tmp = mItem->itemAbove()) != 0 ) {
+	if ( (tmp = mItem->itemAbove()) ) {
 	    setCurrentMessageItem( tmp );
 	    return;
 	} else {
-	    if ( (tmp = cItem->itemAbove()) == 0 ) {
+	    if ( !(tmp = cItem->itemAbove()) ) {
 		tmp = lastChild( lv );
 	    }
 	    if ( !tmp ) return;
@@ -1326,11 +1326,11 @@ void TrWindow::next()
 	if ( !mItem ) return;
 	setCurrentMessageItem( mItem );
     } else {
-	if ( (tmp = mItem->nextSibling()) != 0 ) {
+	if ( (tmp = mItem->nextSibling()) ) {
 	    setCurrentMessageItem( tmp );
 	    return;
 	} else {
-	    if ( (tmp = cItem->nextSibling()) == 0 ) {
+	    if ( !(tmp = cItem->nextSibling()) ) {
 		tmp = lv->firstChild();
 	    }
 	    if ( !tmp ) return;
@@ -1359,10 +1359,10 @@ void TrWindow::revalidate()
     int oldItemNo = itemToIndex( slv, slv->currentItem() );
     slv->setUpdatesEnabled( false );
 
-    while ( c != 0 ) {
+    while ( c ) {
 	showNewScope( c );
 	MessageLVI *m = (MessageLVI *) slv->firstChild();
-	while ( m != 0 ) {
+	while ( m ) {
 	    m->setDanger( danger(m->sourceText(), m->translation()) &&
 		    m->message().type() == MetaTranslatorMessage::Finished );
 	    m = (MessageLVI *) m->nextSibling();
@@ -1557,7 +1557,7 @@ void TrWindow::setupMenuBar()
     viewp->insertItem( tr("&Toolbars"), createDockWindowMenu( OnlyToolBars ) );
 
     // Help
-    manualAct = new Action( helpp, tr("&Manual"), this, TQ_SLOT(manual()), 0,
+    manualAct = new Action( helpp, tr("&Manual"), this, TQ_SLOT(manual()), nullptr,
 			    Key_F1 );
     helpp->insertSeparator();
     aboutAct = new Action( helpp, tr("&About"), this, TQ_SLOT(about()) );
@@ -1738,8 +1738,8 @@ void TrWindow::updateProgress()
 			   .arg(numNonobsolete) );
     prevUnfinishedAct->setEnabled( numFinished != numNonobsolete );
     nextUnfinishedAct->setEnabled( numFinished != numNonobsolete );
-    prevAct->setEnabled( lv->firstChild() != 0 );
-    nextAct->setEnabled( lv->firstChild() != 0 );
+    prevAct->setEnabled( lv->firstChild() );
+    nextAct->setEnabled( lv->firstChild() );
 }
 
 void TrWindow::updatePhraseDict()
@@ -1748,13 +1748,13 @@ void TrWindow::updatePhraseDict()
     PhraseBook::Iterator p;
     PhraseBook *ent;
     phraseDict.clear();
-    while ( pb.current() != 0 ) {
+    while ( pb.current() ) {
 	for ( p = (*pb)->begin(); p != (*pb)->end(); ++p ) {
 	    TQString f = friendlyString( (*p).source() );
 	    if ( f.length() > 0 ) {
 		f = TQStringList::split( TQChar(' '), f ).first();
 		ent = phraseDict.find( f );
-		if ( ent == 0 ) {
+		if ( !ent ) {
 		    ent = new PhraseBook;
 		    phraseDict.insert( f, ent );
 		}
@@ -1776,7 +1776,7 @@ PhraseBook TrWindow::getPhrases( const TQString& source )
 
     for ( w = lookupWords.begin(); w != lookupWords.end(); ++w ) {
 	PhraseBook *ent = phraseDict.find( *w );
-	if ( ent != 0 ) {
+	if ( ent ) {
 	    for ( p = ent->begin(); p != ent->end(); ++p ) {
 		if ( f.find(friendlyString((*p).source())) >= 0 )
 		    phrases.append( *p );
@@ -1822,7 +1822,7 @@ bool TrWindow::danger( const TQString& source, const TQString& translation,
 
 	for ( w = lookupWords.begin(); w != lookupWords.end(); ++w ) {
 	    PhraseBook *ent = phraseDict.find( *w );
-	    if ( ent != 0 ) {
+	    if ( ent ) {
 		for ( p = ent->begin(); p != ent->end(); ++p ) {
 		    if ( fsource.find(friendlyString((*p).source())) < 0 ||
 			 ftranslation.find(friendlyString((*p).target())) >= 0 )
@@ -2033,7 +2033,7 @@ void TrWindow::updateStatistics()
 	ci = ci->nextSibling();
     }
     // ..and the items in the source list
-    countStats( 0, slv->firstChild(), trW, trC, trCS );
+    countStats( nullptr, slv->firstChild(), trW, trC, trCS );
     emit statsChanged( srcWords, srcChars, srcCharsSpc, trW, trC, trCS );
 }
 

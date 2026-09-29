@@ -83,8 +83,8 @@ public:
 	NoLayout
     };
 
-    static TQWidget *create( int id, TQWidget *parent, const char *name = 0, bool init = true,
-			    const TQRect *rect = 0, TQt::Orientation orient = TQt::Horizontal );
+    static TQWidget *create( int id, TQWidget *parent, const char *name = nullptr, bool init = true,
+			    const TQRect *rect = nullptr, TQt::Orientation orient = TQt::Horizontal );
     static TQLayout *createLayout( TQWidget *widget, TQLayout* layout, LayoutType type );
     static void deleteLayout( TQWidget *widget );
 
@@ -118,7 +118,7 @@ public:
 
 private:
     static TQWidget *createWidget( const TQString &className, TQWidget *parent, const char *name, bool init,
-				  const TQRect *r = 0, TQt::Orientation orient = TQt::Horizontal );
+				  const TQRect *r = nullptr, TQt::Orientation orient = TQt::Horizontal );
     static TQWidget *createCustomWidget( TQWidget *parent, const char *name, MetaDataBase::CustomWidget *w );
 
     static TQGuardedPtr<TQObject> *lastPassiveInteractor;
@@ -220,7 +220,7 @@ public:
     void addPage( TQWidget *p, const TQString & );
     void removePage( TQWidget *p );
     void insertPage( TQWidget *p, const TQString &t, int index );
-    bool isPageRemoved( TQWidget *p ) { return (removedPages.find( p ) != 0); }
+    bool isPageRemoved( TQWidget *p ) { return (removedPages.find( p )); }
 
     bool isModal() const { return modal; }
     void setModal(bool b) { modal = b; }
@@ -231,7 +231,7 @@ private:
     struct Page
     {
 	Page( TQWidget *a, const TQString &b ) : p( a ), t( b ) {}
-	Page() : p( 0 ), t( TQString::null ) {}
+	Page() : p( nullptr ), t( TQString::null ) {}
 	TQWidget *p;
 	TQString t;
     };
@@ -323,8 +323,8 @@ class TQDesignerLabel : public TQLabel
     TQ_PROPERTY( TQCString buddy READ buddyWidget WRITE setBuddyWidget )
 
 public:
-    TQDesignerLabel( TQWidget *parent = 0, const char *name = 0 )
-	: TQLabel( parent, name ) { myBuddy = 0; }
+    TQDesignerLabel( TQWidget *parent = nullptr, const char *name = nullptr )
+	: TQLabel( parent, name ) { myBuddy = nullptr; }
 
     void setBuddyWidget( const TQCString &b ) {
 	myBuddy = b;

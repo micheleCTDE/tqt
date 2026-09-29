@@ -44,7 +44,7 @@
 
 #include "ntqptrlist.h"
 
-static TQPtrList<TQAuServer> *servers=0;
+static TQPtrList<TQAuServer> *servers=nullptr;
 
 TQAuServer::TQAuServer(TQObject* parent, const char* name) :
     TQObject(parent,name)
@@ -61,7 +61,7 @@ TQAuServer::~TQAuServer()
     servers->remove(this);
     if ( servers->count() == 0 ) {
 	delete servers;
-	servers = 0;
+	servers = nullptr;
     }
 }
 
@@ -82,7 +82,7 @@ static TQAuServer& server()
 class TQSoundData {
 public:
     TQSoundData(const TQString& fname) :
-	filename(fname), bucket(0), looprem(0), looptotal(1)
+	filename(fname), bucket(nullptr), looprem(0), looptotal(1)
     {
     }
 

@@ -68,7 +68,7 @@ public:
 	ErrSocketRead
     };
 
-    TQSocket( TQObject *parent=0, const char *name=0 );
+    TQSocket( TQObject *parent=nullptr, const char *name=nullptr );
     virtual ~TQSocket();
 
     enum State { Idle, HostLookup, Connecting,

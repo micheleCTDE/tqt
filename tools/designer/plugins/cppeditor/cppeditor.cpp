@@ -54,7 +54,7 @@ CppEditor::CppEditor( const TQString &fn, TQWidget *parent, const char *name, De
     browser = new CppEditorBrowser( this );
     int j = 0;
     while ( SyntaxHighlighter_CPP::keywords[ j ] != TQString::null )
-	    completion->addCompletionEntry( SyntaxHighlighter_CPP::keywords[ j++ ], 0, false );
+	    completion->addCompletionEntry( SyntaxHighlighter_CPP::keywords[ j++ ], nullptr, false );
     configChanged();
 }
 
@@ -95,7 +95,7 @@ void CppEditor::configChanged()
     indent->setKeepTabs( Config::indentKeepTabs( path ) );
     indent->setAutoIndent( Config::indentAutoIndent( path ) );
     if ( !Config::indentAutoIndent( path ) )
-	document()->setIndent( 0 );
+	document()->setIndent( nullptr );
     else
 	document()->setIndent( indent );
 

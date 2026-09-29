@@ -153,7 +153,7 @@ public:
     bool        abort();
     bool        aborted()       const;
 
-    bool        setup( TQWidget *parent = 0 );
+    bool        setup( TQWidget *parent = nullptr );
 
     PaperSource paperSource()   const;
     virtual void setPaperSource( PaperSource );

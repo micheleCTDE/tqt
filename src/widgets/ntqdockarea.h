@@ -66,7 +66,7 @@ class TQ_EXPORT TQDockAreaLayout : public TQLayout
     friend class TQDockArea;
 
 public:
-    TQDockAreaLayout( TQWidget* parent, TQt::Orientation o, TQPtrList<TQDockWindow> *wl, int space = -1, int margin = -1, const char *name = 0 )
+    TQDockAreaLayout( TQWidget* parent, TQt::Orientation o, TQPtrList<TQDockWindow> *wl, int space = -1, int margin = -1, const char *name = nullptr )
 	: TQLayout( parent, space, margin, name ), orient( o ), dockWindows( wl ), parentWidget( parent ) { init(); }
     ~TQDockAreaLayout() {}
 
@@ -119,13 +119,13 @@ class TQ_EXPORT TQDockArea : public TQWidget
 public:
     enum HandlePosition { Normal, Reverse };
 
-    TQDockArea( Orientation o, HandlePosition h = Normal, TQWidget* parent=0, const char* name=0 );
+    TQDockArea( Orientation o, HandlePosition h = Normal, TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQDockArea();
 
     void moveDockWindow( TQDockWindow *w, const TQPoint &globalPos, const TQRect &rect, bool swap );
     void removeDockWindow( TQDockWindow *w, bool makeFloating, bool swap, bool fixNewLines = true );
     void moveDockWindow( TQDockWindow *w, int index = -1 );
-    bool hasDockWindow( TQDockWindow *w, int *index = 0 );
+    bool hasDockWindow( TQDockWindow *w, int *index = nullptr );
 
     void invalidNextOffset( TQDockWindow *dw );
 

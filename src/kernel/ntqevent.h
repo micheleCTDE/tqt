@@ -512,7 +512,7 @@ public:
     TQDropEvent( const TQPoint& pos, Type typ=Drop )
 	: TQEvent(typ), p(pos),
 	  act(0), accpt(0), accptact(0), resv(0),
-	  d(0)
+	  d(nullptr)
 	{}
     const TQPoint &pos() const	{ return p; }
     bool isAccepted() const	{ return accpt || accptact; }

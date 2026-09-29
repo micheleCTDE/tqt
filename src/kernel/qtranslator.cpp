@@ -102,7 +102,7 @@ static const uchar magic[MagicLength] = {
 static bool match( const char* found, const char* target )
 {
     // 0 means anything, "" means empty
-    return found == 0 || qstrcmp( found, target ) == 0;
+    return !found || qstrcmp( found, target ) == 0;
 }
 
 #if defined(Q_C_CALLBACKS)
@@ -189,10 +189,10 @@ public:
     enum { Contexts = 0x2f, Hashes = 0x42, Messages = 0x69 };
 
     TQTranslatorPrivate() :
-	unmapPointer( 0 ), unmapLength( 0 ),
-	messageArray( 0 ), offsetArray( 0 ), contextArray( 0 )
+	unmapPointer( nullptr ), unmapLength( 0 ),
+	messageArray( nullptr ), offsetArray( nullptr ), contextArray( nullptr )
 #ifndef TQT_NO_TRANSLATION_BUILDER
-	, messages( 0 )
+	, messages( nullptr )
 #endif
     { }
     // TQTranslator must finalize this before deallocating it
@@ -501,7 +501,7 @@ bool TQTranslator::load( const TQString & filename, const TQString & directory,
 	return false;
     }
     char * tmp;
-    tmp = (char*)mmap( 0, st.st_size, // any address, whole file
+    tmp = (char*)mmap( nullptr, st.st_size, // any address, whole file
 		       PROT_READ, // read-only memory
 		       MAP_FILE | MAP_PRIVATE, // swap-backed map from file
 		       f, 0 ); // from offset 0 of f
@@ -623,19 +623,19 @@ bool TQTranslator::save( const TQString & filename, SaveMode mode )
 	s.writeRawBytes( (const char *)magic, MagicLength );
 	TQ_UINT8 tag;
 
-	if ( d->offsetArray != 0 ) {
+	if ( d->offsetArray ) {
 	    tag = (TQ_UINT8) TQTranslatorPrivate::Hashes;
 	    TQ_UINT32 oas = (TQ_UINT32) d->offsetArray->size();
 	    s << tag << oas;
 	    s.writeRawBytes( d->offsetArray->data(), oas );
 	}
-	if ( d->messageArray != 0 ) {
+	if ( d->messageArray ) {
 	    tag = (TQ_UINT8) TQTranslatorPrivate::Messages;
 	    TQ_UINT32 mas = (TQ_UINT32) d->messageArray->size();
 	    s << tag << mas;
 	    s.writeRawBytes( d->messageArray->data(), mas );
 	}
-	if ( d->contextArray != 0 ) {
+	if ( d->contextArray ) {
 	    tag = (TQ_UINT8) TQTranslatorPrivate::Contexts;
 	    TQ_UINT32 cas = (TQ_UINT32) d->contextArray->size();
 	    s << tag << cas;
@@ -662,7 +662,7 @@ void TQTranslator::clear()
 #else
 	delete [] d->unmapPointer;
 #endif
-	d->unmapPointer = 0;
+	d->unmapPointer = nullptr;
 	d->unmapLength = 0;
     }
 
@@ -670,23 +670,23 @@ void TQTranslator::clear()
 	d->messageArray->resetRawData( d->messageArray->data(),
 				       d->messageArray->size() );
 	delete d->messageArray;
-	d->messageArray = 0;
+	d->messageArray = nullptr;
     }
     if ( d->offsetArray ) {
 	d->offsetArray->resetRawData( d->offsetArray->data(),
 				      d->offsetArray->size() );
 	delete d->offsetArray;
-	d->offsetArray = 0;
+	d->offsetArray = nullptr;
     }
     if ( d->contextArray ) {
 	d->contextArray->resetRawData( d->contextArray->data(),
 				       d->contextArray->size() );
 	delete d->contextArray;
-	d->contextArray = 0;
+	d->contextArray = nullptr;
     }
 #ifndef TQT_NO_TRANSLATION_BUILDER
     delete d->messages;
-    d->messages = 0;
+    d->messages = nullptr;
 #endif
 
     if ( tqApp ) {
@@ -695,7 +695,7 @@ void TQTranslator::clear()
 	TQWidgetList *list = TQApplication::topLevelWidgets();
 	TQWidgetListIt it( *list );
 	TQWidget *w;
-	while ( ( w=it.current() ) != 0 ) {
+	while ( ( w=it.current() ) ) {
 	    ++it;
 	    if (!w->isDesktop())
 		tqApp->postEvent( w, new TQEvent( TQEvent::LanguageChange ) );
@@ -727,7 +727,7 @@ void TQTranslator::squeeze( SaveMode mode )
 
     TQMap<TQTranslatorMessage, void *> * messages = d->messages;
 
-    d->messages = 0;
+    d->messages = nullptr;
     clear();
 
     d->messageArray = new TQByteArray;
@@ -779,7 +779,7 @@ void TQTranslator::squeeze( SaveMode mode )
 
 	TQIntDict<char> hDict( hTableSize );
 	TQAsciiDictIterator<int> c = contextSet;
-	while ( c.current() != 0 ) {
+	while ( c.current() ) {
 	    hDict.insert( (long) (elfHash(c.currentKey()) % hTableSize),
 			  c.currentKey() );
 	    ++c;
@@ -820,7 +820,7 @@ void TQTranslator::squeeze( SaveMode mode )
 
 	for ( int i = 0; i < hTableSize; i++ ) {
 	    const char *con = hDict.find( i );
-	    if ( con == 0 ) {
+	    if ( !con ) {
 		hTable[i] = 0;
 	    } else {
 		hTable[i] = (TQ_UINT16) ( upto >> 1 );
@@ -831,7 +831,7 @@ void TQTranslator::squeeze( SaveMode mode )
 		    t.writeRawBytes( con, len );
 		    upto += 1 + len;
 		    hDict.remove( i );
-		} while ( (con = hDict.find(i)) != 0 );
+		} while ( (con = hDict.find(i)) );
 		do {
 		    t << (TQ_UINT8) 0; // empty string (at least one)
 		    upto++;
@@ -846,7 +846,7 @@ void TQTranslator::squeeze( SaveMode mode )
 	if ( upto > 131072 ) {
 	    tqWarning( "TQTranslator::squeeze: Too many contexts" );
 	    delete d->contextArray;
-	    d->contextArray = 0;
+	    d->contextArray = nullptr;
 	}
     }
     delete messages;
@@ -965,11 +965,11 @@ TQTranslatorMessage TQTranslator::findMessage( const char* context,
 					     const char* sourceText,
 					     const char* comment ) const
 {
-    if ( context == 0 )
+    if ( !context )
 	context = "";
-    if ( sourceText == 0 )
+    if ( !sourceText )
 	sourceText = "";
-    if ( comment == 0 )
+    if ( !comment )
 	comment = "";
 
 #ifndef TQT_NO_TRANSLATION_BUILDER
@@ -1037,7 +1037,7 @@ TQTranslatorMessage TQTranslator::findMessage( const char* context,
 				    2 * sizeof(TQ_UINT32),
 				    systemBigEndian ? cmp_uint32_big
 				    : cmp_uint32_little );
-	if ( r != 0 ) {
+	if ( r ) {
 	    // go back on equal key
 	    while ( r != d->offsetArray->data() &&
 		    cmp_uint32_big(r - 8, r) == 0 )
@@ -1111,7 +1111,7 @@ TQValueList<TQTranslatorMessage> TQTranslator::messages() const
     ((TQTranslator *) this)->unsqueeze();
     TQValueList<TQTranslatorMessage> result = d->messages->keys();
     delete d->messages;
-    d->messages = 0;
+    d->messages = nullptr;
     return result;
 }
 
@@ -1221,7 +1221,7 @@ TQTranslatorMessage::TQTranslatorMessage( TQDataStream & stream )
 	case Tag_Context:
 	    stream >> cx;
 	    if ( cx == "" ) // for compatibility
-		cx = 0;
+		cx = nullptr;
 	    break;
 	case Tag_Comment:
 	    stream >> cm;
@@ -1231,9 +1231,9 @@ TQTranslatorMessage::TQTranslatorMessage( TQDataStream & stream )
 	    break;
 	default:
 	    h = 0;
-	    st = 0;
-	    cx = 0;
-	    cm = 0;
+	    st = nullptr;
+	    cx = nullptr;
+	    cm = nullptr;
 	    tn = TQString::null;
 	    return;
 	}

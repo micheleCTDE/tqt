@@ -151,7 +151,7 @@ public:
 
 
 typedef void (*Q_PrintDialogHook)(TQListView *);
-static Q_PrintDialogHook addPrinterHook = 0;
+static Q_PrintDialogHook addPrinterHook = nullptr;
 
 void qt_set_printdialog_hook( Q_PrintDialogHook hook )
 {
@@ -290,7 +290,7 @@ static void parseEtcLpPrinters( TQListView * printers )
     TQFileInfoListIterator it( *dirs );
     TQFileInfo *printer;
     TQString tmp;
-    while ( (printer = it.current()) != 0 ) {
+    while ( (printer = it.current()) ) {
 	++it;
 	if ( printer->isDir() ) {
 	    tmp.sprintf( "/etc/lp/printers/%s/configuration",
@@ -351,13 +351,13 @@ static void parseEtcLpPrinters( TQListView * printers )
 
 
 // solaris 2.6
-static char * parsePrintersConf( TQListView * printers, bool *found = 0 )
+static char * parsePrintersConf( TQListView * printers, bool *found = nullptr )
 {
     TQFile pc( TQString::fromLatin1("/etc/printers.conf") );
     if ( !pc.open( IO_ReadOnly ) ) {
 	if ( found )
 	    *found = false;
-	return 0;
+	return nullptr;
     }
     if ( found )
 	*found = true;
@@ -368,7 +368,7 @@ static char * parsePrintersConf( TQListView * printers, bool *found = 0 )
     TQString printerDesc;
     int lineLength = 0;
 
-    char * defaultPrinter = 0;
+    char * defaultPrinter = nullptr;
 
     while ( !pc.atEnd() &&
 	    (lineLength=pc.readLine( line, 1024 )) > 0 ) {
@@ -518,18 +518,18 @@ static char *parseNsswitchPrintersEntry( TQListView * printers, char *line )
     while ( isspace((uchar) line[k]) ) \
 	k++
 
-    char *defaultPrinter = 0;
+    char *defaultPrinter = nullptr;
     bool stop = false;
     int lastStatus = NotFound;
 
     int k = 8;
     skipSpaces();
     if ( line[k] != ':' )
-	return 0;
+	return nullptr;
     k++;
 
     char *cp = strchr( line, '#' );
-    if ( cp != 0 )
+    if ( cp )
 	*cp = '\0';
 
     while ( line[k] != '\0' ) {
@@ -596,9 +596,9 @@ static char *parseNsswitchConf( TQListView * printers )
 {
     TQFile nc( TQString::fromLatin1("/etc/nsswitch.conf") );
     if ( !nc.open(IO_ReadOnly) )
-	return 0;
+	return nullptr;
 
-    char *defaultPrinter = 0;
+    char *defaultPrinter = nullptr;
 
     char *line = new char[1025];
     line[1024] = '\0';
@@ -630,7 +630,7 @@ static void parseEtcLpMember( TQListView * printers )
     TQFileInfoListIterator it( *dirs );
     TQFileInfo *printer;
     TQString tmp;
-    while ( (printer = it.current()) != 0 ) {
+    while ( (printer = it.current()) ) {
 	++it;
 	// I haven't found any real documentation, so I'm guessing that
 	// since lpstat uses /etc/lp/member rather than one of the
@@ -655,7 +655,7 @@ static void parseSpoolInterface( TQListView * printers )
 
     TQFileInfoListIterator it( *files );
     TQFileInfo *printer;
-    while ( (printer = it.current()) != 0) {
+    while ( (printer = it.current())) {
 	++it;
 
 	if ( !printer->isFile() )
@@ -790,7 +790,7 @@ static void parseQconfig( TQListView * printers )
 
 static char * parseCupsOutput( TQListView * printers )
 {
-    char * defaultPrinter = 0;
+    char * defaultPrinter = nullptr;
     int nd;
     cups_dest_t * d;
     TQLibrary lib( "cups" );
@@ -801,12 +801,12 @@ static char * parseCupsOutput( TQListView * printers )
     if ( _cupsGetDests ) {
 	nd = _cupsGetDests( &d );
 	if ( nd < 1 )
-	    return 0;
+	    return nullptr;
 
 	int n = 0;
 	while ( n < nd ) {
 	    perhapsAddPrinter( printers, d[n].name,
-			       TQPrintDialog::tr("Unknown Location"), 0 );
+			       TQPrintDialog::tr("Unknown Location"), nullptr );
 	    if ( d[n].is_default && !defaultPrinter )
 		defaultPrinter = tqstrdup( d[n].instance );
 	    n++;
@@ -819,13 +819,13 @@ static char * parseCupsOutput( TQListView * printers )
 }
 #endif
 
-static TQPrintDialog * globalPrintDialog = 0;
+static TQPrintDialog * globalPrintDialog = nullptr;
 
 static void qpd_cleanup_globaldialog()
 {
-    if ( globalPrintDialog != 0 )
+    if ( globalPrintDialog )
 	delete globalPrintDialog;
-    globalPrintDialog = 0;
+    globalPrintDialog = nullptr;
 }
 
 /*!
@@ -959,7 +959,7 @@ TQPrintDialog::TQPrintDialog( TQPrinter *prn, TQWidget *parent, const char *name
 TQPrintDialog::~TQPrintDialog()
 {
     if ( this == globalPrintDialog )
-	globalPrintDialog = 0;
+	globalPrintDialog = nullptr;
     delete d;
 }
 
@@ -1039,7 +1039,7 @@ TQGroupBox * TQPrintDialog::setupDestination()
     d->printers->addColumn( tr("Comment"), 150 );
 
 #if defined(Q_OS_UNIX)
-    char * etcLpDefault = 0;
+    char * etcLpDefault = nullptr;
 
 #ifndef TQT_NO_CUPS
     etcLpDefault = parseCupsOutput( d->printers );
@@ -1074,7 +1074,7 @@ TQGroupBox * TQPrintDialog::setupDestination()
 	    }
 	}
 
-	char * def = 0;
+	char * def = nullptr;
 	f.setFile( TQString::fromLatin1("/etc/nsswitch.conf") );
 	if ( f.isFile() ) {
 	    def = parseNsswitchConf( d->printers );
@@ -1375,7 +1375,7 @@ TQGroupBox * TQPrintDialog::setupPaper()
 bool TQPrintDialog::getPrinterSetup( TQPrinter * p, TQWidget* w  )
 {
     if ( !globalPrintDialog ) {
-	globalPrintDialog = new TQPrintDialog( 0, 0, "global print dialog" );
+	globalPrintDialog = new TQPrintDialog( nullptr, nullptr, "global print dialog" );
 #ifndef TQT_NO_WIDGET_TOPEXTRA
 	globalPrintDialog->setCaption( TQPrintDialog::tr( "Setup Printer" ) );
 #endif
@@ -1392,15 +1392,15 @@ bool TQPrintDialog::getPrinterSetup( TQPrinter * p, TQWidget* w  )
 	if ( pm && !pm->isNull() )
 	    globalPrintDialog->setIcon( *pm );
 	else {
-	    w = w ? w->topLevelWidget() : 0;
-	    pm = w ? w->icon() : 0;
+	    w = w ? w->topLevelWidget() : nullptr;
+	    pm = w ? w->icon() : nullptr;
 	    if ( pm && !pm->isNull() )
 		globalPrintDialog->setIcon( *pm );
 	}
     }
 #endif
     bool r = globalPrintDialog->exec() == TQDialog::Accepted;
-    globalPrintDialog->setPrinter( 0 );
+    globalPrintDialog->setPrinter( nullptr );
     return r;
 }
 

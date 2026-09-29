@@ -35,7 +35,7 @@
 
 void FindDialog::init()
 {
-    lastBrowser = 0;
+    lastBrowser = nullptr;
     onceFound = false;
     findExpr = "";
     sb = new TQStatusBar( this );

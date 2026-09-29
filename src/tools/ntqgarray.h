@@ -53,7 +53,7 @@ public:
     // do not use this, even though this is public
     // ### make protected or private in TQt 4.0 beta?
     struct array_data : public TQShared {	// shared array
-	array_data():data(0),len(0)
+	array_data():data(nullptr),len(0)
 #ifdef QT_QGARRAY_SPEED_OPTIM
 		    ,maxl(0)
 #endif

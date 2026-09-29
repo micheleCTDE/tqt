@@ -56,8 +56,8 @@ class TQSQLite3Driver : public TQSqlDriver
 {
     friend class TQSQLite3Result;
 public:
-    TQSQLite3Driver(TQObject *parent = 0, const char *name = 0);
-    TQSQLite3Driver(sqlite3 *connection, TQObject *parent = 0, const char *name = 0);
+    TQSQLite3Driver(TQObject *parent = nullptr, const char *name = nullptr);
+    TQSQLite3Driver(sqlite3 *connection, TQObject *parent = nullptr, const char *name = nullptr);
     ~TQSQLite3Driver();
     bool hasFeature(DriverFeature f) const;
     bool open(const TQString & db,

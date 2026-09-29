@@ -2270,7 +2270,7 @@ TQTabletEvent::TQTabletEvent( Type t, const TQPoint &pos, const TQPoint &globalP
 */
 
 TQCustomEvent::TQCustomEvent( int type )
-    : TQEvent( (TQEvent::Type)type ), d( 0 )
+    : TQEvent( (TQEvent::Type)type ), d( nullptr )
 {
 }
 

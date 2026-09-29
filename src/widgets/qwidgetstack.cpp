@@ -87,7 +87,7 @@ class TQWidgetStackEventFilter : public TQObject
     */
 public:
 
-    TQWidgetStackEventFilter( TQObject *parent = 0, const char * name = 0 )
+    TQWidgetStackEventFilter( TQObject *parent = nullptr, const char * name = nullptr )
 	: TQObject( parent, name ) {}
     bool eventFilter( TQObject *o, TQEvent * e ) {
 	if ( e->type() == TQEvent::LayoutHint && o->isWidgetType() )
@@ -159,12 +159,12 @@ TQWidgetStack::TQWidgetStack( TQWidget * parent, const char *name, WFlags f )
 
 void TQWidgetStack::init()
 {
-   d = 0;
+   d = nullptr;
    TQWidgetStackEventFilter *ef = new TQWidgetStackEventFilter( this );
    installEventFilter( ef );
    dict = new TQIntDict<TQWidget>;
-   focusWidgets = 0;
-   topWidget = 0;
+   focusWidgets = nullptr;
+   topWidget = nullptr;
    invisible = new TQWidgetStackPrivate::Invisible( this );
    invisible->hide();
 }
@@ -259,7 +259,7 @@ void TQWidgetStack::removeWidget( TQWidget * w )
 	dict->take( i );
 
     if ( w == topWidget )
-	topWidget = 0;
+	topWidget = nullptr;
     if ( dict->isEmpty() )
 	invisible->hide(); // let background shine through again
     updateGeometry();
@@ -382,7 +382,7 @@ void TQWidgetStack::raiseWidget( TQWidget *w )
     TQObjectListIt it( *c );
     TQObject * o;
 
-    while( (o=it.current()) != 0 ) {
+    while( (o=it.current()) ) {
 	++it;
 	if ( o->isWidgetType() && o != w && o != invisible )
 	    ((TQWidget *)o)->hide();
@@ -439,7 +439,7 @@ void TQWidgetStack::show()
 	TQObjectListIt it( *c );
 	TQObject * o;
 
-	while( (o=it.current()) != 0 ) {
+	while( (o=it.current()) ) {
 	    ++it;
 	    if ( o->isWidgetType() ) {
 		if ( !topWidget && o != invisible )
@@ -465,7 +465,7 @@ void TQWidgetStack::show()
 
 TQWidget * TQWidgetStack::widget( int id ) const
 {
-    return id != -1 ? dict->find( id ) : 0;
+    return id != -1 ? dict->find( id ) : nullptr;
 }
 
 
@@ -552,7 +552,7 @@ TQSize TQWidgetStack::sizeHint() const
     TQIntDictIterator<TQWidget> it( *dict );
     TQWidget *w;
 
-    while ( (w = it.current()) != 0 ) {
+    while ( (w = it.current()) ) {
 	++it;
 	TQSize sh = w->sizeHint();
 	if ( w->sizePolicy().horData() == TQSizePolicy::Ignored )
@@ -582,7 +582,7 @@ TQSize TQWidgetStack::minimumSizeHint() const
     TQIntDictIterator<TQWidget> it( *dict );
     TQWidget *w;
 
-    while ( (w = it.current()) != 0 ) {
+    while ( (w = it.current()) ) {
 	++it;
 	TQSize sh = w->minimumSizeHint();
 	if ( w->sizePolicy().horData() == TQSizePolicy::Ignored )

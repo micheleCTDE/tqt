@@ -119,7 +119,7 @@ public:
 class TQDomNodePrivate : public TQShared
 {
 public:
-    TQDomNodePrivate( TQDomDocumentPrivate*, TQDomNodePrivate* parent = 0 );
+    TQDomNodePrivate( TQDomDocumentPrivate*, TQDomNodePrivate* parent = nullptr );
     TQDomNodePrivate( TQDomNodePrivate* n, bool deep );
     virtual ~TQDomNodePrivate();
 
@@ -144,10 +144,10 @@ public:
     virtual void normalize();
     virtual void clear();
 
-    TQDomNodePrivate* parent() { return hasParent ? ownerNode : 0; }
+    TQDomNodePrivate* parent() { return hasParent ? ownerNode : nullptr; }
     void setParent( TQDomNodePrivate *p ) { ownerNode = p; hasParent = true; }
     void setNoParent() {
-	ownerNode = hasParent ? (TQDomNodePrivate*)ownerDocument() : 0;
+	ownerNode = hasParent ? (TQDomNodePrivate*)ownerDocument() : nullptr;
 	hasParent = false;
     }
 
@@ -256,7 +256,7 @@ public:
 class TQDomDocumentTypePrivate : public TQDomNodePrivate
 {
 public:
-    TQDomDocumentTypePrivate( TQDomDocumentPrivate*, TQDomNodePrivate* parent = 0 );
+    TQDomDocumentTypePrivate( TQDomDocumentPrivate*, TQDomNodePrivate* parent = nullptr );
     TQDomDocumentTypePrivate( TQDomDocumentTypePrivate* n, bool deep );
     ~TQDomDocumentTypePrivate();
     void init();
@@ -285,7 +285,7 @@ public:
 class TQDomDocumentFragmentPrivate : public TQDomNodePrivate
 {
 public:
-    TQDomDocumentFragmentPrivate( TQDomDocumentPrivate*, TQDomNodePrivate* parent = 0 );
+    TQDomDocumentFragmentPrivate( TQDomDocumentPrivate*, TQDomNodePrivate* parent = nullptr );
     TQDomDocumentFragmentPrivate( TQDomNodePrivate* n, bool deep );
     ~TQDomDocumentFragmentPrivate();
 
@@ -645,7 +645,7 @@ TQDomImplementationPrivate* TQDomImplementationPrivate::clone()
 */
 TQDomImplementation::TQDomImplementation()
 {
-    impl = 0;
+    impl = nullptr;
 }
 
 /*!
@@ -754,7 +754,7 @@ bool TQDomImplementation::hasFeature( const TQString& feature, const TQString& v
 */
 TQDomDocumentType TQDomImplementation::createDocumentType( const TQString& qName, const TQString& publicId, const TQString& systemId )
 {
-    TQDomDocumentTypePrivate *dt = new TQDomDocumentTypePrivate( 0 );
+    TQDomDocumentTypePrivate *dt = new TQDomDocumentTypePrivate( nullptr );
     dt->name = qName;
     if ( systemId.isNull() ) {
 	dt->publicId = TQString::null;
@@ -785,7 +785,7 @@ TQDomDocument TQDomImplementation::createDocument( const TQString& nsURI, const 
 */
 bool TQDomImplementation::isNull()
 {
-    return ( impl == 0 );
+    return ( !impl );
 }
 
 /**************************************************************
@@ -890,7 +890,7 @@ void TQDomNodeListPrivate::createList()
 TQDomNodePrivate* TQDomNodeListPrivate::item( int index )
 {
     if ( !node_impl )
-	return 0;
+	return nullptr;
     if ( timestamp < qt_nodeListTime )
 	createList();
     return list.at( index );
@@ -947,7 +947,7 @@ uint TQDomNodeListPrivate::length() const
 */
 TQDomNodeList::TQDomNodeList()
 {
-    impl = 0;
+    impl = nullptr;
 }
 
 TQDomNodeList::TQDomNodeList( TQDomNodeListPrivate* p )
@@ -1066,20 +1066,20 @@ TQDomNodePrivate::TQDomNodePrivate( TQDomDocumentPrivate* doc, TQDomNodePrivate 
 	setParent( par );
     else
 	setOwnerDocument( doc );
-    prev = 0;
-    next = 0;
-    first = 0;
-    last = 0;
+    prev = nullptr;
+    next = nullptr;
+    first = nullptr;
+    last = nullptr;
     createdWithDom1Interface = true;
 }
 
 TQDomNodePrivate::TQDomNodePrivate( TQDomNodePrivate* n, bool deep )
 {
     setOwnerDocument( n->ownerDocument() );
-    prev = 0;
-    next = 0;
-    first = 0;
-    last = 0;
+    prev = nullptr;
+    next = nullptr;
+    first = nullptr;
+    last = nullptr;
 
     name = n->name;
     value = n->value;
@@ -1108,8 +1108,8 @@ TQDomNodePrivate::~TQDomNodePrivate()
 	p = n;
     }
 
-    first = 0;
-    last = 0;
+    first = nullptr;
+    last = nullptr;
 }
 
 void TQDomNodePrivate::clear()
@@ -1124,8 +1124,8 @@ void TQDomNodePrivate::clear()
 	p = n;
     }
 
-    first = 0;
-    last = 0;
+    first = nullptr;
+    last = nullptr;
 }
 
 TQDomNodePrivate* TQDomNodePrivate::namedItem( const TQString& n )
@@ -1137,27 +1137,27 @@ TQDomNodePrivate* TQDomNodePrivate::namedItem( const TQString& n )
 	p = p->next;
     }
 
-    return 0;
+    return nullptr;
 }
 
 TQDomNamedNodeMapPrivate* TQDomNodePrivate::attributes()
 {
-    return 0;
+    return nullptr;
 }
 
 TQDomNodePrivate* TQDomNodePrivate::insertBefore( TQDomNodePrivate* newChild, TQDomNodePrivate* refChild )
 {
     // Error check
     if ( !newChild )
-	return 0;
+	return nullptr;
 
     // Error check
     if ( newChild == refChild )
-	return 0;
+	return nullptr;
 
     // Error check
     if ( refChild && refChild->parent() != this )
-	return 0;
+	return nullptr;
 
     // "mark lists as dirty"
     qt_nodeListTime++;
@@ -1166,7 +1166,7 @@ TQDomNodePrivate* TQDomNodePrivate::insertBefore( TQDomNodePrivate* newChild, TQ
     // all elements of the fragment instead of the fragment itself.
     if ( newChild->isDocumentFragment() ) {
 	// Fragment is empty ?
-	if ( newChild->first == 0 )
+	if ( !newChild->first )
 	    return newChild;
 
 	// New parent
@@ -1177,7 +1177,7 @@ TQDomNodePrivate* TQDomNodePrivate::insertBefore( TQDomNodePrivate* newChild, TQ
 	}
 
 	// Insert at the beginning ?
-	if ( !refChild || refChild->prev == 0 ) {
+	if ( !refChild || !refChild->prev ) {
 	    if ( first )
 		first->prev = newChild->last;
 	    newChild->last->next = first;
@@ -1196,8 +1196,8 @@ TQDomNodePrivate* TQDomNodePrivate::insertBefore( TQDomNodePrivate* newChild, TQ
 	// does not decrease the reference.
 
 	// Remove the nodes from the fragment
-	newChild->first = 0;
-	newChild->last = 0;
+	newChild->first = nullptr;
+	newChild->last = nullptr;
 	return newChild;
     }
 
@@ -1220,7 +1220,7 @@ TQDomNodePrivate* TQDomNodePrivate::insertBefore( TQDomNodePrivate* newChild, TQ
 	return newChild;
     }
 
-    if ( refChild->prev == 0 ) {
+    if ( !refChild->prev ) {
 	if ( first )
 	    first->prev = newChild;
 	newChild->next = first;
@@ -1242,15 +1242,15 @@ TQDomNodePrivate* TQDomNodePrivate::insertAfter( TQDomNodePrivate* newChild, TQD
 {
     // Error check
     if ( !newChild )
-	return 0;
+	return nullptr;
 
     // Error check
     if ( newChild == refChild )
-	return 0;
+	return nullptr;
 
     // Error check
     if ( refChild && refChild->parent() != this )
-	return 0;
+	return nullptr;
 
     // "mark lists as dirty"
     qt_nodeListTime++;
@@ -1259,7 +1259,7 @@ TQDomNodePrivate* TQDomNodePrivate::insertAfter( TQDomNodePrivate* newChild, TQD
     // all elements of the fragment instead of the fragment itself.
     if ( newChild->isDocumentFragment() ) {
 	// Fragment is empty ?
-	if ( newChild->first == 0 )
+	if ( !newChild->first )
 	    return newChild;
 
 	// New parent
@@ -1270,7 +1270,7 @@ TQDomNodePrivate* TQDomNodePrivate::insertAfter( TQDomNodePrivate* newChild, TQD
 	}
 
 	// Insert at the end
-	if ( !refChild || refChild->next == 0 ) {
+	if ( !refChild || !refChild->next ) {
 	    if ( last )
 		last->next = newChild->first;
 	    newChild->first->prev = last;
@@ -1288,8 +1288,8 @@ TQDomNodePrivate* TQDomNodePrivate::insertAfter( TQDomNodePrivate* newChild, TQD
 	// does not decrease the reference.
 
 	// Remove the nodes from the fragment
-	newChild->first = 0;
-	newChild->last = 0;
+	newChild->first = nullptr;
+	newChild->last = nullptr;
 	return newChild;
     }
 
@@ -1314,7 +1314,7 @@ TQDomNodePrivate* TQDomNodePrivate::insertAfter( TQDomNodePrivate* newChild, TQD
 	return newChild;
     }
 
-    if ( refChild->next == 0 ) {
+    if ( !refChild->next ) {
 	if ( last )
 	    last->next = newChild;
 	newChild->prev = last;
@@ -1335,11 +1335,11 @@ TQDomNodePrivate* TQDomNodePrivate::insertAfter( TQDomNodePrivate* newChild, TQD
 TQDomNodePrivate* TQDomNodePrivate::replaceChild( TQDomNodePrivate* newChild, TQDomNodePrivate* oldChild )
 {
     if ( oldChild->parent() != this )
-	return 0;
+	return nullptr;
     if ( !newChild || !oldChild )
-	return 0;
+	return nullptr;
     if ( newChild == oldChild )
-	return 0;
+	return nullptr;
 
     // mark lists as dirty
     qt_nodeListTime++;
@@ -1348,7 +1348,7 @@ TQDomNodePrivate* TQDomNodePrivate::replaceChild( TQDomNodePrivate* newChild, TQ
     // all elements of the fragment instead of the fragment itself.
     if ( newChild->isDocumentFragment() ) {
 	// Fragment is empty ?
-	if ( newChild->first == 0 )
+	if ( !newChild->first )
 	    return newChild;
 
 	// New parent
@@ -1373,15 +1373,15 @@ TQDomNodePrivate* TQDomNodePrivate::replaceChild( TQDomNodePrivate* newChild, TQ
 	    last = newChild->last;
 
 	oldChild->setNoParent();
-	oldChild->next = 0;
-	oldChild->prev = 0;
+	oldChild->next = nullptr;
+	oldChild->prev = nullptr;
 
 	// No need to increase the reference since TQDomDocumentFragment
 	// does not decrease the reference.
 
 	// Remove the nodes from the fragment
-	newChild->first = 0;
-	newChild->last = 0;
+	newChild->first = nullptr;
+	newChild->last = nullptr;
 
 	// We are no longer interested in the old node
 	if ( oldChild ) oldChild->deref();
@@ -1413,8 +1413,8 @@ TQDomNodePrivate* TQDomNodePrivate::replaceChild( TQDomNodePrivate* newChild, TQ
 	last = newChild;
 
     oldChild->setNoParent();
-    oldChild->next = 0;
-    oldChild->prev = 0;
+    oldChild->next = nullptr;
+    oldChild->prev = nullptr;
 
     // We are no longer interested in the old node
     if ( oldChild ) oldChild->deref();
@@ -1426,15 +1426,15 @@ TQDomNodePrivate* TQDomNodePrivate::removeChild( TQDomNodePrivate* oldChild )
 {
     // Error check
     if ( oldChild->parent() != this )
-	return 0;
+	return nullptr;
 
     // "mark lists as dirty"
     qt_nodeListTime++;
 
     // Perhaps oldChild was just created with "createElement" or that. In this case
     // its parent is TQDomDocument but it is not part of the documents child list.
-    if ( oldChild->next == 0 && oldChild->prev == 0 && first != oldChild )
-	return 0;
+    if ( !oldChild->next && !oldChild->prev && first != oldChild )
+	return nullptr;
 
     if ( oldChild->next )
 	oldChild->next->prev = oldChild->prev;
@@ -1447,8 +1447,8 @@ TQDomNodePrivate* TQDomNodePrivate::removeChild( TQDomNodePrivate* oldChild )
 	first = oldChild->next;
 
     oldChild->setNoParent();
-    oldChild->next = 0;
-    oldChild->prev = 0;
+    oldChild->next = nullptr;
+    oldChild->prev = nullptr;
 
     // We are no longer interested in the old node
     if ( oldChild ) oldChild->deref();
@@ -1459,7 +1459,7 @@ TQDomNodePrivate* TQDomNodePrivate::removeChild( TQDomNodePrivate* oldChild )
 TQDomNodePrivate* TQDomNodePrivate::appendChild( TQDomNodePrivate* newChild )
 {
     // No reference manipulation needed. Done in insertAfter.
-    return insertAfter( newChild, 0 );
+    return insertAfter( newChild, nullptr );
 }
 
 TQDomDocumentPrivate* TQDomNodePrivate::ownerDocument()
@@ -1485,7 +1485,7 @@ TQDomNodePrivate* TQDomNodePrivate::cloneNode( bool deep )
 static void qNormalizeNode( TQDomNodePrivate* n )
 {
     TQDomNodePrivate* p = n->first;
-    TQDomTextPrivate* t = 0;
+    TQDomTextPrivate* t = nullptr;
 
     while ( p ) {
 	if ( p->isText() ) {
@@ -1500,7 +1500,7 @@ static void qNormalizeNode( TQDomNodePrivate* n )
 	    }
 	} else {
 	    p = p->next;
-	    t = 0;
+	    t = nullptr;
 	}
     }
 }
@@ -1622,7 +1622,7 @@ void TQDomNodePrivate::save( TQTextStream& s, int depth, int indent ) const
 */
 TQDomNode::TQDomNode()
 {
-    impl = 0;
+    impl = nullptr;
 }
 
 /*!
@@ -2209,7 +2209,7 @@ bool TQDomNode::hasChildNodes() const
 {
     if ( !impl )
 	return false;
-    return IMPL->first != 0;
+    return IMPL->first;
 }
 
 /*!
@@ -2218,7 +2218,7 @@ bool TQDomNode::hasChildNodes() const
 */
 bool TQDomNode::isNull() const
 {
-    return ( impl == 0 );
+    return ( !impl );
 }
 
 /*!
@@ -2230,7 +2230,7 @@ bool TQDomNode::isNull() const
 void TQDomNode::clear()
 {
     if ( impl && impl->deref() ) delete impl;
-    impl = 0;
+    impl = nullptr;
 }
 
 /*!
@@ -2549,13 +2549,13 @@ TQDomNodePrivate* TQDomNamedNodeMapPrivate::namedItemNS( const TQString& nsURI, 
 	++it;
 	n = it.current();
     }
-    return 0;
+    return nullptr;
 }
 
 TQDomNodePrivate* TQDomNamedNodeMapPrivate::setNamedItem( TQDomNodePrivate* arg )
 {
     if ( readonly || !arg )
-	return 0;
+	return nullptr;
 
     if ( appendToParent )
 	return parent->appendChild( arg );
@@ -2570,7 +2570,7 @@ TQDomNodePrivate* TQDomNamedNodeMapPrivate::setNamedItem( TQDomNodePrivate* arg 
 TQDomNodePrivate* TQDomNamedNodeMapPrivate::setNamedItemNS( TQDomNodePrivate* arg )
 {
     if ( readonly || !arg )
-	return 0;
+	return nullptr;
 
     if ( appendToParent )
 	return parent->appendChild( arg );
@@ -2591,11 +2591,11 @@ TQDomNodePrivate* TQDomNamedNodeMapPrivate::setNamedItemNS( TQDomNodePrivate* ar
 TQDomNodePrivate* TQDomNamedNodeMapPrivate::removeNamedItem( const TQString& name )
 {
     if ( readonly )
-	return 0;
+	return nullptr;
 
     TQDomNodePrivate* p = namedItem( name );
-    if ( p == 0 )
-	return 0;
+    if ( !p )
+	return nullptr;
     if ( appendToParent )
 	return parent->removeChild( p );
 
@@ -2608,7 +2608,7 @@ TQDomNodePrivate* TQDomNamedNodeMapPrivate::removeNamedItem( const TQString& nam
 TQDomNodePrivate* TQDomNamedNodeMapPrivate::item( int index ) const
 {
     if ( (uint)index >= length() )
-	return 0;
+	return nullptr;
 
     TQDictIterator<TQDomNodePrivate> it( map );
     for ( int i = 0; i < index; ++i, ++it )
@@ -2623,12 +2623,12 @@ uint TQDomNamedNodeMapPrivate::length() const
 
 bool TQDomNamedNodeMapPrivate::contains( const TQString& name ) const
 {
-    return ( map[ name ] != 0 );
+    return ( map[ name ] );
 }
 
 bool TQDomNamedNodeMapPrivate::containsNS( const TQString& nsURI, const TQString & localName ) const
 {
-    return ( namedItemNS( nsURI, localName ) != 0 );
+    return ( namedItemNS( nsURI, localName ) );
 }
 
 /**************************************************************
@@ -2685,7 +2685,7 @@ bool TQDomNamedNodeMapPrivate::containsNS( const TQString& nsURI, const TQString
 */
 TQDomNamedNodeMap::TQDomNamedNodeMap()
 {
-    impl = 0;
+    impl = nullptr;
 }
 
 /*!
@@ -3012,7 +3012,7 @@ TQDomNodePrivate* TQDomDocumentTypePrivate::removeChild( TQDomNodePrivate* oldCh
 
 TQDomNodePrivate* TQDomDocumentTypePrivate::appendChild( TQDomNodePrivate* newChild )
 {
-    return insertAfter( newChild, 0 );
+    return insertAfter( newChild, nullptr );
 }
 
 void TQDomDocumentTypePrivate::save( TQTextStream& s, int, int indent ) const
@@ -3623,7 +3623,7 @@ TQDomAttrPrivate::~TQDomAttrPrivate()
 void TQDomAttrPrivate::setNodeValue( const TQString& v )
 {
     value = v;
-    TQDomTextPrivate *t = new TQDomTextPrivate( 0, this, v );
+    TQDomTextPrivate *t = new TQDomTextPrivate( nullptr, this, v );
     // keep the refcount balanced: appendChild() does a ref() anyway.
     t->deref();
     if ( first ) {
@@ -4017,7 +4017,7 @@ TQDomAttrPrivate* TQDomElementPrivate::setAttributeNode( TQDomAttrPrivate* newAt
 
 TQDomAttrPrivate* TQDomElementPrivate::setAttributeNodeNS( TQDomAttrPrivate* newAttr )
 {
-    TQDomNodePrivate* n = 0;
+    TQDomNodePrivate* n = nullptr;
     if ( !newAttr->prefix.isNull() )
 	n = m_attr->namedItemNS( newAttr->namespaceURI, newAttr->name );
 
@@ -4652,10 +4652,10 @@ TQDomTextPrivate* TQDomTextPrivate::splitText( int offset )
 {
     if ( !parent() ) {
 	tqWarning( "TQDomText::splitText  The node has no parent. So I can not split" );
-	return 0;
+	return nullptr;
     }
 
-    TQDomTextPrivate* t = new TQDomTextPrivate( ownerDocument(), 0, value.mid( offset ) );
+    TQDomTextPrivate* t = new TQDomTextPrivate( ownerDocument(), nullptr, value.mid( offset ) );
     value.truncate( offset );
 
     parent()->insertAfter( t, this );
@@ -5765,7 +5765,7 @@ bool TQDomProcessingInstruction::isProcessingInstruction() const
  **************************************************************/
 
 TQDomDocumentPrivate::TQDomDocumentPrivate()
-    : TQDomNodePrivate( 0 )
+    : TQDomNodePrivate( nullptr )
 {
     impl = new TQDomImplementationPrivate();
     type = new TQDomDocumentTypePrivate( this, this );
@@ -5774,7 +5774,7 @@ TQDomDocumentPrivate::TQDomDocumentPrivate()
 }
 
 TQDomDocumentPrivate::TQDomDocumentPrivate( const TQString& aname )
-    : TQDomNodePrivate( 0 )
+    : TQDomNodePrivate( nullptr )
 {
     impl = new TQDomImplementationPrivate();
     type = new TQDomDocumentTypePrivate( this, this );
@@ -5784,10 +5784,10 @@ TQDomDocumentPrivate::TQDomDocumentPrivate( const TQString& aname )
 }
 
 TQDomDocumentPrivate::TQDomDocumentPrivate( TQDomDocumentTypePrivate* dt )
-    : TQDomNodePrivate( 0 )
+    : TQDomNodePrivate( nullptr )
 {
     impl = new TQDomImplementationPrivate();
-    if ( dt != 0 ) {
+    if ( dt ) {
 	type = dt;
 	type->ref();
     } else {
@@ -5819,8 +5819,8 @@ void TQDomDocumentPrivate::clear()
 {
     if ( impl->deref() ) delete impl;
     if ( type->deref() ) delete type;
-    impl = 0;
-    type = 0;
+    impl = nullptr;
+    type = nullptr;
     TQDomNodePrivate::clear();
 }
 
@@ -5888,14 +5888,14 @@ TQDomElementPrivate* TQDomDocumentPrivate::documentElement()
 
 TQDomElementPrivate* TQDomDocumentPrivate::createElement( const TQString& tagName )
 {
-    TQDomElementPrivate* e = new TQDomElementPrivate( this, 0, tagName );
+    TQDomElementPrivate* e = new TQDomElementPrivate( this, nullptr, tagName );
     e->deref();
     return e;
 }
 
 TQDomElementPrivate* TQDomDocumentPrivate::createElementNS( const TQString& nsURI, const TQString& qName )
 {
-    TQDomElementPrivate* e = new TQDomElementPrivate( this, 0, nsURI, qName );
+    TQDomElementPrivate* e = new TQDomElementPrivate( this, nullptr, nsURI, qName );
     e->deref();
     return e;
 }
@@ -5909,56 +5909,56 @@ TQDomDocumentFragmentPrivate* TQDomDocumentPrivate::createDocumentFragment()
 
 TQDomTextPrivate* TQDomDocumentPrivate::createTextNode( const TQString& data )
 {
-    TQDomTextPrivate* t = new TQDomTextPrivate( this, 0, data );
+    TQDomTextPrivate* t = new TQDomTextPrivate( this, nullptr, data );
     t->deref();
     return t;
 }
 
 TQDomCommentPrivate* TQDomDocumentPrivate::createComment( const TQString& data )
 {
-    TQDomCommentPrivate* c = new TQDomCommentPrivate( this, 0, data );
+    TQDomCommentPrivate* c = new TQDomCommentPrivate( this, nullptr, data );
     c->deref();
     return c;
 }
 
 TQDomCDATASectionPrivate* TQDomDocumentPrivate::createCDATASection( const TQString& data )
 {
-    TQDomCDATASectionPrivate* c = new TQDomCDATASectionPrivate( this, 0, data );
+    TQDomCDATASectionPrivate* c = new TQDomCDATASectionPrivate( this, nullptr, data );
     c->deref();
     return c;
 }
 
 TQDomProcessingInstructionPrivate* TQDomDocumentPrivate::createProcessingInstruction( const TQString& target, const TQString& data )
 {
-    TQDomProcessingInstructionPrivate* p = new TQDomProcessingInstructionPrivate( this, 0, target, data );
+    TQDomProcessingInstructionPrivate* p = new TQDomProcessingInstructionPrivate( this, nullptr, target, data );
     p->deref();
     return p;
 }
 
 TQDomAttrPrivate* TQDomDocumentPrivate::createAttribute( const TQString& aname )
 {
-    TQDomAttrPrivate* a = new TQDomAttrPrivate( this, 0, aname );
+    TQDomAttrPrivate* a = new TQDomAttrPrivate( this, nullptr, aname );
     a->deref();
     return a;
 }
 
 TQDomAttrPrivate* TQDomDocumentPrivate::createAttributeNS( const TQString& nsURI, const TQString& qName )
 {
-    TQDomAttrPrivate* a = new TQDomAttrPrivate( this, 0, nsURI, qName );
+    TQDomAttrPrivate* a = new TQDomAttrPrivate( this, nullptr, nsURI, qName );
     a->deref();
     return a;
 }
 
 TQDomEntityReferencePrivate* TQDomDocumentPrivate::createEntityReference( const TQString& aname )
 {
-    TQDomEntityReferencePrivate* e = new TQDomEntityReferencePrivate( this, 0, aname );
+    TQDomEntityReferencePrivate* e = new TQDomEntityReferencePrivate( this, nullptr, aname );
     e->deref();
     return e;
 }
 
 TQDomNodePrivate* TQDomDocumentPrivate::importNode( const TQDomNodePrivate* importedNode, bool deep )
 {
-    TQDomNodePrivate *node = 0;
+    TQDomNodePrivate *node = nullptr;
     switch ( importedNode->nodeType() ) {
 	case TQDomNode::AttributeNode:
 	    node = new TQDomAttrPrivate( (TQDomAttrPrivate*)importedNode, true );
@@ -6161,7 +6161,7 @@ void TQDomDocumentPrivate::save( TQTextStream& s, int, int indent ) const
 */
 TQDomDocument::TQDomDocument()
 {
-    impl = 0;
+    impl = nullptr;
 }
 
 /*!
@@ -7007,7 +7007,7 @@ bool TQDomHandler::characters( const TQString&  ch )
     if ( cdata ) {
 	node->appendChild( doc->createCDATASection( ch ) );
     } else if ( !entityName.isEmpty() ) {
-	TQDomEntityPrivate* e = new TQDomEntityPrivate( doc, 0, entityName,
+	TQDomEntityPrivate* e = new TQDomEntityPrivate( doc, nullptr, entityName,
 		TQString::null, TQString::null, TQString::null );
 	e->value = ch;
 	doc->doctype()->appendChild( e );
@@ -7071,7 +7071,7 @@ bool TQDomHandler::comment( const TQString& ch )
 
 bool TQDomHandler::unparsedEntityDecl( const TQString &name, const TQString &publicId, const TQString &systemId, const TQString &notationName )
 {
-    TQDomEntityPrivate* e = new TQDomEntityPrivate( doc, 0, name,
+    TQDomEntityPrivate* e = new TQDomEntityPrivate( doc, nullptr, name,
 	    publicId, systemId, notationName );
     doc->doctype()->appendChild( e );
     return true;
@@ -7084,7 +7084,7 @@ bool TQDomHandler::externalEntityDecl( const TQString &name, const TQString &pub
 
 bool TQDomHandler::notationDecl( const TQString & name, const TQString & publicId, const TQString & systemId )
 {
-    TQDomNotationPrivate* n = new TQDomNotationPrivate( doc, 0, name, publicId, systemId );
+    TQDomNotationPrivate* n = new TQDomNotationPrivate( doc, nullptr, name, publicId, systemId );
     doc->doctype()->appendChild( n );
     return true;
 }

@@ -193,7 +193,7 @@ public:
 
 TQColorGroup::TQColorGroup()
 {
-    static TQColorGroupPrivate* defColorGroupData = 0;
+    static TQColorGroupPrivate* defColorGroupData = nullptr;
     if ( !defColorGroupData ) {
 	static TQSharedCleanupHandler<TQColorGroupPrivate> defColorGroupCleanup;
 	defColorGroupData = new TQColorGroupPrivate;
@@ -601,7 +601,7 @@ static int palette_count = 1;
 
 TQPalette::TQPalette()
 {
-    static TQPalData *defPalData = 0;
+    static TQPalData *defPalData = nullptr;
     if ( !defPalData ) {                // create common palette data
 	defPalData = new TQPalData;      //   for the default palette
 	static TQSharedCleanupHandler<TQPalData> defPalCleanup;

@@ -29,7 +29,7 @@ class Canvas : public TQWidget
     TQ_OBJECT
 
 public:
-    Canvas( TQWidget *parent = 0, const char *name = 0 );
+    Canvas( TQWidget *parent = nullptr, const char *name = nullptr );
 
     void setPenColor( const TQColor &c )
     { pen.setColor( c ); }
@@ -68,7 +68,7 @@ class Scribble : public TQMainWindow
     TQ_OBJECT
 
 public:
-    Scribble( TQWidget *parent = 0, const char *name = 0 );
+    Scribble( TQWidget *parent = nullptr, const char *name = nullptr );
 
 protected:
     Canvas* canvas;

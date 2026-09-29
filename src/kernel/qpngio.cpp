@@ -127,7 +127,7 @@ void setup_qt( TQImage& image, png_structp png_ptr, png_infop info_ptr, float sc
     int bit_depth;
     int color_type;
     png_get_IHDR(png_ptr, info_ptr, &width, &height, &bit_depth, &color_type,
-	0, 0, 0);
+	nullptr, nullptr, nullptr);
 
 #if PNG_LIBPNG_VER>=10500
     png_colorp info_ptr_palette = nullptr;
@@ -211,7 +211,7 @@ void setup_qt( TQImage& image, png_structp png_ptr, png_infop info_ptr, float sc
 	    png_set_packing( png_ptr );
 	png_read_update_info( png_ptr, info_ptr );
 	png_get_IHDR(png_ptr, info_ptr,
-	    &width, &height, &bit_depth, &color_type, 0, 0, 0);
+	    &width, &height, &bit_depth, &color_type, nullptr, nullptr, nullptr);
 #if PNG_LIBPNG_VER>=10500
 	if (!image.create(width, height, bit_depth, info_ptr_num_palette,
 #else /* LIBPNG 1.5 */
@@ -325,24 +325,24 @@ void read_png_image(TQImageIO* iio)
     png_infop end_info;
     png_bytep* row_pointers;
 
-    png_ptr = png_create_read_struct(PNG_LIBPNG_VER_STRING,0,0,0);
+    png_ptr = png_create_read_struct(PNG_LIBPNG_VER_STRING,nullptr,nullptr,nullptr);
     if (!png_ptr) {
 	iio->setStatus(-1);
 	return;
     }
 
-    png_set_error_fn(png_ptr, 0, 0, tqt_png_warning);
+    png_set_error_fn(png_ptr, nullptr, nullptr, tqt_png_warning);
 
     info_ptr = png_create_info_struct(png_ptr);
     if (!info_ptr) {
-	png_destroy_read_struct(&png_ptr, 0, 0);
+	png_destroy_read_struct(&png_ptr, nullptr, nullptr);
 	iio->setStatus(-2);
 	return;
     }
 
     end_info = png_create_info_struct(png_ptr);
     if (!end_info) {
-	png_destroy_read_struct(&png_ptr, &info_ptr, 0);
+	png_destroy_read_struct(&png_ptr, &info_ptr, nullptr);
 	iio->setStatus(-3);
 	return;
     }
@@ -373,7 +373,7 @@ void read_png_image(TQImageIO* iio)
     int bit_depth;
     int color_type;
     png_get_IHDR(png_ptr, info_ptr, &width, &height, &bit_depth, &color_type,
-	0, 0, 0);
+	nullptr, nullptr, nullptr);
 
     uchar** jt = image.jumpTable();
     row_pointers=new png_bytep[height];
@@ -416,7 +416,7 @@ png_get_valid(png_ptr, info_ptr, PNG_INFO_tRNS)
     int num_text=0;
     png_get_text(png_ptr,info_ptr,&text_ptr,&num_text);
     while (num_text--) {
-	image.setText(text_ptr->key,0,text_ptr->text);
+	image.setText(text_ptr->key,nullptr,text_ptr->text);
 	text_ptr++;
     }
 #endif
@@ -529,16 +529,16 @@ bool TQPNGImageWriter::writeImage(const TQImage& image, int quality_in, int off_
     png_infop info_ptr;
     png_bytep* row_pointers;
 
-    png_ptr = png_create_write_struct(PNG_LIBPNG_VER_STRING,0,0,0);
+    png_ptr = png_create_write_struct(PNG_LIBPNG_VER_STRING,nullptr,nullptr,nullptr);
     if (!png_ptr) {
 	return false;
     }
 
-    png_set_error_fn(png_ptr, 0, 0, tqt_png_warning);
+    png_set_error_fn(png_ptr, nullptr, nullptr, tqt_png_warning);
 
     info_ptr = png_create_info_struct(png_ptr);
     if (!info_ptr) {
-	png_destroy_write_struct(&png_ptr, 0);
+	png_destroy_write_struct(&png_ptr, nullptr);
 	return false;
     }
 
@@ -592,8 +592,8 @@ bool TQPNGImageWriter::writeImage(const TQImage& image, int quality_in, int off_
     if (image.depth() == 1 && image.bitOrder() == TQImage::LittleEndian)
        png_set_packswap(png_ptr);
 
-    png_colorp palette = 0;
-    png_bytep copy_trans = 0;
+    png_colorp palette = nullptr;
+    png_bytep copy_trans = nullptr;
     if (image.numColors()) {
 	// Paletted
         int num_palette = image.numColors();
@@ -631,7 +631,7 @@ bool TQPNGImageWriter::writeImage(const TQImage& image, int quality_in, int off_
 	    copy_trans = new png_byte[num_trans];
 	    for (int i=0; i<num_trans; i++)
 		copy_trans[i] = trans[i];
-	    png_set_tRNS(png_ptr, info_ptr, copy_trans, num_trans, 0);
+	    png_set_tRNS(png_ptr, info_ptr, copy_trans, num_trans, nullptr);
 	}
 	delete [] trans;
     }
@@ -712,7 +712,7 @@ bool TQPNGImageWriter::writeImage(const TQImage& image, int quality_in, int off_
     int bit_depth;
     int color_type;
     png_get_IHDR(png_ptr, info_ptr, &width, &height, &bit_depth, &color_type,
-	0, 0, 0);
+	nullptr, nullptr, nullptr);
 
     uchar** jt = image.jumpTable();
     row_pointers=new png_bytep[height];
@@ -1016,7 +1016,7 @@ class TQPNGFormatType : public TQImageFormatType
 TQImageFormat* TQPNGFormatType::decoderFor(
     const uchar* buffer, int length)
 {
-    if (length < 8) return 0;
+    if (length < 8) return nullptr;
     if (buffer[0]==137
      && buffer[1]=='P'
      && buffer[2]=='N'
@@ -1026,7 +1026,7 @@ TQImageFormat* TQPNGFormatType::decoderFor(
      && buffer[6]==26
      && buffer[7]==10)
 	return new TQPNGFormat;
-    return 0;
+    return nullptr;
 }
 
 const char* TQPNGFormatType::formatName() const
@@ -1086,8 +1086,8 @@ TQPNGFormat::TQPNGFormat()
     first_frame = 1;
     base_offx = 0;
     base_offy = 0;
-    png_ptr = 0;
-    info_ptr = 0;
+    png_ptr = nullptr;
+    info_ptr = nullptr;
 }
 
 
@@ -1097,7 +1097,7 @@ TQPNGFormat::TQPNGFormat()
 TQPNGFormat::~TQPNGFormat()
 {
     if ( png_ptr )
-        png_destroy_read_struct(&png_ptr, &info_ptr, 0);
+        png_destroy_read_struct(&png_ptr, &info_ptr, nullptr);
 }
 
 
@@ -1113,20 +1113,20 @@ int TQPNGFormat::decode(TQImage& img, TQImageConsumer* cons,
     image = &img;
 
     if ( state != Inside ) {
-	png_ptr = png_create_read_struct(PNG_LIBPNG_VER_STRING, 0, 0, 0);
+	png_ptr = png_create_read_struct(PNG_LIBPNG_VER_STRING, nullptr, nullptr, nullptr);
 	if (!png_ptr) {
-	    info_ptr = 0;
-	    image = 0;
+	    info_ptr = nullptr;
+	    image = nullptr;
 		return -1;
 	}
 
-	png_set_error_fn(png_ptr, 0, 0, tqt_png_warning);
+	png_set_error_fn(png_ptr, nullptr, nullptr, tqt_png_warning);
 	png_set_compression_level(png_ptr, 9);
 
 	info_ptr = png_create_info_struct(png_ptr);
 	if (!info_ptr) {
-	    png_destroy_read_struct(&png_ptr, &info_ptr, 0);
-	    image = 0;
+	    png_destroy_read_struct(&png_ptr, &info_ptr, nullptr);
+	    image = nullptr;
 	    return -1;
 	}
 
@@ -1135,8 +1135,8 @@ int TQPNGFormat::decode(TQImage& img, TQImageConsumer* cons,
 #else /* LIBPNG 1.5 */
 	if (setjmp((png_ptr)->jmpbuf)) {
 #endif /* LIBPNG 1.5 */
-	    png_destroy_read_struct(&png_ptr, &info_ptr, 0);
-	    image = 0;
+	    png_destroy_read_struct(&png_ptr, &info_ptr, nullptr);
+	    image = nullptr;
 	    return -1;
 	}
 
@@ -1166,8 +1166,8 @@ int TQPNGFormat::decode(TQImage& img, TQImageConsumer* cons,
 #else /* LIBPNG 1.5 */
     if (setjmp(png_ptr->jmpbuf)) {
 #endif /* LIBPNG 1.5 */
-	png_destroy_read_struct(&png_ptr, &info_ptr, 0);
-	image = 0;
+	png_destroy_read_struct(&png_ptr, &info_ptr, nullptr);
+	image = nullptr;
 	state = MovieStart;
 	return -1;
     }
@@ -1179,10 +1179,10 @@ int TQPNGFormat::decode(TQImage& img, TQImageConsumer* cons,
 
     if ( state != Inside ) {
 	if ( png_ptr )
-	    png_destroy_read_struct(&png_ptr, &info_ptr, 0);
+	    png_destroy_read_struct(&png_ptr, &info_ptr, nullptr);
     }
 
-    image = 0;
+    image = nullptr;
     return l;
 }
 
@@ -1217,7 +1217,7 @@ void TQPNGFormat::end(png_structp png, png_infop info)
     int num_text=0;
     png_get_text(png,info,&text_ptr,&num_text);
     while (num_text--) {
-	image->setText(text_ptr->key,0,text_ptr->text);
+	image->setText(text_ptr->key,nullptr,text_ptr->text);
 	text_ptr++;
     }
 #endif
@@ -1313,7 +1313,7 @@ int TQPNGFormat::user_chunk(png_structp png,
 #endif
 
 
-static TQPNGFormatType* globalPngFormatTypeObject = 0;
+static TQPNGFormatType* globalPngFormatTypeObject = nullptr;
 
 #endif // TQT_NO_ASYNC_IMAGE_IO
 
@@ -1323,7 +1323,7 @@ void qCleanupPngIO()
 #ifndef TQT_NO_ASYNC_IMAGE_IO
     if ( globalPngFormatTypeObject ) {
 	delete globalPngFormatTypeObject;
-	globalPngFormatTypeObject = 0;
+	globalPngFormatTypeObject = nullptr;
     }
 #endif
     done = false;
@@ -1333,7 +1333,7 @@ void qInitPngIO()
 {
     if ( !done ) {
 	done = true;
-	TQImageIO::defineIOHandler( "PNG", "^.PNG\r", 0, read_png_image,
+	TQImageIO::defineIOHandler( "PNG", "^.PNG\r", nullptr, read_png_image,
 				   write_png_image);
 #ifndef TQT_NO_ASYNC_IMAGE_IO
 	globalPngFormatTypeObject = new TQPNGFormatType;
@@ -1344,8 +1344,8 @@ void qInitPngIO()
 
 void tqt_zlib_compression_hack()
 {
-    compress(0,0,0,0);
-    uncompress(0,0,0,0);
+    compress(nullptr,nullptr,nullptr,0);
+    uncompress(nullptr,nullptr,nullptr,0);
 }
 
 #endif // TQT_NO_IMAGEIO_PNG
