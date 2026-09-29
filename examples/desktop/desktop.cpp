@@ -188,7 +188,7 @@ void drawShadeText( TQPainter *p, int x, int y, const char *text,
 class DesktopWidget : public TQWidget, private TQDropSite
 {
 public:
-    DesktopWidget( const char *s, TQWidget *parent=0, const char *name=0 );
+    DesktopWidget( const char *s, TQWidget *parent=nullptr, const char *name=nullptr );
    ~DesktopWidget();
     void paintEvent( TQPaintEvent * );
 
@@ -226,7 +226,7 @@ DesktopWidget::DesktopWidget( const char *s, TQWidget *parent, const char *name 
 	TQDropSite(this)
 {
     text = s;
-    pm	 = 0;
+    pm	 = nullptr;
 }
 
 DesktopWidget::~DesktopWidget()

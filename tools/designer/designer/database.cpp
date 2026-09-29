@@ -51,9 +51,9 @@
 
 DatabaseSupport::DatabaseSupport()
 {
-    con = 0;
-    frm = 0;
-    parent = 0;
+    con = nullptr;
+    frm = nullptr;
+    parent = nullptr;
 }
 
 void DatabaseSupport::initPreview( const TQString &connection, const TQString &table, TQObject *o,

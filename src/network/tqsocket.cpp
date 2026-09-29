@@ -146,11 +146,11 @@ TQPtrList<TQSocket> TQSocketPrivate::sn_read_alreadyCalled;
 
 TQSocketPrivate::TQSocketPrivate()
     : state(TQSocket::Idle), host(TQString::fromLatin1("")), port(0),
-      socket(0), rsn(0), wsn(0), readBufferSize(0), wsize(0), windex(0)
+      socket(nullptr), rsn(nullptr), wsn(nullptr), readBufferSize(0), wsize(0), windex(0)
 {
 #ifndef TQT_NO_DNS
-    dns4 = 0;
-    dns6 = 0;
+    dns4 = nullptr;
+    dns6 = nullptr;
 #endif
     wba.setAutoDelete( true );
 }
@@ -171,9 +171,9 @@ void TQSocketPrivate::closeSocket()
     // before the socket does, otherwise libc or the kernel will
     // become unhappy.
     delete rsn;
-    rsn = 0;
+    rsn = nullptr;
     delete wsn;
-    wsn = 0;
+    wsn = nullptr;
     if ( socket )
 	socket->close();
 }
@@ -306,7 +306,7 @@ TQSocket::TQSocket( TQObject *parent, const char *name )
     : TQObject( parent, name )
 {
     d = new TQSocketPrivate;
-    setSocketDevice( 0 );
+    setSocketDevice( nullptr );
     setFlags( IO_Direct );
     resetStatus();
 }
@@ -325,7 +325,7 @@ TQSocket::~TQSocket()
 #endif
     if ( state() != Idle )
 	close();
-    Q_ASSERT( d != 0 );
+    Q_ASSERT( d );
     delete d;
 }
 
@@ -457,7 +457,7 @@ void TQSocket::tryConnecting()
 		    name(), d->host.ascii(), d->port, d->l4.count() );
 #endif
 	    delete d->dns4;
-	    d->dns4 = 0;
+	    d->dns4 = nullptr;
 	}
     }
 
@@ -470,7 +470,7 @@ void TQSocket::tryConnecting()
 		    name(), d->host.ascii(), d->port, d->l6.count() );
 #endif
 	    delete d->dns6;
-	    d->dns6 = 0;
+	    d->dns6 = nullptr;
 	}
     }
 
@@ -521,11 +521,11 @@ void TQSocket::tryConnecting()
 			name(), d->socket->peerAddress().toString().ascii() );
 #endif
 		delete d->wsn;
-		d->wsn = 0;
+		d->wsn = nullptr;
 		delete d->rsn;
-		d->rsn = 0;
+		d->rsn = nullptr;
 		delete d->socket;
-		d->socket = 0;
+		d->socket = nullptr;
 
                 if(d->addresses.isEmpty()) {
                     emit error( ErrConnectionRefused );
@@ -533,10 +533,10 @@ void TQSocket::tryConnecting()
                 }
             }
 	    // if the host has more addresses, try another some.
-	    if ( d->socket == 0 && !d->addresses.isEmpty() ) {
+	    if ( !d->socket && !d->addresses.isEmpty() ) {
 		d->addr = *d->addresses.begin();
 		d->addresses.remove( d->addresses.begin() );
-		d->setSocketDevice( this, 0 );
+		d->setSocketDevice( this, nullptr );
 		stuck = true;
 #if defined(TQSOCKET_DEBUG)
 		tqDebug( "TQSocket (%s)::tryConnecting: Trying IP address %s",
@@ -860,7 +860,7 @@ bool TQSocket::at( Offset index )
 {
     if ( index > d->rba.size() )
 	return false;
-    d->rba.consumeBytes( (TQ_ULONG)index, 0 );			// throw away data 0..index-1
+    d->rba.consumeBytes( (TQ_ULONG)index, nullptr );			// throw away data 0..index-1
     // After we read data from our internal buffer, if we use the
     // setReadBufferSize() to limit our buffer, we might now be able to
     // read more data in our buffer. So enable the read socket notifier,
@@ -880,7 +880,7 @@ bool TQSocket::at( Offset index )
 
 bool TQSocket::atEnd() const
 {
-    if ( d->socket == 0 )
+    if ( !d->socket )
 	return true;
     TQSocket * that = (TQSocket *)this;
     if ( that->d->socket->bytesAvailable() )	// a little slow, perhaps...
@@ -901,7 +901,7 @@ bool TQSocket::atEnd() const
 
 TQ_ULONG TQSocket::bytesAvailable() const
 {
-    if ( d->socket == 0 )
+    if ( !d->socket )
 	return 0;
     TQSocket * that = (TQSocket *)this;
     if ( that->d->socket->bytesAvailable() ) // a little slow, perhaps...
@@ -931,7 +931,7 @@ TQ_ULONG TQSocket::bytesAvailable() const
 
 TQ_ULONG TQSocket::waitForMore( int msecs, bool *timeout ) const
 {
-    if ( d->socket == 0 )
+    if ( !d->socket )
 	return 0;
     TQSocket * that = (TQSocket *)this;
     if ( that->d->socket->waitForMore( msecs, timeout ) > 0 )
@@ -944,7 +944,7 @@ TQ_ULONG TQSocket::waitForMore( int msecs, bool *timeout ) const
 
 TQ_ULONG TQSocket::waitForMore( int msecs ) const
 {
-    return waitForMore( msecs, 0 );
+    return waitForMore( msecs, nullptr );
 }
 
 /*!
@@ -979,7 +979,7 @@ void TQSocket::clearPendingData()
 
 TQ_LONG TQSocket::readBlock( char *data, TQ_ULONG maxlen )
 {
-    if ( data == 0 && maxlen != 0 ) {
+    if ( !data && maxlen != 0 ) {
 #if defined(QT_CHECK_NULL)
 	tqWarning( "TQSocket::readBlock: Null pointer error" );
 #endif
@@ -1018,7 +1018,7 @@ TQ_LONG TQSocket::readBlock( char *data, TQ_ULONG maxlen )
 TQ_LONG TQSocket::writeBlock( const char *data, TQ_ULONG len )
 {
 #if defined(QT_CHECK_NULL)
-    if ( data == 0 && len != 0 ) {
+    if ( !data && len != 0 ) {
 	tqWarning( "TQSocket::writeBlock: Null pointer error" );
     }
 #endif
@@ -1147,10 +1147,10 @@ int TQSocket::ungetch( int ch )
 
 bool TQSocket::canReadLine() const
 {
-    if ( ((TQSocket*)this)->d->rba.scanNewline( 0 ) )
+    if ( ((TQSocket*)this)->d->rba.scanNewline( nullptr ) )
 	return true;
     return ( bytesAvailable() > 0 &&
-	     ((TQSocket*)this)->d->rba.scanNewline( 0 ) );
+	     ((TQSocket*)this)->d->rba.scanNewline( nullptr ) );
 }
 
 /*!
@@ -1216,7 +1216,7 @@ void TQSocket::sn_read( bool force )
     char buf[4096];
     TQ_LONG nbytes = d->socket->bytesAvailable();
     TQ_LONG nread;
-    TQByteArray *a = 0;
+    TQByteArray *a = nullptr;
 
     if ( state() == Connecting ) {
 	if ( nbytes > 0 ) {
@@ -1279,7 +1279,7 @@ void TQSocket::sn_read( bool force )
 	    a = new TQByteArray( nbytes );
 	    nread = d->socket->readBlock( a->data(), maxToRead ? TQMIN(nbytes,maxToRead) : nbytes );
 	} else {
-	    a = 0;
+	    a = nullptr;
 	    nread = d->socket->readBlock( buf, maxToRead ? TQMIN((TQ_LONG)sizeof(buf),maxToRead) : sizeof(buf) );
 	    if ( nread > 0 ) {
 		// ##### could setRawData
@@ -1376,7 +1376,7 @@ void TQSocket::tryConnection()
 
 int TQSocket::socket() const
 {
-    if ( d->socket == 0 )
+    if ( !d->socket )
 	return -1;
     return d->socket->socket();
 }
@@ -1432,9 +1432,9 @@ void TQSocket::setSocketIntern( int socket )
     d->port = 0;
 #ifndef TQT_NO_DNS
     delete d->dns4;
-    d->dns4 = 0;
+    d->dns4 = nullptr;
     delete d->dns6;
-    d->dns6 = 0;
+    d->dns6 = nullptr;
 #endif
 }
 
@@ -1445,7 +1445,7 @@ void TQSocket::setSocketIntern( int socket )
 
 TQ_UINT16 TQSocket::port() const
 {
-    if ( d->socket == 0 )
+    if ( !d->socket )
 	return 0;
     return d->socket->port();
 }
@@ -1462,7 +1462,7 @@ TQ_UINT16 TQSocket::port() const
 
 TQ_UINT16 TQSocket::peerPort() const
 {
-    if ( d->socket == 0 )
+    if ( !d->socket )
 	return 0;
     return d->socket->peerPort();
 }
@@ -1476,7 +1476,7 @@ TQ_UINT16 TQSocket::peerPort() const
 
 TQHostAddress TQSocket::address() const
 {
-    if ( d->socket == 0 ) {
+    if ( !d->socket ) {
 	TQHostAddress tmp;
 	return tmp;
     }
@@ -1491,7 +1491,7 @@ TQHostAddress TQSocket::address() const
 
 TQHostAddress TQSocket::peerAddress() const
 {
-    if ( d->socket == 0 ) {
+    if ( !d->socket ) {
 	TQHostAddress tmp;
 	return tmp;
     }

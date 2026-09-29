@@ -58,7 +58,7 @@ public:
     int numScreens() const;
     int primaryScreen() const;
 
-    int screenNumber( TQWidget *widget = 0 ) const; // ### 4.0: const TQWidget*
+    int screenNumber( TQWidget *widget = nullptr ) const; // ### 4.0: const TQWidget*
     int screenNumber( const TQPoint & ) const;
 
     TQWidget *screen( int screen = -1 );

@@ -47,7 +47,7 @@ template<class Type>
 class TQCleanupHandler
 {
 public:
-    TQCleanupHandler() : cleanupObjects( 0 ) {}
+    TQCleanupHandler() : cleanupObjects( nullptr ) {}
     ~TQCleanupHandler() { clear(); }
 
     Type* add( Type **object ) {
@@ -75,11 +75,11 @@ public:
 	Type **object;
 	while ( ( object = it.current() ) ) {
 	    delete *object;
-	    *object = 0;
+	    *object = nullptr;
 	    cleanupObjects->remove( object );
 	}
 	delete cleanupObjects;
-	cleanupObjects = 0;
+	cleanupObjects = nullptr;
     }
 
 private:
@@ -90,18 +90,18 @@ template<class Type>
 class TQSingleCleanupHandler
 {
 public:
-    TQSingleCleanupHandler() : object( 0 ) {}
+    TQSingleCleanupHandler() : object( nullptr ) {}
     ~TQSingleCleanupHandler() {
 	if ( object ) {
 	    delete *object;
-	    *object = 0;
+	    *object = nullptr;
 	}
     }
     Type* set( Type **o ) {
 	object = o;
 	return *object;
     }
-    void reset() { object = 0; }
+    void reset() { object = nullptr; }
 private:
     Type **object;
 };
@@ -110,12 +110,12 @@ template<class Type>
 class TQSharedCleanupHandler
 {
 public:
-    TQSharedCleanupHandler() : object( 0 ) {}
+    TQSharedCleanupHandler() : object( nullptr ) {}
     ~TQSharedCleanupHandler() {
 	if ( object ) {
 	    if ( (*object)->deref() )
 		delete *object;
-	    *object = 0;
+	    *object = nullptr;
 	}
     }
     Type* set( Type **o ) {

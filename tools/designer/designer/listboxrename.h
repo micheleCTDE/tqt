@@ -43,7 +43,7 @@ class ListBoxRename : public TQObject
 {
     TQ_OBJECT
 public:
-    ListBoxRename( TQListBox * eventSource, const char * name = 0 );
+    ListBoxRename( TQListBox * eventSource, const char * name = nullptr );
     bool eventFilter( TQObject *, TQEvent * event );
 
 signals:

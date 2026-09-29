@@ -60,7 +60,7 @@ class TQ_EXPORT TQInputDialog : public TQDialog
 private:
     enum Type { LineEdit, SpinBox, ComboBox, EditableComboBox };
 
-    TQInputDialog( const TQString &label, TQWidget* parent=0, const char* name=0,
+    TQInputDialog( const TQString &label, TQWidget* parent=nullptr, const char* name=nullptr,
 		 bool modal = true, Type type = LineEdit ); //### 4.0: widget flag!
     ~TQInputDialog();
 
@@ -75,16 +75,16 @@ private:
 public:
     //### 4.0: widget flag!
     static TQString getText( const TQString &caption, const TQString &label, TQLineEdit::EchoMode echo = TQLineEdit::Normal,
-			    const TQString &text = TQString::null, bool *ok = 0, TQWidget *parent = 0, const char *name = 0 );
+			    const TQString &text = TQString::null, bool *ok = nullptr, TQWidget *parent = nullptr, const char *name = nullptr );
     static int getInteger( const TQString &caption, const TQString &label, int value = 0, int minValue = -2147483647,
 			   int maxValue = 2147483647,
-			   int step = 1, bool *ok = 0, TQWidget *parent = 0, const char *name = 0 );
+			   int step = 1, bool *ok = nullptr, TQWidget *parent = nullptr, const char *name = nullptr );
     static double getDouble( const TQString &caption, const TQString &label, double value = 0,
 			     double minValue = -2147483647, double maxValue = 2147483647,
-			     int decimals = 1, bool *ok = 0, TQWidget *parent = 0, const char *name = 0 );
+			     int decimals = 1, bool *ok = nullptr, TQWidget *parent = nullptr, const char *name = nullptr );
     static TQString getItem( const TQString &caption, const TQString &label, const TQStringList &list,
 			    int current = 0, bool editable = true,
-			    bool *ok = 0, TQWidget *parent = 0, const char *name = 0 );
+			    bool *ok = nullptr, TQWidget *parent = nullptr, const char *name = nullptr );
 
 private slots:
     void textChanged( const TQString &s );

@@ -125,7 +125,7 @@ public:
 
 TQUrlInfo::TQUrlInfo()
 {
-    d = 0;
+    d = nullptr;
 }
 
 /*!
@@ -155,7 +155,7 @@ TQUrlInfo::TQUrlInfo( const TQUrlOperator &path, const TQString &file )
 	d = new TQUrlInfoPrivate;
 	*d = *inf.d;
     } else {
-	d = 0;
+	d = nullptr;
     }
 }
 
@@ -169,7 +169,7 @@ TQUrlInfo::TQUrlInfo( const TQUrlInfo &ui )
 	d = new TQUrlInfoPrivate;
 	*d = *ui.d;
     } else {
-	d = 0;
+	d = nullptr;
     }
 }
 
@@ -460,7 +460,7 @@ TQUrlInfo &TQUrlInfo::operator=( const TQUrlInfo &ui )
 	*d = *ui.d;
     } else {
 	delete d;
-	d = 0;
+	d = nullptr;
     }
     return *this;
 }
@@ -702,7 +702,7 @@ bool TQUrlInfo::equal( const TQUrlInfo &i1, const TQUrlInfo &i2,
 bool TQUrlInfo::operator==( const TQUrlInfo &i ) const
 {
     if ( !d )
-	return i.d == 0;
+	return !i.d;
     if ( !i.d )
 	return false;
 
@@ -733,7 +733,7 @@ bool TQUrlInfo::operator==( const TQUrlInfo &i ) const
 */
 bool TQUrlInfo::isValid() const
 {
-    return d != 0;
+    return d;
 }
 
 #endif // TQT_NO_NETWORKPROTOCOL

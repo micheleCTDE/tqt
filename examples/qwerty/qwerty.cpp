@@ -23,7 +23,7 @@
 
 const bool no_writing = false;
 
-static TQPtrList<TQTextCodec> *codecList = 0;
+static TQPtrList<TQTextCodec> *codecList = nullptr;
 
 enum { Uni = 0, MBug = 1, Lat1 = 2, Local = 3, Guess = 4, Codec = 5 };
 
@@ -229,7 +229,7 @@ void Editor::addEncoding()
 	    if (TQTextCodec::loadCharmap(&f)) {
 		rebuildCodecList();
 	    } else {
-		TQMessageBox::warning(0,"Charmap error",
+		TQMessageBox::warning(nullptr,"Charmap error",
 		    "The file did not contain a valid charmap.\n\n"
 		    "A charmap file should look like this:\n"
 		       "  <code_set_name> thename\n"

@@ -58,7 +58,7 @@ public:
     TQBitmap( const TQSize &, const uchar *bits, bool isXbitmap=false );
     TQBitmap( const TQBitmap & );
 #ifndef TQT_NO_IMAGEIO
-    TQBitmap( const TQString &fileName, const char *format=0 );
+    TQBitmap( const TQString &fileName, const char *format=nullptr );
 #endif
     TQBitmap &operator=( const TQBitmap & );
     TQBitmap &operator=( const TQPixmap & );

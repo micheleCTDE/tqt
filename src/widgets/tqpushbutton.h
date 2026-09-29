@@ -64,10 +64,10 @@ class TQ_EXPORT TQPushButton : public TQButton
     TQ_OVERRIDE( bool autoMask DESIGNABLE true SCRIPTABLE true )
 
 public:
-    TQPushButton( TQWidget *parent, const char* name=0 );
-    TQPushButton( const TQString &text, TQWidget *parent, const char* name=0 );
+    TQPushButton( TQWidget *parent, const char* name=nullptr );
+    TQPushButton( const TQString &text, TQWidget *parent, const char* name=nullptr );
 #ifndef TQT_NO_ICONSET
-    TQPushButton( const TQIconSet& icon, const TQString &text, TQWidget *parent, const char* name=0 );
+    TQPushButton( const TQIconSet& icon, const TQString &text, TQWidget *parent, const char* name=nullptr );
 #endif
     ~TQPushButton();
 

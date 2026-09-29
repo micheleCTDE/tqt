@@ -68,7 +68,7 @@ TQInputContext *TQNoneInputContextPlugin::create( const TQString &key )
 
     bool isIMSwitcher = key.startsWith( "imsw-" );
     if ( ! isIMSwitcher )
-	return 0;
+	return nullptr;
 
     if ( getenv( "TQT_IM_MODULE" ) ) {
         actuallySpecifiedKey = getenv( "TQT_IM_MODULE" );
@@ -77,7 +77,7 @@ TQInputContext *TQNoneInputContextPlugin::create( const TQString &key )
         actuallySpecifiedKey = settings.readEntry( "/qt/DefaultInputMethod", "xim" );
     }
 
-    return TQInputContextFactory::create( actuallySpecifiedKey, 0 );
+    return TQInputContextFactory::create( actuallySpecifiedKey, nullptr );
 }
 
 TQStringList TQNoneInputContextPlugin::languages( const TQString &key )

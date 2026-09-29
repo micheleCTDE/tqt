@@ -24,7 +24,7 @@ class Composer : public TQWidget
     TQ_OBJECT
 
 public:
-    Composer( TQWidget *parent = 0 );
+    Composer( TQWidget *parent = nullptr );
 
 private slots:
     void sendMessage();

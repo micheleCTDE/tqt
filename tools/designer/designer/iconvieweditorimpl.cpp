@@ -43,7 +43,7 @@
 #include <tqcheckbox.h>
 
 IconViewEditor::IconViewEditor( TQWidget *parent, TQWidget *editWidget, FormWindow *fw )
-    : IconViewEditorBase( parent, 0, true ), formwindow( fw )
+    : IconViewEditorBase( parent, nullptr, true ), formwindow( fw )
 {
     connect( buttonHelp, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
     iconview = (TQIconView*)editWidget;
@@ -54,7 +54,7 @@ IconViewEditor::IconViewEditor( TQWidget *parent, TQWidget *editWidget, FormWind
     itemChoosePixmap->setEnabled( false );
     itemDeletePixmap->setEnabled( false );
 
-    TQIconViewItem *i = 0;
+    TQIconViewItem *i = nullptr;
     for ( i = iconview->firstItem(); i; i = i->nextItem() ) {
 	(void)new TQIconViewItem( preview, i->text(), *i->pixmap()  );
     }
@@ -124,7 +124,7 @@ void IconViewEditor::cancelClicked()
 
 void IconViewEditor::applyClicked()
 {
-    TQIconViewItem *i = 0;
+    TQIconViewItem *i = nullptr;
     TQValueList<PopulateIconViewCommand::Item> items;
     for ( i = preview->firstItem(); i; i = i->nextItem() ) {
 	PopulateIconViewCommand::Item item;

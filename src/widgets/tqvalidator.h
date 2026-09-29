@@ -54,7 +54,7 @@ class TQ_EXPORT TQValidator : public TQObject
 {
     TQ_OBJECT
 public:
-    TQValidator( TQObject * parent, const char *name = 0 );
+    TQValidator( TQObject * parent, const char *name = nullptr );
     ~TQValidator();
 
     enum State { Invalid, Intermediate, Valid=Intermediate, Acceptable };
@@ -77,9 +77,9 @@ class TQ_EXPORT TQIntValidator : public TQValidator
     TQ_PROPERTY( int top READ top WRITE setTop )
 
 public:
-    TQIntValidator( TQObject * parent, const char *name = 0 );
+    TQIntValidator( TQObject * parent, const char *name = nullptr );
     TQIntValidator( int bottom, int top,
-		   TQObject * parent, const char *name = 0 );
+		   TQObject * parent, const char *name = nullptr );
     ~TQIntValidator();
 
     TQValidator::State validate( TQString &, int & ) const;
@@ -110,9 +110,9 @@ class TQ_EXPORT TQDoubleValidator : public TQValidator
     TQ_PROPERTY( int decimals READ decimals WRITE setDecimals )
 
 public:
-    TQDoubleValidator( TQObject * parent, const char *name = 0 );
+    TQDoubleValidator( TQObject * parent, const char *name = nullptr );
     TQDoubleValidator( double bottom, double top, int decimals,
-		      TQObject * parent, const char *name = 0 );
+		      TQObject * parent, const char *name = nullptr );
     ~TQDoubleValidator();
 
     TQValidator::State validate( TQString &, int & ) const;
@@ -143,9 +143,9 @@ class TQ_EXPORT TQRegExpValidator : public TQValidator
     // TQ_PROPERTY( TQRegExp regExp READ regExp WRITE setRegExp )
 
 public:
-    TQRegExpValidator( TQObject *parent, const char *name = 0 );
+    TQRegExpValidator( TQObject *parent, const char *name = nullptr );
     TQRegExpValidator( const TQRegExp& rx, TQObject *parent,
-		      const char *name = 0 );
+		      const char *name = nullptr );
     ~TQRegExpValidator();
 
     virtual TQValidator::State validate( TQString& input, int& pos ) const;

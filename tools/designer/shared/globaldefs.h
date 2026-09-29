@@ -41,9 +41,9 @@
 #define BOXLAYOUT_DEFAULT_SPACING 6
 
 #ifndef NO_STATIC_COLORS
-static TQColor *backColor1 = 0;
-static TQColor *backColor2 = 0;
-static TQColor *selectedBack = 0;
+static TQColor *backColor1 = nullptr;
+static TQColor *backColor2 = nullptr;
+static TQColor *selectedBack = nullptr;
 
 static void init_colors()
 {

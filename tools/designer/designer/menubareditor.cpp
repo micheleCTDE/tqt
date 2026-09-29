@@ -52,8 +52,8 @@ class MenuBarEditorItemPtrDrag : public TQStoredDrag
 {
 public:
     MenuBarEditorItemPtrDrag( MenuBarEditorItem * item,
-			      TQWidget * parent = 0,
-			      const char * name = 0 );
+			      TQWidget * parent = nullptr,
+			      const char * name = nullptr );
     ~MenuBarEditorItemPtrDrag() {};
     static bool canDecode( TQDragMoveEvent * e );
     static bool decode( TQDropEvent * e, MenuBarEditorItem ** i );
@@ -97,7 +97,7 @@ bool MenuBarEditorItemPtrDrag::decode( TQDropEvent * e, MenuBarEditorItem ** i )
 MenuBarEditorItem::MenuBarEditorItem( MenuBarEditor * bar, TQObject * parent, const char * name )
     : TQObject( parent, name ),
       menuBar( bar ),
-      popupMenu( 0 ),
+      popupMenu( nullptr ),
       visible( true ),
       separator( false ),
       removable( false )
@@ -119,7 +119,7 @@ MenuBarEditorItem::MenuBarEditorItem( TQActionGroup * actionGroup, MenuBarEditor
 				      TQObject * parent, const char * name )
     : TQObject( parent, name ),
       menuBar( bar ),
-      popupMenu( 0 ),
+      popupMenu( nullptr ),
       visible( true ),
       separator( false ),
       removable( true )
@@ -132,7 +132,7 @@ MenuBarEditorItem::MenuBarEditorItem( TQActionGroup * actionGroup, MenuBarEditor
 MenuBarEditorItem::MenuBarEditorItem( MenuBarEditorItem * item, TQObject * parent, const char * name )
     : TQObject( parent, name ),
       menuBar( item->menuBar ),
-      popupMenu( 0 ),
+      popupMenu( nullptr ),
       text( item->text ),
       visible( item->visible ),
       separator( item->separator ),
@@ -144,12 +144,12 @@ MenuBarEditorItem::MenuBarEditorItem( MenuBarEditorItem * item, TQObject * paren
 // MenuBarEditor --------------------------------------------------------
 
 int MenuBarEditor::clipboardOperation = 0;
-MenuBarEditorItem * MenuBarEditor::clipboardItem = 0;
+MenuBarEditorItem * MenuBarEditor::clipboardItem = nullptr;
 
 MenuBarEditor::MenuBarEditor( FormWindow * fw, TQWidget * parent, const char * name )
     : TQMenuBar( parent, name ),
       formWnd( fw ),
-      draggedItem( 0 ),
+      draggedItem( nullptr ),
       currentIndex( 0 ),
       itemHeight( 0 ),
       separatorWidth( 32 ),
@@ -379,7 +379,7 @@ void MenuBarEditor::cut( int index )
 
     if ( clipboardItem == &addItem || clipboardItem == &addSeparator ) {
 	clipboardOperation = None;
-	clipboardItem = 0;
+	clipboardItem = nullptr;
 	return; // do nothing
     }
 
@@ -398,7 +398,7 @@ void MenuBarEditor::copy( int index )
 
     if ( clipboardItem == &addItem || clipboardItem == &addSeparator ) {
 	clipboardOperation = None;
-	clipboardItem = 0;
+	clipboardItem = nullptr;
     }
 }
 
@@ -429,7 +429,7 @@ void MenuBarEditor::showLineEdit( int index )
     if ( index == -1 )
 	index = currentIndex;
 
-    MenuBarEditorItem * i = 0;
+    MenuBarEditorItem * i = nullptr;
 
     if ( (uint) index >= itemList.count() )
 	i = &addItem;
@@ -661,7 +661,7 @@ void MenuBarEditor::mouseMoveEvent( TQMouseEvent * e )
 		} else {
 		    hideItem();
 		    draggedItem->setVisible( true );
-		    draggedItem = 0;
+		    draggedItem = nullptr;
 		    showItem();
 		}
 	    } else if ( dropConfirmed ) { // item was dropped
@@ -707,10 +707,10 @@ void MenuBarEditor::dragMoveEvent( TQDragMoveEvent * e )
 
 void MenuBarEditor::dropEvent( TQDropEvent * e )
 {
-    MenuBarEditorItem * i = 0;
+    MenuBarEditorItem * i = nullptr;
 
     if ( MenuBarEditorItemPtrDrag::decode( e, &i ) ) {
-	draggedItem = 0;
+	draggedItem = nullptr;
 	hideItem();
 	dropInPlace( i, e->pos() );
 	e->accept();
@@ -1008,7 +1008,7 @@ void MenuBarEditor::dropInPlace( MenuBarEditorItem * i, const TQPoint & pos )
     }
 
     hideItem();
-    Command * cmd = 0;
+    Command * cmd = nullptr;
     int iidx = itemList.findRef( i );
     if ( iidx != -1 ) { // internal dnd
 	cmd = new MoveMenuCommand( "Item Dragged", formWnd, this, iidx, idx );
@@ -1099,7 +1099,7 @@ void MenuBarEditor::enterEditMode()
 
 void MenuBarEditor::leaveEditMode()
 {
-    MenuBarEditorItem * i = 0;
+    MenuBarEditorItem * i = nullptr;
     if ( currentIndex >= (int)itemList.count() ) {
 	i = createItem();
 	// do not put rename on cmd stack

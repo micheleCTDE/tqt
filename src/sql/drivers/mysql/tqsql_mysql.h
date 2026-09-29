@@ -90,8 +90,8 @@ class TQ_EXPORT_SQLDRIVER_MYSQL TQMYSQLDriver : public TQSqlDriver
 {
     friend class TQMYSQLResult;
 public:
-    TQMYSQLDriver( TQObject * parent=0, const char * name=0 );
-    TQMYSQLDriver( MYSQL * con, TQObject * parent=0, const char * name=0 );
+    TQMYSQLDriver( TQObject * parent=nullptr, const char * name=nullptr );
+    TQMYSQLDriver( MYSQL * con, TQObject * parent=nullptr, const char * name=nullptr );
     ~TQMYSQLDriver();
     bool		hasFeature( DriverFeature f ) const;
     bool		open( const TQString & db,

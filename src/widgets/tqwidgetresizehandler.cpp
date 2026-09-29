@@ -96,7 +96,7 @@ static TQWidget *childOf( TQWidget *w, TQWidget *child )
 	    break;
 	child = child->parentWidget();
     }
-    return 0;
+    return nullptr;
 }
 
 bool TQWidgetResizeHandler::eventFilter( TQObject *o, TQEvent *ee )

@@ -84,8 +84,8 @@ void ConfigToolboxDialog::addTool()
     TQListView *src = listViewTools;
 
     bool addKids = false;
-    TQListViewItem *nextSibling = 0;
-    TQListViewItem *nextParent = 0;
+    TQListViewItem *nextSibling = nullptr;
+    TQListViewItem *nextParent = nullptr;
     TQListViewItemIterator it = src->firstChild();
     for ( ; *it; it++ ) {
 	// Hit the nextSibling, turn of child processing
@@ -138,7 +138,7 @@ void ConfigToolboxDialog::removeTool()
 
 void ConfigToolboxDialog::moveToolUp()
 {
-    TQListViewItem *next = 0;
+    TQListViewItem *next = nullptr;
     TQListViewItem *item = listViewCommon->firstChild();
     for ( int i = 0; i < listViewCommon->childCount(); ++i ) {
 	next = item->itemBelow();
@@ -152,7 +152,7 @@ void ConfigToolboxDialog::moveToolUp()
 void ConfigToolboxDialog::moveToolDown()
 {
     int count = listViewCommon->childCount();
-    TQListViewItem *next = 0;
+    TQListViewItem *next = nullptr;
     TQListViewItem *item = listViewCommon->lastItem();
     for ( int i = 0; i < count; ++i ) {
 	next = item->itemAbove();
@@ -209,7 +209,7 @@ void ConfigToolboxDialog::ok()
     MainWindow::self->commonWidgetsPage.clear();
     TQListViewItem *item = listViewCommon->firstChild();
     for ( int j = 0; j < listViewCommon->childCount(); item = item->itemBelow(), ++j ) {
-        TQAction *a = 0;
+        TQAction *a = nullptr;
 	for ( a = MainWindow::self->toolActions.last();
 	    a;
 	    a = MainWindow::self->toolActions.prev() ) {

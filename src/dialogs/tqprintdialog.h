@@ -55,10 +55,10 @@ class TQ_EXPORT TQPrintDialog : public TQDialog
 {
     TQ_OBJECT
 public:
-    TQPrintDialog( TQPrinter *, TQWidget* parent=0, const char* name=0 );
+    TQPrintDialog( TQPrinter *, TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQPrintDialog();
 
-    static bool getPrinterSetup( TQPrinter *, TQWidget* = 0 );
+    static bool getPrinterSetup( TQPrinter *, TQWidget* = nullptr );
     static void setGlobalPrintDialog( TQPrintDialog * );
 
     void setPrinter( TQPrinter *, bool = false );

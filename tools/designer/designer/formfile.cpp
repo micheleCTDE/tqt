@@ -68,9 +68,9 @@ static TQString make_func_pretty( const TQString &s )
 }
 
 FormFile::FormFile( const TQString &fn, bool temp, Project *p, const char *name )
-    : filename( fn ), fileNameTemp( temp ), pro( p ), fw( 0 ), ed( 0 ),
-      timeStamp( 0, fn + codeExtension() ), codeEdited( false ), pkg( false ),
-      cm( false ), codeFileStat( None ), timeStampUi(0, fn)
+    : filename( fn ), fileNameTemp( temp ), pro( p ), fw( nullptr ), ed( nullptr ),
+      timeStamp( nullptr, fn + codeExtension() ), codeEdited( false ), pkg( false ),
+      cm( false ), codeFileStat( None ), timeStampUi(nullptr, fn)
 {
     MetaDataBase::addEntry( this );
     fake = qstrcmp( name, "qt_fakewindow" ) == 0;
@@ -86,7 +86,7 @@ FormFile::~FormFile()
 {
     pro->removeFormFile( this );
     if ( formWindow() )
-	formWindow()->setFormFile( 0 );
+	formWindow()->setFormFile( nullptr );
 }
 
 void FormFile::setFormWindow( FormWindow *f )
@@ -94,7 +94,7 @@ void FormFile::setFormWindow( FormWindow *f )
     if ( f == fw )
 	return;
     if ( fw )
-	fw->setFormFile( 0 );
+	fw->setFormFile( nullptr );
     fw = f;
     if ( fw )
 	fw->setFormFile( this );
@@ -280,9 +280,9 @@ bool FormFile::saveAs( bool ignoreModified )
     while ( !saved ) {
 	fn = TQFileDialog::getSaveFileName( f,
 					   tr( "TQt User-Interface Files (*.ui)" ) + ";;" +
-					   tr( "All Files (*)" ), MainWindow::self, 0,
+					   tr( "All Files (*)" ), MainWindow::self, nullptr,
 					   tr( "Save Form '%1' As ...").arg( formName() ),
-					   MainWindow::self ? &MainWindow::self->lastSaveFilter : 0 );
+					   MainWindow::self ? &MainWindow::self->lastSaveFilter : nullptr );
 	if ( fn.isEmpty() )
 	    return false;
 	TQFileInfo fi( fn );
@@ -480,13 +480,13 @@ bool FormFile::setupUihFile( bool askForUih )
 SourceEditor *FormFile::showEditor( bool askForUih )
 {
     if ( !MainWindow::self )
-	return 0;
+	return nullptr;
     showFormWindow();
     if ( !setupUihFile( askForUih ) )
-	return 0;
+	return nullptr;
     SourceEditor *se = MainWindow::self->openSourceEditor();
     if ( !se )
-        return 0;
+        return nullptr;
     se->setActiveWindow();
     se->setFocus();
     return se;
@@ -884,10 +884,10 @@ bool FormFile::checkFileName( bool allowBreak )
 	while ( fn.isEmpty() ) {
 	    fn = TQFileDialog::getSaveFileName( pro->makeAbsolute( fileName() ),
 					       tr( "TQt User-Interface Files (*.ui)" ) + ";;" +
-					       tr( "All Files (*)" ), MainWindow::self, 0,
+					       tr( "All Files (*)" ), MainWindow::self, nullptr,
 					       tr( "Save Form '%1' As ...").
 					       arg( formWindow()->name() ),
-					       MainWindow::self ? &MainWindow::self->lastSaveFilter : 0 );
+					       MainWindow::self ? &MainWindow::self->lastSaveFilter : nullptr );
 	    if ( allowBreak && fn.isEmpty() )
 		return false;
 	}

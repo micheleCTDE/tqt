@@ -76,8 +76,8 @@
 TQTab::TQTab()
     : enabled( true ),
       id ( 0 ),
-      iconset( 0 ),
-      tb( 0 )
+      iconset( nullptr ),
+      tb( nullptr )
 {
 }
 
@@ -89,8 +89,8 @@ TQTab::TQTab( const TQString &text )
     : label( text ),
       enabled( true ),
       id( 0 ),
-      iconset( 0 ),
-      tb( 0 )
+      iconset( nullptr ),
+      tb( nullptr )
 {
 }
 
@@ -103,7 +103,7 @@ TQTab::TQTab( const TQIconSet& icon, const TQString& text )
       enabled( true ),
       id( 0 ),
       iconset( new TQIconSet(icon) ),
-      tb( 0 )
+      tb( nullptr )
 {
 }
 
@@ -165,7 +165,7 @@ TQTab::TQTab( const TQIconSet& icon, const TQString& text )
 TQTab::~TQTab()
 {
     delete iconset;
-    tb = 0;
+    tb = nullptr;
 }
 
 /*!
@@ -335,13 +335,13 @@ private:
 */
 
 TQTabBar::TQTabBar( TQWidget * parent, const char *name )
-    : TQWidget( parent, name, WNoAutoErase | WNoMousePropagation  ), l(nullptr), hoverTab( 0 )
+    : TQWidget( parent, name, WNoAutoErase | WNoMousePropagation  ), l(nullptr), hoverTab( nullptr )
 {
     d = new TQTabPrivate;
-    d->pressed = 0;
+    d->pressed = nullptr;
     d->id = 0;
     d->focus = 0;
-    d->toolTips = 0;
+    d->toolTips = nullptr;
 #ifndef TQT_NO_ACCEL
     d->a = new TQAccel( this, "tab accelerators" );
     connect( d->a, TQ_SIGNAL(activated(int)), this, TQ_SLOT(setCurrentTab(int)) );
@@ -375,11 +375,11 @@ TQTabBar::~TQTabBar()
 	delete d->toolTips;
 #endif
     delete d;
-    d = 0;
+    d = nullptr;
     delete l;
-    l = 0;
+    l = nullptr;
     delete lstatic;
-    lstatic = 0;
+    lstatic = nullptr;
 }
 
 
@@ -461,8 +461,8 @@ void TQTabBar::removeTab( TQTab * t )
     bool updateFocus = t->id == d->focus;
     // remove the TabBar Reference
     if(d->pressed == t)
-	d->pressed = 0;
-    t->setTabBar( 0 );
+	d->pressed = nullptr;
+    t->setTabBar( nullptr );
     l->remove( t );
     lstatic->remove( t );
     layoutTabs();
@@ -552,7 +552,7 @@ TQSize TQTabBar::sizeHint() const
     TQSize sz(0, 0);
     if ( TQTab * t = l->first() ) {
 	TQRect r( t->r );
-	while ( (t = l->next()) != 0 )
+	while ( (t = l->next()) )
 	    r = r.unite( t->r );
 	sz = r.size();
     }
@@ -607,7 +607,7 @@ void TQTabBar::paint( TQPainter * p, TQTab * t, bool selected ) const
 
 	int iw = 0;
 	int ih = 0;
-	if ( t->iconset != 0 ) {
+	if ( t->iconset ) {
 		iw = t->iconset->pixmap( TQIconSet::Small, TQIconSet::Normal ).width() + 4;
 		ih = t->iconset->pixmap( TQIconSet::Small, TQIconSet::Normal ).height();
 	}
@@ -699,10 +699,10 @@ void TQTabBar::paintEvent( TQPaintEvent * e )
     do {
 	TQTab * n = l->next();
 	if ( t && t->r.intersects( e->rect() ) ) {
-	    paint( buffer.painter(), t, n == 0 );
+	    paint( buffer.painter(), t, !n );
 	}
 	t = n;
-    } while ( t != 0 );
+    } while ( t );
 
     if ( d->scrolls && lstatic->first()->r.left() < 0 ) {
 	TQPointArray a;
@@ -740,7 +740,7 @@ void TQTabBar::paintEvent( TQPaintEvent * e )
 
 TQTab * TQTabBar::selectTab( const TQPoint & p ) const
 {
-    TQTab * selected = 0;
+    TQTab * selected = nullptr;
     bool moreThanOne = false;
 
     TQPtrListIterator<TQTab> i( *l );
@@ -756,7 +756,7 @@ TQTab * TQTabBar::selectTab( const TQPoint & p ) const
 	}
     }
 
-    return moreThanOne ? 0 : selected;
+    return moreThanOne ? nullptr : selected;
 }
 
 
@@ -831,8 +831,8 @@ void TQTabBar::mouseReleaseEvent( TQMouseEvent *e )
 	}
 	
 	if (d->pressed) {
-		TQTab *t = selectTab( e->pos() ) == d->pressed ? d->pressed : 0;
-		d->pressed = 0;
+		TQTab *t = selectTab( e->pos() ) == d->pressed ? d->pressed : nullptr;
+		d->pressed = nullptr;
 		if(t && t->enabled && e->type() == style().styleHint( TQStyle::SH_TabBar_SelectMouseType, this )) {
 			setCurrentTab( t );
 		}
@@ -841,12 +841,12 @@ void TQTabBar::mouseReleaseEvent( TQMouseEvent *e )
 
 void TQTabBar::enterEvent( TQEvent * )
 {
-	hoverTab = 0;
+	hoverTab = nullptr;
 }
 
 void TQTabBar::leaveEvent( TQEvent * )
 {
-	hoverTab = 0;
+	hoverTab = nullptr;
 }
 
 /*!
@@ -880,7 +880,7 @@ void TQTabBar::show()
 
 int TQTabBar::currentTab() const
 {
-    const TQTab * t = 0;
+    const TQTab * t = nullptr;
     if (l) {
         t = l->getLast();
     }
@@ -1015,7 +1015,7 @@ TQTab * TQTabBar::tab( int id ) const
 	    if ( t && t->id == id )
 		return t;
     }
-    return 0;
+    return nullptr;
 }
 
 
@@ -1123,7 +1123,7 @@ void TQTabBar::layoutTabs()
     TQSize oldSh(0, 0);
     if ( TQTab * t = l->first() ) {
 	TQRect r( t->r );
-	while ( (t = l->next()) != 0 )
+	while ( (t = l->next()) )
 	    r = r.unite( t->r );
 	oldSh = r.size();
     }
@@ -1150,7 +1150,7 @@ void TQTabBar::layoutTabs()
 	lw += t->label.contains("&&") * fm.width('&');
 	int iw = 0;
 	int ih = 0;
-	if ( t->iconset != 0 ) {
+	if ( t->iconset ) {
 	    iw = t->iconset->pixmap( TQIconSet::Small, TQIconSet::Normal ).width() + 4;
 	    ih = t->iconset->pixmap( TQIconSet::Small, TQIconSet::Normal ).height();
 	}
@@ -1247,8 +1247,8 @@ void TQTabBar::resizeEvent( TQResizeEvent * )
 
 void TQTabBar::scrollTabs()
 {
-    TQTab* left = 0;
-    TQTab* right = 0;
+    TQTab* left = nullptr;
+    TQTab* right = nullptr;
     for ( TQTab* t = lstatic->first(); t; t = lstatic->next() ) {
 	if ( t->r.left() < 0 && t->r.right() > 0 )
 	    left = t;
@@ -1352,7 +1352,7 @@ void TQTabBar::setToolTip( int index, const TQString & tip )
     TQTab * tab = tabAt( index );
     if ( !tab )
 	return;
-    if ( d->toolTips == 0 )
+    if ( !d->toolTips )
 	d->toolTips = new TQTabBarToolTip( this );
     d->toolTips->add( tab, tip );
 #endif

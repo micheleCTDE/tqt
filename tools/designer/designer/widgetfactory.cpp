@@ -106,12 +106,12 @@
 FormWindow *find_formwindow( TQWidget *w )
 {
     if ( !w )
-	return 0;
+	return nullptr;
     for (;;) {
 	if ( ::tqt_cast<FormWindow*>(w) )
 	    return (FormWindow*)w;
 	if ( !w->parentWidget() )
-	    return 0;
+	    return nullptr;
 	w = w->parentWidget();
     }
 }
@@ -125,7 +125,7 @@ void TQLayoutWidget::paintEvent( TQPaintEvent* )
 
 
 TQDesignerTabWidget::TQDesignerTabWidget( TQWidget *parent, const char *name )
-    : TQTabWidget( parent, name ), dropIndicator( 0 ), dragPage( 0 ), mousePressed( false )
+    : TQTabWidget( parent, name ), dropIndicator( nullptr ), dragPage( nullptr ), mousePressed( false )
 {
     tabBar()->setAcceptDrops( true );
     tabBar()->installEventFilter( this );
@@ -368,7 +368,7 @@ int TQDesignerWidgetStack::count() const
 TQWidget* TQDesignerWidgetStack::page( int i ) const
 {
     if ( i < 0 || i >= count() )
-	return 0;
+	return nullptr;
     TQDesignerWidgetStack* that = (TQDesignerWidgetStack*) this;
     return that->pages.at( i );
 }
@@ -482,8 +482,8 @@ void TQDesignerWizard::insertPage( TQWidget *p, const TQString &t, int index )
 	removedPages.remove( p );
 }
 
-TQMap< int, TQMap< TQString, TQVariant> > *defaultProperties = 0;
-TQMap< int, TQStringList > *changedProperties = 0;
+TQMap< int, TQMap< TQString, TQVariant> > *defaultProperties = nullptr;
+TQMap< int, TQStringList > *changedProperties = nullptr;
 
 /*!
   \class WidgetFactory widgetfactory.h
@@ -527,14 +527,14 @@ TQWidget *WidgetFactory::create( int id, TQWidget *parent, const char *name, boo
 {
     TQString n = WidgetDatabase::className( id );
     if ( n.isEmpty() )
-	return 0;
+	return nullptr;
 
     if ( !defaultProperties ) {
 	defaultProperties = new TQMap< int, TQMap< TQString, TQVariant> >();
 	changedProperties = new TQMap< int, TQStringList >();
     }
 
-    TQWidget *w = 0;
+    TQWidget *w = nullptr;
     TQString str = WidgetDatabase::createWidgetName( id );
     const char *s = str.latin1();
     w = createWidget( n, parent, name ? name : s, init, r, orient );
@@ -543,7 +543,7 @@ TQWidget *WidgetFactory::create( int id, TQWidget *parent, const char *name, boo
     if ( !w && WidgetDatabase::isCustomWidget( id ) )
 	w = createCustomWidget( parent, name ? name : s, MetaDataBase::customWidget( id ) );
     if ( !w )
-	return 0;
+	return nullptr;
     MetaDataBase::addEntry( w );
 
     if ( !defaultProperties->contains( id ) )
@@ -588,7 +588,7 @@ TQLayout *WidgetFactory::createLayout( TQWidget *widget, TQLayout *layout, Layou
 
     MetaDataBase::addEntry( widget );
 
-    TQLayout *l = 0;
+    TQLayout *l = nullptr;
     int align = 0;
     if ( !layout && ::tqt_cast<TQGroupBox*>(widget) ) {
 	TQGroupBox *gb = (TQGroupBox*)widget;
@@ -607,7 +607,7 @@ TQLayout *WidgetFactory::createLayout( TQWidget *widget, TQLayout *layout, Layou
 	    l = new TQDesignerGridLayout( layout );
 	    break;
 	default:
-	    return 0;
+	    return nullptr;
 	}
 	align = TQt::AlignTop;
 	MetaDataBase::setMargin( gb, metamargin );
@@ -625,7 +625,7 @@ TQLayout *WidgetFactory::createLayout( TQWidget *widget, TQLayout *layout, Layou
 		l = new TQDesignerGridLayout( layout );
 		break;
 	    default:
-		return 0;
+		return nullptr;
 	    }
 	    MetaDataBase::addEntry( l );
 	    l->setSpacing( spacing );
@@ -642,7 +642,7 @@ TQLayout *WidgetFactory::createLayout( TQWidget *widget, TQLayout *layout, Layou
 		l = new TQDesignerGridLayout( widget );
 		break;
 	    default:
-		return 0;
+		return nullptr;
 	    }
 	    MetaDataBase::addEntry( l );
 	    if ( widget ) {
@@ -688,7 +688,7 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
 				      const TQRect *r, TQt::Orientation orient )
 {
     if ( className == "TQPushButton" ) {
-	TQPushButton *b = 0;
+	TQPushButton *b = nullptr;
 	if ( init ) {
 	    b = new TQDesignerPushButton( parent, name );
 	    b->setText( TQString::fromLatin1( name ) );
@@ -849,7 +849,7 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
 	}
 	return new TQWidget( parent, name );
     } else if ( className == "TQDialog" ) {
-	TQDialog *dia = 0;
+	TQDialog *dia = nullptr;
 	if ( ::tqt_cast<FormWindow*>(parent) )
 	    dia = new TQDesignerDialog( (FormWindow*)parent, parent, name );
 	else
@@ -972,15 +972,15 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
     }
 #endif
 
-    WidgetInterface *iface = 0;
+    WidgetInterface *iface = nullptr;
     widgetManager()->queryInterface( className, &iface );
     if ( !iface )
-	return 0;
+	return nullptr;
 
     TQWidget *w = iface->create( className, parent, name );
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
     if ( init && WidgetDatabase::isCustomPluginWidget( WidgetDatabase::idFromClassName( className ) ) ) {
-	TQWidgetContainerInterfacePrivate *iface2 = 0;
+	TQWidgetContainerInterfacePrivate *iface2 = nullptr;
 	iface->queryInterface( IID_QWidgetContainer, (TQUnknownInterface**)&iface2 );
 	if ( iface2 ) {
 	    iface2->addPage( className, w, "Page", -1 );
@@ -1001,7 +1001,7 @@ TQWidget *WidgetFactory::createWidget( const TQString &className, TQWidget *pare
 
 WidgetFactory::LayoutType WidgetFactory::layoutType( TQWidget *w, TQLayout *&layout )
 {
-    layout = 0;
+    layout = nullptr;
 
     if ( ::tqt_cast<TQTabWidget*>(w) )
 	w = ((TQTabWidget*)w)->currentPage();
@@ -1057,7 +1057,7 @@ WidgetFactory::LayoutType WidgetFactory::layoutType( TQLayout *layout )
 */
 WidgetFactory::LayoutType WidgetFactory::layoutType( TQWidget *w )
 {
-    TQLayout *l = 0;
+    TQLayout *l = nullptr;
     return layoutType( w, l );
 }
 
@@ -1070,7 +1070,7 @@ TQWidget *WidgetFactory::layoutParent( TQLayout *layout )
 	    return (TQWidget*)o;
 	o = o->parent();
     }
-    return 0;
+    return nullptr;
 }
 
 /*!  Returns the widget into which children should be inserted when \a
@@ -1099,11 +1099,11 @@ TQWidget* WidgetFactory::containerOfWidget( TQWidget *w )
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
     if ( !WidgetDatabase::isCustomPluginWidget( WidgetDatabase::idFromClassName( classNameOf( w ) ) ) )
 	return w;
-    WidgetInterface *iface = 0;
+    WidgetInterface *iface = nullptr;
     widgetManager()->queryInterface( classNameOf( w ), &iface );
     if ( !iface )
 	return w;
-    TQWidgetContainerInterfacePrivate *iface2 = 0;
+    TQWidgetContainerInterfacePrivate *iface2 = nullptr;
     iface->queryInterface( IID_QWidgetContainer, (TQUnknownInterface**)&iface2 );
     if ( !iface2 )
 	return w;
@@ -1180,7 +1180,7 @@ bool WidgetFactory::isPassiveInteractor( TQObject* o )
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
     if ( !o->isWidgetType() )
 	return ( lastWasAPassiveInteractor = false );
-    WidgetInterface *iface = 0;
+    WidgetInterface *iface = nullptr;
     TQWidget *w = (TQWidget*)o;
     while ( !iface && w && !::tqt_cast<FormWindow*>(w) ) {
 	widgetManager()->queryInterface( classNameOf( w ), &iface );
@@ -1188,7 +1188,7 @@ bool WidgetFactory::isPassiveInteractor( TQObject* o )
     }
     if ( !iface )
 	return ( lastWasAPassiveInteractor = false );
-    TQWidgetContainerInterfacePrivate *iface2 = 0;
+    TQWidgetContainerInterfacePrivate *iface2 = nullptr;
     iface->queryInterface( IID_QWidgetContainer, (TQUnknownInterface**)&iface2 );
     if ( !iface2 )
 	return ( lastWasAPassiveInteractor = false );
@@ -1375,7 +1375,7 @@ bool WidgetFactory::hasSpecialEditor( int id, TQObject *editorWidget )
 	return true;
     if ( className == "TQTextEdit" || className == "TQMultiLineEdit" )
 	return true;
-    if ( ::tqt_cast<TQTable*>(editorWidget) != 0 )
+    if ( ::tqt_cast<TQTable*>(editorWidget) )
 	return true;
 
     return false;
@@ -1387,7 +1387,7 @@ bool WidgetFactory::hasItems( int id, TQObject *editorWidget )
 
     if ( className.contains( "ListBox" ) || className.contains( "ListView" ) ||
 	 className.contains( "IconView" )  || className.contains( "ComboBox" ) ||
-	 ::tqt_cast<TQTable*>(editorWidget) != 0 )
+	 ::tqt_cast<TQTable*>(editorWidget) )
 	return true;
 
     return false;
@@ -1448,7 +1448,7 @@ void WidgetFactory::editWidget( int id, TQWidget *parent, TQWidget *editWidget, 
 	return;
     }
 #ifndef TQT_NO_TABLE
-    if (::tqt_cast<TQTable*>(editWidget) != 0) {
+    if (::tqt_cast<TQTable*>(editWidget)) {
 	TableEditor *e = new TableEditor( parent, editWidget, fw );
 	e->exec();
 	delete e;
@@ -1528,7 +1528,7 @@ TQString WidgetFactory::defaultCurrentItem( TQObject *w, const TQString &propNam
 TQWidget *WidgetFactory::createCustomWidget( TQWidget *parent, const char *name, MetaDataBase::CustomWidget *w )
 {
     if ( !w )
-	return 0;
+	return nullptr;
     return new CustomWidget( parent, name, w );
 }
 
@@ -1627,12 +1627,12 @@ void TQLayoutWidget::updateSizePolicy()
 	  parentLayout is set to the parent layout if there is one and if it is
 	  top level, in which case layouting is illogical.
 	*/
-	TQLayout *parentLayout = 0;
+	TQLayout *parentLayout = nullptr;
 	if ( parent() && parent()->isWidgetType() ) {
 	    parentLayout = ((TQWidget *)parent())->layout();
 	    if ( parentLayout &&
 		 ::tqt_cast<TQLayoutWidget*>(parentLayout->mainWidget()) )
-		parentLayout = 0;
+		parentLayout = nullptr;
 	}
 
 	TQObjectListIt it( *children() );
@@ -1742,7 +1742,7 @@ TQWidget *CustomWidgetFactory::createWidget( const TQString &className, TQWidget
 {
     MetaDataBase::CustomWidget *w = MetaDataBase::customWidget( WidgetDatabase::idFromClassName( className ) );
     if ( !w )
-	return 0;
+	return nullptr;
     return WidgetFactory::createCustomWidget( parent, name, w );
 }
 
@@ -1782,7 +1782,7 @@ void TQDesignerToolBox::setItemLabel( const TQString &l )
 
 TQCString TQDesignerToolBox::itemName() const
 {
-    return currentItem() ? currentItem()->name() : 0;
+    return currentItem() ? currentItem()->name() : nullptr;
 }
 
 void TQDesignerToolBox::setItemName( const TQCString &n )

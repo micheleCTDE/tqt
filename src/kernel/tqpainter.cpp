@@ -590,7 +590,7 @@ TQPainter::~TQPainter()
 
 bool TQPainter::begin( const TQPaintDevice *pd, const TQWidget *copyAttributes, bool unclipped )
 {
-    if ( copyAttributes == 0 ) {
+    if ( !copyAttributes ) {
 #if defined(QT_CHECK_NULL)
 	tqWarning( "TQPainter::begin: The widget to copy attributes from cannot "
 		 "be null" );
@@ -679,7 +679,7 @@ void TQPainter::killPStack()
 		  "end() was called" );
 #endif
     delete (TQPStateStack *)ps_stack;
-    ps_stack = 0;
+    ps_stack = nullptr;
 }
 
 /*!
@@ -699,10 +699,10 @@ void TQPainter::save()
 	    updatePen();
 	if ( testf(DirtyBrush) )
 	    updateBrush();
-	pdev->cmd( TQPaintDevice::PdcSave, this, 0 );
+	pdev->cmd( TQPaintDevice::PdcSave, this, nullptr );
     }
     TQPStateStack *pss = (TQPStateStack *)ps_stack;
-    if ( pss == 0 ) {
+    if ( !pss ) {
 	pss = new TQPtrStack<TQPState>;
 	TQ_CHECK_PTR( pss );
 	pss->setAutoDelete( true );
@@ -733,7 +733,7 @@ void TQPainter::save()
     ps->ts    = tabstops;
     ps->ta    = tabarray;
     ps->wm_stack = wm_stack;
-    wm_stack = 0;
+    wm_stack = nullptr;
     pss->push( ps );
 }
 
@@ -747,12 +747,12 @@ void TQPainter::save()
 void TQPainter::restore()
 {
     if ( testf(ExtDev) ) {
-	pdev->cmd( TQPaintDevice::PdcRestore, this, 0 );
+	pdev->cmd( TQPaintDevice::PdcRestore, this, nullptr );
 	if ( pdev->devType() == TQInternal::Picture )
 	    block_ext = true;
     }
     TQPStateStack *pss = (TQPStateStack *)ps_stack;
-    if ( pss == 0 || pss->isEmpty() ) {
+    if ( !pss || pss->isEmpty() ) {
 #if defined(QT_CHECK_STATE)
 	tqWarning( "TQPainter::restore: Empty stack error" );
 #endif
@@ -812,7 +812,7 @@ void TQPainter::restore()
 }
 
 typedef TQPtrDict<TQPaintDevice> TQPaintDeviceDict;
-static TQPaintDeviceDict *pdev_dict = 0;
+static TQPaintDeviceDict *pdev_dict = nullptr;
 
 /*!
     Redirects all paint commands for a paint device, \a pdev, to
@@ -825,14 +825,14 @@ static TQPaintDeviceDict *pdev_dict = 0;
 
 void TQPainter::redirect( TQPaintDevice *pdev, TQPaintDevice *replacement )
 {
-    if ( pdev_dict == 0 ) {
-        if ( replacement == 0 )
+    if ( !pdev_dict ) {
+        if ( !replacement )
             return;
         pdev_dict = new TQPaintDeviceDict;
         TQ_CHECK_PTR( pdev_dict );
     }
 #if defined(QT_CHECK_NULL)
-    if ( pdev == 0 )
+    if ( !pdev )
         tqWarning( "TQPainter::redirect: The pdev argument cannot be 0" );
 #endif
     if ( replacement ) {
@@ -841,7 +841,7 @@ void TQPainter::redirect( TQPaintDevice *pdev, TQPaintDevice *replacement )
         pdev_dict->remove( pdev );
         if ( pdev_dict->count() == 0 ) {
             delete pdev_dict;
-            pdev_dict = 0;
+            pdev_dict = nullptr;
         }
     }
 }
@@ -852,7 +852,7 @@ void TQPainter::redirect( TQPaintDevice *pdev, TQPaintDevice *replacement )
 */
 TQPaintDevice *TQPainter::redirect( TQPaintDevice *pdev )
 {
-    return pdev_dict ? pdev_dict->find( pdev ) : 0;
+    return pdev_dict ? pdev_dict->find( pdev ) : nullptr;
 }
 
 /*!
@@ -1031,7 +1031,7 @@ void TQPainter::setBrush( BrushStyle style )
     d->color = TQt::black;
     if ( d->pixmap ) {
 	delete d->pixmap;
-	d->pixmap = 0;
+	d->pixmap = nullptr;
     }
     updateBrush();
 }
@@ -1062,7 +1062,7 @@ void TQPainter::setBrush( const TQColor &color )
     d->color = color;
     if ( d->pixmap ) {
 	delete d->pixmap;
-	d->pixmap = 0;
+	d->pixmap = nullptr;
     }
     updateBrush();
 }
@@ -1171,7 +1171,7 @@ void TQPainter::setTabArray( int *ta )
 	    tabarray = new int[tabarraylen];	// duplicate ta
 	    memcpy( tabarray, ta, sizeof(int)*tabarraylen );
 	} else {
-	    tabarray = 0;
+	    tabarray = nullptr;
 	}
     }
     if ( isActive() && testf(ExtDev) ) {	// tell extended device
@@ -1464,7 +1464,7 @@ void TQPainter::setWorldMatrix( const TQWMatrix &m, bool combine )
 void TQPainter::saveWorldMatrix()
 {
     TQWMatrixStack *stack = (TQWMatrixStack *)wm_stack;
-    if ( stack == 0 ) {
+    if ( !stack ) {
 	stack  = new TQPtrStack<TQWMatrix>;
 	TQ_CHECK_PTR( stack );
 	stack->setAutoDelete( true );
@@ -1482,7 +1482,7 @@ void TQPainter::saveWorldMatrix()
 void TQPainter::restoreWorldMatrix()
 {
     TQWMatrixStack *stack = (TQWMatrixStack *)wm_stack;
-    if ( stack == 0 || stack->isEmpty() ) {
+    if ( !stack || stack->isEmpty() ) {
 #if defined(QT_CHECK_STATE)
 	tqWarning( "TQPainter::restoreWorldMatrix: Empty stack error" );
 #endif
@@ -3566,7 +3566,7 @@ void TQBrush::init( const TQColor &color, BrushStyle style )
     TQ_CHECK_PTR( data );
     data->style	 = style;
     data->color	 = color;
-    data->pixmap = 0;
+    data->pixmap = nullptr;
 }
 
 /*!
@@ -3576,13 +3576,13 @@ void TQBrush::init( const TQColor &color, BrushStyle style )
 
 TQBrush::TQBrush()
 {
-    static TQBrushData* defBrushData = 0;
+    static TQBrushData* defBrushData = nullptr;
     if ( !defBrushData ) {
 	static TQSharedCleanupHandler<TQBrushData> defBrushCleanup;
 	defBrushData = new TQBrushData;
 	defBrushData->style = NoBrush;
 	defBrushData->color = TQt::black;
-	defBrushData->pixmap = 0;
+	defBrushData->pixmap = nullptr;
 	defBrushCleanup.set( &defBrushData );
     }
     data = defBrushData;
@@ -3803,7 +3803,7 @@ void TQBrush::setPixmap( const TQPixmap &pixmap )
 	delete data->pixmap;
     if ( pixmap.isNull() ) {
 	data->style  = NoBrush;
-	data->pixmap = 0;
+	data->pixmap = nullptr;
     } else {
 	data->style = CustomPattern;
 	data->pixmap = new TQPixmap( pixmap );

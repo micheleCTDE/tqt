@@ -1285,7 +1285,7 @@ void TQStyleSheet::init()
 
 
 
-static TQStyleSheet* defaultsheet = 0;
+static TQStyleSheet* defaultsheet = nullptr;
 static TQSingleCleanupHandler<TQStyleSheet> tqt_cleanup_stylesheet;
 
 /*!
@@ -1343,7 +1343,7 @@ void TQStyleSheet::insert( TQStyleSheetItem* style )
 TQStyleSheetItem* TQStyleSheet::item( const TQString& name)
 {
     if ( name.isNull() )
-	return 0;
+	return nullptr;
     return styles[name];
 }
 
@@ -1356,7 +1356,7 @@ TQStyleSheetItem* TQStyleSheet::item( const TQString& name)
 const TQStyleSheetItem* TQStyleSheet::item( const TQString& name) const
 {
     if ( name.isNull() )
-	return 0;
+	return nullptr;
     return styles[name];
 }
 
@@ -1390,12 +1390,12 @@ TQTextCustomItem* TQStyleSheet::tag(  const TQString& name,
     const TQStyleSheetItem* style = item( name );
     // first some known  tags
     if ( !style )
-	return 0;
+	return nullptr;
     if ( style->name() == "img" )
 	return new TQTextImage( doc, attr, context, (TQMimeSourceFactory&)factory );
     if ( style->name() == "hr" )
 	return new TQTextHorizontalLine( doc, attr, context, (TQMimeSourceFactory&)factory  );
-   return 0;
+   return nullptr;
 }
 #endif
 
@@ -1543,7 +1543,7 @@ bool TQStyleSheet::mightBeRichText( const TQString& text)
 		else if ( !text[i].isSpace() && (!tag.isEmpty() || text[i] != '!' ) )
 		    return false; // that's not a tag
 	    }
-	    return defaultSheet()->item( tag.lower() ) != 0;
+	    return defaultSheet()->item( tag.lower() );
 	}
     }
     return false;

@@ -60,13 +60,13 @@ class TQ_EXPORT TQButtonGroup : public TQGroupBox
     TQ_PROPERTY( int selectedId READ selectedId WRITE setButton )
 
 public:
-    TQButtonGroup( TQWidget* parent=0, const char* name=0 );
+    TQButtonGroup( TQWidget* parent=nullptr, const char* name=nullptr );
     TQButtonGroup( const TQString &title,
-		  TQWidget* parent=0, const char* name=0 );
+		  TQWidget* parent=nullptr, const char* name=nullptr );
     TQButtonGroup( int columns, Orientation o,
-		  TQWidget* parent=0, const char* name=0 );
+		  TQWidget* parent=nullptr, const char* name=nullptr );
     TQButtonGroup( int columns, Orientation o, const TQString &title,
-		  TQWidget* parent=0, const char* name=0 );
+		  TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQButtonGroup();
 
     bool	isExclusive() const;

@@ -139,7 +139,7 @@ class TQ_EXPORT TQWidget : public TQObject, public TQPaintDevice
     TQ_PROPERTY( double windowOpacity READ windowOpacity WRITE setWindowOpacity DESIGNABLE false )
 
 public:
-    explicit TQWidget( TQWidget* parent=0, const char* name=0, WFlags f=0, NFlags n=0 );
+    explicit TQWidget( TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0, NFlags n=0 );
     ~TQWidget();
 
     WId		 winId() const;
@@ -579,7 +579,7 @@ protected:
     TQFocusData	*focusData();
 
     virtual void setKeyCompression(bool);
-    virtual void setMicroFocusHint(int x, int y, int w, int h, bool text=true, TQFont *f = 0);
+    virtual void setMicroFocusHint(int x, int y, int w, int h, bool text=true, TQFont *f = nullptr);
 
 #if defined(TQ_WS_MAC)
     void dirtyClippedRegion(bool);
@@ -595,7 +595,7 @@ private slots:
 #endif
 
 private:
-    void	 setFontSys( TQFont *f = 0 );
+    void	 setFontSys( TQFont *f = nullptr );
 #if defined(TQ_WS_X11)
     void	 createInputContext();
     void	 focusInputContext();
@@ -865,7 +865,7 @@ inline void TQWidget::drawText( const TQPoint &p, const TQString &s )
 inline TQWidget *TQWidget::parentWidget( bool sameWindow ) const
 {
     if ( sameWindow )
-	return isTopLevel() ? 0 : (TQWidget *)TQObject::parent();
+	return isTopLevel() ? nullptr : (TQWidget *)TQObject::parent();
     return (TQWidget *)TQObject::parent();
 }
 

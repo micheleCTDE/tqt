@@ -61,7 +61,7 @@ class TQ_EXPORT TQMultiLineEdit : public TQTextEdit
     TQ_PROPERTY( bool edited READ edited WRITE setEdited DESIGNABLE false )
 
 public:
-    TQMultiLineEdit( TQWidget* parent=0, const char* name=0 );
+    TQMultiLineEdit( TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQMultiLineEdit();
 
     TQString textLine( int line ) const;

@@ -89,8 +89,8 @@
 
 const char * const TQSqlDatabase::defaultConnection = "qt_sql_default_connection";
 
-TQPtrDict<TQSqlDriverExtension> *qt_driver_extension_dict = 0;
-TQPtrDict<TQSqlOpenExtension> *qt_open_extension_dict = 0;
+TQPtrDict<TQSqlDriverExtension> *qt_driver_extension_dict = nullptr;
+TQPtrDict<TQSqlOpenExtension> *qt_open_extension_dict = nullptr;
 
 static TQSingleCleanupHandler< TQPtrDict<TQSqlDriverExtension> > qt_driver_ext_cleanup;
 static TQSingleCleanupHandler< TQPtrDict<TQSqlOpenExtension> > qt_open_ext_cleanup;
@@ -159,7 +159,7 @@ typedef TQDict<TQSqlDriverCreatorBase> TQDriverDict;
 class TQSqlDatabaseManager : public TQObject
 {
 public:
-    TQSqlDatabaseManager( TQObject * parent = 0, const char * name = 0 );
+    TQSqlDatabaseManager( TQObject * parent = nullptr, const char * name = nullptr );
     ~TQSqlDatabaseManager();
     static TQSqlDatabase* database( const TQString& name, bool open );
     static TQSqlDatabase* addDatabase( TQSqlDatabase* db, const TQString & name );
@@ -179,7 +179,7 @@ protected:
 */
 
 TQSqlDatabaseManager::TQSqlDatabaseManager( TQObject * parent, const char * name )
-    : TQObject( parent, name ), dbDict( 1 ), drDict( 0 )
+    : TQObject( parent, name ), dbDict( 1 ), drDict( nullptr )
 {
 }
 
@@ -219,12 +219,12 @@ TQDriverDict* TQSqlDatabaseManager::driverDict()
 */
 TQSqlDatabaseManager* TQSqlDatabaseManager::instance()
 {
-    static TQGuardedPtr<TQSqlDatabaseManager> sqlConnection = 0;
+    static TQGuardedPtr<TQSqlDatabaseManager> sqlConnection = nullptr;
     if ( !sqlConnection ) {
-	if( tqApp == 0 ){
+	if( !tqApp ){
 	    tqFatal( "TQSqlDatabaseManager: A TQApplication object has to be "
 		    "instantiated in order to use the SQL module." );
-	    return 0;
+	    return nullptr;
 	}
 	sqlConnection = new TQSqlDatabaseManager( tqApp, "database manager" );
     }
@@ -240,7 +240,7 @@ TQSqlDatabaseManager* TQSqlDatabaseManager::instance()
 TQSqlDatabase* TQSqlDatabaseManager::database( const TQString& name, bool open )
 {
     if ( !contains( name ) )
-	return 0;
+	return nullptr;
 
     TQSqlDatabaseManager* sqlConnection = instance();
     TQSqlDatabase* db = sqlConnection->dbDict.find( name );
@@ -288,8 +288,8 @@ bool TQSqlDatabaseManager::contains( const TQString& name )
 TQSqlDatabase* TQSqlDatabaseManager::addDatabase( TQSqlDatabase* db, const TQString & name )
 {
     TQSqlDatabaseManager* sqlConnection = instance();
-    if( sqlConnection == 0 )
-	return 0;
+    if( !sqlConnection )
+	return nullptr;
     if ( contains( name ) )
 	sqlConnection->removeDatabase( name );
     sqlConnection->dbDict.insert( name, db );
@@ -344,9 +344,9 @@ class TQSqlDatabasePrivate
 {
 public:
     TQSqlDatabasePrivate():
-	driver(0),
+	driver(nullptr),
 #ifndef TQT_NO_COMPONENT
-	plugIns(0),
+	plugIns(nullptr),
 #endif
 	port(-1) {}
     ~TQSqlDatabasePrivate()
@@ -700,7 +700,7 @@ void TQSqlDatabase::init( const TQString& type, const TQString& )
 	d->plugIns =
 	    new TQPluginManager<TQSqlDriverFactoryInterface>( IID_QSqlDriverFactory, TQApplication::libraryPaths(), "/sqldrivers" );
 
-	TQInterfacePtr<TQSqlDriverFactoryInterface> iface = 0;
+	TQInterfacePtr<TQSqlDriverFactoryInterface> iface = nullptr;
 	d->plugIns->queryInterface( type, &iface );
 	if( iface )
 	    d->driver = iface->create( type );

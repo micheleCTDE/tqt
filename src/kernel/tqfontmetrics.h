@@ -84,10 +84,10 @@ public:
     TQRect	boundingRect( TQChar ) const;
     TQRect	boundingRect( int x, int y, int w, int h, int flags,
 			      const TQString& str, int len=-1, int tabstops=0,
-			      int *tabarray=0, TQTextParag **intern=0 ) const;
+			      int *tabarray=nullptr, TQTextParag **intern=nullptr ) const;
     TQSize	size( int flags,
 		      const TQString& str, int len=-1, int tabstops=0,
-		      int *tabarray=0, TQTextParag **intern=0 ) const;
+		      int *tabarray=nullptr, TQTextParag **intern=nullptr ) const;
 
     int		underlinePos()	const;
     int         overlinePos()   const;

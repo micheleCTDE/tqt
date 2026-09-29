@@ -97,7 +97,7 @@ private:
 
 inline int UibStrTable::insertCString( const char *cstr )
 {
-    if ( cstr == 0 || cstr[0] == 0 ) {
+    if ( !cstr || cstr[0] == 0 ) {
 	return 0;
     } else {
 	int nextPos = table.size();

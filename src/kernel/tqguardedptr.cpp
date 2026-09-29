@@ -196,7 +196,7 @@
 
 
 TQGuardedPtrPrivate::TQGuardedPtrPrivate( TQObject* o)
-    : TQObject(0, "_ptrpriv" ), obj( o )
+    : TQObject(nullptr, "_ptrpriv" ), obj( o )
 {
     if ( obj )
 	connect( obj, TQ_SIGNAL( destroyed() ), this, TQ_SLOT( objectDestroyed() ) );
@@ -222,5 +222,5 @@ void TQGuardedPtrPrivate::reconnect( TQObject *o )
 
 void TQGuardedPtrPrivate::objectDestroyed()
 {
-    obj = 0;
+    obj = nullptr;
 }

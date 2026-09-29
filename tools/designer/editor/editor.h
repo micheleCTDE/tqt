@@ -62,8 +62,8 @@ public:
     TQTextCursor *textCursor() const { return TQTextEdit::textCursor(); }
     void repaintChanged() { TQTextEdit::repaintChanged(); }
 
-    virtual EditorCompletion *completionManager() { return 0; }
-    virtual EditorBrowser *browserManager() { return 0; }
+    virtual EditorCompletion *completionManager() { return nullptr; }
+    virtual EditorBrowser *browserManager() { return nullptr; }
     virtual void configChanged();
 
     Config *config() { return cfg; }

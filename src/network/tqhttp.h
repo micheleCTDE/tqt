@@ -172,8 +172,8 @@ class TQM_EXPORT_HTTP TQHttp : public TQNetworkProtocol
 
 public:
     TQHttp();
-    TQHttp( TQObject* parent, const char* name = 0 ); // ### TQt 4.0: make parent=0 and get rid of the TQHttp() constructor
-    TQHttp( const TQString &hostname, TQ_UINT16 port=80, TQObject* parent=0, const char* name = 0 );
+    TQHttp( TQObject* parent, const char* name = nullptr ); // ### TQt 4.0: make parent=0 and get rid of the TQHttp() constructor
+    TQHttp( const TQString &hostname, TQ_UINT16 port=80, TQObject* parent=nullptr, const char* name = nullptr );
     virtual ~TQHttp();
 
     int supportedOperations() const;
@@ -192,12 +192,12 @@ public:
 
     int setHost(const TQString &hostname, TQ_UINT16 port=80 );
 
-    int get( const TQString& path, TQIODevice* to=0 );
-    int post( const TQString& path, TQIODevice* data, TQIODevice* to=0  );
-    int post( const TQString& path, const TQByteArray& data, TQIODevice* to=0 );
+    int get( const TQString& path, TQIODevice* to=nullptr );
+    int post( const TQString& path, TQIODevice* data, TQIODevice* to=nullptr  );
+    int post( const TQString& path, const TQByteArray& data, TQIODevice* to=nullptr );
     int head( const TQString& path );
-    int request( const TQHttpRequestHeader &header, TQIODevice *device=0, TQIODevice *to=0 );
-    int request( const TQHttpRequestHeader &header, const TQByteArray &data, TQIODevice *to=0 );
+    int request( const TQHttpRequestHeader &header, TQIODevice *device=nullptr, TQIODevice *to=nullptr );
+    int request( const TQHttpRequestHeader &header, const TQByteArray &data, TQIODevice *to=nullptr );
 
     int closeConnection();
 

@@ -59,8 +59,8 @@
 class PopupMenuEditorItemPtrDrag : public TQStoredDrag
 {
 public:
-    PopupMenuEditorItemPtrDrag( PopupMenuEditorItem * item, TQWidget * parent = 0,
-				const char * name = 0 );
+    PopupMenuEditorItemPtrDrag( PopupMenuEditorItem * item, TQWidget * parent = nullptr,
+				const char * name = nullptr );
     ~PopupMenuEditorItemPtrDrag() {};
     static bool canDecode( TQDragMoveEvent * e );
     static bool decode( TQDropEvent * e, PopupMenuEditorItem ** i );
@@ -102,8 +102,8 @@ bool PopupMenuEditorItemPtrDrag::decode( TQDropEvent * e, PopupMenuEditorItem **
 
 PopupMenuEditorItem::PopupMenuEditorItem( PopupMenuEditor * menu, TQObject * parent, const char * name )
     : TQObject( parent, name ),
-      a( 0 ),
-      s( 0 ),
+      a( nullptr ),
+      s( nullptr ),
       m( menu ),
       separator( false ),
       removable( false )
@@ -118,7 +118,7 @@ PopupMenuEditorItem::PopupMenuEditorItem( TQAction * action, PopupMenuEditor * m
 					  TQObject * parent, const char * name )
     : TQObject( parent, name ),
       a( action ),
-      s( 0 ),
+      s( nullptr ),
       m( menu ),
       separator( false ),
       removable( true )
@@ -134,7 +134,7 @@ PopupMenuEditorItem::PopupMenuEditorItem( PopupMenuEditorItem * item, PopupMenuE
 					  TQObject * parent, const char * name )
     : TQObject( parent, name ),
       a( item->a ),
-      s( 0 ),
+      s( nullptr ),
       m( menu ),
       separator( item->separator ),
       removable( item->removable )
@@ -250,18 +250,18 @@ void PopupMenuEditorItem::selfDestruct()
     int i = m->find( s );
     if ( i != -1 && i < m->count() )
 	m->remove( i ); // remove this item
-    a = 0; // the selfDestruct call was caused by the deletion of the action
+    a = nullptr; // the selfDestruct call was caused by the deletion of the action
     delete this;
 }
 
 // PopupMenuEditor Implementation -----------------------------------
 
-PopupMenuEditorItem * PopupMenuEditor::draggedItem = 0;
+PopupMenuEditorItem * PopupMenuEditor::draggedItem = nullptr;
 int PopupMenuEditor::clipboardOperation = 0;
-PopupMenuEditorItem * PopupMenuEditor::clipboardItem = 0;
+PopupMenuEditorItem * PopupMenuEditor::clipboardItem = nullptr;
 
 PopupMenuEditor::PopupMenuEditor( FormWindow * fw, TQWidget * parent, const char * name )
-    : TQWidget( 0, name, WStyle_Customize | WStyle_NoBorder | WRepaintNoErase | WResizeNoErase ),
+    : TQWidget( nullptr, name, WStyle_Customize | WStyle_NoBorder | WRepaintNoErase | WResizeNoErase ),
       formWnd( fw ),
       parentMenu( parent ),
       iconWidth( 0 ),
@@ -277,7 +277,7 @@ PopupMenuEditor::PopupMenuEditor( FormWindow * fw, TQWidget * parent, const char
 
 PopupMenuEditor::PopupMenuEditor( FormWindow * fw, PopupMenuEditor * menu,
 				  TQWidget * parent, const char * name )
-    : TQWidget( 0, name, WStyle_Customize | WStyle_NoBorder | WRepaintNoErase ),
+    : TQWidget( nullptr, name, WStyle_Customize | WStyle_NoBorder | WRepaintNoErase ),
       formWnd( fw ),
       parentMenu( parent ),
       iconWidth( menu->iconWidth ),
@@ -319,7 +319,7 @@ void PopupMenuEditor::init()
     lineEdit->setBackgroundMode(PaletteButton);
     lineEdit->installEventFilter( this );
 
-    dropLine = new TQWidget( this, 0, TQt::WStyle_NoBorder | WStyle_StaysOnTop );
+    dropLine = new TQWidget( this, nullptr, TQt::WStyle_NoBorder | WStyle_StaysOnTop );
     dropLine->setBackgroundColor( TQt::red );
     dropLine->hide();
 
@@ -352,7 +352,7 @@ void PopupMenuEditor::insert( TQAction * action, int index )
 {
     if ( !action )
 	return;
-    insert( new PopupMenuEditorItem( action, this, 0, action->name() ), index );
+    insert( new PopupMenuEditorItem( action, this, nullptr, action->name() ), index );
 }
 
 void PopupMenuEditor::insert( TQActionGroup * actionGroup, int index )
@@ -360,10 +360,10 @@ void PopupMenuEditor::insert( TQActionGroup * actionGroup, int index )
     if ( !actionGroup )
 	return;
     bool dropdown = actionGroup->usesDropDown();
-    PopupMenuEditorItem *i = new PopupMenuEditorItem( (TQAction *)actionGroup, this, 0,
+    PopupMenuEditorItem *i = new PopupMenuEditorItem( (TQAction *)actionGroup, this, nullptr,
 						      TQString( actionGroup->name() ) + "Menu" );
-    TQActionGroup *g = 0;
-    TQObjectList *l = actionGroup->queryList( "TQAction", 0, false, false );
+    TQActionGroup *g = nullptr;
+    TQObjectList *l = actionGroup->queryList( "TQAction", nullptr, false, false );
     TQObjectListIterator it( *l );
     insert( i, index );
     for ( ; it.current(); ++it ) {
@@ -433,7 +433,7 @@ void PopupMenuEditor::cut( int index )
 
     if ( clipboardItem == &addItem || clipboardItem == &addSeparator ) {
 	clipboardOperation = None;
-	clipboardItem = 0;
+	clipboardItem = nullptr;
 	return; // do nothing
     }
 
@@ -452,7 +452,7 @@ void PopupMenuEditor::copy( int index )
 
     if ( clipboardItem == &addItem || clipboardItem == &addSeparator ) {
 	clipboardOperation = None;
-	clipboardItem = 0;
+	clipboardItem = nullptr;
     }
 }
 
@@ -471,7 +471,7 @@ void PopupMenuEditor::paste( int index )
 
 void PopupMenuEditor::insertedActions( TQPtrList<TQAction> & list )
 {
-    TQAction * a = 0;
+    TQAction * a = nullptr;
     PopupMenuEditorItem * i = itemList.first();
 
     while ( i ) {
@@ -492,8 +492,8 @@ void PopupMenuEditor::choosePixmap( int index )
 {
     int idx = ( index == -1 ? currentIndex : index );
 
-    PopupMenuEditorItem * i = 0;
-    TQAction * a = 0;
+    PopupMenuEditorItem * i = nullptr;
+    TQAction * a = nullptr;
 
     if ( idx < (int)itemList.count() ) {
 	i = itemList.at( idx );
@@ -503,7 +503,7 @@ void PopupMenuEditor::choosePixmap( int index )
     }
 
     hide(); // qChoosePixmap hides the menu
-    TQIconSet icons( qChoosePixmap( 0, formWnd, 0, 0 ) );
+    TQIconSet icons( qChoosePixmap( nullptr, formWnd, nullptr, nullptr ) );
     SetActionIconsCommand * cmd =
 	new SetActionIconsCommand( "Set icon", formWnd, a, this, icons );
     formWnd->commandHistory()->addCommand( cmd );
@@ -516,7 +516,7 @@ void PopupMenuEditor::showLineEdit( int index )
 {
     int idx = ( index == -1 ? currentIndex : index );
 
-    PopupMenuEditorItem * i = 0;
+    PopupMenuEditorItem * i = nullptr;
 
     if ( idx >= (int)itemList.count() )
 	i = &addItem;
@@ -545,7 +545,7 @@ void PopupMenuEditor::setAccelerator( int key, TQt::ButtonState state, int index
 	 key == TQt::Key_unknown )
 	return; // ignore these keys when they are pressed
 
-    PopupMenuEditorItem * i = 0;
+    PopupMenuEditorItem * i = nullptr;
 
     if ( idx >= (int)itemList.count() )
 	i = createItem();
@@ -620,7 +620,7 @@ void PopupMenuEditor::remove( int index )
 
 PopupMenuEditorItem * PopupMenuEditor::createItem( TQAction * a )
 {
-    ActionEditor * ae = (ActionEditor *) formWindow()->mainWindow()->child( 0, "ActionEditor" );
+    ActionEditor * ae = (ActionEditor *) formWindow()->mainWindow()->child( nullptr, "ActionEditor" );
     if ( !a )
 	a = ae->newActionEx();
     PopupMenuEditorItem * i = new PopupMenuEditorItem( a, this );
@@ -715,7 +715,7 @@ void PopupMenuEditor::setFocusAt( const TQPoint & pos )
 bool PopupMenuEditor::eventFilter( TQObject * o, TQEvent * e )
 {
     if ( o == lineEdit  && e->type() == TQEvent::FocusOut ) {
-	leaveEditMode( 0 );
+	leaveEditMode( nullptr );
 	update();
     }
     return TQWidget::eventFilter( o, e );
@@ -747,7 +747,7 @@ void PopupMenuEditor::mouseDoubleClickEvent( TQMouseEvent * )
 {
     setFocusAt( mousePressPos );
     if ( currentItem() == &addSeparator ) {
-	PopupMenuEditorItem * i = createItem( new TQSeparatorAction( 0 ) );
+	PopupMenuEditorItem * i = createItem( new TQSeparatorAction( nullptr ) );
 	i->setSeparator( true );
 	return;
     }
@@ -771,7 +771,7 @@ void PopupMenuEditor::mouseMoveEvent( TQMouseEvent * e )
 		cmd.execute();
                 // FIXME: start rename after drop
 	    } else if ( draggedItem == &addSeparator ) {
-		draggedItem = createItem( new TQSeparatorAction( 0 ) );
+		draggedItem = createItem( new TQSeparatorAction( nullptr ) );
 		draggedItem->setSeparator( true );
 	    }
 
@@ -793,7 +793,7 @@ void PopupMenuEditor::mouseMoveEvent( TQMouseEvent * e )
 
 	    if ( draggedItem ) { // item was not dropped
 		draggedItem->setVisible( true );
-		draggedItem = 0;
+		draggedItem = nullptr;
 		if ( hasFocus() ) {
 		    hideSubMenu();
 		    resizeToContents();
@@ -850,8 +850,8 @@ void PopupMenuEditor::dropEvent( TQDropEvent * e )
 	TQTimer::singleShot( 0, s, TQ_SLOT( hide() ) );
     }
 
-    draggedItem = 0;
-    PopupMenuEditorItem * i = 0;
+    draggedItem = nullptr;
+    PopupMenuEditorItem * i = nullptr;
 
     if ( e->provides( "qt/popupmenueditoritemptr" ) ) {
 	PopupMenuEditorItemPtrDrag::decode( e, &i );
@@ -863,7 +863,7 @@ void PopupMenuEditor::dropEvent( TQDropEvent * e )
 		TQString n = TQString( g->name() ) + "Item";
 		formWindow()->unify( i, n, false );
 		i->setName( n );
-		TQObjectList *l = g->queryList( "TQAction", 0, false, false );
+		TQObjectList *l = g->queryList( "TQAction", nullptr, false, false );
 		TQObjectListIterator it( *l );
 		for ( ; it.current(); ++it ) {
 		    g = ::tqt_cast<TQActionGroup*>(it.current());
@@ -1145,7 +1145,7 @@ TQSize PopupMenuEditor::contentsSize()
     int w = 0;
     int h = itemHeight( &addItem ) + itemHeight( &addSeparator );
     PopupMenuEditorItem * i = itemList.first();
-    TQAction * a = 0;
+    TQAction * a = nullptr;
     while ( i ) {
 	if ( i->isVisible() ) {
 	    if ( !i->isSeparator() ) {
@@ -1283,7 +1283,7 @@ void PopupMenuEditor::clearCurrentField()
     if ( i->isSeparator() )
 	return;
     if ( currentField == 0 ) {
-	TQIconSet icons( 0 );
+	TQIconSet icons( nullptr );
 	SetActionIconsCommand * cmd = new SetActionIconsCommand( "Remove icon",
 								 formWnd,
 								 i->action(),
@@ -1380,7 +1380,7 @@ void PopupMenuEditor::enterEditMode( TQKeyEvent * e )
     PopupMenuEditorItem * i = currentItem();
 
     if ( i == &addSeparator ) {
-	i = createItem( new TQSeparatorAction( 0 ) );
+	i = createItem( new TQSeparatorAction( nullptr ) );
     } else if ( i->isSeparator() ) {
 	return;
     } else if ( currentField == 0 ) {
@@ -1400,7 +1400,7 @@ void PopupMenuEditor::leaveEditMode( TQKeyEvent * e )
     setFocus();
     lineEdit->hide();
 
-    PopupMenuEditorItem * i = 0;
+    PopupMenuEditorItem * i = nullptr;
     if ( e && e->key() == TQt::Key_Escape ) {
  	update();
 	return;
@@ -1420,7 +1420,7 @@ void PopupMenuEditor::leaveEditMode( TQKeyEvent * e )
 	a->setName( n );
 	MetaDataBase::addEntry( a );
 	MetaDataBase::setPropertyChanged( a, "menuText", true );
-	ActionEditor *ae = (ActionEditor*)formWindow()->mainWindow()->child( 0, "ActionEditor" );
+	ActionEditor *ae = (ActionEditor*)formWindow()->mainWindow()->child( nullptr, "ActionEditor" );
 	if ( ae )
 	    ae->updateActionName( a );
     } else {
@@ -1452,13 +1452,13 @@ TQString PopupMenuEditor::constructName( PopupMenuEditorItem *item )
     PopupMenuEditor *p = ::tqt_cast<PopupMenuEditor*>(e);
     if ( p ) {
 	int idx = p->find( item->m );
-	PopupMenuEditorItem * i = ( idx > -1 ? p->at( idx ) : 0 );
+	PopupMenuEditorItem * i = ( idx > -1 ? p->at( idx ) : nullptr );
 	s = ( i ? TQString( i->action()->name() ).remove( "Action" ) : TQString( "" ) );
     } else {
 	MenuBarEditor *b = ::tqt_cast<MenuBarEditor*>(e);
 	if ( b ) {
 	    int idx = b->findItem( item->m );
-	    MenuBarEditorItem * i = ( idx > -1 ? b->item( idx ) : 0 );
+	    MenuBarEditorItem * i = ( idx > -1 ? b->item( idx ) : nullptr );
 	    s = ( i ? i->menuText().lower() : TQString( "" ) );
 	}
     }

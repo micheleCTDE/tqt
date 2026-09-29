@@ -48,7 +48,7 @@ void TQMapPrivateBase::rotateLeft( NodePtr x, NodePtr& root)
 {
     NodePtr y = x->right;
     x->right = y->left;
-    if (y->left !=0)
+    if (y->left)
 	y->left->parent = x;
     y->parent = x->parent;
     if (x == root)
@@ -66,7 +66,7 @@ void TQMapPrivateBase::rotateRight( NodePtr x, NodePtr& root )
 {
     NodePtr y = x->left;
     x->left = y->right;
-    if (y->right != 0)
+    if (y->right)
 	y->right->parent = x;
     y->parent = x->parent;
     if (x == root)
@@ -129,15 +129,15 @@ NodePtr TQMapPrivateBase::removeAndRebalance( NodePtr z, NodePtr& root,
     NodePtr y = z;
     NodePtr x;
     NodePtr x_parent;
-    if (y->left == 0) {
+    if (!y->left) {
 	x = y->right;
     } else {
-	if (y->right == 0)
+	if (!y->right)
 	    x = y->left;
 	else
 	    {
 		y = y->right;
-		while (y->left != 0)
+		while (y->left)
 		    y = y->left;
 		x = y->right;
 	    }
@@ -178,20 +178,20 @@ NodePtr TQMapPrivateBase::removeAndRebalance( NodePtr z, NodePtr& root,
 	else
 	    z->parent->right = x;
 	if ( leftmost == z ) {
-	    if (z->right == 0)
+	    if (!z->right)
 		leftmost = z->parent;
 	    else
 		leftmost = x->minimum();
 	}
 	if (rightmost == z) {
-	    if (z->left == 0)
+	    if (!z->left)
 		rightmost = z->parent;  
 	    else
 		rightmost = x->maximum();
 	}
     }
     if (y->color != Node::Red) { 
-	while (x != root && (x == 0 || x->color == Node::Black)) {
+	while (x != root && (!x || x->color == Node::Black)) {
 	    if (x == x_parent->left) {
 		NodePtr w = x_parent->right;
 		if (w->color == Node::Red) {
@@ -200,13 +200,13 @@ NodePtr TQMapPrivateBase::removeAndRebalance( NodePtr z, NodePtr& root,
 		    rotateLeft(x_parent, root);
 		    w = x_parent->right;
 		}
-		if ((w->left == 0 || w->left->color == Node::Black) &&
-		    (w->right == 0 || w->right->color == Node::Black)) {
+		if ((!w->left || w->left->color == Node::Black) &&
+		    (!w->right || w->right->color == Node::Black)) {
 		    w->color = Node::Red;
 		    x = x_parent;
 		    x_parent = x_parent->parent;
 		} else {
-		    if (w->right == 0 || w->right->color == Node::Black) {
+		    if (!w->right || w->right->color == Node::Black) {
 			if (w->left)
 			    w->left->color = Node::Black;
 			w->color = Node::Red;
@@ -228,13 +228,13 @@ NodePtr TQMapPrivateBase::removeAndRebalance( NodePtr z, NodePtr& root,
 		    rotateRight(x_parent, root);
 		    w = x_parent->left;
 		}
-		if ((w->right == 0 || w->right->color == Node::Black) &&
-		    (w->left == 0 || w->left->color == Node::Black)) {
+		if ((!w->right || w->right->color == Node::Black) &&
+		    (!w->left || w->left->color == Node::Black)) {
 		    w->color = Node::Red;
 		    x = x_parent;
 		    x_parent = x_parent->parent;
 		} else {
-		    if (w->left == 0 || w->left->color == Node::Black) {
+		    if (!w->left || w->left->color == Node::Black) {
 			if (w->right) 
 			    w->right->color = Node::Black;
 			w->color = Node::Red;

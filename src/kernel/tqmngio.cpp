@@ -245,7 +245,7 @@ TODO: decide on this point.  gIFg gives disposal types, so it can be done.
 
 TQImageFormat* TQMNGFormatType::decoderFor( const uchar* buffer, int length )
 {
-    if (length < 8) return 0;
+    if (length < 8) return nullptr;
 
     if ((buffer[0]==138 // MNG signature
      && buffer[1]=='M'
@@ -275,7 +275,7 @@ TQImageFormat* TQMNGFormatType::decoderFor( const uchar* buffer, int length )
 #endif
     )
 	return new TQMNGFormat;
-    return 0;
+    return nullptr;
 }
 
 const char* TQMNGFormatType::formatName() const
@@ -290,10 +290,10 @@ const char* TQMNGFormatType::formatName() const
 TQMNGFormat::TQMNGFormat()
 {
     state = MovieStart;
-    handle = 0;
+    handle = nullptr;
     nbuffer = 0;
     maxbuffer = 0;
-    buffer = 0;
+    buffer = nullptr;
     losttime = 0;
 }
 
@@ -304,7 +304,7 @@ TQMNGFormat::~TQMNGFormat()
 {
     // We're setting the consumer to 0 since it may have been
     // deleted by read_async_image in tqimage.cpp
-    consumer = 0;
+    consumer = nullptr;
     if (handle) mng_cleanup(&handle);
 }
 
@@ -386,7 +386,7 @@ int TQMNGFormat::decode( TQImage& img, TQImageConsumer* cons,
     ubuffer = 0;
 
     if ( state == MovieStart ) {
-        handle = mng_initialize( (mng_ptr)this, ::memalloc, ::memfree, 0 );
+        handle = mng_initialize( (mng_ptr)this, ::memalloc, ::memfree, nullptr );
 	mng_set_suspensionmode( handle, MNG_TRUE );
 	mng_setcb_openstream( handle, ::openstream );
 	mng_setcb_closestream( handle, ::closestream );
@@ -407,7 +407,7 @@ int TQMNGFormat::decode( TQImage& img, TQImageConsumer* cons,
 	mng_display_resume(handle);
     losingtimer.start();
 
-    image = 0;
+    image = nullptr;
 
     nbuffer -= ubuffer;
     if ( nbuffer ) {
@@ -424,7 +424,7 @@ int TQMNGFormat::decode( TQImage& img, TQImageConsumer* cons,
     return length;
 }
 
-static TQMNGFormatType* globalMngFormatTypeObject = 0;
+static TQMNGFormatType* globalMngFormatTypeObject = nullptr;
 
 #endif // TQT_NO_ASYNC_IMAGE_IO
 
@@ -433,7 +433,7 @@ void qCleanupMngIO()
 {
     if ( globalMngFormatTypeObject ) {
 	delete globalMngFormatTypeObject;
-	globalMngFormatTypeObject = 0;
+	globalMngFormatTypeObject = nullptr;
     }
 }
 #endif

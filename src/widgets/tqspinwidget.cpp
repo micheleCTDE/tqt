@@ -55,7 +55,7 @@ public:
 	  buttonDown( 0 ),
 	  timerUp( 0 ),
 	  bsyms( TQSpinWidget::UpDownArrows ),
-	  ed ( 0 ) {}
+	  ed ( nullptr ) {}
     uint upEnabled :1;
     uint downEnabled :1;
     uint theButton :2;
@@ -297,7 +297,7 @@ void TQSpinWidget::wheelEvent( TQWheelEvent *e )
 {
     e->accept();
     static float offset = 0;
-    static TQSpinWidget* offset_owner = 0;
+    static TQSpinWidget* offset_owner = nullptr;
     if ( offset_owner != this ) {
 	offset_owner = this;
 	offset = 0;

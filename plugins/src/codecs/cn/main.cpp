@@ -32,7 +32,7 @@ TQTextCodec *CNTextCodecs::createForMib( int mib )
 	;
     }
 
-    return 0;
+    return nullptr;
 }
 
 
@@ -45,7 +45,7 @@ TQTextCodec *CNTextCodecs::createForName( const TQString &name )
     if (name == "gb2312.1980-0")
 	return new TQGb2312Codec;
 
-    return 0;
+    return nullptr;
 }
 
 

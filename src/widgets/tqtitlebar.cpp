@@ -136,7 +136,7 @@ class TQTitleBarPrivate
 {
 public:
     TQTitleBarPrivate()
-	: toolTip( 0 ), act( 0 ), window( 0 ), movable( 1 ), pressed( 0 ), autoraise(0)
+	: toolTip( nullptr ), act( 0 ), window( nullptr ), movable( 1 ), pressed( 0 ), autoraise(0)
     {
     }
 
@@ -188,7 +188,7 @@ TQTitleBar::~TQTitleBar()
 #endif
 
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 #ifdef TQ_WS_WIN
@@ -257,8 +257,8 @@ void TQTitleBar::mousePressEvent( TQMouseEvent * e)
 	case TQStyle::SC_TitleBarSysMenu:
 	    if ( testWFlags( WStyle_SysMenu ) && !testWFlags( WStyle_Tool ) ) {
 		d->buttonDown = TQStyle::SC_None;
-		static TQTime* t = 0;
-		static TQTitleBar* tc = 0;
+		static TQTime* t = nullptr;
+		static TQTitleBar* tc = nullptr;
 		if ( !t )
 		    t = new TQTime;
 		if ( tc != this || t->elapsed() > TQApplication::doubleClickInterval() ) {
@@ -266,7 +266,7 @@ void TQTitleBar::mousePressEvent( TQMouseEvent * e)
 		    t->start();
 		    tc = this;
 		} else {
-		    tc = 0;
+		    tc = nullptr;
 		    emit doClose();
 		    return;
 		}

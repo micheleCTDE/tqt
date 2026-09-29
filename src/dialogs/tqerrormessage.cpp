@@ -107,13 +107,13 @@ after seeing each message.
 \sa TQMessageBox TQStatusBar::message()
 */
 
-static TQErrorMessage * qtMessageHandler = 0;
+static TQErrorMessage * qtMessageHandler = nullptr;
 
 static void deleteStaticcTQErrorMessage() // post-routine
 {
     if ( qtMessageHandler ) {
 	delete qtMessageHandler;
-	qtMessageHandler = 0;
+	qtMessageHandler = nullptr;
     }
 }
 
@@ -188,8 +188,8 @@ the list of "do not show again" messages is deleted. */
 TQErrorMessage::~TQErrorMessage()
 {
     if ( this == qtMessageHandler ) {
-	qtMessageHandler = 0;
-	TQtMsgHandler tmp = qInstallMsgHandler( 0 );
+	qtMessageHandler = nullptr;
+	TQtMsgHandler tmp = qInstallMsgHandler( nullptr );
 	// in case someone else has later stuck in another...
 	if ( tmp != jump )
 	    qInstallMsgHandler( tmp );
@@ -223,7 +223,7 @@ isn't one already.
 TQErrorMessage * TQErrorMessage::qtHandler()
 {
     if ( !qtMessageHandler ) {
-	qtMessageHandler = new TQErrorMessage( 0, "automatic message handler" );
+	qtMessageHandler = new TQErrorMessage( nullptr, "automatic message handler" );
 	tqAddPostRoutine( deleteStaticcTQErrorMessage ); // clean up
 #ifndef TQT_NO_WIDGET_TOPEXTRA
 	if ( tqApp->mainWidget() )

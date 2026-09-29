@@ -1674,7 +1674,7 @@ static TQString countryToCode(TQLocale::Country country)
     return code;
 }
 
-const TQLocalePrivate *TQLocale::default_d = 0;
+const TQLocalePrivate *TQLocale::default_d = nullptr;
 
 TQString TQLocalePrivate::infinity() const
 {
@@ -2510,7 +2510,7 @@ TQLocale::TQLocale(const TQString &name)
 
 TQLocale::TQLocale()
 {
-    if (default_d == 0)
+    if (!default_d)
         default_d = system().d;
 
     d = default_d;
@@ -2541,7 +2541,7 @@ TQLocale::TQLocale(Language language, Country country)
 
     // If not found, should default to system
     if (d->languageId() == TQLocale::C && language != TQLocale::C) {
-        if (default_d == 0)
+        if (!default_d)
             default_d = system().d;
 
         d = default_d;
@@ -2674,7 +2674,7 @@ short TQLocale::toShort(const TQString &s, bool *ok) const
 {
     TQ_LLONG i = toLongLong(s, ok);
     if (i < SHRT_MIN || i > SHRT_MAX) {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0;
     }
@@ -2697,7 +2697,7 @@ ushort TQLocale::toUShort(const TQString &s, bool *ok) const
 {
     TQ_ULLONG i = toULongLong(s, ok);
     if (i > USHRT_MAX) {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0;
     }
@@ -2720,7 +2720,7 @@ int TQLocale::toInt(const TQString &s, bool *ok) const
 {
     TQ_LLONG i = toLongLong(s, ok);
     if (i < INT_MIN || i > INT_MAX) {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0;
     }
@@ -2743,7 +2743,7 @@ uint TQLocale::toUInt(const TQString &s, bool *ok) const
 {
     TQ_ULLONG i = toULongLong(s, ok);
     if (i > UINT_MAX) {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0;
     }
@@ -2766,7 +2766,7 @@ TQ_LONG TQLocale::toLong(const TQString &s, bool *ok) const
 {
     TQ_LLONG i = toLongLong(s, ok);
     if (i < LONG_MIN || i > LONG_MAX) {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0;
     }
@@ -2789,7 +2789,7 @@ TQ_ULONG TQLocale::toULong(const TQString &s, bool *ok) const
 {
     TQ_ULLONG i = toULongLong(s, ok);
     if (i > ULONG_MAX) {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0;
     }
@@ -2851,11 +2851,11 @@ float TQLocale::toFloat(const TQString &s, bool *ok) const
     bool myOk;
     double d = toDouble(s, &myOk);
     if (!myOk || d > QT_MAX_FLOAT || d < -QT_MAX_FLOAT) {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0.0;
     }
-    if (ok != 0)
+    if (ok)
         *ok = true;
     return (float) d;
 }
@@ -2987,9 +2987,9 @@ TQLocale TQLocale::system()
 {
 #ifdef Q_OS_UNIX
     const char *s = getenv("LC_NUMERIC");
-    if (s == 0)
+    if (!s)
         s = getenv("LC_ALL");
-    if (s != 0)
+    if (s)
             return TQLocale(s);
 #endif
     return TQLocale(TQLocalePrivate::systemLocaleName());
@@ -3290,10 +3290,10 @@ TQString TQLocalePrivate::doubleToString(double d,
         if (form == DFExponent)
             ++pr;
 
-        char *rve = 0;
-        char *buff = 0;
+        char *rve = nullptr;
+        char *buff = nullptr;
         digits = qdtoa(d, mode, pr, &decpt, &sign, &rve, &buff);
-        if (buff != 0)
+        if (buff)
             free(buff);
 #endif // QT_QLOCALE_USES_FCVT
 
@@ -3659,12 +3659,12 @@ double TQLocalePrivate::stringToDouble(TQString num,
                                         GroupSeparatorMode group_sep_mode) const
 {
     if (!numberToCLocale(num, group_sep_mode)) {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0.0;
     }
 
-    if (ok != 0)
+    if (ok)
         *ok = true;
 
     if (num == "nan")
@@ -3690,7 +3690,7 @@ double TQLocalePrivate::stringToDouble(TQString num,
 #endif
 
     if (!_ok || *endptr != '\0') {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0.0;
     }
@@ -3703,7 +3703,7 @@ TQ_LLONG TQLocalePrivate::stringToLongLong(TQString num, int base,
                                     GroupSeparatorMode group_sep_mode) const
 {
     if (!numberToCLocale(num, group_sep_mode)) {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0;
     }
@@ -3714,12 +3714,12 @@ TQ_LLONG TQLocalePrivate::stringToLongLong(TQString num, int base,
     TQ_LLONG l = qstrtoll(num_buff, &endptr, base, &_ok);
 
     if (!_ok || *endptr != '\0') {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0;
     }
 
-    if (ok != 0)
+    if (ok)
         *ok = true;
     return l;
 }
@@ -3729,7 +3729,7 @@ TQ_ULLONG TQLocalePrivate::stringToUnsLongLong(TQString num, int base,
                                     GroupSeparatorMode group_sep_mode) const
 {
     if (!numberToCLocale(num, group_sep_mode)) {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0;
     }
@@ -3740,12 +3740,12 @@ TQ_ULLONG TQLocalePrivate::stringToUnsLongLong(TQString num, int base,
     TQ_ULLONG l = qstrtoull(num_buff, &endptr, base, &_ok);
 
     if (!_ok || *endptr != '\0') {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0;
     }
 
-    if (ok != 0)
+    if (ok)
         *ok = true;
     return l;
 }
@@ -3800,7 +3800,7 @@ static TQ_ULLONG qstrtoull(const char *nptr, const char **endptr, int base, bool
     TQ_ULLONG qbase, cutoff;
     int neg, any, cutlim;
 
-    if (ok != 0)
+    if (ok)
         *ok = true;
 
     /*
@@ -3811,9 +3811,9 @@ static TQ_ULLONG qstrtoull(const char *nptr, const char **endptr, int base, bool
         c = *s++;
     } while (isspace(c));
     if (c == '-') {
-        if (ok != 0)
+        if (ok)
             *ok = false;
-        if (endptr != 0)
+        if (endptr)
             *endptr = s - 1;
         return 0;
     } else {
@@ -3853,12 +3853,12 @@ static TQ_ULLONG qstrtoull(const char *nptr, const char **endptr, int base, bool
     }
     if (any < 0) {
         acc = ULLONG_MAX;
-        if (ok != 0)
+        if (ok)
             *ok = false;
     }
     else if (neg)
         acc = (~acc) + 1;
-    if (endptr != 0)
+    if (endptr)
         *endptr = (char *)(any ? s - 1 : nptr);
     return (acc);
 }
@@ -3881,7 +3881,7 @@ static TQ_LLONG qstrtoll(const char *nptr, const char **endptr, int base, bool *
     TQ_ULLONG qbase, cutoff;
     int neg, any, cutlim;
 
-    if (ok != 0)
+    if (ok)
         *ok = true;
 
     /*
@@ -3954,12 +3954,12 @@ static TQ_LLONG qstrtoll(const char *nptr, const char **endptr, int base, bool *
     }
     if (any < 0) {
         acc = neg ? LLONG_MIN : LLONG_MAX;
-        if (ok != 0)
+        if (ok)
             *ok = false;
     } else if (neg) {
         acc = (~acc) + 1;
     }
-    if (endptr != 0)
+    if (endptr)
         *endptr = (char *)(any ? s - 1 : nptr);
     return (acc);
 }
@@ -4545,7 +4545,7 @@ static Bigint *pow5mult(Bigint *b, int k)
     if (!(p5 = p5s)) {
         /* first time */
         p5 = p5s = i2b(625);
-        p5->next = 0;
+        p5->next = nullptr;
     }
     for(;;) {
         if (k & 1) {
@@ -4557,7 +4557,7 @@ static Bigint *pow5mult(Bigint *b, int k)
             break;
         if (!(p51 = p5->next)) {
             p51 = p5->next = mult(p5,p5);
-            p51->next = 0;
+            p51->next = nullptr;
         }
         p5 = p51;
     }
@@ -5006,7 +5006,7 @@ static double qstrtod(CONST char *s00, CONST char **se, bool *ok)
       #else
       CONST char decimal_point = '.';
       #endif */
-    if (ok != 0)
+    if (ok)
         *ok = true;
 
     CONST char decimal_point = '.';
@@ -5132,7 +5132,7 @@ static double qstrtod(CONST char *s00, CONST char **se, bool *ok)
     rv = y;
     if (k > 9)
         rv = tens[k - 9] * rv + z;
-    bd0 = 0;
+    bd0 = nullptr;
     if (nd <= DBL_DIG
 #ifndef RND_PRODQUOT
         && FLT_ROUNDS == 1
@@ -5191,7 +5191,7 @@ static double qstrtod(CONST char *s00, CONST char **se, bool *ok)
             if (e1 > DBL_MAX_10_EXP) {
             ovfl:
                 //                                errno = ERANGE;
-                if (ok != 0)
+                if (ok)
                     *ok = false;
 #ifdef __STDC__
                 rv = HUGE_VAL;
@@ -5254,7 +5254,7 @@ static double qstrtod(CONST char *s00, CONST char **se, bool *ok)
                         undfl:
                             rv = 0.;
                             //                                        errno = ERANGE;
-                            if (ok != 0)
+                            if (ok)
                                 *ok = false;
                             if (bd0)
                                 goto retfree;
@@ -5970,7 +5970,7 @@ static char *_qdtoa( NEEDS_VOLATILE double d, int mode, int ndigits, int *decpt,
         eps = ieps*d + 7.;
         setWord0(&eps, getWord0(eps) - (P-1)*Exp_msk1);
         if (ilim == 0) {
-            S = mhi = 0;
+            S = mhi = nullptr;
             d -= 5.;
             if (d > eps)
                 goto one_digit;
@@ -6033,7 +6033,7 @@ static char *_qdtoa( NEEDS_VOLATILE double d, int mode, int ndigits, int *decpt,
         /* Yes. */
         ds = tens[k];
         if (ndigits < 0 && ilim <= 0) {
-            S = mhi = 0;
+            S = mhi = nullptr;
             if (ilim < 0 || d <= 5*ds)
                 goto no_digits;
             goto one_digit;
@@ -6071,7 +6071,7 @@ static char *_qdtoa( NEEDS_VOLATILE double d, int mode, int ndigits, int *decpt,
 
     m2 = b2;
     m5 = b5;
-    mhi = mlo = 0;
+    mhi = mlo = nullptr;
     if (leftright) {
         if (mode < 2) {
             i =

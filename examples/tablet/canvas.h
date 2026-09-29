@@ -23,7 +23,7 @@ class Canvas : public TQWidget
     TQ_OBJECT
 
 public:
-    Canvas( TQWidget *parent = 0, const char *name = 0, WFlags fl = 0 );
+    Canvas( TQWidget *parent = nullptr, const char *name = nullptr, WFlags fl = 0 );
     virtual ~Canvas() {};
 
     void setPenColor( const TQColor &c )

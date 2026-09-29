@@ -59,7 +59,7 @@ TQConnection::TQConnection( const TQObject *object, int member,
     mbr_name = memberName;
     mbr_type = memberType;
     nargs = 0;
-    if ( strstr(memberName,"()") == 0 ) {
+    if ( !strstr(memberName,"()") ) {
 	const char *p = memberName;
 	nargs++;
 	while ( *p ) {

@@ -23,7 +23,7 @@ class StatusPicker : public TQComboBox
     TQ_OBJECT
     TQ_PROPERTY( int statusid READ statusId WRITE setStatusId )
 public:
-    StatusPicker( TQWidget *parent=0, const char *name=0 );
+    StatusPicker( TQWidget *parent=nullptr, const char *name=nullptr );
     int statusId() const;
     void setStatusId( int id );
 private:
@@ -37,7 +37,7 @@ class CustomTable : public TQDataTable
 public:
     CustomTable( 
 	    TQSqlCursor *cursor, bool autoPopulate = false, 
-	    TQWidget * parent = 0, const char * name = 0 ) : 
+	    TQWidget * parent = nullptr, const char * name = nullptr ) : 
 	TQDataTable( cursor, autoPopulate, parent, name ) {}
     void paintField(
 	    TQPainter * p, const TQSqlField* field, const TQRect & cr, bool );

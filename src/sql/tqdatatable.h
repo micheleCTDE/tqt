@@ -85,8 +85,8 @@ class TQM_EXPORT_SQL TQDataTable : public TQTable
     TQ_PROPERTY( int numRows READ numRows )
 
 public:
-    TQDataTable ( TQWidget* parent=0, const char* name=0 );
-    TQDataTable ( TQSqlCursor* cursor, bool autoPopulate = false, TQWidget* parent=0, const char* name=0 );
+    TQDataTable ( TQWidget* parent=nullptr, const char* name=nullptr );
+    TQDataTable ( TQSqlCursor* cursor, bool autoPopulate = false, TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQDataTable();
 
     virtual void addColumn( const TQString& fieldName,
@@ -113,7 +113,7 @@ public:
     TQString      filter() const;
     TQStringList  sort() const;
 
-    virtual void setSqlCursor( TQSqlCursor* cursor = 0,
+    virtual void setSqlCursor( TQSqlCursor* cursor = nullptr,
 			    bool autoPopulate = false, bool autoDelete = false );
     TQSqlCursor* sqlCursor() const;
 

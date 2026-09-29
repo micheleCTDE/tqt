@@ -26,7 +26,7 @@ class ABCentralWidget : public TQWidget
     TQ_OBJECT
 
 public:
-    ABCentralWidget( TQWidget *parent, const char *name = 0 );
+    ABCentralWidget( TQWidget *parent, const char *name = nullptr );
 
     void save( const TQString &filename );
     void load( const TQString &filename );

@@ -43,7 +43,7 @@ class ListViewItemDrag : public TQStoredDrag
 {
 public:
     enum DropRelation { Sibling, Child };
-    ListViewItemDrag( ListViewItemList & items, TQWidget * parent = 0, const char * name = 0 );
+    ListViewItemDrag( ListViewItemList & items, TQWidget * parent = nullptr, const char * name = nullptr );
     ~ListViewItemDrag() {};
     static bool canDecode( TQDragMoveEvent * event );
     static bool decode( TQDropEvent * event, TQListView * parent, TQListViewItem * insertPoint, DropRelation dr );
@@ -64,7 +64,7 @@ bool ListViewDnd::dropEvent( TQDropEvent * event )
     
 	if ( dMode & NullDrop ) { // combined with Move, a NullDrop will delete an item
 	    event->accept();
-	    emit dropped( 0 ); // a NullDrop
+	    emit dropped( nullptr ); // a NullDrop
 	    return true;
 	}
 	
@@ -87,7 +87,7 @@ bool ListViewDnd::dropEvent( TQDropEvent * event )
 
 	if ( ListViewItemDrag::decode( event, (TQListView *) src, item, dr ) ) {
 	    event->accept();
-	    emit dropped( 0 ); // Use ID instead of item?
+	    emit dropped( nullptr ); // Use ID instead of item?
 	}
     }
 
@@ -139,8 +139,8 @@ bool ListViewDnd::mouseMoveEvent( TQMouseEvent * event )
 int ListViewDnd::buildFlatList( ListViewItemList & list )
 {
     bool addKids = false;
-    TQListViewItem *nextSibling = 0;
-    TQListViewItem *nextParent = 0;
+    TQListViewItem *nextSibling = nullptr;
+    TQListViewItem *nextParent = nullptr;
     TQListViewItemIterator it = ((TQListView *)src)->firstChild();
     for ( ; *it; it++ ) {
 	// Hit the nextSibling, turn of child processing
@@ -292,12 +292,12 @@ bool ListViewItemDrag::canDecode( TQDragMoveEvent * event )
 bool ListViewItemDrag::decode( TQDropEvent * event, TQListView * parent, TQListViewItem * insertPoint, DropRelation dr )
 {
     TQByteArray data = event->encodedData( "qt/listviewitem" );
-    TQListViewItem* itemParent = insertPoint ? insertPoint->parent() : 0;
+    TQListViewItem* itemParent = insertPoint ? insertPoint->parent() : nullptr;
 
     // Change from sibling (default) to child creation
     if ( insertPoint && dr == Child ) {
 	itemParent = insertPoint;
-	insertPoint = 0;
+	insertPoint = nullptr;
     }
 
     if ( data.size() ) {
@@ -426,8 +426,8 @@ TQDataStream & operator>> ( TQDataStream & stream, TQListViewItem & item )
     int childCount;
     stream >> childCount;
 
-    TQListViewItem *child = 0;
-    TQListViewItem *prevchild = 0;
+    TQListViewItem *child = nullptr;
+    TQListViewItem *prevchild = nullptr;
     for ( i = 0; i < childCount; i++ ) {
 	child = new TQListViewItem( &item, prevchild );
 	stream >> ( *child );

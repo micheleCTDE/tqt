@@ -63,8 +63,8 @@ public:
 	error( TQHttp::NoError ),
 	hostname( TQString::null ),
 	port( 0 ),
-	toDevice( 0 ),
-	postDevice( 0 ),
+	toDevice( nullptr ),
+	postDevice( nullptr ),
 	bytesDone( 0 ),
 	chunkedSize( -1 ),
 	idleTimer( 0 )
@@ -193,7 +193,7 @@ void TQHttpNormalRequest::start( TQHttp *http )
 	if ( http->d->buffer.size() > 0 )
 	    http->d->header.setContentLength( http->d->buffer.size() );
 
-	http->d->postDevice = 0;
+	http->d->postDevice = nullptr;
     } else {
 	http->d->buffer = TQByteArray();
 
@@ -202,14 +202,14 @@ void TQHttpNormalRequest::start( TQHttp *http )
 	    if ( http->d->postDevice->size() > 0 )
 		http->d->header.setContentLength( http->d->postDevice->size() );
 	} else {
-	    http->d->postDevice = 0;
+	    http->d->postDevice = nullptr;
 	}
     }
 
     if ( to && ( to->isOpen() || to->open(IO_WriteOnly) ) )
 	http->d->toDevice = to;
     else
-	http->d->toDevice = 0;
+	http->d->toDevice = nullptr;
 
     http->sendRequest();
 }
@@ -227,7 +227,7 @@ TQHttpRequestHeader TQHttpNormalRequest::requestHeader()
 TQIODevice* TQHttpNormalRequest::sourceDevice()
 {
     if ( is_ba )
-	return 0;
+	return nullptr;
     return data.dev;
 }
 
@@ -285,9 +285,9 @@ public:
     void start( TQHttp * );
 
     TQIODevice* sourceDevice()
-    { return 0; }
+    { return nullptr; }
     TQIODevice* destinationDevice()
-    { return 0; }
+    { return nullptr; }
 
 private:
     TQString hostname;
@@ -315,9 +315,9 @@ public:
     void start( TQHttp * );
 
     TQIODevice* sourceDevice()
-    { return 0; }
+    { return nullptr; }
     TQIODevice* destinationDevice()
-    { return 0; }
+    { return nullptr; }
 };
 
 void TQHttpCloseRequest::start( TQHttp *http )
@@ -1417,7 +1417,7 @@ TQHttp::~TQHttp()
 void TQHttp::abort()
 {
     TQHttpRequest *r = d->pending.getFirst();
-    if ( r == 0 )
+    if ( !r )
 	return;
 
     finishedWithError( tr("Request aborted"), Aborted );
@@ -1448,7 +1448,7 @@ TQ_ULONG TQHttp::bytesAvailable() const
 */
 TQ_LONG TQHttp::readBlock( char *data, TQ_ULONG maxlen )
 {
-    if ( data == 0 && maxlen != 0 ) {
+    if ( !data && maxlen != 0 ) {
 #if defined(QT_CHECK_NULL)
 	tqWarning( "TQHttp::readBlock: Null pointer error" );
 #endif
@@ -1488,7 +1488,7 @@ TQByteArray TQHttp::readAll()
 int TQHttp::currentId() const
 {
     TQHttpRequest *r = d->pending.getFirst();
-    if ( r == 0 )
+    if ( !r )
 	return 0;
     return r->id;
 }
@@ -1504,7 +1504,7 @@ int TQHttp::currentId() const
 TQHttpRequestHeader TQHttp::currentRequest() const
 {
     TQHttpRequest *r = d->pending.getFirst();
-    if ( r != 0 && r->hasRequestHeader() )
+    if ( r && r->hasRequestHeader() )
 	return r->requestHeader();
     return TQHttpRequestHeader();
 }
@@ -1523,7 +1523,7 @@ TQIODevice* TQHttp::currentSourceDevice() const
 {
     TQHttpRequest *r = d->pending.getFirst();
     if ( !r )
-	return 0;
+	return nullptr;
     return r->sourceDevice();
 }
 
@@ -1541,7 +1541,7 @@ TQIODevice* TQHttp::currentDestinationDevice() const
 {
     TQHttpRequest *r = d->pending.getFirst();
     if ( !r )
-	return 0;
+	return nullptr;
     return r->destinationDevice();
 }
 
@@ -1568,7 +1568,7 @@ bool TQHttp::hasPendingRequests() const
 */
 void TQHttp::clearPendingRequests()
 {
-    TQHttpRequest *r = 0;
+    TQHttpRequest *r = nullptr;
     if ( d->pending.count() > 0 )
 	r = d->pending.take( 0 );
     d->pending.clear();
@@ -1698,7 +1698,7 @@ int TQHttp::head( const TQString& path )
 {
     TQHttpRequestHeader header( "HEAD", path );
     header.setValue( "Connection", "Keep-Alive" );
-    return addRequest( new TQHttpPGHRequest( header, (TQIODevice*)0, 0 ) );
+    return addRequest( new TQHttpPGHRequest( header, (TQIODevice*)0, nullptr ) );
 }
 
 /*!
@@ -1786,7 +1786,7 @@ int TQHttp::addRequest( TQHttpRequest *req )
 void TQHttp::startNextRequest()
 {
     TQHttpRequest *r = d->pending.getFirst();
-    if ( r == 0 )
+    if ( !r )
 	return;
 
     d->error = NoError;
@@ -1822,7 +1822,7 @@ void TQHttp::sendRequest()
 void TQHttp::finishedWithSuccess()
 {
     TQHttpRequest *r = d->pending.getFirst();
-    if ( r == 0 )
+    if ( !r )
 	return;
 
     emit requestFinished( r->id, false );
@@ -1837,7 +1837,7 @@ void TQHttp::finishedWithSuccess()
 void TQHttp::finishedWithError( const TQString& detail, int errorCode )
 {
     TQHttpRequest *r = d->pending.getFirst();
-    if ( r == 0 )
+    if ( !r )
 	return;
 
     d->error = (Error)errorCode;
@@ -1864,7 +1864,7 @@ void TQHttp::slotClosed()
 	finishedWithError( tr("Server closed connection unexpectedly"), UnexpectedClose );
     }
 
-    d->postDevice = 0;
+    d->postDevice = nullptr;
     setState( Closing );
     d->idleTimer = startTimer( 0 );
 }
@@ -1894,7 +1894,7 @@ void TQHttp::slotConnected()
 
 void TQHttp::slotError( int err )
 {
-    d->postDevice = 0;
+    d->postDevice = nullptr;
 
     if ( d->state == Connecting || d->state == Reading || d->state == Sending ) {
 	switch ( err ) {
@@ -1932,7 +1932,7 @@ void TQHttp::slotBytesWritten( int written )
 	    return;
 	}
 	if ( d->postDevice->atEnd() ) {
-	    d->postDevice = 0;
+	    d->postDevice = nullptr;
 	}
 
 	d->socket.writeBlock( arr.data(), max );
@@ -1999,7 +1999,7 @@ void TQHttp::slotReadyRead()
 	    everythingRead = true;
 	} else {
 	    TQ_ULONG n = d->socket.bytesAvailable();
-	    TQByteArray *arr = 0;
+	    TQByteArray *arr = nullptr;
 	    if ( d->chunkedSize != -1 ) {
 		// transfer-encoding is chunked
 		for ( ;; ) {
@@ -2197,7 +2197,7 @@ void TQHttp::close()
     if ( d->state == Closing || d->state == Unconnected )
 	return;
 
-    d->postDevice = 0;
+    d->postDevice = nullptr;
     setState( Closing );
 
     // Already closed ?

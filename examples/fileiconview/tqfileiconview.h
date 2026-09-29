@@ -33,7 +33,7 @@ class TQtFileIconDrag : public TQIconDrag
     TQ_OBJECT
 
 public:
-    TQtFileIconDrag( TQWidget * dragSource, const char* name = 0 );
+    TQtFileIconDrag( TQWidget * dragSource, const char* name = nullptr );
 
     const char* format( int i ) const;
     TQByteArray encodedData( const char* mime ) const;
@@ -56,7 +56,7 @@ class TQtFileIconView : public TQIconView
     TQ_OBJECT
 
 public:
-    TQtFileIconView( const TQString &dir, TQWidget *parent = 0, const char *name = 0 );
+    TQtFileIconView( const TQString &dir, TQWidget *parent = nullptr, const char *name = nullptr );
 
     enum ViewMode { Large, Small };
 

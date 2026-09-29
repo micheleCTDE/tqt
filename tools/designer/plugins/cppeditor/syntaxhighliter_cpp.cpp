@@ -126,13 +126,13 @@ const char * const SyntaxHighlighter_CPP::keywords[] = {
     "ulong",
     "emit",
     // end of array
-    0
+    nullptr
 };
 
-static TQMap<int, TQMap<TQString, int > > *wordMap = 0;
+static TQMap<int, TQMap<TQString, int > > *wordMap = nullptr;
 
 SyntaxHighlighter_CPP::SyntaxHighlighter_CPP()
-    : TQTextPreProcessor(), lastFormat( 0 ), lastFormatId( -1 )
+    : TQTextPreProcessor(), lastFormat( nullptr ), lastFormatId( -1 )
 {
     TQFont f( tqApp->font() );
 

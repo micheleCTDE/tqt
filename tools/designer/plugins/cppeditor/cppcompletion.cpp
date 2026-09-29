@@ -54,7 +54,7 @@ bool CppEditorCompletion::doObjectCompletion( const TQString &objName )
     if ( ( i = object.findRev( "." ) ) != -1 )
 	object = object.mid( i + 1 );
     object = object.simplifyWhiteSpace();
-    TQObject *obj = 0;
+    TQObject *obj = nullptr;
     if ( ths->name() == object || object == "this" ) {
 	obj = ths;
     } else {
@@ -175,7 +175,7 @@ TQValueList<TQStringList> CppEditorCompletion::functionParameters( const TQStrin
 	objName = objName.simplifyWhiteSpace();
     }
 
-    TQObject *obj = 0;
+    TQObject *obj = nullptr;
     if ( ths->name() == objName || objName == "this" ) {
 	obj = ths;
     } else {

@@ -113,7 +113,7 @@ public:
     typedef TQValueList<Page> PageList;
 
     inline TQToolBoxPrivate()
-	: currentPage( 0 )
+	: currentPage( nullptr )
     {
     }
 
@@ -130,24 +130,24 @@ public:
 TQToolBoxPrivate::Page *TQToolBoxPrivate::page( TQWidget *widget )
 {
     if ( !widget )
-	return 0;
+	return nullptr;
 
     for ( PageList::ConstIterator i = pageList.constBegin(); i != pageList.constEnd(); ++i )
 	if ( (*i).widget == widget )
 	    return (Page*) &(*i);
-    return 0;
+    return nullptr;
 }
 
 TQToolBoxPrivate::Page *TQToolBoxPrivate::page( int index )
 {
     if (index >= 0 && index < (int)pageList.size() )
 	return &*pageList.at(index);
-    return 0;
+    return nullptr;
 }
 
 void TQToolBoxPrivate::updateTabs()
 {
-    TQToolBoxButton *lastButton = currentPage ? currentPage->button : 0;
+    TQToolBoxButton *lastButton = currentPage ? currentPage->button : nullptr;
     bool after = false;
     for ( PageList::ConstIterator i = pageList.constBegin(); i != pageList.constEnd(); ++i ) {
 	if (after) {
@@ -233,7 +233,7 @@ void TQToolBoxButton::drawButton( TQPainter *p )
 
     TQToolBox *tb = (TQToolBox*)parentWidget();
 
-    const TQColor* fill = 0;
+    const TQColor* fill = nullptr;
     if ( selected &&
 	 style().styleHint( TQStyle::SH_ToolBox_SelectedPageTitleBold ) &&
 	 tb->backgroundMode() != NoBackground )
@@ -244,7 +244,7 @@ void TQToolBoxButton::drawButton( TQPainter *p )
 	alignment |= NoAccel;
     }
     style().drawItem( p, tr, alignment, cg,
-		      isEnabled(), 0, txt, -1, fill );
+		      isEnabled(), nullptr, txt, -1, fill );
 
     if ( !txt.isEmpty() && hasFocus() )
 	style().drawPrimitive( TQStyle::PE_FocusRect, p, tr, cg );
@@ -379,7 +379,7 @@ int TQToolBox::insertItem( int index, TQWidget *item, const TQIconSet &iconSet,
 	    TQWidget *current = d->currentPage->widget;
 	    int oldindex = indexOf(current);
 	    if ( index <= oldindex ) {
-		d->currentPage = 0; // trigger change
+		d->currentPage = nullptr; // trigger change
 		setCurrentIndex(oldindex);
 	    }
 	}
@@ -395,7 +395,7 @@ int TQToolBox::insertItem( int index, TQWidget *item, const TQIconSet &iconSet,
 void TQToolBox::buttonClicked()
 {
     TQToolBoxButton *tb = ::tqt_cast<TQToolBoxButton*>(sender());
-    TQWidget* item = 0;
+    TQWidget* item = nullptr;
     for ( TQToolBoxPrivate::PageList::ConstIterator i = d->pageList.constBegin(); i != d->pageList.constEnd(); ++i )
 	if ( (*i).button == tb ) {
 	    item = (*i).widget;
@@ -469,10 +469,10 @@ void TQToolBox::itemDestroyed(TQObject *object)
     d->pageList.remove( *c );
 
     if ( !d->pageList.count() ) {
-	d->currentPage = 0;
+	d->currentPage = nullptr;
 	emit currentChanged(-1);
     } else if ( removeCurrent ) {
-	d->currentPage = 0;
+	d->currentPage = nullptr;
 	setCurrentIndex(0);
     }
 }
@@ -503,7 +503,7 @@ int TQToolBox::removeItem( TQWidget *item )
 
 TQWidget *TQToolBox::currentItem() const
 {
-    return d->currentPage ? d->currentPage->widget : 0;
+    return d->currentPage ? d->currentPage->widget : nullptr;
 }
 
 /*!
@@ -526,7 +526,7 @@ int TQToolBox::currentIndex() const
 TQWidget *TQToolBox::item( int index ) const
 {
     if ( index < 0 || index >= (int) d->pageList.size() )
-	return 0;
+	return nullptr;
     return (*d->pageList.at( index )).widget;
 }
 

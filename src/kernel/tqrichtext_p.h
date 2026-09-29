@@ -103,7 +103,7 @@ class TQ_EXPORT TQTextStringChar
 
 public:
     // this is never called, initialize variables in TQTextString::insert()!!!
-    TQTextStringChar() : nobreak(false), lineStart( 0 ), type( Regular ) {d.format=0;}
+    TQTextStringChar() : nobreak(false), lineStart( 0 ), type( Regular ) {d.format=nullptr;}
     ~TQTextStringChar();
 
     struct CustomData
@@ -210,9 +210,9 @@ public:
 
     TQMemArray<TQTextStringChar> rawData() const { return data.copy(); }
 
-    void operator=( const TQString &s ) { clear(); insert( 0, s, 0 ); }
-    void operator+=( const TQString &s ) { insert( length(), s, 0 ); }
-    void prepend( const TQString &s ) { insert( 0, s, 0 ); }
+    void operator=( const TQString &s ) { clear(); insert( 0, s, nullptr ); }
+    void operator+=( const TQString &s ) { insert( length(), s, nullptr ); }
+    void prepend( const TQString &s ) { insert( 0, s, nullptr ); }
     int appendParagraphs( TQTextParagraph *start, TQTextParagraph *end );
 
     // return next and previous valid cursor positions.
@@ -309,7 +309,7 @@ Q_TEMPLATE_EXTERN template class TQ_EXPORT TQValueStack<bool>;
 class TQ_EXPORT TQTextCursor
 {
 public:
-    TQTextCursor( TQTextDocument *d = 0 );
+    TQTextCursor( TQTextDocument *d = nullptr );
     TQTextCursor( const TQTextCursor &c );
     TQTextCursor &operator=( const TQTextCursor &c );
     virtual ~TQTextCursor() {}
@@ -343,7 +343,7 @@ public:
     void gotoWordLeft();
     void gotoWordRight();
 
-    void insert( const TQString &s, bool checkNewLine, TQMemArray<TQTextStringChar> *formatting = 0 );
+    void insert( const TQString &s, bool checkNewLine, TQMemArray<TQTextStringChar> *formatting = nullptr );
     void splitAndInsertEmptyParagraph( bool ind = true, bool updateIds = true );
     bool remove();
     bool removePreviousChar();
@@ -814,7 +814,7 @@ public:
     int height() const;
     void setWidth( int w );
     int minimumWidth() const;
-    bool setMinimumWidth( int needed, int used = -1, TQTextParagraph *parag = 0 );
+    bool setMinimumWidth( int needed, int used = -1, TQTextParagraph *parag = nullptr );
 
     void setY( int y );
     int leftMargin() const;
@@ -862,8 +862,8 @@ public:
     TQTextParagraph *paragAt( int i ) const;
 
     void addCommand( TQTextCommand *cmd );
-    TQTextCursor *undo( TQTextCursor *c = 0 );
-    TQTextCursor *redo( TQTextCursor *c  = 0 );
+    TQTextCursor *undo( TQTextCursor *c = nullptr );
+    TQTextCursor *redo( TQTextCursor *c  = nullptr );
     TQTextCommandHistory *commands() const { return commandHistory; }
 
     TQTextFormatCollection *formatCollection() const;
@@ -895,14 +895,14 @@ public:
     TQBrush *paper() const { return backBrush; }
 
     void doLayout( TQPainter *p, int w );
-    void draw( TQPainter *p, const TQRect& rect, const TQColorGroup &cg, const TQBrush *paper = 0 );
+    void draw( TQPainter *p, const TQRect& rect, const TQColorGroup &cg, const TQBrush *paper = nullptr );
     bool useDoubleBuffer( TQTextParagraph *parag, TQPainter *p );
 
     void drawParagraph( TQPainter *p, TQTextParagraph *parag, int cx, int cy, int cw, int ch,
 		    TQPixmap *&doubleBuffer, const TQColorGroup &cg,
 		    bool drawCursor, TQTextCursor *cursor, bool resetChanged = true );
     TQTextParagraph *draw( TQPainter *p, int cx, int cy, int cw, int ch, const TQColorGroup &cg,
-		      bool onlyChanged = false, bool drawCursor = false, TQTextCursor *cursor = 0,
+		      bool onlyChanged = false, bool drawCursor = false, TQTextCursor *cursor = nullptr,
 		      bool resetChanged = true );
 
 #ifndef TQT_NO_TEXTCUSTOMITEM
@@ -925,7 +925,7 @@ public:
 #endif
 
     void setPlainText( const TQString &text );
-    void setRichText( const TQString &text, const TQString &context, const TQTextFormat *initialFormat = 0 );
+    void setRichText( const TQString &text, const TQString &context, const TQTextFormat *initialFormat = nullptr );
     TQString richText() const;
     TQString plainText() const;
 
@@ -945,7 +945,7 @@ public:
     int length() const;
     void clear( bool createEmptyParag = false );
 
-    virtual TQTextParagraph *createParagraph( TQTextDocument *d, TQTextParagraph *pr = 0, TQTextParagraph *nx = 0, bool updateIds = true );
+    virtual TQTextParagraph *createParagraph( TQTextDocument *d, TQTextParagraph *pr = nullptr, TQTextParagraph *nx = nullptr, bool updateIds = true );
     void insertChild( TQObject *o ) { TQObject::insertChild( o ); }
     void removeChild( TQObject *o ) { TQObject::removeChild( o ); }
     void insertChild( TQTextDocument *d ) { childList.append( d ); }
@@ -978,7 +978,7 @@ private:
     TQChar parseHTMLSpecialChar(const TQChar* doc, int length, int& pos);
     TQString parseWord(const TQChar* doc, int length, int& pos, bool lower = true);
     TQChar parseChar(const TQChar* doc, int length, int& pos, TQStyleSheetItem::WhiteSpaceMode wsm );
-    void setRichTextInternal( const TQString &text, TQTextCursor* cursor = 0, const TQTextFormat *initialFormat = 0 );
+    void setRichTextInternal( const TQString &text, TQTextCursor* cursor = nullptr, const TQTextFormat *initialFormat = nullptr );
     void setRichTextMarginsInternal( TQPtrList< TQPtrVector<TQStyleSheetItem> >& styles, TQTextParagraph* stylesPar );
 
 private:
@@ -1168,7 +1168,7 @@ class TQ_EXPORT TQTextParagraph
     friend class TQSyntaxHighlighter;
 
 public:
-    TQTextParagraph( TQTextDocument *d, TQTextParagraph *pr = 0, TQTextParagraph *nx = 0, bool updateIds = true );
+    TQTextParagraph( TQTextDocument *d, TQTextParagraph *pr = nullptr, TQTextParagraph *nx = nullptr, bool updateIds = true );
     ~TQTextParagraph();
 
     TQTextString *string() const;
@@ -1191,7 +1191,7 @@ public:
 
     inline TQTextDocument *document() const {
 	if (hasdoc) return (TQTextDocument*) docOrPseudo;
-	return 0;
+	return nullptr;
     }
     TQTextParagraphPseudoDocument *pseudoDocument() const;
 
@@ -1222,10 +1222,10 @@ public:
     bool hasChanged() const;
     void setChanged( bool b, bool recursive = false );
 
-    int lineHeightOfChar( int i, int *bl = 0, int *y = 0 ) const;
-    TQTextStringChar *lineStartOfChar( int i, int *index = 0, int *line = 0 ) const;
+    int lineHeightOfChar( int i, int *bl = nullptr, int *y = nullptr ) const;
+    TQTextStringChar *lineStartOfChar( int i, int *index = nullptr, int *line = nullptr ) const;
     int lines() const;
-    TQTextStringChar *lineStartOfLine( int line, int *index = 0 ) const;
+    TQTextStringChar *lineStartOfLine( int line, int *index = nullptr ) const;
     int lineY( int l ) const;
     int lineBaseLine( int l ) const;
     int lineHeight( int l ) const;
@@ -1248,7 +1248,7 @@ public:
     bool firstPreProcess() const;
     void setFirstPreProcess( bool b );
 
-    void indent( int *oldIndent = 0, int *newIndent = 0 );
+    void indent( int *oldIndent = nullptr, int *newIndent = nullptr );
 
     void setExtraData( TQTextParagraphData *data );
     TQTextParagraphData *extraData() const;
@@ -1260,7 +1260,7 @@ public:
     void setAlignment( int a );
     int alignment() const;
 
-    void paint( TQPainter &painter, const TQColorGroup &cg, TQTextCursor *cursor = 0, bool drawSelections = false,
+    void paint( TQPainter &painter, const TQColorGroup &cg, TQTextCursor *cursor = nullptr, bool drawSelections = false,
 			int clipx = -1, int clipy = -1, int clipw = -1, int cliph = -1 );
 
     int topMargin() const;
@@ -1304,8 +1304,8 @@ public:
     TQString richText() const;
 
     void addCommand( TQTextCommand *cmd );
-    TQTextCursor *undo( TQTextCursor *c = 0 );
-    TQTextCursor *redo( TQTextCursor *c  = 0 );
+    TQTextCursor *undo( TQTextCursor *c = nullptr );
+    TQTextCursor *redo( TQTextCursor *c  = nullptr );
     TQTextCommandHistory *commands() const;
     void copyParagData( TQTextParagraph *parag );
 
@@ -1456,7 +1456,7 @@ public:
     TQTextIndent();
     virtual ~TQTextIndent() {}
 
-    virtual void indent( TQTextDocument *doc, TQTextParagraph *parag, int *oldIndent = 0, int *newIndent = 0 ) = 0;
+    virtual void indent( TQTextDocument *doc, TQTextParagraph *parag, int *oldIndent = nullptr, int *newIndent = nullptr ) = 0;
 
 };
 
@@ -1506,7 +1506,7 @@ public:
     virtual ~TQTextFormat();
 
     TQTextFormat( const TQStyleSheetItem *s );
-    TQTextFormat( const TQFont &f, const TQColor &c, TQTextFormatCollection *parent = 0 );
+    TQTextFormat( const TQFont &f, const TQColor &c, TQTextFormatCollection *parent = nullptr );
     TQTextFormat( const TQTextFormat &fm );
     TQTextFormat makeTextFormat( const TQStyleSheetItem *style, const TQMap<TQString,TQString>& attr, double scaleFontsFactor ) const;
     TQTextFormat& operator=( const TQTextFormat &fm );
@@ -1843,7 +1843,7 @@ inline void TQTextDocument::setFlow( TQTextFlow *f )
 
 inline void TQTextDocument::takeFlow()
 {
-    flow_ = 0;
+    flow_ = nullptr;
 }
 
 inline bool TQTextDocument::useDoubleBuffer( TQTextParagraph *parag, TQPainter *p )
@@ -1934,7 +1934,7 @@ inline void TQTextParagraph::setBackgroundColor( const TQColor & c )
 
 inline void TQTextParagraph::clearBackgroundColor()
 {
-    delete bgcol; bgcol = 0; setChanged( true );
+    delete bgcol; bgcol = nullptr; setChanged( true );
 }
 
 inline void TQTextParagraph::append( const TQString &s, bool reallyAtEnd )
@@ -2007,7 +2007,7 @@ inline TQTextString *TQTextParagraph::string() const
 inline TQTextParagraphPseudoDocument *TQTextParagraph::pseudoDocument() const
 {
     if ( hasdoc )
-	return 0;
+	return nullptr;
     return (TQTextParagraphPseudoDocument*) docOrPseudo;
 }
 
@@ -2015,7 +2015,7 @@ inline TQTextParagraphPseudoDocument *TQTextParagraph::pseudoDocument() const
 #ifndef TQT_NO_TEXTCUSTOMITEM
 inline TQTextTableCell *TQTextParagraph::tableCell() const
 {
-    return hasdoc ? document()->tableCell () : 0;
+    return hasdoc ? document()->tableCell () : nullptr;
 }
 #endif
 
@@ -2045,7 +2045,7 @@ inline void TQTextParagraph::unregisterFloatingItem( TQTextCustomItem *i )
 inline TQBrush *TQTextParagraph::background() const
 {
 #ifndef TQT_NO_TEXTCUSTOMITEM
-    return tableCell() ? tableCell()->backGround() : 0;
+    return tableCell() ? tableCell()->backGround() : nullptr;
 #else
     return 0;
 #endif
@@ -2104,7 +2104,7 @@ inline TQTextFormat *TQTextStringChar::format() const
 #ifndef TQT_NO_TEXTCUSTOMITEM
 inline TQTextCustomItem *TQTextStringChar::customItem() const
 {
-    return isCustom() ? d.custom->custom : 0;
+    return isCustom() ? d.custom->custom : nullptr;
 }
 #endif
 

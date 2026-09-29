@@ -8,7 +8,7 @@ class GLControlWidget : public TQGLWidget
     TQ_OBJECT
 
 public:
-    GLControlWidget( TQWidget *parent, const char *name = 0, TQGLWidget *share = 0, WFlags f = 0 );
+    GLControlWidget( TQWidget *parent, const char *name = nullptr, TQGLWidget *share = nullptr, WFlags f = 0 );
 
     virtual void	transform();
 

@@ -79,7 +79,7 @@ void VariableDialog::okClicked()
     TQValueList<MetaDataBase::Variable> lst;
 
     TQListViewItemIterator it( varView );
-    while ( it.current() != 0 ) {
+    while ( it.current() ) {
 	MetaDataBase::Variable v;
 	v.varName = it.current()->text( 0 ).simplifyWhiteSpace();
 	if ( v.varName[ (int)v.varName.length() - 1 ] != ';' )
@@ -110,7 +110,7 @@ void VariableDialog::okClicked()
 					   "Remove this variable?" ), tr( "&Yes" ), tr( "&No" ) ) == 0 ) {
 		for ( it2 = invalidLst.begin(); it2 != invalidLst.end(); ++it2 ) {
 		    it = varView->firstChild();
-		    while ( it.current() != 0 ) {
+		    while ( it.current() ) {
 			if ( MetaDataBase::extractVariableName( (*it)->text( 0 ).simplifyWhiteSpace() ) ==
 			     MetaDataBase::extractVariableName( (*it2).varName ) ) {
 			    delete (*it);
@@ -147,7 +147,7 @@ void VariableDialog::deleteVariable()
     if ( !i )
 	return;
     delete i;
-    i = 0;
+    i = nullptr;
     if ( varView->firstChild() )
 	varView->setSelected( varView->firstChild(), true );
 }

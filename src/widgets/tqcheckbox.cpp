@@ -258,7 +258,7 @@ void TQCheckBox::drawButton( TQPainter *paint )
 #if defined(SAVE_CHECKBOX_PIXMAPS)
     if ( use_pm ) {
 	pmpaint.end();
-	TQPainter::redirect( this, 0 );
+	TQPainter::redirect( this, nullptr );
 	if ( backgroundPixmap() || backgroundMode() == X11ParentRelative ) {
 	    TQBitmap bm( pm->size() );
 	    bm.fill( color0 );

@@ -34,7 +34,7 @@ TQTextCodec *JPTextCodecs::createForMib( int mib )
 	;
     }
 
-    return 0;
+    return nullptr;
 }
 
 
@@ -49,7 +49,7 @@ TQTextCodec *JPTextCodecs::createForName( const TQString &name )
     if (name == "jisx0208.1983-0")
 	return new TQFontJis0208Codec;
 
-    return 0;
+    return nullptr;
 }
 
 

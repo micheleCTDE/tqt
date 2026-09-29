@@ -453,25 +453,25 @@ static const char * const back_xpm [] = {
     "....##.......",
     ".....#......."};
 
-static TQPixmap * openFolderIcon = 0;
-static TQPixmap * closedFolderIcon = 0;
-static TQPixmap * detailViewIcon = 0;
-static TQPixmap * multiColumnListViewIcon = 0;
-static TQPixmap * cdToParentIcon = 0;
-static TQPixmap * newFolderIcon = 0;
-static TQPixmap * fifteenTransparentPixels = 0;
-static TQPixmap * symLinkDirIcon = 0;
-static TQPixmap * symLinkFileIcon = 0;
-static TQPixmap * fileIcon = 0;
-static TQPixmap * startCopyIcon = 0;
-static TQPixmap * endCopyIcon = 0;
-static TQPixmap * previewContentsViewIcon = 0;
-static TQPixmap * previewInfoViewIcon = 0;
-static TQPixmap *goBackIcon = 0;
-static TQFileIconProvider * fileIconProvider = 0;
+static TQPixmap * openFolderIcon = nullptr;
+static TQPixmap * closedFolderIcon = nullptr;
+static TQPixmap * detailViewIcon = nullptr;
+static TQPixmap * multiColumnListViewIcon = nullptr;
+static TQPixmap * cdToParentIcon = nullptr;
+static TQPixmap * newFolderIcon = nullptr;
+static TQPixmap * fifteenTransparentPixels = nullptr;
+static TQPixmap * symLinkDirIcon = nullptr;
+static TQPixmap * symLinkFileIcon = nullptr;
+static TQPixmap * fileIcon = nullptr;
+static TQPixmap * startCopyIcon = nullptr;
+static TQPixmap * endCopyIcon = nullptr;
+static TQPixmap * previewContentsViewIcon = nullptr;
+static TQPixmap * previewInfoViewIcon = nullptr;
+static TQPixmap *goBackIcon = nullptr;
+static TQFileIconProvider * fileIconProvider = nullptr;
 static int lastWidth = 0;
 static int lastHeight = 0;
-static TQString * workingDirectory = 0;
+static TQString * workingDirectory = nullptr;
 
 static bool bShowHiddenFiles = false;
 static int sortFilesBy = (int)TQDir::Name;
@@ -558,7 +558,7 @@ static void resolveLibs()
 class TQWindowsIconProvider : public TQFileIconProvider
 {
 public:
-    TQWindowsIconProvider( TQObject *parent=0, const char *name=0 );
+    TQWindowsIconProvider( TQObject *parent=nullptr, const char *name=nullptr );
     ~TQWindowsIconProvider();
 
     const TQPixmap * pixmap( const TQFileInfo &fi );
@@ -962,15 +962,15 @@ public:
     struct File: public TQListViewItem {
 	File( TQFileDialogPrivate * dlgp,
 	      const TQUrlInfo * fi, TQListViewItem * parent )
-	    : TQListViewItem( parent, dlgp->last ), info( *fi ), d(dlgp), i( 0 ), hasMimePixmap( false )
+	    : TQListViewItem( parent, dlgp->last ), info( *fi ), d(dlgp), i( nullptr ), hasMimePixmap( false )
 	{ setup(); dlgp->last = this; }
 	File( TQFileDialogPrivate * dlgp,
 	      const TQUrlInfo * fi, TQListView * parent )
-	    : TQListViewItem( parent, dlgp->last ), info( *fi ), d(dlgp), i( 0 ), hasMimePixmap( false )
+	    : TQListViewItem( parent, dlgp->last ), info( *fi ), d(dlgp), i( nullptr ), hasMimePixmap( false )
 	{ setup(); dlgp->last = this; }
 	File( TQFileDialogPrivate * dlgp,
 	      const TQUrlInfo * fi, TQListView * parent, TQListViewItem * after )
-	    : TQListViewItem( parent, after ), info( *fi ), d(dlgp), i( 0 ), hasMimePixmap( false )
+	    : TQListViewItem( parent, after ), info( *fi ), d(dlgp), i( nullptr ), hasMimePixmap( false )
 	{ setup(); if ( !nextSibling() ) dlgp->last = this; }
 	~File();
 
@@ -1179,7 +1179,7 @@ void TQRenameEdit::slotReturnPressed()
 
 TQFileListBox::TQFileListBox( TQWidget *parent, TQFileDialog *dlg )
     : TQListBox( parent, "filelistbox" ), filedialog( dlg ),
-      renaming( false ), renameItem( 0 ), mousePressed( false ),
+      renaming( false ), renameItem( nullptr ), mousePressed( false ),
       firstMousePressEvent( true )
 {
     changeDirTimer = new TQTimer( this );
@@ -1201,7 +1201,7 @@ TQFileListBox::TQFileListBox( TQWidget *parent, TQFileDialog *dlg )
     connect( this, TQ_SIGNAL( contentsMoving(int,int) ),
 	     this, TQ_SLOT( contentsMoved(int,int) ) );
     viewport()->setAcceptDrops( true );
-    dragItem = 0;
+    dragItem = nullptr;
 }
 
 void TQFileListBox::show()
@@ -1222,7 +1222,7 @@ void TQFileListBox::keyPressEvent( TQKeyEvent *e )
     TQChar keyChar = keyPressed[0];
     bool handled = false;
     if ( keyChar.isLetterOrNumber() ) {
-	TQListBoxItem * i = 0;
+	TQListBoxItem * i = nullptr;
 	if ( currentItem() )
 	    i = item( currentItem() );
 	else
@@ -1296,7 +1296,7 @@ void TQFileListBox::viewportMousePressEvent( TQMouseEvent *e )
 
 void TQFileListBox::viewportMouseReleaseEvent( TQMouseEvent *e )
 {
-    dragItem = 0;
+    dragItem = nullptr;
     TQListBox::viewportMouseReleaseEvent( e );
     mousePressed = false;
 }
@@ -1315,7 +1315,7 @@ void TQFileListBox::viewportMouseMoveEvent( TQMouseEvent *e )
 #ifndef TQT_NO_DRAGANDDROP
     if (  ( pressPos - e->pos() ).manhattanLength() > TQApplication::startDragDistance() && mousePressed ) {
 	TQListBoxItem *item = dragItem;
-	dragItem = 0;
+	dragItem = nullptr;
 	if ( item ) {
 	    if ( !itemRect( item ).contains( e->pos() ) )
 		return;
@@ -1357,7 +1357,7 @@ void TQFileListBox::viewportDragEnterEvent( TQDragEnterEvent *e )
 {
     startDragUrl = filedialog->d->url;
     startDragDir = filedialog->dirPath();
-    currDropItem = 0;
+    currDropItem = nullptr;
 
     if ( !TQUriDrag::canDecode( e ) ) {
 	e->ignore();
@@ -1454,7 +1454,7 @@ void TQFileListBox::viewportDropEvent( TQDropEvent *e )
 
     // ##### what is supportAction for?
     e->acceptAction();
-    currDropItem = 0;
+    currDropItem = nullptr;
 }
 
 bool TQFileListBox::acceptDrop( const TQPoint &pnt, TQWidget *source )
@@ -1477,13 +1477,13 @@ void TQFileListBox::setCurrentDropItem( const TQPoint &pnt )
 {
     changeDirTimer->stop();
 
-    TQListBoxItem *item = 0;
+    TQListBoxItem *item = nullptr;
     if ( pnt != TQPoint( -1, -1 ) )
 	item = itemAt( pnt );
     if ( item && !TQUrlInfo( filedialog->d->url, item->text() ).isDir() )
-	item = 0;
+	item = nullptr;
     if ( item && !itemRect( item ).contains( pnt ) )
-	item = 0;
+	item = nullptr;
 
     currDropItem = item;
     if ( currDropItem )
@@ -1500,7 +1500,7 @@ void TQFileListBox::changeDirDuringDrag()
     changeDirTimer->stop();
     TQUrl u( filedialog->d->url, TQFileDialogPrivate::encodeFileName(currDropItem->text()) );
     filedialog->setDir( u );
-    currDropItem = 0;
+    currDropItem = nullptr;
 #endif
 }
 
@@ -1555,7 +1555,7 @@ void TQFileListBox::rename()
 
 void TQFileListBox::cancelRename()
 {
-    renameItem = 0;
+    renameItem = nullptr;
     lined->parentWidget()->hide();
     viewport()->setFocusProxy( this );
     renaming = false;
@@ -1579,7 +1579,7 @@ void TQFileListBox::contentsMoved( int, int )
  ************************************************************************/
 
 TQFileDialogTQFileListView::TQFileDialogTQFileListView( TQWidget *parent, TQFileDialog *dlg )
-    : TQListView( parent, "qt_filedlg_listview" ), renaming( false ), renameItem( 0 ),
+    : TQListView( parent, "qt_filedlg_listview" ), renaming( false ), renameItem( nullptr ),
     filedialog( dlg ), mousePressed( false ),
     firstMousePressEvent( true )
 {
@@ -1610,7 +1610,7 @@ TQFileDialogTQFileListView::TQFileDialogTQFileListView( TQWidget *parent, TQFile
     viewport()->setAcceptDrops( true );
     sortcolumn = 0;
     ascending = true;
-    dragItem = 0;
+    dragItem = nullptr;
 }
 
 void TQFileDialogTQFileListView::setSorting( int column, bool increasing )
@@ -1656,7 +1656,7 @@ void TQFileDialogTQFileListView::keyPressEvent( TQKeyEvent *e )
     TQString keyPressed = e->text().lower();
     TQChar keyChar = keyPressed[0];
     if ( keyChar.isLetterOrNumber() ) {
-	TQListViewItem * i = 0;
+	TQListViewItem * i = nullptr;
 	if ( currentItem() )
 	i = currentItem();
 	else
@@ -1734,7 +1734,7 @@ void TQFileDialogTQFileListView::viewportMouseReleaseEvent( TQMouseEvent *e )
 {
     TQListView::viewportMouseReleaseEvent( e );
     mousePressed = false;
-    dragItem = 0;
+    dragItem = nullptr;
 }
 
 void TQFileDialogTQFileListView::viewportMouseMoveEvent( TQMouseEvent *e )
@@ -1745,7 +1745,7 @@ void TQFileDialogTQFileListView::viewportMouseMoveEvent( TQMouseEvent *e )
 #ifndef TQT_NO_DRAGANDDROP
     if (  ( pressPos - e->pos() ).manhattanLength() > TQApplication::startDragDistance() && mousePressed ) {
 	TQListViewItem *item = dragItem;
-	dragItem = 0;
+	dragItem = nullptr;
 	if ( item ) {
 	    TQUriDrag* drag = new TQUriDrag( viewport() );
 	    TQStringList files;
@@ -1781,7 +1781,7 @@ void TQFileDialogTQFileListView::viewportDragEnterEvent( TQDragEnterEvent *e )
 {
     startDragUrl = filedialog->d->url;
     startDragDir = filedialog->dirPath();
-    currDropItem = 0;
+    currDropItem = nullptr;
 
     if ( !TQUriDrag::canDecode( e ) ) {
 	e->ignore();
@@ -1873,7 +1873,7 @@ void TQFileDialogTQFileListView::viewportDropEvent( TQDropEvent *e )
 
     // ##### what is supportAction for?
     e->acceptAction();
-    currDropItem = 0;
+    currDropItem = nullptr;
 }
 
 bool TQFileDialogTQFileListView::acceptDrop( const TQPoint &pnt, TQWidget *source )
@@ -1898,12 +1898,12 @@ void TQFileDialogTQFileListView::setCurrentDropItem( const TQPoint &pnt )
 
     TQListViewItem *item = itemAt( pnt );
     if ( pnt == TQPoint( -1, -1 ) )
-	item = 0;
+	item = nullptr;
     if ( item && !TQUrlInfo( filedialog->d->url, item->text( 0 ) ).isDir() )
-	item = 0;
+	item = nullptr;
 
     if ( item && !itemRect( item ).contains( pnt ) )
-	item = 0;
+	item = nullptr;
 
     currDropItem = item;
 
@@ -1922,7 +1922,7 @@ void TQFileDialogTQFileListView::changeDirDuringDrag()
     changeDirTimer->stop();
     TQUrl u( filedialog->d->url, TQFileDialogPrivate::encodeFileName(currDropItem->text( 0 ) ) );
     filedialog->setDir( u );
-    currDropItem = 0;
+    currDropItem = nullptr;
 #endif // TQT_NO_DRAGANDDROP
 }
 
@@ -1979,7 +1979,7 @@ void TQFileDialogTQFileListView::rename()
 
 void TQFileDialogTQFileListView::cancelRename()
 {
-    renameItem = 0;
+    renameItem = nullptr;
     lined->parentWidget()->hide();
     viewport()->setFocusProxy( this );
     renaming = false;
@@ -2059,7 +2059,7 @@ TQString TQFileDialogPrivate::File::text( int column ) const
 const TQPixmap * TQFileDialogPrivate::File::pixmap( int column ) const
 {
     if ( column ) {
-	return 0;
+	return nullptr;
     } else if ( TQListViewItem::pixmap( column ) ) {
 	return TQListViewItem::pixmap( column );
     } else if ( info.isSymLink() ) {
@@ -2466,14 +2466,14 @@ void TQFileDialog::init()
     setSizeGripEnabled( true );
     d = new TQFileDialogPrivate();
     d->mode = AnyFile;
-    d->last = 0;
-    d->lastEFSelected = 0;
-    d->moreFiles = 0;
+    d->last = nullptr;
+    d->lastEFSelected = nullptr;
+    d->moreFiles = nullptr;
     d->infoPreview = false;
     d->contentsPreview = false;
     d->hadDotDot = false;
     d->ignoreNextKeyPress = false;
-    d->progressDia = 0;
+    d->progressDia = nullptr;
     d->checkForFilter = false;
     d->ignoreNextRefresh = false;
     d->ignoreStop = false;
@@ -2488,7 +2488,7 @@ void TQFileDialog::init()
 
     d->url = TQUrlOperator( ::toRootIfNotExists( TQDir::currentDirPath() ) );
     d->oldUrl = d->url;
-    d->currListChildren = 0;
+    d->currListChildren = nullptr;
 
     connect( &d->url, TQ_SIGNAL( start(TQNetworkOperation*) ),
 	     this, TQ_SLOT( urlStart(TQNetworkOperation*) ) );
@@ -2574,7 +2574,7 @@ void TQFileDialog::init()
     TQFileInfo *fi;
     makeVariables();
 
-    while ( (fi = it.current()) != 0 ) {
+    while ( (fi = it.current()) ) {
 	++it;
 	d->paths->insertItem( *openFolderIcon, fi->absFilePath() );
     }
@@ -2633,7 +2633,7 @@ void TQFileDialog::init()
     connect( d->newFolder, TQ_SIGNAL(clicked()),
 	     this, TQ_SLOT(newFolderClicked()) );
 
-    d->modeButtons = new TQButtonGroup( 0, "invisible group" );
+    d->modeButtons = new TQButtonGroup( nullptr, "invisible group" );
     connect( d->modeButtons, TQ_SIGNAL(destroyed()),
 	     this, TQ_SLOT(modeButtonsDestroyed()) );
     d->modeButtons->setExclusive( true );
@@ -2720,7 +2720,7 @@ void TQFileDialog::init()
 
     d->infoPreviewWidget = new TQWidget( d->preview, "qt_preview_info" );
     d->contentsPreviewWidget = new TQWidget( d->preview, "qt_preview_contents" );
-    d->infoPreviewer = d->contentsPreviewer = 0;
+    d->infoPreviewer = d->contentsPreviewer = nullptr;
 
     h = new TQHBoxLayout( 0 );
     d->buttonLayout = h;
@@ -2926,7 +2926,7 @@ TQFileDialog::~TQFileDialog()
 #endif
 
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 
@@ -3252,7 +3252,7 @@ const TQDir *TQFileDialog::dir() const
     if ( d->url.isLocalFile() )
 	return  new TQDir( d->url.path() );
     else
-	return 0;
+	return nullptr;
 }
 
 /*!
@@ -3940,7 +3940,7 @@ r.setHeight( TQMAX(r.height(),t.height()) )
     d->mcView->setFixedSize( r );
     d->detailView->setFixedSize( r );
 
-    TQButton *b = 0;
+    TQButton *b = nullptr;
     if ( !d->toolButtons.isEmpty() ) {
 	for ( b = d->toolButtons.first(); b; b = d->toolButtons.next() )
 	    b->setFixedSize( b->sizeHint().width(), r.height() );
@@ -4048,7 +4048,7 @@ void TQFileDialog::listBoxSelectionChanged()
     nameEdit->clear();
     TQString str;
     TQListBoxItem * i = d->moreFiles->item( 0 );
-    TQListBoxItem * j = 0;
+    TQListBoxItem * j = nullptr;
     int index = 0;
     files->blockSignals( true );
     while( i ) {
@@ -4075,7 +4075,7 @@ void TQFileDialog::listBoxSelectionChanged()
 	if ( d->moreFiles->isSelected( i )
 	     && !( (TQFileDialogPrivate::File*)(mcitem)->i )->info.isDir() ) {
 	    str += TQString( "\"%1\" " ).arg( i->text() );
-	    if ( j == 0 )
+	    if ( !j )
 		j = i;
 	}
 	i = d->moreFiles->item( ++index );
@@ -4273,7 +4273,7 @@ void TQFileDialog::popupContextMenu( const TQString &filename, bool,
 
     bool glob = filename.isEmpty();
 
-    TQPopupMenu m( 0, "file dialog context menu" );
+    TQPopupMenu m( nullptr, "file dialog context menu" );
     m.setCheckable( true );
 
     if ( !glob ) {
@@ -4312,7 +4312,7 @@ void TQFileDialog::popupContextMenu( const TQString &filename, bool,
     } else {
 	int reload = m.insertItem( tr( "R&eload" ) );
 
-	TQPopupMenu m2( 0, "sort menu" );
+	TQPopupMenu m2( nullptr, "sort menu" );
 
 	int sname = m2.insertItem( tr( "Sort by &Name" ) );
 	//int stype = m2.insertItem( tr( "Sort by &Type" ) );
@@ -4535,7 +4535,7 @@ TQString TQFileDialog::getExistingDirectory( const TQString & dir,
         return winGetExistingDirectory( initialDir, parent, name, caption );
 #endif
 #if defined(TQ_WS_MAC)
-    TQString *initialDir = 0;
+    TQString *initialDir = nullptr;
     if (!dir.isEmpty()) {
         TQUrlOperator u(dir);
         if (TQFileInfo(u.path()).isDir())
@@ -5600,7 +5600,7 @@ void TQFileDialog::addFilter( const TQString &filter )
 void TQFileDialog::modeButtonsDestroyed()
 {
     if ( d )
-	d->modeButtons = 0;
+	d->modeButtons = nullptr;
 }
 
 
@@ -5834,7 +5834,7 @@ void TQFileDialog::urlStart( TQNetworkOperation *op )
 	    d->paths->insertItem( *openFolderIcon, s, -1 );
 	    d->paths->setCurrentItem( d->paths->count() - 1 );
 	}
-	d->last = 0;
+	d->last = nullptr;
 	d->hadDotDot = false;
 
 	if ( d->goBack && d->history.last() != d->url.toString() ) {
@@ -5866,7 +5866,7 @@ void TQFileDialog::urlFinished( TQNetworkOperation *op )
 	    d->ignoreStop = true;
 	    d->progressDia->close();
 	    delete d->progressDia;
-	    d->progressDia = 0;
+	    d->progressDia = nullptr;
 	}
 
 	int ecode = op->errorCode();
@@ -5900,7 +5900,7 @@ void TQFileDialog::urlFinished( TQNetworkOperation *op )
 		ui.setSize( 0 );
 		TQValueList<TQUrlInfo> lst;
 		lst << ui;
-		insertEntry( lst, 0 );
+		insertEntry( lst, nullptr );
 	    }
 	}
 	resortDir();
@@ -5912,7 +5912,7 @@ void TQFileDialog::urlFinished( TQNetworkOperation *op )
 	    d->progressDia->close();
 	}
 	delete d->progressDia;
-	d->progressDia = 0;
+	d->progressDia = nullptr;
     }
 
 #if defined(TQ_WS_WIN)
@@ -6011,8 +6011,8 @@ void TQFileDialog::insertEntry( const TQValueList<TQUrlInfo> &lst, TQNetworkOper
  	}
 #endif
 	if ( !d->url.isLocalFile() ) {
-	    TQFileDialogPrivate::File * i = 0;
-	    TQFileDialogPrivate::MCItem *i2 = 0;
+	    TQFileDialogPrivate::File * i = nullptr;
+	    TQFileDialogPrivate::MCItem *i2 = nullptr;
 	    i = new TQFileDialogPrivate::File( d, &inf, files );
 	    i2 = new TQFileDialogPrivate::MCItem( d->moreFiles, i );
 
@@ -6034,7 +6034,7 @@ void TQFileDialog::removeEntry( TQNetworkOperation *op )
     if ( !op )
 	return;
 
-    TQUrlInfo *i = 0;
+    TQUrlInfo *i = nullptr;
     TQListViewItemIterator it( files );
     bool ok1 = false, ok2 = false;
     for ( i = d->sortedList.first(); it.current(); ++it, i = d->sortedList.next() ) {
@@ -6061,7 +6061,7 @@ void TQFileDialog::itemChanged( TQNetworkOperation *op )
     if ( !op )
 	return;
 
-    TQUrlInfo *i = 0;
+    TQUrlInfo *i = nullptr;
     TQListViewItemIterator it1( files );
     bool ok1 = false, ok2 = false;
     // first check whether the new file replaces an existing file.
@@ -6080,7 +6080,7 @@ void TQFileDialog::itemChanged( TQNetworkOperation *op )
 	    break;
     }
 
-    i = 0;
+    i = nullptr;
     TQListViewItemIterator it( files );
     ok1 = false;
     ok2 = false;
@@ -6280,15 +6280,15 @@ void TQFileDialog::resortDir()
     d->mimeTypeTimer->stop();
     d->pendingItems.clear();
 
-    TQFileDialogPrivate::File *item = 0;
-    TQFileDialogPrivate::MCItem *item2 = 0;
+    TQFileDialogPrivate::File *item = nullptr;
+    TQFileDialogPrivate::MCItem *item2 = nullptr;
 
     d->sortedList.sort();
 
     if ( files->childCount() > 0 || d->moreFiles->count() > 0 ) {
 	d->moreFiles->clear();
 	files->clear();
-	d->last = 0;
+	d->last = nullptr;
 	files->setSorting( -1 );
     }
 
@@ -6340,7 +6340,7 @@ void TQFileDialog::removeProgressDia()
 {
     if ( d->progressDia )
 	delete d->progressDia;
-    d->progressDia = 0;
+    d->progressDia = nullptr;
 }
 
 /*!

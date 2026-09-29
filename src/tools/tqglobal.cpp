@@ -103,8 +103,8 @@ static bool si_bigEndian;
 bool tqSysInfo( int *wordSize, bool *bigEndian )
 {
 #if defined(QT_CHECK_NULL)
-    Q_ASSERT( wordSize != 0 );
-    Q_ASSERT( bigEndian != 0 );
+    Q_ASSERT( wordSize );
+    Q_ASSERT( bigEndian );
 #endif
 
     if ( si_alreadyDone ) {			// run it only once
@@ -443,7 +443,7 @@ TQt::WindowsVersion tqt_winver = (TQt::WindowsVersion)qWinVersion();
 */
 
 
-static TQtMsgHandler handler = 0;		// pointer to debug handler
+static TQtMsgHandler handler = nullptr;		// pointer to debug handler
 static const int QT_BUFFER_LENGTH = 8196;	// internal buffer length
 
 
@@ -709,7 +709,7 @@ bool tqt_check_pointer( bool c, const char *n, int l )
 
 static bool firstObsoleteWarning(const char *obj, const char *oldfunc )
 {
-    static TQAsciiDict<int> *obsoleteDict = 0;
+    static TQAsciiDict<int> *obsoleteDict = nullptr;
     if ( !obsoleteDict ) {			// first time func is called
 	obsoleteDict = new TQAsciiDict<int>;
 #if defined(QT_DEBUG)
@@ -722,7 +722,7 @@ static bool firstObsoleteWarning(const char *obj, const char *oldfunc )
     TQCString s( obj );
     s += "::";
     s += oldfunc;
-    if ( obsoleteDict->find(s.data()) == 0 ) {
+    if ( !obsoleteDict->find(s.data()) ) {
 	obsoleteDict->insert( s.data(), (int*)1 );	// anything different from 0
 	return true;
     }

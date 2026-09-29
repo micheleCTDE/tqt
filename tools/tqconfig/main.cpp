@@ -541,7 +541,7 @@ void Main::createItem(const TQString& ch)
     if ( !item[ch] ) {
 	TQStringList deps = dependencies[ch];
 	TQString sec = section[ch];
-	TQListViewItem* parent = 0;
+	TQListViewItem* parent = nullptr;
 	for (TQStringList::Iterator dp = deps.begin(); dp != deps.end(); ++dp) {
 	    TQString dsec = section[*dp];
 	    if ( dsec.isEmpty() )

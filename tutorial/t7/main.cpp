@@ -17,7 +17,7 @@
 class MyWidget : public TQVBox
 {
 public:
-    MyWidget( TQWidget *parent=0, const char *name=0 );
+    MyWidget( TQWidget *parent=nullptr, const char *name=nullptr );
 };
 
 
@@ -31,7 +31,7 @@ MyWidget::MyWidget( TQWidget *parent, const char *name )
 
     TQGrid *grid = new TQGrid( 4, this );
 
-    LCDRange *previous = 0;
+    LCDRange *previous = nullptr;
     for( int r = 0 ; r < 4 ; r++ ) {
 	for( int c = 0 ; c < 4 ; c++ ) {
 	    LCDRange* lr = new LCDRange( grid );

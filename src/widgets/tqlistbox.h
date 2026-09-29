@@ -78,7 +78,7 @@ class TQ_EXPORT TQListBox : public TQScrollView
     TQ_PROPERTY( bool variableHeight READ variableHeight WRITE setVariableHeight )
 
 public:
-    TQListBox( TQWidget* parent=0, const char* name=0, WFlags f=0  );
+    TQListBox( TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0  );
     ~TQListBox();
 
     virtual void setFont( const TQFont & );
@@ -318,7 +318,7 @@ private:	// Disabled copy constructor and operator=
 class TQ_EXPORT TQListBoxItem
 {
 public:
-    TQListBoxItem( TQListBox* listbox = 0 );
+    TQListBoxItem( TQListBox* listbox = nullptr );
     TQListBoxItem( TQListBox* listbox, TQListBoxItem *after );
     virtual ~TQListBoxItem();
 

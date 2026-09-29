@@ -66,7 +66,7 @@ class TQ_EXPORT TQInputContext : public TQObject
 {
     TQ_OBJECT
 public:
-    TQInputContext( TQObject *parent = 0 );
+    TQInputContext( TQObject *parent = nullptr );
     virtual ~TQInputContext();
 
     virtual TQString identifierName();
@@ -80,7 +80,7 @@ public:
 
     virtual void setFocus();
     virtual void unsetFocus();
-    virtual void setMicroFocus( int x, int y, int w, int h, TQFont *f = 0 );
+    virtual void setMicroFocus( int x, int y, int w, int h, TQFont *f = nullptr );
     virtual void mouseHandler( int x, TQEvent::Type type,
 			       TQt::ButtonState button, TQt::ButtonState state );
     virtual TQFont font() const;

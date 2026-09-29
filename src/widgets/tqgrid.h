@@ -49,8 +49,8 @@ class TQ_EXPORT TQGrid : public TQFrame
 {
     TQ_OBJECT
 public:
-    TQGrid( int n, TQWidget* parent=0, const char* name=0, WFlags f = 0 );
-    TQGrid( int n, Orientation orient, TQWidget* parent=0, const char* name=0,
+    TQGrid( int n, TQWidget* parent=nullptr, const char* name=nullptr, WFlags f = 0 );
+    TQGrid( int n, Orientation orient, TQWidget* parent=nullptr, const char* name=nullptr,
 	   WFlags f = 0 );
 
     void setSpacing( int );

@@ -48,7 +48,7 @@ class TQPtrListStdIterator : public TQGListStdIterator
 {
 public:
     inline TQPtrListStdIterator( TQLNode* n ): TQGListStdIterator(n) {}
-    type *operator*() { return node ? (type *)node->getData() : 0; }
+    type *operator*() { return node ? (type *)node->getData() : nullptr; }
     inline TQPtrListStdIterator<type> operator++()
     { node = next(); return *this; }
     inline TQPtrListStdIterator<type> operator++(int)

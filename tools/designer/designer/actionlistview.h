@@ -42,14 +42,14 @@ class ActionItem : public TQListViewItem
 public:
     ActionItem( TQListView *lv, bool group )
 	: TQListViewItem( lv ),
-	  a( group ? 0 : new TQDesignerAction( 0 ) ),
-	  g( group ? new TQDesignerActionGroup( 0 ) : 0 ) { setDragEnabled( true ); }
+	  a( group ? nullptr : new TQDesignerAction( nullptr ) ),
+	  g( group ? new TQDesignerActionGroup( nullptr ) : nullptr ) { setDragEnabled( true ); }
     ActionItem( TQListView *lv, TQAction *ac );
     ActionItem( TQListViewItem *i, TQAction *ac );
     ActionItem( ActionItem *parent, bool group = false )
 	: TQListViewItem( parent ),
-	  a( group ? 0 : new TQDesignerAction( parent->actionGroup() ) ),
-	  g( group ? new TQDesignerActionGroup( parent->actionGroup() ) : 0 ) { setDragEnabled( true ); moveToEnd(); }
+	  a( group ? nullptr : new TQDesignerAction( parent->actionGroup() ) ),
+	  g( group ? new TQDesignerActionGroup( parent->actionGroup() ) : nullptr ) { setDragEnabled( true ); moveToEnd(); }
 
     TQDesignerAction *action() const { return a; }
     TQDesignerActionGroup *actionGroup() const { return g; }
@@ -68,7 +68,7 @@ class ActionListView : public TQListView
     TQ_OBJECT
 
 public:
-    ActionListView( TQWidget *parent = 0, const char *name = 0 );
+    ActionListView( TQWidget *parent = nullptr, const char *name = nullptr );
 
 protected:
     TQDragObject *dragObject();

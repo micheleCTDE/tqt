@@ -46,7 +46,7 @@
 #include <tqcheckbox.h>
 
 ListBoxEditor::ListBoxEditor( TQWidget *parent, TQWidget *editWidget, FormWindow *fw )
-    : ListBoxEditorBase( parent, 0, true ), formwindow( fw )
+    : ListBoxEditorBase( parent, nullptr, true ), formwindow( fw )
 {
     connect( helpButton, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
     listbox = (TQListBox*)editWidget;
@@ -57,7 +57,7 @@ ListBoxEditor::ListBoxEditor( TQWidget *parent, TQWidget *editWidget, FormWindow
     itemChoosePixmap->setEnabled( false );
     itemDeletePixmap->setEnabled( false );
 
-    TQListBoxItem *i = 0;
+    TQListBoxItem *i = nullptr;
     for ( i = listbox->firstItem(); i; i = i->next() ) {
 	if ( i->pixmap() )
 	    (void)new TQListBoxPixmap( preview, *i->pixmap(), i->text() );
@@ -78,7 +78,7 @@ ListBoxEditor::ListBoxEditor( TQWidget *parent, TQWidget *editWidget, FormWindow
     TQObjectList *l = parent->queryList( "TQLineEdit", "itemText" );
     TQObjectListIt it( *l );
     TQObject *obj;
-    while ( (obj = it.current()) != 0 ) {
+    while ( (obj = it.current()) ) {
         ++it;
 	TQObject::connect( editorRename,
 			  TQ_SIGNAL( itemTextChanged( const TQString & ) ),
@@ -156,7 +156,7 @@ void ListBoxEditor::cancelClicked()
 
 void ListBoxEditor::applyClicked()
 {
-    TQListBoxItem *i = 0;
+    TQListBoxItem *i = nullptr;
     TQValueList<PopulateListBoxCommand::Item> items;
     for ( i = preview->firstItem(); i; i = i->next() ) {
 	PopulateListBoxCommand::Item item;
@@ -197,7 +197,7 @@ void ListBoxEditor::moveItemUp()
 	return;
 
     TQListBoxItem *i = preview->item( preview->currentItem() );
-    bool hasPix = (i->pixmap() != 0);
+    bool hasPix = (i->pixmap());
     TQPixmap pix;
     if ( hasPix )
 	pix = *i->pixmap();
@@ -221,7 +221,7 @@ void ListBoxEditor::moveItemDown()
 	return;
 
     TQListBoxItem *i = preview->item( preview->currentItem() );
-    bool hasPix = (i->pixmap() != 0);
+    bool hasPix = (i->pixmap());
     TQPixmap pix;
     if ( hasPix )
 	pix = *i->pixmap();

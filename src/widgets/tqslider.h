@@ -70,10 +70,10 @@ public:
     enum TickSetting { NoMarks = 0, Above = 1, Left = Above,
 		       Below = 2, Right = Below, Both = 3 };
 
-    TQSlider( TQWidget *parent, const char* name = 0 );
-    TQSlider( Orientation, TQWidget *parent, const char* name = 0 );
+    TQSlider( TQWidget *parent, const char* name = nullptr );
+    TQSlider( Orientation, TQWidget *parent, const char* name = nullptr );
     TQSlider( int minValue, int maxValue, int pageStep, int value, Orientation,
-	     TQWidget *parent, const char* name = 0 );
+	     TQWidget *parent, const char* name = nullptr );
     ~TQSlider();
 
     virtual void	setOrientation( Orientation );

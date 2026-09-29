@@ -22,7 +22,7 @@ class ProgressBar : public TQButtonGroup
     TQ_OBJECT
 
 public:
-    ProgressBar( TQWidget *parent = 0, const char *name = 0 );
+    ProgressBar( TQWidget *parent = nullptr, const char *name = nullptr );
 
 protected:
     TQRadioButton *slow, *normal, *fast;

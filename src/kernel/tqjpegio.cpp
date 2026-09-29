@@ -445,7 +445,7 @@ void write_jpeg_image(TQImageIO* iio)
 
     struct jpeg_compress_struct cinfo;
     JSAMPROW row_pointer[1];
-    row_pointer[0] = 0;
+    row_pointer[0] = nullptr;
 
     struct my_jpeg_destination_mgr *iod_dest = new my_jpeg_destination_mgr(iio);
     struct my_error_mgr jerr;
@@ -462,7 +462,7 @@ void write_jpeg_image(TQImageIO* iio)
 	cinfo.image_width = image.width();
 	cinfo.image_height = image.height();
 
-	TQRgb* cmap=0;
+	TQRgb* cmap=nullptr;
 	bool gray=false;
 	switch ( image.depth() ) {
 	  case 1:
@@ -589,7 +589,7 @@ void qInitJpegIO()
 {
     // Not much to go on - just 3 bytes: 0xFF, M_SOI, 0xFF
     // Even the third is not strictly specified as required.
-    TQImageIO::defineIOHandler("JPEG", "^\377\330\377", 0, read_jpeg_image, write_jpeg_image);
+    TQImageIO::defineIOHandler("JPEG", "^\377\330\377", nullptr, read_jpeg_image, write_jpeg_image);
 }
 
 #endif

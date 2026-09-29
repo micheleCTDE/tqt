@@ -68,8 +68,8 @@ class TQ_EXPORT TQHeader : public TQWidget
     TQ_PROPERTY( bool stretching READ isStretchEnabled WRITE setStretchEnabled )
 
 public:
-    TQHeader( TQWidget* parent=0, const char* name=0 );
-    TQHeader( int, TQWidget* parent=0, const char* name=0 );
+    TQHeader( TQWidget* parent=nullptr, const char* name=nullptr );
+    TQHeader( int, TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQHeader();
 
     int		addLabel( const TQString &, int size = -1 );

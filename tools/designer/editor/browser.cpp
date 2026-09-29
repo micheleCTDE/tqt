@@ -37,7 +37,7 @@
 
 
 EditorBrowser::EditorBrowser( Editor *e )
-    : curEditor( e ), oldHighlightedParag( 0 )
+    : curEditor( e ), oldHighlightedParag( nullptr )
 {
     curEditor = e;
 
@@ -71,7 +71,7 @@ bool EditorBrowser::eventFilter( TQObject *o, TQEvent *e )
 		if ( oldHighlightedParag ) {
 		    oldHighlightedParag->setEndState( -1 );
 		    oldHighlightedParag->format();
-		    oldHighlightedParag = 0;
+		    oldHighlightedParag = nullptr;
 		}
 		if ( findCursor( c, from, to ) && from.paragraph() == to.paragraph() ) {
 		    // avoid collision with other selections
@@ -97,7 +97,7 @@ bool EditorBrowser::eventFilter( TQObject *o, TQEvent *e )
 		oldHighlightedParag->setEndState( -1 );
 		oldHighlightedParag->format();
 		curEditor->repaintChanged();
-		oldHighlightedParag = 0;
+		oldHighlightedParag = nullptr;
 	    }
 	    if ( killEvent )
 		return true;
@@ -111,7 +111,7 @@ bool EditorBrowser::eventFilter( TQObject *o, TQEvent *e )
 		    oldHighlightedParag->setEndState( -1 );
 		    oldHighlightedParag->format();
 		    curEditor->repaintChanged();
-		    oldHighlightedParag = 0;
+		    oldHighlightedParag = nullptr;
 		}
 	    }
 	default:

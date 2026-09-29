@@ -59,7 +59,7 @@ SetDataForm::SetDataForm( ElementVector *elements, int decimalPlaces,
     th->setLabel( 4, "Color" );
     tableButtonBox->addWidget( table );
 
-    buttonBox = new TQHBoxLayout( 0, 0, 6, "button box layout" );
+    buttonBox = new TQHBoxLayout( nullptr, 0, 6, "button box layout" );
 
     colorPushButton = new TQPushButton( this, "color button" );
     colorPushButton->setText( "&Color..." );

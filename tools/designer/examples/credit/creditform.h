@@ -4,7 +4,7 @@ class CreditForm : public CreditFormBase
 {
     TQ_OBJECT
 public:
-    CreditForm( TQWidget* parent = 0, const char* name = 0, 
+    CreditForm( TQWidget* parent = nullptr, const char* name = nullptr, 
 		bool modal = false, WFlags fl = 0 );
     ~CreditForm();
 public slots:

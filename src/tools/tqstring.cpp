@@ -105,9 +105,9 @@ static int ucstrcmp( const TQString &as, const TQString &bs )
     const TQChar *b = bs.unicode();
     if ( a == b )
 	return 0;
-    if ( a == 0 )
+    if ( !a )
 	return 1;
-    if ( b == 0 )
+    if ( !b )
 	return -1;
     int l=TQMIN(as.length(),bs.length());
     while ( l-- && *a == *b )
@@ -190,7 +190,7 @@ TQLigature::TQLigature( TQChar c )
 {
     int pos = TQUnicodeTables::ligature_info[c.row()];
     if( !pos )
-	ligatures = 0;
+	ligatures = nullptr;
     else
     {
 	pos = TQUnicodeTables::ligature_info[(pos<<8)+c.cell()];
@@ -271,14 +271,14 @@ static inline bool format(TQChar::Decomposition tag, TQString & str,
 } // format()
 
 TQStringData::TQStringData() : TQShared(),
-	unicode(0),
-	ascii(0),
+	unicode(nullptr),
+	ascii(nullptr),
 	len(0),
 	issimpletext(true),
 	maxl(0),
 	islatin1(false),
 	security_unpaged(false),
-	cString(0) {
+	cString(nullptr) {
 #if defined(TQT_THREAD_SUPPORT) && defined(MAKE_QSTRING_THREAD_SAFE)
 	mutex = new TQMutex(false);
 #endif // TQT_THREAD_SUPPORT && MAKE_QSTRING_THREAD_SAFE
@@ -287,13 +287,13 @@ TQStringData::TQStringData() : TQShared(),
 
 TQStringData::TQStringData(TQChar *u, uint l, uint m) : TQShared(),
 	unicode(u),
-	ascii(0),
+	ascii(nullptr),
 	len(l),
 	issimpletext(false),
 	maxl(m),
 	islatin1(false),
 	security_unpaged(false),
-	cString(0) {
+	cString(nullptr) {
 #if defined(TQT_THREAD_SUPPORT) && defined(MAKE_QSTRING_THREAD_SAFE)
 	mutex = new TQMutex(false);
 #endif // TQT_THREAD_SUPPORT && MAKE_QSTRING_THREAD_SAFE
@@ -325,11 +325,11 @@ TQStringData::~TQStringData() {
 void TQStringData::setDirty() {
 	if ( ascii ) {
 		delete [] ascii;
-		ascii = 0;
+		ascii = nullptr;
 	}
 	if (cString) {
 		delete cString;
-		cString = 0;
+		cString = nullptr;
 	}
 	issimpletext = false;
 }
@@ -416,7 +416,7 @@ TQChar* TQString::latin1ToUnicode( const TQByteArray& ba, uint* len )
 {
     if ( ba.isNull() ) {
 	*len = 0;
-	return 0;
+	return nullptr;
     }
     int l = 0;
     while ( l < (int)ba.size() && ba[l] )
@@ -435,7 +435,7 @@ static TQChar* internalLatin1ToUnicode( const TQByteArray& ba, uint* len )
 {
     if ( ba.isNull() ) {
 	*len = 0;
-	return 0;
+	return nullptr;
     }
     int l = 0;
     while ( l < (int)ba.size() && ba[l] )
@@ -463,7 +463,7 @@ static TQChar* internalLatin1ToUnicode( const TQByteArray& ba, uint* len )
 
 TQChar* TQString::latin1ToUnicode( const char *str, uint* len, uint maxlen )
 {
-    TQChar* result = 0;
+    TQChar* result = nullptr;
     uint l = 0;
     if ( str ) {
 	if ( maxlen != (uint)-1 ) {
@@ -486,7 +486,7 @@ TQChar* TQString::latin1ToUnicode( const char *str, uint* len, uint maxlen )
 
 static TQChar* internalLatin1ToUnicode( const char *str, uint* len, uint maxlen = (uint)-1 )
 {
-    TQChar* result = 0;
+    TQChar* result = nullptr;
     uint l = 0;
     if ( str ) {
 	if ( maxlen != (uint)-1 ) {
@@ -531,7 +531,7 @@ char* TQString::unicodeToLatin1(const TQChar *uc, uint l)
 char* TQString::unicodeToLatin1(const TQChar *uc, uint l, bool unpaged)
 {
     if (!uc) {
-	return 0;
+	return nullptr;
     }
     char *a = new char[l+1];
     char *result = a;
@@ -678,7 +678,7 @@ char* TQString::unicodeToLatin1(const TQChar *uc, uint l, bool unpaged)
     flags.
 
 */
-TQ_EXPORT TQStringData *TQString::shared_null = 0;
+TQ_EXPORT TQStringData *TQString::shared_null = nullptr;
 const TQString TQString::null;
 
 TQStringData* TQString::makeSharedNull()
@@ -721,7 +721,7 @@ TQStringData* TQString::makeSharedNull()
 // Is this still true?
 
 TQString::TQString() :
-    d(0)
+    d(nullptr)
 {
 	d = shared_null ? shared_null : makeSharedNull();
 }
@@ -785,7 +785,7 @@ TQString::TQString( const TQByteArray& ba )
 {
 #ifndef TQT_NO_TEXTCODEC
     if ( TQTextCodec::codecForCStrings() ) {
-	d = 0;
+	d = nullptr;
 	*this = fromAscii( ba.data(), ba.size() );
 	return;
     }
@@ -846,7 +846,7 @@ TQString::TQString( const char *str )
 {
 #ifndef TQT_NO_TEXTCODEC
     if ( TQTextCodec::codecForCStrings() ) {
-	d = 0;
+	d = nullptr;
 	*this = fromAscii( str );
 	return;
     }
@@ -947,7 +947,7 @@ void TQString::deref()
 			if ( d != shared_null ) {
 				delete d;
 			}
-			d = 0;
+			d = nullptr;
 		}
 		else {
 #if defined(TQT_THREAD_SUPPORT) && defined(MAKE_QSTRING_THREAD_SAFE)
@@ -4192,14 +4192,14 @@ TQ_LLONG TQString::toLongLong( bool *ok, int base ) const
     TQLocale def_locale;
     TQ_LLONG result = def_locale.d->stringToLongLong(*this, base, &my_ok, TQLocalePrivate::FailOnGroupSeparators);
     if (my_ok) {
-    	if (ok != 0)
+    	if (ok)
 	    *ok = true;
 	return result;
     }
 
     // If the default was not "C", try the "C" locale
     if (def_locale.language() == TQLocale::C) {
-    	if (ok != 0)
+    	if (ok)
 	    *ok = false;
 	return 0;
     }
@@ -4282,14 +4282,14 @@ TQ_ULLONG TQString::toULongLong( bool *ok, int base ) const
     TQLocale def_locale;
     TQ_ULLONG result = def_locale.d->stringToUnsLongLong(*this, base, &my_ok, TQLocalePrivate::FailOnGroupSeparators);
     if (my_ok) {
-    	if (ok != 0)
+    	if (ok)
 	    *ok = true;
 	return result;
     }
 
     // If the default was not "C", try the "C" locale
     if (def_locale.language() == TQLocale::C) {
-    	if (ok != 0)
+    	if (ok)
 	    *ok = false;
 	return 0;
     }
@@ -4525,7 +4525,7 @@ double TQString::toDouble( bool *ok ) const
     // result anyway to preserve behavour of pervious versions of TQt
     if (length() > 0 && unicode()[length() - 1].isSpace()) {
         TQString tmp = stripWhiteSpace();
-    	if (ok != 0)
+    	if (ok)
 	    *ok = false;
     	return tmp.toDouble();
     }
@@ -4535,14 +4535,14 @@ double TQString::toDouble( bool *ok ) const
     TQLocale def_locale;
     double result = def_locale.d->stringToDouble(*this, &my_ok, TQLocalePrivate::FailOnGroupSeparators);
     if (my_ok) {
-    	if (ok != 0)
+    	if (ok)
 	    *ok = true;
 	return result;
     }
 
     // If the default was not "C", try the "C" locale
     if (def_locale.language() == TQLocale::C) {
-    	if (ok != 0)
+    	if (ok)
 	    *ok = false;
 	return 0.0;
     }
@@ -4576,11 +4576,11 @@ float TQString::toFloat( bool *ok ) const
     bool myOk;
     double d = toDouble(&myOk);
     if (!myOk || d > QT_MAX_FLOAT || d < -QT_MAX_FLOAT) {
-        if (ok != 0)
+        if (ok)
             *ok = false;
         return 0.0;
     }
-    if (ok != 0)
+    if (ok)
         *ok = true;
     return (float) d;
 }
@@ -5172,7 +5172,7 @@ const char* TQString::ascii() const
 		}
                 memcpy(d->ascii, s.data(), s.length() + 1);
 	    } else {
-		d->ascii = 0;
+		d->ascii = nullptr;
 	    }
 	    d->islatin1 = false;
 	}
@@ -5567,7 +5567,7 @@ TQString TQString::fromLocal8Bit( const char* local8Bit, int len )
 const unsigned short *TQString::ucs2() const
 {
     if ( ! d->unicode )
-	return 0;
+	return nullptr;
     unsigned int len = d->len;
     if ( d->maxl < len + 1 ) {
 	// detach, grow or shrink
@@ -5853,14 +5853,14 @@ TQString &TQString::setAscii( const char *str, int len )
 
 TQString &TQString::setLatin1( const char *str, int len )
 {
-    if ( str == 0 )
-	return setUnicode(0,0);
+    if ( !str )
+	return setUnicode(nullptr,0);
     if ( len < 0 )
 	len = int(strlen( str ));
     if ( len == 0 ) {                           // won't make a null string
 	*this = TQString::fromLatin1( "" );
     } else {
-	setUnicode( 0, len );                   // resize but not copy
+	setUnicode( nullptr, len );                   // resize but not copy
 	TQChar *p = d->unicode;
 	while ( len-- )
 	    *p++ = *str++;
@@ -6506,7 +6506,7 @@ TQConstString::~TQConstString()
 	d->unicode = cp;
     }
     else {
-	d->unicode = 0;
+	d->unicode = nullptr;
     }
 
     // The original d->unicode is now unlinked.

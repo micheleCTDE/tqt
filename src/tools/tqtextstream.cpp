@@ -224,7 +224,7 @@ class TQTextStreamPrivate {
 public:
 #ifndef TQT_NO_TEXTCODEC
     TQTextStreamPrivate()
-	: decoder( 0 ), encoder( 0 ), sourceType( NotSet ) { }
+	: decoder( nullptr ), encoder( nullptr ), sourceType( NotSet ) { }
     ~TQTextStreamPrivate() {
 	delete decoder;
 	delete encoder;
@@ -253,9 +253,9 @@ TQChar TQTextStream::eat_ws()
 void TQTextStream::init()
 {
     // ### ungetcBuf = TQEOF;
-    dev = 0;
+    dev = nullptr;
     owndev = false;
-    mapper = 0;
+    mapper = nullptr;
     d = new TQTextStreamPrivate;
     doUnicodeHeader = true; // autodetect
     latin1 = true; // should use locale?
@@ -423,7 +423,7 @@ TQ_LONG TQStringBuffer::readBlock( char *p, TQ_ULONG len )
 TQ_LONG TQStringBuffer::writeBlock( const char *p, TQ_ULONG len )
 {
 #if defined(QT_CHECK_NULL)
-    if ( p == 0 && len != 0 )
+    if ( !p && len != 0 )
 	tqWarning( "TQStringBuffer::writeBlock: Null pointer error" );
 #endif
 #if defined(QT_CHECK_STATE)
@@ -676,12 +676,12 @@ uint TQTextStream::ts_getbuf( TQChar* buf, uint len )
 	    return rnum;
 	int c2 = dev->getch();
 	if ( c1 == 0xfe && c2 == 0xff ) {
-	    mapper = 0;
+	    mapper = nullptr;
 	    latin1 = false;
 	    internalOrder = TQChar::networkOrdered();
 	    networkOrder = true;
 	} else if ( c1 == 0xff && c2 == 0xfe ) {
-	    mapper = 0;
+	    mapper = nullptr;
 	    latin1 = false;
 	    internalOrder = !TQChar::networkOrdered();
 	    networkOrder = false;
@@ -1173,7 +1173,7 @@ void TQTextStream::setDevice( TQIODevice *iod )
 
 void TQTextStream::unsetDevice()
 {
-    setDevice( 0 );
+    setDevice( nullptr );
     d->sourceType = TQTextStreamPrivate::NotSet;
 }
 
@@ -1649,7 +1649,7 @@ TQTextStream &TQTextStream::operator>>( TQString &str )
 TQTextStream &TQTextStream::operator>>( TQCString &str )
 {
     CHECK_STREAM_PRECOND
-    TQCString  *dynbuf = 0;
+    TQCString  *dynbuf = nullptr;
     const int buflen = 256;
     char      buffer[buflen];
     char     *s = buffer;
@@ -2522,7 +2522,7 @@ void TQTextStream::setEncoding( Encoding e )
 
     switch ( e ) {
     case Unicode:
-	mapper = 0;
+	mapper = nullptr;
 	latin1 = false;
 	doUnicodeHeader = true;
 	internalOrder = true;
@@ -2542,21 +2542,21 @@ void TQTextStream::setEncoding( Encoding e )
 #endif
 	break;
     case UnicodeNetworkOrder:
-	mapper = 0;
+	mapper = nullptr;
 	latin1 = false;
 	doUnicodeHeader = true;
 	internalOrder = TQChar::networkOrdered();
 	networkOrder = true;
 	break;
     case UnicodeReverse:
-	mapper = 0;
+	mapper = nullptr;
 	latin1 = false;
 	doUnicodeHeader = true;
 	internalOrder = !TQChar::networkOrdered();
 	networkOrder = false;
 	break;
     case RawUnicode:
-	mapper = 0;
+	mapper = nullptr;
 	latin1 = false;
 	doUnicodeHeader = false;
 	internalOrder = true;
@@ -2573,12 +2573,12 @@ void TQTextStream::setEncoding( Encoding e )
 #endif
 	if ( mapper && mapper->mibEnum() == 4 )
 #endif
-	    mapper = 0;
+	    mapper = nullptr;
 
 	doUnicodeHeader = true; // If it reads as Unicode, accept it
 	break;
     case Latin1:
-	mapper = 0;
+	mapper = nullptr;
 	doUnicodeHeader = false;
 	latin1 = true;
 	break;
@@ -2604,7 +2604,7 @@ void TQTextStream::setCodec( TQTextCodec *codec )
     mapper = codec;
     latin1 = ( codec->mibEnum() == 4 );
     if ( latin1 )
-	mapper = 0;
+	mapper = nullptr;
     doUnicodeHeader = false;
 }
 

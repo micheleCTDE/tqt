@@ -97,9 +97,9 @@ public:
     int keysToValue( const TQStrList& keys ) const;
     TQStrList valueToKeys( int value ) const;
 
-    bool designable( TQObject* = 0 ) const;
-    bool scriptable( TQObject* = 0 ) const;
-    bool stored( TQObject* = 0 ) const;
+    bool designable( TQObject* = nullptr ) const;
+    bool scriptable( TQObject* = nullptr ) const;
+    bool stored( TQObject* = nullptr ) const;
 
     bool reset( TQObject* ) const;
 

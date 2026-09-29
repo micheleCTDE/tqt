@@ -21,13 +21,13 @@ class SimpleFlow : public TQLayout
 {
 public:
     SimpleFlow( TQWidget *parent, int border=0, int space=-1,
-		const char *name=0 )
+		const char *name=nullptr )
 	: TQLayout( parent, border, space, name ),
 	cached_width(0) {}
-    SimpleFlow( TQLayout* parent, int space=-1, const char *name=0 )
+    SimpleFlow( TQLayout* parent, int space=-1, const char *name=nullptr )
 	: TQLayout( parent, space, name ),
 	cached_width(0) {}
-    SimpleFlow( int space=-1, const char *name=0 )
+    SimpleFlow( int space=-1, const char *name=nullptr )
 	: TQLayout( space, name ),
 	cached_width(0) {}
 

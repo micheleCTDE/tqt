@@ -21,9 +21,9 @@ class FancyPopup : public TQLabel
 {
     TQ_OBJECT
 public:
-    FancyPopup( TQWidget* parent = 0, const char*  name=0);
+    FancyPopup( TQWidget* parent = nullptr, const char*  name=nullptr);
     
-    void popup( TQWidget* parent = 0);
+    void popup( TQWidget* parent = nullptr);
 protected:
     virtual void mouseMoveEvent( TQMouseEvent * );
     virtual void mouseReleaseEvent( TQMouseEvent * );
@@ -39,7 +39,7 @@ private:
  {
      TQ_OBJECT
  public:
-     Frame( TQWidget *parent=0, const char*  name=0);
+     Frame( TQWidget *parent=nullptr, const char*  name=nullptr);
 
  protected:
 

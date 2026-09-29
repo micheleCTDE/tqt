@@ -18,7 +18,7 @@
 #include "tqcursor.h"
 #include "tqobjectlist.h"
 
-TQWidget *cursorWidget( TQPoint * = 0 );
+TQWidget *cursorWidget( TQPoint * = nullptr );
 
 class TQDragger;
 
@@ -35,7 +35,7 @@ public:
 
 
 struct DropInfo {
-    DropInfo()	{ w=0; }
+    DropInfo()	{ w=nullptr; }
    ~DropInfo()  { delete w; }
     DropWindow *w;
     bool userOpened;
@@ -95,7 +95,7 @@ private:
 
 
 TQDragApplication::TQDragApplication( int &argc, char **argv )
-    : TQApplication( argc, argv ), dragger( 0 )
+    : TQApplication( argc, argv ), dragger( nullptr )
 {
     dragger = new TQDragger;
 }
@@ -130,7 +130,7 @@ void DropWindow::closeEvent( TQCloseEvent *e )
 
 TQDragger::TQDragger()
 {
-    dragInfo.w	 = 0;
+    dragInfo.w	 = nullptr;
     killingDrop	 = false;
     sendingChild = false;
     draggedDict.setAutoDelete( true );
@@ -245,7 +245,7 @@ bool TQDragger::dragEvent( TQWidget *w, TQMouseEvent *e )
 	case TQEvent::MouseButtonPress: {
 	    if ( !noWidgets( w ) || // has widget children
 		 isParentToDragged( w )	|| // has had widget children
-		 w->parentWidget() == 0 ) {       // is top level window
+		 !w->parentWidget() ) {       // is top level window
 		hostWidget = w;
 		menu->popup( w->mapToGlobal( e->pos() ) );
 		return true;
@@ -265,13 +265,13 @@ bool TQDragger::dragEvent( TQWidget *w, TQMouseEvent *e )
 	    clickOffset = e->pos();
 	    dragInfo.w  = w;
 	    TQPoint p    = w->mapToGlobal(TQPoint(0,0));
-	    w->reparent( 0, WType_Popup, p, true );
+	    w->reparent( nullptr, WType_Popup, p, true );
 
 	    return true;
 	}
 	case TQEvent::MouseButtonRelease:
 	case TQEvent::MouseMove: {
-	    if ( dragInfo.w != 0 ) {
+	    if ( dragInfo.w ) {
 		TQPoint p = TQCursor::pos() - clickOffset;
 		dragInfo.w->move( p );
 		if ( e->type() == TQEvent::MouseMove )
@@ -283,7 +283,7 @@ bool TQDragger::dragEvent( TQWidget *w, TQMouseEvent *e )
 		return false;
 	    if ( w != dragInfo.w )
 		w = dragInfo.w;
-	    dragInfo.w = 0;
+	    dragInfo.w = nullptr;
 	    w->hide();
 	    TQPoint pos;
 	    TQWidget *target = cursorWidget( &pos );
@@ -372,7 +372,7 @@ bool TQDragger::startGrab()
 {
     if ( !hostWidget )
 	return false;
-    clickedWidget = 0;
+    clickedWidget = nullptr;
     cursor	  = hostWidget->cursor();
     hostWidget->grabMouse();
     hostWidget->setCursor( TQCursor( CrossCursor ) );

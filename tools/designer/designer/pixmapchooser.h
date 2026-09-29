@@ -62,7 +62,7 @@ class ImageIconProvider : public TQFileIconProvider
     TQ_OBJECT
 
 public:
-    ImageIconProvider( TQWidget *parent = 0, const char *name = 0 );
+    ImageIconProvider( TQWidget *parent = nullptr, const char *name = nullptr );
     ~ImageIconProvider();
 
     const TQPixmap *pixmap( const TQFileInfo &fi );
@@ -73,7 +73,7 @@ private:
 
 };
 
-TQPixmap qChoosePixmap( TQWidget *parent, FormWindow *fw = 0, const TQPixmap &old = TQPixmap(),  TQString *fn = 0 );
+TQPixmap qChoosePixmap( TQWidget *parent, FormWindow *fw = nullptr, const TQPixmap &old = TQPixmap(),  TQString *fn = nullptr );
 TQStringList qChoosePixmaps( TQWidget *parent );
 
 #endif

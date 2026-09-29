@@ -57,7 +57,7 @@ class TQ_EXPORT TQStatusBar: public TQWidget
     TQ_PROPERTY( bool sizeGripEnabled READ isSizeGripEnabled WRITE setSizeGripEnabled )
 
 public:
-    TQStatusBar( TQWidget* parent=0, const char* name=0 );
+    TQStatusBar( TQWidget* parent=nullptr, const char* name=nullptr );
     virtual ~TQStatusBar();
 
     virtual void addWidget( TQWidget *, int stretch = 0, bool = false );

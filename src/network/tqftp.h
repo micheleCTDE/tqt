@@ -65,7 +65,7 @@ class TQM_EXPORT_FTP TQFtp : public TQNetworkProtocol
 
 public:
     TQFtp(); // ### TQt 4.0: get rid of this overload
-    TQFtp( TQObject *parent, const char *name=0 );
+    TQFtp( TQObject *parent, const char *name=nullptr );
     virtual ~TQFtp();
 
     int supportedOperations() const;
@@ -107,7 +107,7 @@ public:
     int close();
     int list( const TQString &dir=TQString::null );
     int cd( const TQString &dir );
-    int get( const TQString &file, TQIODevice *dev=0 );
+    int get( const TQString &file, TQIODevice *dev=nullptr );
     int put( const TQByteArray &data, const TQString &file );
     int put( TQIODevice *dev, const TQString &file );
     int remove( const TQString &file );

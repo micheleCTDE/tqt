@@ -45,7 +45,7 @@ class TQ_EXPORT TQAssistantClient : public TQObject
     TQ_PROPERTY( bool open READ isOpen )
 
 public:
-    TQAssistantClient( const TQString &path, TQObject *parent = 0, const char *name = 0 );
+    TQAssistantClient( const TQString &path, TQObject *parent = nullptr, const char *name = nullptr );
     ~TQAssistantClient();
 
     bool isOpen() const;

@@ -887,7 +887,7 @@ static void qDrawMotifArrow( TQPainter *p, TQt::ArrowType type, bool down,
     }
 
     TQColor *cols[5];
-    cols[0] = 0;
+    cols[0] = nullptr;
     cols[1] = (TQColor *)&g.button();
     cols[2] = (TQColor *)&g.mid();
     cols[3] = (TQColor *)&g.light();

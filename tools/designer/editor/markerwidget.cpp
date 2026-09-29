@@ -281,10 +281,10 @@ static const char *stack_frame_xpm[]={
 ".###............",
 "................"};
 
-static TQPixmap *errorPixmap = 0;
-static TQPixmap *breakpointPixmap = 0;
-static TQPixmap *stepPixmap = 0;
-static TQPixmap *stackFrame = 0;
+static TQPixmap *errorPixmap = nullptr;
+static TQPixmap *breakpointPixmap = nullptr;
+static TQPixmap *stepPixmap = nullptr;
+static TQPixmap *stackFrame = nullptr;
 
 MarkerWidget::MarkerWidget( ViewManager *parent, const char*name )
     : TQWidget( parent, name, WRepaintNoErase | WStaticContents | WResizeNoErase ), viewManager( parent )
@@ -434,7 +434,7 @@ void MarkerWidget::mousePressEvent( TQMouseEvent *e )
 
 void MarkerWidget::contextMenuEvent( TQContextMenuEvent *e )
 {
-    TQPopupMenu m( 0, "editor_breakpointsmenu" );
+    TQPopupMenu m( nullptr, "editor_breakpointsmenu" );
 
     int toggleBreakPoint = 0;
 //    int editBreakpoints = 0;

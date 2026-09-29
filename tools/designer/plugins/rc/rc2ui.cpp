@@ -210,7 +210,7 @@ RC2UI::RC2UI( TQTextStream* input )
     writeToFile = true;
     in = input;
     indentation = 0;
-    out = 0;
+    out = nullptr;
 }
 
 /*!
@@ -763,7 +763,7 @@ bool RC2UI::makeDialog()
 
 	if (out) {
 	    delete out;
-	    out = 0;
+	    out = nullptr;
 	}
 	fileOut.close();
 
@@ -872,7 +872,7 @@ bool RC2UI::makeStringTable()
 
 	if ( out ) {
 	    delete out;
-	    out = 0;
+	    out = nullptr;
 	}
     } while ( line != blockStart1 );
 

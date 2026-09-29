@@ -202,7 +202,7 @@ static void setStyleHelper(TQWidget *w, TQStyle *s)
 
     TQPtrListIterator<TQObject> childit(*children);
     TQObject *child;
-    while ((child = childit.current()) != 0) {
+    while ((child = childit.current())) {
 	++childit;
 
 	if (child->isWidgetType())
@@ -212,8 +212,8 @@ static void setStyleHelper(TQWidget *w, TQStyle *s)
 
 
 MainWindow::MainWindow()
-    : MainWindowBase(0, "main window"),
-      editPalette(palette()), previewPalette(palette()), previewstyle(0)
+    : MainWindowBase(nullptr, "main window"),
+      editPalette(palette()), previewPalette(palette()), previewstyle(nullptr)
 {
     modified = true;
 
@@ -984,7 +984,7 @@ void MainWindow::upLibpath()
 
 void MainWindow::browseLibpath()
 {
-    TQString dirname = TQFileDialog::getExistingDirectory(TQString::null, this, 0,
+    TQString dirname = TQFileDialog::getExistingDirectory(TQString::null, this, nullptr,
 							tr("Select a Directory"));
     if (dirname.isNull())
 	return;
@@ -1074,7 +1074,7 @@ void MainWindow::upFontpath()
 
 void MainWindow::browseFontpath()
 {
-    TQString dirname = TQFileDialog::getExistingDirectory(TQString::null, this, 0,
+    TQString dirname = TQFileDialog::getExistingDirectory(TQString::null, this, nullptr,
 							tr("Select a Directory"));
     if (dirname.isNull())
 	return;

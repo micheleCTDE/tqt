@@ -141,7 +141,7 @@ extern bool qt_file_access( const TQString& fn, int t );
 
 TQFileInfo::TQFileInfo()
 {
-    fic	  = 0;
+    fic	  = nullptr;
     cache = true;
 #if defined(Q_OS_UNIX)
     symLink = false;
@@ -162,7 +162,7 @@ TQFileInfo::TQFileInfo( const TQString &file )
 {
     fn	  = file;
     slashify( fn );
-    fic	  = 0;
+    fic	  = nullptr;
     cache = true;
 #if defined(Q_OS_UNIX)
     symLink = false;
@@ -183,7 +183,7 @@ TQFileInfo::TQFileInfo( const TQFile &file )
 {
     fn	  = file.name();
     slashify( fn );
-    fic	  = 0;
+    fic	  = nullptr;
     cache = true;
 #if defined(Q_OS_UNIX)
     symLink = false;
@@ -204,7 +204,7 @@ TQFileInfo::TQFileInfo( const TQDir &d, const TQString &fileName )
 {
     fn	  = d.filePath( fileName );
     slashify( fn );
-    fic	  = 0;
+    fic	  = nullptr;
     cache = true;
 #if defined(Q_OS_UNIX)
     symLink = false;
@@ -222,7 +222,7 @@ TQFileInfo::TQFileInfo( const TQFileInfo &fi )
 	fic = new TQFileInfoCache;
 	*fic = *fi.fic;
     } else {
-	fic = 0;
+	fic = nullptr;
     }
     cache = fi.cache;
 #if defined(Q_OS_UNIX)
@@ -249,7 +249,7 @@ TQFileInfo &TQFileInfo::operator=( const TQFileInfo &fi )
     fn = fi.fn;
     if ( !fi.fic ) {
 	delete fic;
-	fic = 0;
+	fic = nullptr;
     } else {
 	if ( !fic ) {
 	    fic = new TQFileInfoCache;
@@ -298,7 +298,7 @@ void TQFileInfo::setFile( const TQString &file )
     fn = file;
     slashify( fn );
     delete fic;
-    fic = 0;
+    fic = nullptr;
 }
 
 /*!
@@ -318,7 +318,7 @@ void TQFileInfo::setFile( const TQFile &file )
     fn	= file.name();
     slashify( fn );
     delete fic;
-    fic = 0;
+    fic = nullptr;
 }
 
 /*!
@@ -338,7 +338,7 @@ void TQFileInfo::setFile( const TQDir &d, const TQString &fileName )
     fn	= d.filePath( fileName );
     slashify( fn );
     delete fic;
-    fic = 0;
+    fic = nullptr;
 }
 #endif
 
@@ -362,7 +362,7 @@ void TQFileInfo::refresh() const
 {
     TQFileInfo *that = (TQFileInfo*)this;		// Mutable function
     delete that->fic;
-    that->fic = 0;
+    that->fic = nullptr;
 }
 
 /*!
@@ -393,7 +393,7 @@ void TQFileInfo::setCaching( bool enable )
     cache = enable;
     if ( cache ) {
 	delete fic;
-	fic = 0;
+	fic = nullptr;
     }
 }
 

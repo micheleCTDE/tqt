@@ -58,7 +58,7 @@ class TQSqlField;
 class TQM_EXPORT_SQL TQSqlEditorFactory : public TQEditorFactory
 {
 public:
-    TQSqlEditorFactory ( TQObject * parent = 0, const char * name = 0 );
+    TQSqlEditorFactory ( TQObject * parent = nullptr, const char * name = nullptr );
     ~TQSqlEditorFactory();
     virtual TQWidget * createEditor( TQWidget * parent, const TQVariant & variant );
     virtual TQWidget * createEditor( TQWidget * parent, const TQSqlField * field );

@@ -151,7 +151,7 @@ TQFontJis0208Codec::TQFontJis0208Codec()
 TQFontJis0208Codec::~TQFontJis0208Codec()
 {
     delete convJP;
-    convJP = 0;
+    convJP = nullptr;
 }
 
 

@@ -57,7 +57,7 @@ class TicTacGameBoard : public TQWidget
 {
     TQ_OBJECT
 public:
-    TicTacGameBoard( int n, TQWidget *parent=0, const char *name=0 );
+    TicTacGameBoard( int n, TQWidget *parent=nullptr, const char *name=nullptr );
    ~TicTacGameBoard();
     enum	State { Init, HumansTurn, HumanWon, ComputerWon, NobodyWon };
     State	state() const		{ return st; }
@@ -90,7 +90,7 @@ class TicTacToe : public TQWidget
 {
     TQ_OBJECT
 public:
-    TicTacToe( int boardSize=3, TQWidget *parent=0, const char *name=0 );
+    TicTacToe( int boardSize=3, TQWidget *parent=nullptr, const char *name=nullptr );
 private slots:
     void	newGameClicked();
     void	gameOver();

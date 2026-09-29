@@ -140,7 +140,7 @@ TQEventLoop::~TQEventLoop()
     TQThread* thread = TQThread::currentThreadObject();
     if (thread) {
         if (thread->d) {
-            thread->d->eventLoop = 0;
+            thread->d->eventLoop = nullptr;
         }
     }
 #else
@@ -241,7 +241,7 @@ int TQEventLoop::enterLoop()
 	emit tqApp->aboutToQuit();
 
 	// send deferred deletes
-	TQApplication::sendPostedEvents( 0, TQEvent::DeferredDelete );
+	TQApplication::sendPostedEvents( nullptr, TQEvent::DeferredDelete );
     }
 
     return d->looplevel;

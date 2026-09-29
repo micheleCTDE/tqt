@@ -143,8 +143,8 @@ public:
     static bool 	 isDriverAvailable( const TQString& name );
     
 protected:
-    TQSqlDatabase( const TQString& type, const TQString& name, TQObject * parent=0, const char * objname=0 );
-    TQSqlDatabase( TQSqlDriver* driver, TQObject * parent=0, const char * objname=0 );
+    TQSqlDatabase( const TQString& type, const TQString& name, TQObject * parent=nullptr, const char * objname=nullptr );
+    TQSqlDatabase( TQSqlDriver* driver, TQObject * parent=nullptr, const char * objname=nullptr );
 private:
     void 	init( const TQString& type, const TQString& name );
     TQSqlDatabasePrivate* d;

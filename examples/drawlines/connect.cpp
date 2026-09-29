@@ -24,7 +24,7 @@ const int MAXCOLORS = 40;
 class ConnectWidget : public TQWidget
 {
 public:
-    ConnectWidget( TQWidget *parent=0, const char *name=0 );
+    ConnectWidget( TQWidget *parent=nullptr, const char *name=nullptr );
    ~ConnectWidget();
 protected:
     void	paintEvent( TQPaintEvent * );

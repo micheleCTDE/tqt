@@ -13,7 +13,7 @@ class PrintPanel : public TQVBox
 {
     TQ_OBJECT
 public:
-    PrintPanel( TQWidget *parent = 0, const char *name = 0 );
+    PrintPanel( TQWidget *parent = nullptr, const char *name = nullptr );
 };
 
 #endif

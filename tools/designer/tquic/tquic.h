@@ -69,10 +69,10 @@ public:
     TQString createObjectInstance( const TQString& objClass, const TQString& parent, const TQString& objName );
     TQString createSpacerImpl( const TQDomElement &e, const TQString& parentClass, const TQString& parent, const TQString& layout = TQString::null );
     void createExclusiveProperty( const TQDomElement & e, const TQString& exclusiveProp );
-    TQString createListBoxItemImpl( const TQDomElement &e, const TQString &parent, TQString *value = 0 );
+    TQString createListBoxItemImpl( const TQDomElement &e, const TQString &parent, TQString *value = nullptr );
     TQString createIconViewItemImpl( const TQDomElement &e, const TQString &parent );
-    TQString createListViewColumnImpl( const TQDomElement &e, const TQString &parent, TQString *value = 0 );
-    TQString createTableRowColumnImpl( const TQDomElement &e, const TQString &parent, TQString *value = 0 );
+    TQString createListViewColumnImpl( const TQDomElement &e, const TQString &parent, TQString *value = nullptr );
+    TQString createTableRowColumnImpl( const TQDomElement &e, const TQString &parent, TQString *value = nullptr );
     TQString createListViewItemImpl( const TQDomElement &e, const TQString &parent,
 				    const TQString &parentItem );
     void createColorGroupImpl( const TQString& cg, const TQDomElement& e );

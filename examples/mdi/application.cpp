@@ -50,7 +50,7 @@ const char * filePrintText = "Click this button to print the file you "
 "You can also select the Print command from the File menu.";
 
 ApplicationWindow::ApplicationWindow()
-    : TQMainWindow( 0, "example application main window", WDestructiveClose )
+    : TQMainWindow( nullptr, "example application main window", WDestructiveClose )
 {
     int id;
 
@@ -145,7 +145,7 @@ ApplicationWindow::~ApplicationWindow()
 
 MDIWindow* ApplicationWindow::newDoc()
 {
-    MDIWindow* w = new MDIWindow( ws, 0, WDestructiveClose );
+    MDIWindow* w = new MDIWindow( ws, nullptr, WDestructiveClose );
     connect( w, TQ_SIGNAL( message(const TQString&, int) ), statusBar(), TQ_SLOT( message(const TQString&, int )) );
     w->setCaption("unnamed document");
     w->setIcon( TQPixmap("document.xpm") );
@@ -285,7 +285,7 @@ void ApplicationWindow::closeEvent( TQCloseEvent *e )
 MDIWindow::MDIWindow( TQWidget* parent, const char* name, int wflags )
     : TQMainWindow( parent, name, wflags )
 {
-    mmovie = 0;
+    mmovie = nullptr;
     medit = new TQTextEdit( this );
     setFocusProxy( medit );
     setCentralWidget( medit );
@@ -341,7 +341,7 @@ void MDIWindow::load( const TQString& fn )
 	tmp->show();
 	mmovie=qm;
     } else {
-	mmovie = 0;
+	mmovie = nullptr;
 
 	TQTextStream t(&f);
 	TQString s = t.read();

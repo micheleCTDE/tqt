@@ -316,7 +316,7 @@ TQFontDialog::TQFontDialog( TQWidget *parent, const char *name,
 TQFontDialog::~TQFontDialog()
 {
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 /*!
@@ -388,7 +388,7 @@ TQFont TQFontDialog::getFont( bool *ok, const TQFont &initial,
 */
 TQFont TQFontDialog::getFont( bool *ok, TQWidget *parent,const char* name)
 {
-    return getFont( ok, 0, parent, name );
+    return getFont( ok, nullptr, parent, name );
 }
 
 extern bool tqt_use_native_dialogs;

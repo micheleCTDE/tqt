@@ -77,7 +77,7 @@ In case a plugin gets unloaded the pointer to the sqlResult gets invalid
 void TQSqlResultShared::slotResultDestroyed()
 {
     delete sqlResult;
-    sqlResult = 0;
+    sqlResult = nullptr;
 }
 
 /*!
@@ -285,7 +285,7 @@ TQSqlQuery::TQSqlQuery( TQSqlDatabase* db )
 
 void TQSqlQuery::init( const TQString& query, TQSqlDatabase* db )
 {
-    d = new TQSqlResultShared( 0 );
+    d = new TQSqlResultShared( nullptr );
     TQSqlDatabase* database = db;
     if ( !database )
 	database = TQSqlDatabase::database( TQSqlDatabase::defaultConnection, false );
@@ -445,7 +445,7 @@ TQString TQSqlQuery::lastQuery() const
 const TQSqlDriver* TQSqlQuery::driver() const
 {
     if ( !d->sqlResult )
-	return 0;
+	return nullptr;
     return d->sqlResult->driver();
 }
 
@@ -871,7 +871,7 @@ void TQSqlQuery::deref()
 {
     if ( d->deref() ) {
 	delete d;
-	d = 0;
+	d = nullptr;
     }
 }
 

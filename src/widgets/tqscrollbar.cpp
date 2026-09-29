@@ -293,7 +293,7 @@ void TQScrollBar::init()
     clickedAt = false;
     setFocusPolicy( NoFocus );
 
-    repeater = 0;
+    repeater = nullptr;
 
     setBackgroundMode((TQt::BackgroundMode)
 		      style().styleHint(TQStyle::SH_ScrollBar_BackgroundMode));
@@ -495,7 +495,7 @@ void TQScrollBar::startAutoRepeat()
 void TQScrollBar::stopAutoRepeat()
 {
     delete repeater;
-    repeater = 0;
+    repeater = nullptr;
 }
 
 
@@ -506,7 +506,7 @@ void TQScrollBar::stopAutoRepeat()
 void TQScrollBar::wheelEvent( TQWheelEvent *e )
 {
     static float offset = 0;
-    static TQScrollBar* offset_owner = 0;
+    static TQScrollBar* offset_owner = nullptr;
     if (offset_owner != this){
 	offset_owner = this;
 	offset = 0;

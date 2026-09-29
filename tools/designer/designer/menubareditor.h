@@ -47,15 +47,15 @@ class MenuBarEditorItem : public TQObject
 
     friend class MenuBarEditor;
 
-    MenuBarEditorItem( MenuBarEditor * bar = 0, TQObject * parent = 0, const char * name = 0 );
+    MenuBarEditorItem( MenuBarEditor * bar = nullptr, TQObject * parent = nullptr, const char * name = nullptr );
     
 public:
     MenuBarEditorItem( PopupMenuEditor * menu, MenuBarEditor * bar,
-		       TQObject * parent = 0, const char * name = 0);
+		       TQObject * parent = nullptr, const char * name = nullptr);
     MenuBarEditorItem( TQActionGroup * actionGroup, MenuBarEditor * bar,
-		       TQObject * parent = 0, const char * name = 0);
+		       TQObject * parent = nullptr, const char * name = nullptr);
     MenuBarEditorItem( MenuBarEditorItem * item,
-		       TQObject * parent = 0, const char * name = 0);
+		       TQObject * parent = nullptr, const char * name = nullptr);
     ~MenuBarEditorItem() { };
 
     PopupMenuEditor * menu() { return popupMenu; }
@@ -90,7 +90,7 @@ class MenuBarEditor : public TQMenuBar
     TQ_OBJECT
     
 public:
-    MenuBarEditor( FormWindow * fw, TQWidget * parent = 0, const char * name = 0 );
+    MenuBarEditor( FormWindow * fw, TQWidget * parent = nullptr, const char * name = nullptr );
     ~MenuBarEditor();
 
     FormWindow * formWindow();

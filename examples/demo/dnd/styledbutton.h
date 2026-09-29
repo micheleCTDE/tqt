@@ -54,8 +54,8 @@ class StyledButton : public TQButton
 public:
     enum EditorType { ColorEditor, PixmapEditor };
 
-    StyledButton( TQWidget* parent = 0, const char* name = 0 );
-    StyledButton( const TQBrush& b, TQWidget* parent = 0, const char* name = 0, WFlags f = 0 );
+    StyledButton( TQWidget* parent = nullptr, const char* name = nullptr );
+    StyledButton( const TQBrush& b, TQWidget* parent = nullptr, const char* name = nullptr, WFlags f = 0 );
     ~StyledButton();
 
     void setEditor( EditorType );

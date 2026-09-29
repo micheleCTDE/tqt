@@ -129,7 +129,7 @@ void TabbedBrowser::init()
 {
     tabLinkUnderline = false;
     tabStyleSheet = new TQStyleSheet( TQStyleSheet::defaultSheet() );
-    lastCurrentTab = 0;
+    lastCurrentTab = nullptr;
     while( tab->count() )
 	tab->removePage( tab->page(0) );
 

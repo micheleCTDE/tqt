@@ -126,7 +126,7 @@ int TQGDict::hashKeyString( const TQString &key )
 int TQGDict::hashKeyAscii( const char *key )
 {
 #if defined(QT_CHECK_NULL)
-    if ( key == 0 )
+    if ( !key )
 	tqWarning( "TQGDict::hashAsciiKey: Invalid null key" );
 #endif
     const char *k = key;
@@ -168,7 +168,7 @@ int TQGDict::hashKeyAscii( const char *key )
 
 TQDataStream& TQGDict::read( TQDataStream &s, TQPtrCollection::Item &item )
 {
-    item = 0;
+    item = nullptr;
     return s;
 }
 
@@ -213,7 +213,7 @@ void TQGDict::init( uint len, KeyType kt, bool caseSensitive, bool copyKeys )
     TQ_CHECK_PTR( vec );
     memset( (char*)vec, 0, vlen*sizeof(TQBaseBucket*) );
     numItems  = 0;
-    iterators = 0;
+    iterators = nullptr;
     // The caseSensitive and copyKey options don't make sense for
     // all dict types.
     switch ( (keytype = (uint)kt) ) {
@@ -274,7 +274,7 @@ TQGDict::~TQGDict()
 	return;
     TQGDictIterator *i = iterators->first();
     while ( i ) {				// notify all iterators that
-	i->dict = 0;				// this dict is deleted
+	i->dict = nullptr;				// this dict is deleted
 	i = iterators->next();
     }
     delete iterators;
@@ -331,12 +331,12 @@ TQGDict &TQGDict::operator=( const TQGDict &dict )
 TQPtrCollection::Item TQGDict::look_string( const TQString &key, TQPtrCollection::Item d,
 				       int op )
 {
-    TQStringBucket *n = 0;
+    TQStringBucket *n = nullptr;
     int	index = hashKeyString(key) % vlen;
     if ( op == op_find ) {			// find
 	if ( cases ) {
 	    n = (TQStringBucket*)vec[index];
-	    while( n != 0 ) {
+	    while( n ) {
 		if ( key == n->getKey() )
 		    return n->getData();	// item found
 		n = (TQStringBucket*)n->getNext();
@@ -344,23 +344,23 @@ TQPtrCollection::Item TQGDict::look_string( const TQString &key, TQPtrCollection
 	} else {
 	    TQString k = key.lower();
 	    n = (TQStringBucket*)vec[index];
-	    while( n != 0 ) {
+	    while( n ) {
 		if ( k == n->getKey().lower() )
 		    return n->getData();	// item found
 		n = (TQStringBucket*)n->getNext();
 	    }
 	}
-	return 0;				// not found
+	return nullptr;				// not found
     }
     if ( op == op_replace ) {			// replace
-	if ( vec[index] != 0 )			// maybe something there
+	if ( vec[index] )			// maybe something there
 	    remove_string( key );
     }
     // op_insert or op_replace
     n = new TQStringBucket(key,newItem(d),vec[index]);
     TQ_CHECK_PTR( n );
 #if defined(QT_CHECK_NULL)
-    if ( n->getData() == 0 )
+    if ( !n->getData() )
 	tqWarning( "TQDict: Cannot insert null item" );
 #endif
     vec[index] = n;
@@ -386,17 +386,17 @@ TQPtrCollection::Item TQGDict::look_ascii( const char *key, TQPtrCollection::Ite
 		    return n->getData();	// item found
 	    }
 	}
-	return 0;				// not found
+	return nullptr;				// not found
     }
     if ( op == op_replace ) {			// replace
-	if ( vec[index] != 0 )			// maybe something there
+	if ( vec[index] )			// maybe something there
 	    remove_ascii( key );
     }
     // op_insert or op_replace
     n = new TQAsciiBucket(copyk ? tqstrdup(key) : key,newItem(d),vec[index]);
     TQ_CHECK_PTR( n );
 #if defined(QT_CHECK_NULL)
-    if ( n->getData() == 0 )
+    if ( !n->getData() )
 	tqWarning( "TQAsciiDict: Cannot insert null item" );
 #endif
     vec[index] = n;
@@ -414,17 +414,17 @@ TQPtrCollection::Item TQGDict::look_int( long key, TQPtrCollection::Item d, int 
 	    if ( n->getKey() == key )
 		return n->getData();		// item found
 	}
-	return 0;				// not found
+	return nullptr;				// not found
     }
     if ( op == op_replace ) {			// replace
-	if ( vec[index] != 0 )			// maybe something there
+	if ( vec[index] )			// maybe something there
 	    remove_int( key );
     }
     // op_insert or op_replace
     n = new TQIntBucket(key,newItem(d),vec[index]);
     TQ_CHECK_PTR( n );
 #if defined(QT_CHECK_NULL)
-    if ( n->getData() == 0 )
+    if ( !n->getData() )
 	tqWarning( "TQIntDict: Cannot insert null item" );
 #endif
     vec[index] = n;
@@ -442,17 +442,17 @@ TQPtrCollection::Item TQGDict::look_ptr( void *key, TQPtrCollection::Item d, int
 	    if ( n->getKey() == key )
 		return n->getData();		// item found
 	}
-	return 0;				// not found
+	return nullptr;				// not found
     }
     if ( op == op_replace ) {			// replace
-	if ( vec[index] != 0 )			// maybe something there
+	if ( vec[index] )			// maybe something there
 	    remove_ptr( key );
     }
     // op_insert or op_replace
     n = new TQPtrBucket(key,newItem(d),vec[index]);
     TQ_CHECK_PTR( n );
 #if defined(QT_CHECK_NULL)
-    if ( n->getData() == 0 )
+    if ( !n->getData() )
 	tqWarning( "TQPtrDict: Cannot insert null item" );
 #endif
     vec[index] = n;
@@ -568,9 +568,9 @@ void TQGDict::unlink_common( int index, TQBaseBucket *node, TQBaseBucket *prev )
 TQStringBucket *TQGDict::unlink_string( const TQString &key, TQPtrCollection::Item d )
 {
     if ( numItems == 0 )			// nothing in dictionary
-	return 0;
+	return nullptr;
     TQStringBucket *n;
-    TQStringBucket *prev = 0;
+    TQStringBucket *prev = nullptr;
     int index = hashKeyString(key) % vlen;
     if ( cases ) {
 	for ( n=(TQStringBucket*)vec[index]; n;
@@ -598,15 +598,15 @@ TQStringBucket *TQGDict::unlink_string( const TQString &key, TQPtrCollection::It
 	    prev = n;
 	}
     }
-    return 0;
+    return nullptr;
 }
 
 TQAsciiBucket *TQGDict::unlink_ascii( const char *key, TQPtrCollection::Item d )
 {
     if ( numItems == 0 )			// nothing in dictionary
-	return 0;
+	return nullptr;
     TQAsciiBucket *n;
-    TQAsciiBucket *prev = 0;
+    TQAsciiBucket *prev = nullptr;
     int index = hashKeyAscii(key) % vlen;
     for ( n=(TQAsciiBucket *)vec[index]; n; n=(TQAsciiBucket *)n->getNext() ) {
 	bool found = (cases ? qstrcmp(n->getKey(),key)
@@ -619,15 +619,15 @@ TQAsciiBucket *TQGDict::unlink_ascii( const char *key, TQPtrCollection::Item d )
 	}
 	prev = n;
     }
-    return 0;
+    return nullptr;
 }
 
 TQIntBucket *TQGDict::unlink_int( long key, TQPtrCollection::Item d )
 {
     if ( numItems == 0 )			// nothing in dictionary
-	return 0;
+	return nullptr;
     TQIntBucket *n;
-    TQIntBucket *prev = 0;
+    TQIntBucket *prev = nullptr;
     int index = (int)((ulong)key % vlen);
     for ( n=(TQIntBucket *)vec[index]; n; n=(TQIntBucket *)n->getNext() ) {
 	bool found = (n->getKey() == key);
@@ -639,15 +639,15 @@ TQIntBucket *TQGDict::unlink_int( long key, TQPtrCollection::Item d )
 	}
 	prev = n;
     }
-    return 0;
+    return nullptr;
 }
 
 TQPtrBucket *TQGDict::unlink_ptr( void *key, TQPtrCollection::Item d )
 {
     if ( numItems == 0 )			// nothing in dictionary
-	return 0;
+	return nullptr;
     TQPtrBucket *n;
-    TQPtrBucket *prev = 0;
+    TQPtrBucket *prev = nullptr;
     int index = (int)((ulong)key % vlen);
     for ( n=(TQPtrBucket *)vec[index]; n; n=(TQPtrBucket *)n->getNext() ) {
 	bool found = (n->getKey() == key);
@@ -659,7 +659,7 @@ TQPtrBucket *TQGDict::unlink_ptr( void *key, TQPtrCollection::Item d )
 	}
 	prev = n;
     }
-    return 0;
+    return nullptr;
 }
 
 
@@ -690,7 +690,7 @@ bool TQGDict::remove_ascii( const char *key, TQPtrCollection::Item item )
 	deleteItem( n->getData() );
 	delete n;
     }
-    return n != 0;
+    return n;
 }
 
 bool TQGDict::remove_int( long key, TQPtrCollection::Item item )
@@ -700,7 +700,7 @@ bool TQGDict::remove_int( long key, TQPtrCollection::Item item )
 	deleteItem( n->getData() );
 	delete n;
     }
-    return n != 0;
+    return n;
 }
 
 bool TQGDict::remove_ptr( void *key, TQPtrCollection::Item item )
@@ -710,7 +710,7 @@ bool TQGDict::remove_ptr( void *key, TQPtrCollection::Item item )
 	deleteItem( n->getData() );
 	delete n;
     }
-    return n != 0;
+    return n;
 }
 
 TQPtrCollection::Item TQGDict::take_string( const TQString &key )
@@ -721,7 +721,7 @@ TQPtrCollection::Item TQGDict::take_string( const TQString &key )
 	d = n->getData();
 	delete n;
     } else {
-	d = 0;
+	d = nullptr;
     }
     return d;
 }
@@ -736,7 +736,7 @@ TQPtrCollection::Item TQGDict::take_ascii( const char *key )
 	d = n->getData();
 	delete n;
     } else {
-	d = 0;
+	d = nullptr;
     }
     return d;
 }
@@ -749,7 +749,7 @@ TQPtrCollection::Item TQGDict::take_int( long key )
 	d = n->getData();
 	delete n;
     } else {
-	d = 0;
+	d = nullptr;
     }
     return d;
 }
@@ -762,7 +762,7 @@ TQPtrCollection::Item TQGDict::take_ptr( void *key )
 	d = n->getData();
 	delete n;
     } else {
-	d = 0;
+	d = nullptr;
     }
     return d;
 }
@@ -825,13 +825,13 @@ void TQGDict::clear()
 		    }
 		    break;
 	    }
-	    vec[j] = 0;				// detach list of buckets
+	    vec[j] = nullptr;				// detach list of buckets
 	}
     }
     if ( iterators && iterators->count() ) {	// invalidate all iterators
 	TQGDictIterator *i = iterators->first();
 	while ( i ) {
-	    i->curNode = 0;
+	    i->curNode = nullptr;
 	    i = iterators->next();
 	}
     }
@@ -1070,11 +1070,11 @@ TQPtrCollection::Item TQGDictIterator::toFirst()
 #if defined(QT_CHECK_NULL)
 	tqWarning( "TQGDictIterator::toFirst: Dictionary has been deleted" );
 #endif
-	return 0;
+	return nullptr;
     }
     if ( dict->count() == 0 ) {			// empty dictionary
-	curNode = 0;
-	return 0;
+	curNode = nullptr;
+	return nullptr;
     }
     uint i = 0;
     TQBaseBucket **v = dict->vec;
@@ -1096,10 +1096,10 @@ TQPtrCollection::Item TQGDictIterator::operator()()
 #if defined(QT_CHECK_NULL)
 	tqWarning( "TQGDictIterator::operator(): Dictionary has been deleted" );
 #endif
-	return 0;
+	return nullptr;
     }
     if ( !curNode )
-	return 0;
+	return nullptr;
     TQPtrCollection::Item d = curNode->getData();
     this->operator++();
     return d;
@@ -1115,10 +1115,10 @@ TQPtrCollection::Item TQGDictIterator::operator++()
 #if defined(QT_CHECK_NULL)
 	tqWarning( "TQGDictIterator::operator++: Dictionary has been deleted" );
 #endif
-	return 0;
+	return nullptr;
     }
     if ( !curNode )
-	return 0;
+	return nullptr;
     curNode = curNode->getNext();
     if ( !curNode ) {				// no next bucket
 	uint i = curIndex + 1;		// look from next vec element
@@ -1126,8 +1126,8 @@ TQPtrCollection::Item TQGDictIterator::operator++()
 	while ( i < dict->size() && !(*v++) )
 	    i++;
 	if ( i == dict->size() ) {		// nothing found
-	    curNode = 0;
-	    return 0;
+	    curNode = nullptr;
+	    return nullptr;
 	}
 	curNode = dict->vec[i];
 	curIndex = i;
@@ -1143,5 +1143,5 @@ TQPtrCollection::Item TQGDictIterator::operator+=( uint jumps )
 {
     while ( curNode && jumps-- )
 	operator++();
-    return curNode ? curNode->getData() : 0;
+    return curNode ? curNode->getData() : nullptr;
 }

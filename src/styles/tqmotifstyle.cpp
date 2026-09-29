@@ -1206,7 +1206,7 @@ void TQMotifStyle::drawControl( ControlElement element,
     }
 }
 
-static int get_combo_extra_width( int h, int w, int *return_awh=0 )
+static int get_combo_extra_width( int h, int w, int *return_awh=nullptr )
 {
     int awh,
 	tmp;

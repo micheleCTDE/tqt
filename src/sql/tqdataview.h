@@ -62,7 +62,7 @@ class TQM_EXPORT_SQL TQDataView : public TQWidget
     TQ_OBJECT
 
 public:
-    TQDataView( TQWidget* parent=0, const char* name=0, WFlags fl = 0 );
+    TQDataView( TQWidget* parent=nullptr, const char* name=nullptr, WFlags fl = 0 );
     ~TQDataView();
 
     virtual void setForm( TQSqlForm* form );

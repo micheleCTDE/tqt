@@ -40,7 +40,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-static TQString* defaultScope = 0;
+static TQString* defaultScope = nullptr;
 
 bool hasHandle( const TQString& line, const TQString& handle)
 {
@@ -125,15 +125,15 @@ void translate( const TQString& filename, const TQString& qmfile )
     TQFile f(filename);
     if ( !f.open( IO_ReadOnly) )
 	return;
-    TQTranslator* translator = new TQTranslator(0);
-    TQTextCodec *codec = 0;
+    TQTranslator* translator = new TQTranslator(nullptr);
+    TQTextCodec *codec = nullptr;
     for (int pass =  0; pass < 2; pass++) {
 	f.at(0);
 	TQTextStream t( &f );
 	TQString line;
 	TQString msgid;
 	TQString msgstr;
-	if ( codec != 0 ) {
+	if ( codec ) {
 	    t.setCodec( codec );
 	}
 	while ( !t.atEnd() || !line.isEmpty() ) {

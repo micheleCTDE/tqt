@@ -56,7 +56,7 @@ static const char* choices[] = {
     TQT_TRANSLATE_NOOP( "MyWidget", "First" ),
     TQT_TRANSLATE_NOOP( "MyWidget", "Second" ),
     TQT_TRANSLATE_NOOP( "MyWidget", "Third" ),
-    0
+    nullptr
 }; 
 
 void MyWidget::initChoices(TQWidget* parent)

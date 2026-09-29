@@ -24,7 +24,7 @@ class DropSite: public TQLabel
 {
     TQ_OBJECT
 public:
-    DropSite( TQWidget * parent = 0, const char * name = 0 );
+    DropSite( TQWidget * parent = nullptr, const char * name = nullptr );
     ~DropSite();
 
 signals:

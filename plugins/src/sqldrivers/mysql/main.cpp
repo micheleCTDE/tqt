@@ -61,7 +61,7 @@ TQSqlDriver* TQMYSQLDriverPlugin::create( const TQString &name )
 	TQMYSQLDriver* driver = new TQMYSQLDriver();
 	return driver;
     }
-    return 0;
+    return nullptr;
 }
 
 TQStringList TQMYSQLDriverPlugin::keys() const

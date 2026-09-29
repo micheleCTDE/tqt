@@ -30,7 +30,7 @@ class Scribble : public TQMainWindow
     TQ_OBJECT
 
 public:
-    Scribble( TQWidget *parent = 0, const char *name = 0 );
+    Scribble( TQWidget *parent = nullptr, const char *name = nullptr );
 
 protected:
     Canvas* canvas;

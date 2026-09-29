@@ -67,13 +67,13 @@ class TQ_EXPORT TQGroupBox : public TQFrame
     TQ_PROPERTY( bool checked READ isChecked WRITE setChecked )
 #endif
 public:
-    TQGroupBox( TQWidget* parent=0, const char* name=0 );
+    TQGroupBox( TQWidget* parent=nullptr, const char* name=nullptr );
     TQGroupBox( const TQString &title,
-	       TQWidget* parent=0, const char* name=0 );
+	       TQWidget* parent=nullptr, const char* name=nullptr );
     TQGroupBox( int strips, Orientation o,
-	       TQWidget* parent=0, const char* name=0 );
+	       TQWidget* parent=nullptr, const char* name=nullptr );
     TQGroupBox( int strips, Orientation o, const TQString &title,
-	       TQWidget* parent=0, const char* name=0 );
+	       TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQGroupBox();
 
     virtual void setColumnLayout(int strips, Orientation o);

@@ -88,8 +88,8 @@ protected:
     bool insertAt( uint index, TQPtrCollection::Item ); // add item at i'th position
     void relinkNode( TQLNode * );		// relink as first item
     bool removeNode( TQLNode * );		// remove node
-    bool remove( TQPtrCollection::Item = 0 );	// remove item (0=current)
-    bool removeRef( TQPtrCollection::Item = 0 );	// remove item (0=current)
+    bool remove( TQPtrCollection::Item = nullptr );	// remove item (0=current)
+    bool removeRef( TQPtrCollection::Item = nullptr );	// remove item (0=current)
     bool removeFirst();				// remove first item
     bool removeLast();				// remove last item
     bool removeAt( uint );			// remove item at i'th position
@@ -132,7 +132,7 @@ protected:
 #endif
 
     TQLNode* begin() const { return firstNode; }
-    TQLNode* end() const { return 0; }
+    TQLNode* end() const { return nullptr; }
     TQLNode* erase( TQLNode* it );
 
 private:
@@ -183,7 +183,7 @@ inline int TQGList::at() const
 inline TQPtrCollection::Item TQGList::at( uint index )
 {
     TQLNode *n = locate( index );
-    return n ? n->data : 0;
+    return n ? n->data : nullptr;
 }
 
 inline TQLNode *TQGList::currentNode() const
@@ -193,17 +193,17 @@ inline TQLNode *TQGList::currentNode() const
 
 inline TQPtrCollection::Item TQGList::get() const
 {
-    return curNode ? curNode->data : 0;
+    return curNode ? curNode->data : nullptr;
 }
 
 inline TQPtrCollection::Item TQGList::cfirst() const
 {
-    return firstNode ? firstNode->data : 0;
+    return firstNode ? firstNode->data : nullptr;
 }
 
 inline TQPtrCollection::Item TQGList::clast() const
 {
-    return lastNode ? lastNode->data : 0;
+    return lastNode ? lastNode->data : nullptr;
 }
 
 
@@ -262,7 +262,7 @@ inline bool TQGListIterator::atLast() const
 
 inline TQPtrCollection::Item TQGListIterator::get() const
 {
-    return curNode ? curNode->data : 0;
+    return curNode ? curNode->data : nullptr;
 }
 
 class TQ_EXPORT TQGListStdIterator

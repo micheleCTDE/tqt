@@ -59,7 +59,7 @@ public:
     bool utf8;
 };
 
-TQSQLite3DriverPrivate::TQSQLite3DriverPrivate() : access(0)
+TQSQLite3DriverPrivate::TQSQLite3DriverPrivate() : access(nullptr)
 {
     utf8 = true;
 }
@@ -72,7 +72,7 @@ public:
     bool fetchNext(TQtSqlCachedResult::RowCache *row);
     bool isSelect();
     // initializes the recordInfo and the cache
-    void initColumns(TQtSqlCachedResult::RowCache **row = 0);
+    void initColumns(TQtSqlCachedResult::RowCache **row = nullptr);
     void finalize();
 
     TQSQLite3Result* q;
@@ -89,8 +89,8 @@ public:
 
 static const uint initial_cache_size = 128;
 
-TQSQLite3ResultPrivate::TQSQLite3ResultPrivate(TQSQLite3Result* res) : q(res), access(0),
-    stmt(0), skippedStatus(false), skipRow(0), utf8(false)
+TQSQLite3ResultPrivate::TQSQLite3ResultPrivate(TQSQLite3Result* res) : q(res), access(nullptr),
+    stmt(nullptr), skippedStatus(false), skipRow(nullptr), utf8(false)
 {
 }
 
@@ -100,7 +100,7 @@ void TQSQLite3ResultPrivate::cleanup()
     rInf.clear();
     skippedStatus = false;
     delete skipRow;
-    skipRow = 0;
+    skipRow = nullptr;
     q->setAt(TQSql::BeforeFirst);
     q->setActive(false);
     q->cleanup();
@@ -112,7 +112,7 @@ void TQSQLite3ResultPrivate::finalize()
         return;
 
     sqlite3_finalize(stmt);
-    stmt = 0;
+    stmt = nullptr;
 }
 
 // called on first fetch
@@ -151,7 +151,7 @@ bool TQSQLite3ResultPrivate::fetchNext(TQtSqlCachedResult::RowCache* row)
 	if (row)
 	    *row = *skipRow;
 	delete skipRow;
-	skipRow = 0;
+	skipRow = nullptr;
 	return skippedStatus;
     }
 
@@ -226,7 +226,7 @@ bool TQSQLite3Result::reset (const TQString &query)
     setSelect(false);
 
     int res = sqlite3_prepare(d->access, query.utf8().data(), (query.length() + 1) * sizeof(TQChar),
-                                &d->stmt, 0);
+                                &d->stmt, nullptr);
 
     if (res != SQLITE_OK) {
         setLastError(qMakeError(d->access, "Unable to execute statement", TQSqlError::Statement, res));
@@ -234,7 +234,7 @@ bool TQSQLite3Result::reset (const TQString &query)
         return false;
     }
 
-    d->skippedStatus = d->fetchNext(0);
+    d->skippedStatus = d->fetchNext(nullptr);
 
     setSelect(!d->rInf.isEmpty());
     setActive(true);
@@ -322,7 +322,7 @@ void TQSQLite3Driver::close()
         if (sqlite3_close(d->access) != SQLITE_OK)
             setLastError(qMakeError(d->access, "Error closing database",
                                     TQSqlError::Connection));
-        d->access = 0;
+        d->access = nullptr;
         setOpen(false);
         setOpenError(false);
     }

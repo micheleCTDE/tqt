@@ -55,7 +55,7 @@
 #include <stdlib.h>
 
 
-static TQPluginManager<TQTextCodecFactoryInterface> *manager = 0;
+static TQPluginManager<TQTextCodecFactoryInterface> *manager = nullptr;
 static TQSingleCleanupHandler< TQPluginManager<TQTextCodecFactoryInterface> > cleanup_manager;
 
 static void create_manager()
@@ -66,7 +66,7 @@ static void create_manager()
 #ifdef TQT_THREAD_SUPPORT
     // protect manager creation
     TQMutexLocker locker( tqt_global_mutexpool ?
-			 tqt_global_mutexpool->get( &manager ) : 0);
+			 tqt_global_mutexpool->get( &manager ) : nullptr);
 
     // we check the manager pointer again to make sure that another thread
     // has not created the manager before us.
@@ -88,7 +88,7 @@ static void create_manager()
 
 TQTextCodec *TQTextCodecFactory::createForName(const TQString &name)
 {
-    TQTextCodec *codec = 0;
+    TQTextCodec *codec = nullptr;
 
 #ifndef TQT_NO_COMPONENT
 
@@ -109,7 +109,7 @@ TQTextCodec *TQTextCodecFactory::createForName(const TQString &name)
 
 TQTextCodec *TQTextCodecFactory::createForMib(int mib)
 {
-    TQTextCodec *codec = 0;
+    TQTextCodec *codec = nullptr;
 
 #ifndef TQT_NO_COMPONENT
 

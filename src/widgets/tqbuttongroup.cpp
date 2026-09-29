@@ -208,9 +208,9 @@ TQButtonGroup::~TQButtonGroup()
 {
     TQButtonList * tmp = buttons;
     TQButtonItem *bi = tmp->first();
-    buttons = 0;
+    buttons = nullptr;
     while( bi ) {
-	bi->button->setGroup(0);
+	bi->button->setGroup(nullptr);
 	bi = tmp->next();
     }
     delete tmp;
@@ -302,11 +302,11 @@ void TQButtonGroup::remove( TQButton *button )
 
     TQButtonListIt it( *buttons );
     TQButtonItem *i;
-    while ( (i=it.current()) != 0 ) {
+    while ( (i=it.current()) ) {
 	++it;
 	if ( i->button == button ) {
 	    buttons->remove( i );
-	    button->setGroup(0);
+	    button->setGroup(nullptr);
 	    button->disconnect( this );
 	    return;
 	}
@@ -325,7 +325,7 @@ TQButton *TQButtonGroup::find( int id ) const
     for ( TQButtonItem *i=buttons->first(); i; i=buttons->next() )
 	if ( i->id == id )
 	    return i->button;
-    return 0;
+    return nullptr;
 }
 
 
@@ -447,7 +447,7 @@ void TQButtonGroup::buttonToggled( bool on )
     TQButtonItem * i = buttons->first();
     bool hasTabFocus = false;
 
-    while( i != 0 && hasTabFocus == false ) {
+    while( i && hasTabFocus == false ) {
 	if ( ( excl_grp || ::tqt_cast<TQRadioButton*>(i->button) ) &&
 	     (i->button->focusPolicy() & TabFocus) )
 	    hasTabFocus = true;
@@ -509,7 +509,7 @@ void TQButtonGroup::moveFocus( int key )
     if ( !i || !i->button )
 	return;
 
-    TQWidget * candidate = 0;
+    TQWidget * candidate = nullptr;
     int bestScore = -1;
 
     TQPoint goal( f->mapToGlobal( f->geometry().center() ) );
@@ -609,16 +609,16 @@ void TQButtonGroup::moveFocus( int key )
 TQButton * TQButtonGroup::selected() const
 {
     if ( !buttons )
-	return 0;
+	return nullptr;
     TQButtonListIt it( *buttons );
     TQButtonItem *i;
-    TQButton *candidate = 0;
+    TQButton *candidate = nullptr;
 
-    while ( (i = it.current()) != 0 ) {
+    while ( (i = it.current()) ) {
 	++it;
 	if ( i->button && i->button->isToggleButton() && i->button->isOn() ) {
-	    if ( candidate != 0 )
-		return 0;
+	    if ( candidate )
+		return nullptr;
 	    candidate = i->button;
 	}
     }

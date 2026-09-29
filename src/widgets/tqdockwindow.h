@@ -90,8 +90,8 @@ public:
     enum Place { InDock, OutsideDock };
     enum CloseMode { Never = 0, Docked = 1, Undocked = 2, Always = Docked | Undocked };
 
-    TQDockWindow( Place p = InDock, TQWidget* parent=0, const char* name=0, WFlags f = 0 );
-    TQDockWindow( TQWidget* parent, const char* name=0, WFlags f = 0 );
+    TQDockWindow( Place p = InDock, TQWidget* parent=nullptr, const char* name=nullptr, WFlags f = 0 );
+    TQDockWindow( TQWidget* parent, const char* name=nullptr, WFlags f = 0 );
     ~TQDockWindow();
 
     virtual void setWidget( TQWidget *w );
@@ -154,7 +154,7 @@ signals:
 
 public slots:
     virtual void undock( TQWidget *w );
-    virtual void undock() { undock( 0 ); }
+    virtual void undock() { undock( nullptr ); }
     virtual void dock();
     virtual void setOrientation( Orientation o );
     void setCaption( const TQString &s );

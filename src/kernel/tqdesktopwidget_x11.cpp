@@ -65,7 +65,7 @@ public:
 };
 
 TQSingleDesktopWidget::TQSingleDesktopWidget()
-    : TQWidget( 0, "desktop", WType_Desktop )
+    : TQWidget( nullptr, "desktop", WType_Desktop )
 {
 }
 
@@ -95,7 +95,7 @@ public:
 
 TQDesktopWidgetPrivate::TQDesktopWidgetPrivate()
     : use_xinerama(false), defaultScreen(0), screenCount(0),
-      screens( 0 ), rects( 0 ), workareas( 0 )
+      screens( nullptr ), rects( nullptr ), workareas( nullptr )
 {
 }
 
@@ -105,7 +105,7 @@ TQDesktopWidgetPrivate::~TQDesktopWidgetPrivate()
         for ( int i = 0; i < screenCount; ++i ) {
             if (i == defaultScreen) continue;
             delete screens[i];
-            screens[i] = 0;
+            screens[i] = nullptr;
         }
 
         free(screens);
@@ -121,7 +121,7 @@ void TQDesktopWidgetPrivate::init()
     int newScreenCount = ScreenCount(TQPaintDevice::x11AppDisplay());
 
 #ifndef TQT_NO_XINERAMA
-    XineramaScreenInfo *xinerama_screeninfo = 0;
+    XineramaScreenInfo *xinerama_screeninfo = nullptr;
 
     // we ignore the Xinerama extension when the display is using
     // traditional multi-screen (with multiple root windows)
@@ -203,7 +203,7 @@ void TQDesktopWidgetPrivate::init()
 // the TQDesktopWidget itself will be created on the default screen
 // as tqt_x11_create_desktop_on_screen defaults to -1
 TQDesktopWidget::TQDesktopWidget()
-    : TQWidget( 0, "desktop", WType_Desktop )
+    : TQWidget( nullptr, "desktop", WType_Desktop )
 {
     d = new TQDesktopWidgetPrivate();
 
@@ -281,7 +281,7 @@ const TQRect& TQDesktopWidget::availableGeometry( int screen ) const
             DefaultScreen(TQPaintDevice::x11AppDisplay()) : screen;
         Atom ret;
         int format, e;
-        unsigned char *data = 0;
+        unsigned char *data = nullptr;
         unsigned long nitems, after;
 
         e = XGetWindowProperty( TQPaintDevice::x11AppDisplay(),

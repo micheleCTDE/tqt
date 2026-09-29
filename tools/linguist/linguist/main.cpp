@@ -48,7 +48,7 @@ int main( int argc, char **argv )
     TQApplication::setOverrideCursor( TQt::waitCursor );
 
 
-    TQTranslator translator( 0 );
+    TQTranslator translator( nullptr );
     translator.load( TQString( "linguist_" ) + TQTextCodec::locale(), "." );
     app.installTranslator( &translator );
 
@@ -64,7 +64,7 @@ int main( int argc, char **argv )
     r.setWidth( config.readNumEntry( keybase + "Geometry/MainwindowWidth", r.width() ) );
     r.setHeight( config.readNumEntry( keybase + "Geometry/MainwindowHeight", r.height() ) );
 
-    TQSplashScreen *splash = 0;
+    TQSplashScreen *splash = nullptr;
     if ( showSplash ) {
 	splash = new TQSplashScreen( TQPixmap::fromMimeSource("splash.png"),
 				    TQt::WDestructiveClose );

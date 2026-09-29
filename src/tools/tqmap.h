@@ -123,7 +123,7 @@ class TQMapIterator
     /**
      * Functions
      */
-    TQMapIterator() : node( 0 ) {}
+    TQMapIterator() : node( nullptr ) {}
     TQMapIterator( TQMapNode<K,T>* p ) : node( p ) {}
     TQMapIterator( const TQMapIterator<K,T>& it ) : node( it.node ) {}
 
@@ -194,7 +194,7 @@ int TQMapIterator<K,T>::dec()
     if (tmp->color == TQMapNodeBase::Red &&
 	tmp->parent->parent == tmp ) {
 	tmp = tmp->right;
-    } else if (tmp->left != 0) {
+    } else if (tmp->left) {
 	TQMapNodeBase* y = tmp->left;
 	while ( y->right )
 	    y = y->right;
@@ -240,7 +240,7 @@ class TQMapConstIterator
     /**
      * Functions
      */
-    TQMapConstIterator() : node( 0 ) {}
+    TQMapConstIterator() : node( nullptr ) {}
     TQMapConstIterator( TQMapNode<K,T>* p ) : node( p ) {}
     TQMapConstIterator( const TQMapConstIterator<K,T>& it ) : node( it.node ) {}
     TQMapConstIterator( const TQMapIterator<K,T>& it ) : node( it.node ) {}
@@ -310,7 +310,7 @@ int TQMapConstIterator<K,T>::dec()
     if (tmp->color == TQMapNodeBase::Red &&
 	tmp->parent->parent == tmp ) {
 	tmp = tmp->right;
-    } else if (tmp->left != 0) {
+    } else if (tmp->left) {
 	TQMapNodeBase* y = tmp->left;
 	while ( y->right )
 	    y = y->right;
@@ -392,7 +392,7 @@ public:
     }
 
 #ifdef QT_QMAP_DEBUG
-    void inorder( TQMapNodeBase* x = 0, int level = 0 ){
+    void inorder( TQMapNodeBase* x = nullptr, int level = 0 ){
 	if ( !x )
 	    x = header->parent;
 	if ( x->left )
@@ -435,15 +435,15 @@ template <class Key, class T>
 TQMapPrivate<Key,T>::TQMapPrivate() {
     header = new Node;
     header->color = TQMapNodeBase::Red; // Mark the header
-    header->parent = 0;
+    header->parent = nullptr;
     header->left = header->right = header;
 }
 template <class Key, class T>
 TQMapPrivate<Key,T>::TQMapPrivate( const TQMapPrivate< Key, T >* _map ) : TQMapPrivateBase( _map ) {
     header = new Node;
     header->color = TQMapNodeBase::Red; // Mark the header
-    if ( _map->header->parent == 0 ) {
-	header->parent = 0;
+    if ( !_map->header->parent ) {
+	header->parent = nullptr;
 	header->left = header->right = header;
     } else {
 	header->parent = copy( (NodePtr)(_map->header->parent) );
@@ -457,20 +457,20 @@ template <class Key, class T>
 TQ_TYPENAME TQMapPrivate<Key,T>::NodePtr TQMapPrivate<Key,T>::copy( TQ_TYPENAME TQMapPrivate<Key,T>::NodePtr p )
 {
     if ( !p )
-	return 0;
+	return nullptr;
     NodePtr n = new Node( *p );
     n->color = p->color;
     if ( p->left ) {
 	n->left = copy( (NodePtr)(p->left) );
 	n->left->parent = n;
     } else {
-	n->left = 0;
+	n->left = nullptr;
     }
     if ( p->right ) {
 	n->right = copy( (NodePtr)(p->right) );
 	n->right->parent = n;
     } else {
-	n->right = 0;
+	n->right = nullptr;
     }
     return n;
 }
@@ -480,7 +480,7 @@ void TQMapPrivate<Key,T>::clear()
 {
     clear( (NodePtr)(header->parent) );
     header->color = TQMapNodeBase::Red;
-    header->parent = 0;
+    header->parent = nullptr;
     header->left = header->right = header;
     node_count = 0;
 }
@@ -488,7 +488,7 @@ void TQMapPrivate<Key,T>::clear()
 template <class Key, class T>
 void TQMapPrivate<Key,T>::clear( TQ_TYPENAME TQMapPrivate<Key,T>::NodePtr p )
 {
-    while ( p != 0 ) {
+    while ( p ) {
 	clear( (NodePtr)p->right );
 	NodePtr y = (NodePtr)p->left;
 	delete p;
@@ -502,7 +502,7 @@ TQ_TYPENAME TQMapPrivate<Key,T>::ConstIterator TQMapPrivate<Key,T>::find(const K
     TQMapNodeBase* y = header;        // Last node
     TQMapNodeBase* x = header->parent; // Root node.
 
-    while ( x != 0 ) {
+    while ( x ) {
 	// If as k <= key(x) go left
 	if ( !( key(x) < k ) ) {
 	    y = x;
@@ -526,7 +526,7 @@ TQ_TYPENAME TQMapPrivate<Key,T>::Iterator TQMapPrivate<Key,T>::insertSingle( con
     TQMapNodeBase* y = header;
     TQMapNodeBase* x = header->parent;
     bool result = true;
-    while ( x != 0 ) {
+    while ( x ) {
 	result = ( k < key(x) );
 	y = x;
 	x = result ? x->left : x->right;
@@ -554,7 +554,7 @@ template <class Key, class T>
 TQ_TYPENAME TQMapPrivate<Key,T>::Iterator TQMapPrivate<Key,T>::insert( TQMapNodeBase* x, TQMapNodeBase* y, const Key& k )
 {
     NodePtr z = new Node( k );
-    if (y == header || x != 0 || k < key(y) ) {
+    if (y == header || x || k < key(y) ) {
 	y->left = z;                // also makes leftmost = z when y == header
 	if ( y == header ) {
 	    header->parent = z;
@@ -567,8 +567,8 @@ TQ_TYPENAME TQMapPrivate<Key,T>::Iterator TQMapPrivate<Key,T>::insert( TQMapNode
 	    header->right = z;          // maintain rightmost pointing to max node
     }
     z->parent = y;
-    z->left = 0;
-    z->right = 0;
+    z->left = nullptr;
+    z->right = nullptr;
     rebalance( z, header->parent );
     ++node_count;
     return Iterator(z);
@@ -647,7 +647,7 @@ public:
 	if ( sh ) {
 	    if ( sh->deref() ) {
 		delete sh;
-		sh = 0L;
+		sh = nullptr;
 	    }
 	}
     }

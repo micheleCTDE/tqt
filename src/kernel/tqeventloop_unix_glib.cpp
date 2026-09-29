@@ -103,13 +103,13 @@ struct TimerInfo {				// internal timer info
 typedef TQPtrList<TimerInfo> TimerList;		// list of TimerInfo structs
 
 static TQBitArray *timerBitVec;			// timer bit vector
-static TimerList  *timerList = 0;		// timer list
+static TimerList  *timerList = nullptr;		// timer list
 
 static void initTimers();
 void cleanupTimers();
 static timeval watchtime;			// watch if time is turned back
 timeval *tqt_wait_timer();
-timeval *tqt_wait_timer_max = 0;
+timeval *tqt_wait_timer_max = nullptr;
 
 //
 // Internal operator functions for timevals
@@ -324,9 +324,9 @@ static void initTimers()						// initialize timers
 void cleanupTimers()
 {
 	delete timerList;
-	timerList = 0;
+	timerList = nullptr;
 	delete timerBitVec;
-	timerBitVec = 0;
+	timerBitVec = nullptr;
 }
 
 // Main timer functions for starting and killing timers
@@ -467,7 +467,7 @@ void TQEventLoop::registerSocketNotifier( TQSocketNotifier *notifier )
 {
     int sockfd = notifier->socket();
     int type = notifier->type();
-    if ( sockfd < 0 || type < 0 || type > 2 || notifier == 0 ) {
+    if ( sockfd < 0 || type < 0 || type > 2 || !notifier ) {
 #if defined(QT_CHECK_RANGE)
          tqWarning( "TQSocketNotifier: Internal error" );
 #endif
@@ -522,7 +522,7 @@ void TQEventLoop::unregisterSocketNotifier( TQSocketNotifier *notifier )
 {
     int sockfd = notifier->socket();
     int type = notifier->type();
-    if ( sockfd < 0 || type < 0 || type > 2 || notifier == 0 ) {
+    if ( sockfd < 0 || type < 0 || type > 2 || !notifier ) {
 #if defined(QT_CHECK_RANGE)
          tqWarning( "TQSocketNotifier: Internal error" );
 #endif
@@ -558,7 +558,7 @@ void TQEventLoop::setSocketNotifierPending( TQSocketNotifier *notifier )
 {
     int sockfd = notifier->socket();
     int type = notifier->type();
-    if ( sockfd < 0 || type < 0 || type > 2 || notifier == 0 ) {
+    if ( sockfd < 0 || type < 0 || type > 2 || !notifier ) {
 #if defined(QT_CHECK_RANGE)
 	tqWarning( "TQSocketNotifier: Internal error" );
 #endif
@@ -642,7 +642,7 @@ int TQEventLoop::activateTimers()
 	bool first = true;
 	timeval currentTime;
 	int n_act = 0, maxCount = timerList->count();
-	TimerInfo *begin = 0;
+	TimerInfo *begin = nullptr;
 	TimerInfo *t;
 	
 	for ( ;; ) {
@@ -701,7 +701,7 @@ int TQEventLoop::activateTimers()
 		if (tqt_timerListMutex) tqt_timerListMutex->lock();
 #endif
 		if ( timerList->findRef( begin ) == -1 ) {
-			begin = 0;
+			begin = nullptr;
 		}
 	}
 #if defined(TQT_THREAD_SUPPORT)

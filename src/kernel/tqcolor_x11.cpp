@@ -75,13 +75,13 @@ class TQColorScreenData {
 public:
     TQColorScreenData()
     {
-	colorDict = 0;
+	colorDict = nullptr;
 	colors_avail = true;
-	g_vis = 0;
-	g_carr = 0;
+	g_vis = nullptr;
+	g_carr = nullptr;
 	g_carr_fetch = true;
 	g_cells = 0;
-	g_our_alloc = 0;
+	g_our_alloc = nullptr;
 	color_reduce = false;
     }
 
@@ -102,7 +102,7 @@ public:
 };
 
 static int screencount = 0;
-static TQColorScreenData **screendata = 0; // array of screendata pointers
+static TQColorScreenData **screendata = nullptr; // array of screendata pointers
 
 
 /*
@@ -358,23 +358,23 @@ void TQColor::cleanup()
     for ( scr = 0; scr < screencount; scr++ ) {
 	if ( screendata[scr]->g_carr ) {
 	    delete [] screendata[scr]->g_carr;
-	    screendata[scr]->g_carr = 0;
+	    screendata[scr]->g_carr = nullptr;
 	}
 	if ( screendata[scr]->g_our_alloc ) {
 	    delete [] screendata[scr]->g_our_alloc;
-	    screendata[scr]->g_our_alloc = 0;
+	    screendata[scr]->g_our_alloc = nullptr;
 	}
 	if ( screendata[scr]->colorDict ) {
 	    screendata[scr]->colorDict->setAutoDelete( true );
 	    screendata[scr]->colorDict->clear();
 	    delete screendata[scr]->colorDict;
-	    screendata[scr]->colorDict = 0;
+	    screendata[scr]->colorDict = nullptr;
 	}
 	delete screendata[scr];
-	screendata[scr] = 0;
+	screendata[scr] = nullptr;
     }
     delete [] screendata;
-    screendata = 0;
+    screendata = nullptr;
     screencount = 0;
 }
 

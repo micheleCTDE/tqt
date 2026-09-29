@@ -84,7 +84,7 @@ public:
 	Selected
     };
 
-    TQTableHeader( int, TQTable *t, TQWidget* parent=0, const char* name=0 );
+    TQTableHeader( int, TQTable *t, TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQTableHeader() {};
     void addLabel( const TQString &s, int size );
     void setLabel( int section, const TQString & s, int size = -1 );
@@ -1194,8 +1194,8 @@ bool TQTableItem::isEnabled() const
     \sa TQCheckTableItem TQTableItem TQComboBox
 */
 
-TQComboBox *TQComboTableItem::fakeCombo = 0;
-TQWidget *TQComboTableItem::fakeComboWidget = 0;
+TQComboBox *TQComboTableItem::fakeCombo = nullptr;
+TQWidget *TQComboTableItem::fakeComboWidget = nullptr;
 int TQComboTableItem::fakeRef = 0;
 
 /*!
@@ -1215,8 +1215,8 @@ TQComboTableItem::TQComboTableItem( TQTable *table, const TQStringList &list, bo
 {
     setReplaceable( false );
     if ( !TQComboTableItem::fakeCombo ) {
-	TQComboTableItem::fakeComboWidget = new TQWidget( 0, 0 );
-	TQComboTableItem::fakeCombo = new TQComboBox( false, TQComboTableItem::fakeComboWidget, 0 );
+	TQComboTableItem::fakeComboWidget = new TQWidget( nullptr, nullptr );
+	TQComboTableItem::fakeCombo = new TQComboBox( false, TQComboTableItem::fakeComboWidget, nullptr );
 	TQComboTableItem::fakeCombo->hide();
     }
     ++TQComboTableItem::fakeRef;
@@ -1231,8 +1231,8 @@ TQComboTableItem::~TQComboTableItem()
 {
     if (--TQComboTableItem::fakeRef <= 0) {
 	delete TQComboTableItem::fakeComboWidget;
-	TQComboTableItem::fakeComboWidget = 0;
-	TQComboTableItem::fakeCombo = 0;
+	TQComboTableItem::fakeComboWidget = nullptr;
+	TQComboTableItem::fakeCombo = nullptr;
     }
 }
 
@@ -2026,8 +2026,8 @@ TQSize TQCheckTableItem::sizeHint() const
 
 TQTable::TQTable( TQWidget *parent, const char *name )
     : TQScrollView( parent, name, WNoAutoErase | WStaticContents ),
-      leftHeader( 0 ), topHeader( 0 ),
-      currentSel( 0 ), lastSortCol( -1 ), sGrid( true ), mRows( false ), mCols( false ),
+      leftHeader( nullptr ), topHeader( nullptr ),
+      currentSel( nullptr ), lastSortCol( -1 ), sGrid( true ), mRows( false ), mCols( false ),
       asc( true ), doSort( true ), readOnly( false )
 {
     init( 0, 0 );
@@ -2047,8 +2047,8 @@ TQTable::TQTable( TQWidget *parent, const char *name )
 
 TQTable::TQTable( int numRows, int numCols, TQWidget *parent, const char *name )
     : TQScrollView( parent, name, WNoAutoErase | WStaticContents ),
-      leftHeader( 0 ), topHeader( 0 ),
-      currentSel( 0 ), lastSortCol( -1 ), sGrid( true ), mRows( false ), mCols( false ),
+      leftHeader( nullptr ), topHeader( nullptr ),
+      currentSel( nullptr ), lastSortCol( -1 ), sGrid( true ), mRows( false ), mCols( false ),
       asc( true ), doSort( true ), readOnly( false )
 {
     init( numRows, numCols );
@@ -2274,7 +2274,7 @@ bool TQTable::isReadOnly() const
 
 bool TQTable::isRowReadOnly( int row ) const
 {
-    return (roRows.find( row ) != 0);
+    return (roRows.find( row ));
 }
 
 /*!
@@ -2290,7 +2290,7 @@ bool TQTable::isRowReadOnly( int row ) const
 
 bool TQTable::isColumnReadOnly( int col ) const
 {
-    return (roCols.find( col ) != 0);
+    return (roCols.find( col ));
 }
 
 void TQTable::setSelectionMode( SelectionMode mode )
@@ -2304,7 +2304,7 @@ void TQTable::setSelectionMode( SelectionMode mode )
 	selections.append( currentSel );
 	currentSel->init( curRow, 0 );
 	currentSel->expandTo( curRow, numCols() - 1 );
-	repaintSelections( 0, currentSel );
+	repaintSelections( nullptr, currentSel );
     }
 }
 
@@ -2360,7 +2360,7 @@ void TQTable::updateHeaderStates()
 
     TQPtrListIterator<TQTableSelection> it( selections );
     TQTableSelection *s;
-    while ( ( s = it.current() ) != 0 ) {
+    while ( ( s = it.current() ) ) {
 	++it;
 	if ( s->isActive() ) {
 	    if ( s->leftCol() == 0 &&
@@ -2782,7 +2782,7 @@ void TQTable::drawContents( TQPainter *p, int cx, int cy, int cw, int ch )
 
     TQPtrListIterator<TQTableSelection> it( selections );
     TQTableSelection *s;
-    while ( ( s = it.current() ) != 0 ) {
+    while ( ( s = it.current() ) ) {
 	++it;
 	if ( s->isActive() &&
 	     curRow >= s->topRow() &&
@@ -3069,7 +3069,7 @@ TQTableItem *TQTable::item( int row, int col ) const
 {
     if ( row < 0 || col < 0 || row > numRows() - 1 ||
 	 col > numCols() - 1 || row * col >= (int)contents.size() )
-	return 0;
+	return nullptr;
 
     return contents[ indexOf( row, col ) ];	// contents array lookup
 }
@@ -3301,7 +3301,7 @@ void TQTable::setCurrentCell( int row, int col, bool updateSelections, bool ensu
 	selections.append( currentSel );
 	currentSel->init( curRow, 0 );
 	currentSel->expandTo( curRow, numCols() - 1 );
-	repaintSelections( 0, currentSel );
+	repaintSelections( nullptr, currentSel );
     }
 }
 
@@ -3340,7 +3340,7 @@ bool TQTable::isSelected( int row, int col, bool includeCurrent ) const
 {
     TQPtrListIterator<TQTableSelection> it( selections );
     TQTableSelection *s;
-    while ( ( s = it.current() ) != 0 ) {
+    while ( ( s = it.current() ) ) {
 	++it;
 	if ( s->isActive() &&
 	     row >= s->topRow() &&
@@ -3369,7 +3369,7 @@ bool TQTable::isRowSelected( int row, bool full ) const
     if ( !full ) {
 	TQPtrListIterator<TQTableSelection> it( selections );
 	TQTableSelection *s;
-	while ( ( s = it.current() ) != 0 ) {
+	while ( ( s = it.current() ) ) {
 	    ++it;
 	    if ( s->isActive() &&
 		 row >= s->topRow() &&
@@ -3381,7 +3381,7 @@ bool TQTable::isRowSelected( int row, bool full ) const
     } else {
 	TQPtrListIterator<TQTableSelection> it( selections );
 	TQTableSelection *s;
-	while ( ( s = it.current() ) != 0 ) {
+	while ( ( s = it.current() ) ) {
 	    ++it;
 	    if ( s->isActive() &&
 		 row >= s->topRow() &&
@@ -3410,7 +3410,7 @@ bool TQTable::isColumnSelected( int col, bool full ) const
     if ( !full ) {
 	TQPtrListIterator<TQTableSelection> it( selections );
 	TQTableSelection *s;
-	while ( ( s = it.current() ) != 0 ) {
+	while ( ( s = it.current() ) ) {
 	    ++it;
 	    if ( s->isActive() &&
 		 col >= s->leftCol() &&
@@ -3422,7 +3422,7 @@ bool TQTable::isColumnSelected( int col, bool full ) const
     } else {
 	TQPtrListIterator<TQTableSelection> it( selections );
 	TQTableSelection *s;
-	while ( ( s = it.current() ) != 0 ) {
+	while ( ( s = it.current() ) ) {
 	    ++it;
 	    if ( s->isActive() &&
 		 col >= s->leftCol() &&
@@ -3485,7 +3485,7 @@ int TQTable::addSelection( const TQTableSelection &s )
 
     selections.append( sel );
 
-    repaintSelections( 0, sel, true, true );
+    repaintSelections( nullptr, sel, true, true );
 
     emit selectionChanged();
 
@@ -3505,9 +3505,9 @@ void TQTable::removeSelection( const TQTableSelection &s )
     for ( TQTableSelection *sel = selections.first(); sel; sel = selections.next() ) {
 	if ( s == *sel ) {
 	    selections.removeRef( sel );
-	    repaintSelections( sel, 0, true, true );
+	    repaintSelections( sel, nullptr, true, true );
 	    if ( sel == currentSel )
-		currentSel = 0;
+		currentSel = nullptr;
 	    delete sel;
 	}
     }
@@ -3530,7 +3530,7 @@ void TQTable::removeSelection( int num )
 
     TQTableSelection *s = selections.at( num );
     if ( s == currentSel )
-	currentSel = 0;
+	currentSel = nullptr;
     selections.removeRef( s );
     repaintContents( false );
 }
@@ -3581,7 +3581,7 @@ void TQTable::selectRow( int row )
 	return;
     bool isDataTable = false;
 #ifndef TQT_NO_SQL
-    isDataTable = ::tqt_cast<TQDataTable*>(this) != 0;
+    isDataTable = ::tqt_cast<TQDataTable*>(this);
 #endif
     if ( isDataTable || selectionMode() == SingleRow ) {
 	setCurrentCell( row, currentColumn() );
@@ -3681,7 +3681,7 @@ void TQTable::contentsMousePressEventEx( TQMouseEvent* e )
 		} else {
 		    currentSel->init( tmpRow, 0 );
 		    currentSel->expandTo( tmpRow, numCols() - 1 );
-		    repaintSelections( 0, currentSel );
+		    repaintSelections( nullptr, currentSel );
 		}
 		emit selectionChanged();
 	    }
@@ -3716,7 +3716,7 @@ void TQTable::contentsMousePressEventEx( TQMouseEvent* e )
 		} else {
 		    currentSel->init( tmpRow, 0 );
 		    currentSel->expandTo( tmpRow, numCols() - 1 );
-		    repaintSelections( 0, currentSel );
+		    repaintSelections( nullptr, currentSel );
 		}
 		emit selectionChanged();
 	    }
@@ -3870,13 +3870,13 @@ void TQTable::doAutoScroll()
 		selections.append( currentSel );
 		currentSel->init( tmpRow, 0 );
 		currentSel->expandTo( tmpRow, numCols() - 1 );
-		repaintSelections( 0, currentSel );
+		repaintSelections( nullptr, currentSel );
 	    } else {
 		currentSel->expandTo( tmpRow, numCols() - 1 );
 	    }
 	}
 	setCurrentCell( tmpRow, tmpCol, false, true );
-	repaintSelections( useOld ? &oldSelection : 0, currentSel );
+	repaintSelections( useOld ? &oldSelection : nullptr, currentSel );
 	if ( currentSel && oldSelection != *currentSel )
 	    emit selectionChanged();
     } else {
@@ -3911,7 +3911,7 @@ void TQTable::contentsMouseReleaseEvent( TQMouseEvent *e )
 	    } else {
 		currentSel->init( tmpRow, 0 );
 		currentSel->expandTo( tmpRow, numCols() - 1 );
-		repaintSelections( 0, currentSel );
+		repaintSelections( nullptr, currentSel );
 	    }
 	    emit selectionChanged();
 	}
@@ -4240,7 +4240,7 @@ void TQTable::keyPressEvent( TQKeyEvent* e )
 		currentSel->expandTo( tmpRow, tmpCol );
 	    else
 		currentSel->expandTo( tmpRow, numCols() - 1 );
-	    repaintSelections( justCreated ? 0 : &oldSelection, currentSel );
+	    repaintSelections( justCreated ? nullptr : &oldSelection, currentSel );
 	    emit selectionChanged();
 	} else {
 	    setCurrentCell( tmpRow, tmpCol, false, true );
@@ -4268,7 +4268,7 @@ void TQTable::keyPressEvent( TQKeyEvent* e )
 		    selections.append( currentSel );
 		    currentSel->init( tmpRow, 0 );
 		    currentSel->expandTo( tmpRow, numCols() - 1 );
-		    repaintSelections( hasOldSel ? &oldSelection : 0, currentSel, !hasOldSel );
+		    repaintSelections( hasOldSel ? &oldSelection : nullptr, currentSel, !hasOldSel );
 		    emit selectionChanged();
 		}
 	    }
@@ -4788,14 +4788,14 @@ void TQTable::saveContents( TQPtrVector<TQTableItem> &tmp,
 	if ( item && ( item->row() * nCols) + item->col() == i )
 	    tmp.insert( i, item );
 	else
-	    tmp.insert( i, 0 );
+	    tmp.insert( i, nullptr );
     }
     for ( i = 0; i < (int)tmp2.size(); ++i ) {
 	TQWidget *w = widgets[ i ];
 	if ( w )
 	    tmp2.insert( i, new TableWidget( w, i / nCols, i % nCols ) );
 	else
-	    tmp2.insert( i, 0 );
+	    tmp2.insert( i, nullptr );
     }
 }
 
@@ -5048,20 +5048,20 @@ void TQTable::setColumnLabels( const TQStringList &labels )
 TQWidget *TQTable::createEditor( int row, int col, bool initFromCell ) const
 {
     if ( isReadOnly() || isRowReadOnly( row ) || isColumnReadOnly( col ) )
-	return 0;
+	return nullptr;
 
-    TQWidget *e = 0;
+    TQWidget *e = nullptr;
 
     // the current item in the cell should be edited if possible
     TQTableItem *i = item( row, col );
     if ( initFromCell || ( i && !i->isReplaceable() ) ) {
 	if ( i ) {
 	    if ( i->editType() == TQTableItem::Never )
-		return 0;
+		return nullptr;
 
 	    e = i->createEditor();
 	    if ( !e )
-		return 0;
+		return nullptr;
 	}
     }
 
@@ -5091,19 +5091,19 @@ TQWidget *TQTable::createEditor( int row, int col, bool initFromCell ) const
 TQWidget *TQTable::beginEdit( int row, int col, bool replace )
 {
     if ( isReadOnly() || isRowReadOnly( row ) || isColumnReadOnly( col ) )
-	return 0;
+	return nullptr;
     if ( row < 0 || row >= numRows() || col < 0 || col >= numCols() )
-        return 0;
+        return nullptr;
 
     TQTableItem *itm = item( row, col );
     if ( itm && !itm->isEnabled() )
-	return 0;
+	return nullptr;
     if ( cellWidget( row, col ) )
-	return 0;
+	return nullptr;
     ensureCellVisible( row, col );
     TQWidget *e = createEditor( row, col, !replace );
     if ( !e )
-	return 0;
+	return nullptr;
     setCellWidget( row, col, e );
     e->setActiveWindow();
     e->setFocus();
@@ -5273,7 +5273,7 @@ void TQTable::repaintSelections( TQTableSelection *oldSelection,
     if ( oldSelection && newSelection && *oldSelection == *newSelection )
 	return;
     if ( oldSelection && !oldSelection->isActive() )
- 	oldSelection = 0;
+ 	oldSelection = nullptr;
 
     bool optimizeOld = false;
     bool optimizeNew = false;
@@ -5421,7 +5421,7 @@ void TQTable::clearSelection( bool repaint )
 				    s->rightCol(), b ) );
     }
 
-    currentSel = 0;
+    currentSel = nullptr;
     selections.clear();
 
     if ( needRepaint && repaint )
@@ -5952,7 +5952,7 @@ void TQTable::takeItem( TQTableItem *i )
     i->setRow( -1 );
     i->setCol( -1 );
     i->updateEditor( orow, ocol );
-    i->t = 0;
+    i->t = nullptr;
 }
 
 /*!
@@ -6032,7 +6032,7 @@ void TQTable::insertWidget( int row, int col, TQWidget *w )
 TQWidget *TQTable::cellWidget( int row, int col ) const
 {
     if ( row < 0 || col < 0 || row > numRows() - 1 || col > numCols() - 1 )
-	return 0;
+	return nullptr;
 
     if ( (int)widgets.size() != numRows() * numCols() )
 	( (TQTable*)this )->widgets.resize( numRows() * numCols() );
@@ -6419,7 +6419,7 @@ void TQTable::contentsDropEvent( TQDropEvent *e )
 
 TQDragObject *TQTable::dragObject()
 {
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -6512,7 +6512,7 @@ TQTableHeader::TQTableHeader( int i, TQTable *t,
       numStretches( 0 )
 {
     setIsATableHeader( true );
-    d = 0;
+    d = nullptr;
     states.resize( i );
     stretchable.resize( i );
     states.fill( Normal, -1 );

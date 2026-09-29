@@ -73,7 +73,7 @@ public:
 		   int totalSteps ) :
 	creator( parent ),
 	label( new TQLabel(labelText,that,"label") ),
-	cancel( 0 ),
+	cancel( nullptr ),
 	bar( new TQProgressBar(totalSteps,that,"bar") ),
 	shown_once( false ),
 	cancellation_flag( false ),
@@ -437,7 +437,7 @@ void TQProgressDialog::setCancelButtonText( const TQString &cancelButtonText )
 	else
 	    setCancelButton(new TQPushButton(cancelButtonText, this, "cancel"));
     } else {
-	setCancelButton(0);
+	setCancelButton(nullptr);
     }
     int w = TQMAX( isVisible() ? width() : 0, sizeHint().width() );
     int h = TQMAX( isVisible() ? height() : 0, sizeHint().height() );

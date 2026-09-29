@@ -110,7 +110,7 @@ public:
     TQPopupMenu *setupNormalHierarchyMenu( TQWidget *parent );
     TQPopupMenu *setupTabWidgetHierarchyMenu( TQWidget *parent, const char *addSlot, const char *removeSlot );
 
-    FormWindow *openFormWindow( const TQString &fn, bool validFileName = true, FormFile *ff = 0 );
+    FormWindow *openFormWindow( const TQString &fn, bool validFileName = true, FormFile *ff = nullptr );
     bool isCustomWidgetUsed( MetaDataBase::CustomWidget *w );
 
     void setGrid( const TQPoint &p );
@@ -338,7 +338,7 @@ private:
 
     void enableAll( bool enable );
 
-    TQWidget* previewFormInternal( TQStyle* style = 0, TQPalette* pal = 0 );
+    TQWidget* previewFormInternal( TQStyle* style = nullptr, TQPalette* pal = nullptr );
 
     void readConfig();
 

@@ -65,7 +65,7 @@ class PageCurl : public TQWidget
 {
     TQ_OBJECT
 public:
-    PageCurl( TQWidget * parent = 0, const char * name = 0,
+    PageCurl( TQWidget * parent = nullptr, const char * name = nullptr,
 	      WFlags f = 0 )
 	: TQWidget( parent, name, f )
     {
@@ -104,8 +104,8 @@ signals:
 class ShadowWidget : public TQWidget
 {    
 public:
-    ShadowWidget( TQWidget * parent = 0, const char * name = 0 );
-    ShadowWidget( TQWidget * child, TQWidget * parent = 0, const char * name = 0 );
+    ShadowWidget( TQWidget * parent = nullptr, const char * name = nullptr );
+    ShadowWidget( TQWidget * child, TQWidget * parent = nullptr, const char * name = nullptr );
     
     void setShadowWidth( int width ) { sWidth = width; }
     int  shadowWidth() const { return sWidth; }
@@ -127,7 +127,7 @@ class EditorPage : public TQFrame
 {
     TQ_OBJECT
 public:
-    EditorPage( TQWidget * parent = 0, const char * name = 0 );
+    EditorPage( TQWidget * parent = nullptr, const char * name = nullptr );
     
 protected:
     void resizeEvent( TQResizeEvent * );
@@ -159,8 +159,8 @@ class MessageEditor : public TQWidget
 {
     TQ_OBJECT
 public:
-    MessageEditor( MetaTranslator * t, TQWidget * parent = 0,
-		   const char * name = 0 );
+    MessageEditor( MetaTranslator * t, TQWidget * parent = nullptr,
+		   const char * name = nullptr );
     TQListView * sourceTextList() const;
     TQListView * phraseList() const;
     

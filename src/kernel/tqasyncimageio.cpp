@@ -319,7 +319,7 @@ public:
     int count;
 };
 
-TQPtrList<TQImageFormatType> * TQImageDecoderPrivate::factories = 0;
+TQPtrList<TQImageFormatType> * TQImageDecoderPrivate::factories = nullptr;
 // See tqgif.h for important information regarding this option
 #if defined(QT_BUILTIN_GIF_READER) && QT_BUILTIN_GIF_READER == 1
 TQGIFFormatType * TQImageDecoderPrivate::gif_decoder_factory = 0;
@@ -329,7 +329,7 @@ TQGIFFormatType * TQImageDecoderPrivate::gif_decoder_factory = 0;
 void TQImageDecoderPrivate::cleanup()
 {
     delete factories;
-    factories = 0;
+    factories = nullptr;
 // See tqgif.h for important information regarding this option
 #if defined(QT_BUILTIN_GIF_READER) && QT_BUILTIN_GIF_READER == 1
     delete gif_decoder_factory;
@@ -348,7 +348,7 @@ TQImageDecoder::TQImageDecoder(TQImageConsumer* c)
     d = new TQImageDecoderPrivate;
     TQ_CHECK_PTR(d);
     consumer = c;
-    actual_decoder = 0;
+    actual_decoder = nullptr;
 }
 
 /*!
@@ -441,7 +441,7 @@ TQImageFormatType* TQImageDecoder::format( const char* name )
 	if ( tqstricmp(name,f->formatName())==0 )
 	    return f;
     }
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -455,7 +455,7 @@ const char* TQImageDecoder::formatName(const uchar* buffer, int length)
 {
     TQImageDecoderPrivate::ensureFactories();
 
-    const char* name = 0;
+    const char* name = nullptr;
     for (TQImageFormatType* f = TQImageDecoderPrivate::factories->first();
 	f && !name;
 	f = TQImageDecoderPrivate::factories->next())

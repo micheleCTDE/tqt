@@ -17,7 +17,7 @@
 
 class Test : public TQWidget {
 public:
-    Test(TQWidget* parent=0, const char* name=0, int f=0);
+    Test(TQWidget* parent=nullptr, const char* name=nullptr, int f=0);
     void paintEvent(TQPaintEvent* e);
 private:
 };
@@ -58,7 +58,7 @@ int main( int argc, char ** argv )
 {
     TQApplication a( argc, argv );
 
-    TQSplitter *s1 = new TQSplitter( TQSplitter::Vertical, 0 , "main" );
+    TQSplitter *s1 = new TQSplitter( TQSplitter::Vertical, nullptr , "main" );
 
     TQSplitter *s2 = new TQSplitter( TQSplitter::Horizontal, s1, "top" );
 

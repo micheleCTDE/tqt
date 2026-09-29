@@ -17,9 +17,9 @@ class LCDRange : public TQVBox
 {
     TQ_OBJECT
 public:
-    LCDRange( TQWidget *parent=0, const char *name=0 );
-    LCDRange( const char *s, TQWidget *parent=0,
-	      const char *name=0 );
+    LCDRange( TQWidget *parent=nullptr, const char *name=nullptr );
+    LCDRange( const char *s, TQWidget *parent=nullptr,
+	      const char *name=nullptr );
 
     int         value() const;
     const char *text()  const;

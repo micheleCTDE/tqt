@@ -51,7 +51,7 @@
 class BoldListBoxText : public TQListBoxText
 {
 public:
-    BoldListBoxText( TQString text, TQListBox* lb = 0 );
+    BoldListBoxText( TQString text, TQListBox* lb = nullptr );
 
 protected:
     virtual void paint( TQPainter* );
@@ -250,7 +250,7 @@ TQColorGroup::ColorRole PaletteEditorAdvanced::effectFromItem( int item )
 
 void PaletteEditorAdvanced::onCentral( int item )
 {
-    TQPixmap* p = 0;
+    TQPixmap* p = nullptr;
     TQColor c;
 
     switch(selectedPalette) {
@@ -515,7 +515,7 @@ void PaletteEditorAdvanced::setPreviewPalette( const TQPalette& pal )
 void PaletteEditorAdvanced::updateStyledButtons()
 {
     TQColor central, effect;
-    TQPixmap *pm = 0;
+    TQPixmap *pm = nullptr;
     switch (selectedPalette) {
     case 0:
     default:

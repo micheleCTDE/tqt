@@ -33,7 +33,7 @@
 
 void GotoLineDialog::init()
 {
-    editor = 0;
+    editor = nullptr;
 }
 
 void GotoLineDialog::destroy()

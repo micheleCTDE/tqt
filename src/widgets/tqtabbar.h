@@ -95,7 +95,7 @@ class TQ_EXPORT TQTabBar: public TQWidget
     TQ_PROPERTY( int keyboardFocusTab READ keyboardFocusTab )
 
 public:
-    TQTabBar( TQWidget* parent=0, const char* name=0 );
+    TQTabBar( TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQTabBar();
 
     enum Shape { RoundedAbove, RoundedBelow,
@@ -166,7 +166,7 @@ private slots:
 private:
     TQPtrList<TQTab> * l;
     TQPtrList<TQTab> * lstatic;
-    void makeVisible( TQTab* t = 0 );
+    void makeVisible( TQTab* t = nullptr );
     void updateArrowButtons();
     TQTabPrivate * d;
 

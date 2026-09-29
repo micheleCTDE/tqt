@@ -22,13 +22,13 @@ OutlineTree::OutlineTree( const TQString fileName, TQWidget *parent, const char 
     // read the XML file and create DOM tree
     TQFile opmlFile( fileName );
     if ( !opmlFile.open( IO_ReadOnly ) ) {
-	TQMessageBox::critical( 0,
+	TQMessageBox::critical( nullptr,
 		tr( "Critical Error" ),
 		tr( "Cannot open file %1" ).arg( fileName ) );
 	return;
     }
     if ( !domTree.setContent( &opmlFile ) ) {
-	TQMessageBox::critical( 0,
+	TQMessageBox::critical( nullptr,
 		tr( "Critical Error" ),
 		tr( "Parsing error for file %1" ).arg( fileName ) );
 	opmlFile.close();
@@ -53,7 +53,7 @@ OutlineTree::OutlineTree( const TQString fileName, TQWidget *parent, const char 
     while ( !node.isNull() ) {
 	if ( node.isElement() && node.nodeName() == "body" ) {
 	    TQDomElement body = node.toElement();
-	    buildTree( 0, body );
+	    buildTree( nullptr, body );
 	    break;
 	}
 	node = node.nextSibling();
@@ -85,12 +85,12 @@ void OutlineTree::getHeaderInformation( const TQDomElement &header )
 
 void OutlineTree::buildTree( TQListViewItem *parentItem, const TQDomElement &parentElement )
 {
-    TQListViewItem *thisItem = 0;
+    TQListViewItem *thisItem = nullptr;
     TQDomNode node = parentElement.firstChild();
     while ( !node.isNull() ) {
 	if ( node.isElement() && node.nodeName() == "outline" ) {
 	    // add a new list view item for the outline
-	    if ( parentItem == 0 )
+	    if ( !parentItem )
 		thisItem = new TQListViewItem( this, thisItem );
 	    else
 		thisItem = new TQListViewItem( parentItem, thisItem );

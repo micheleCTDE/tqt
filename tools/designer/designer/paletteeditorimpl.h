@@ -43,11 +43,11 @@ class PaletteEditor : public PaletteEditorBase
     TQ_OBJECT
 
 public:
-    PaletteEditor( FormWindow *fw, TQWidget * parent=0, const char * name=0, bool modal=false, WFlags f=0 );
+    PaletteEditor( FormWindow *fw, TQWidget * parent=nullptr, const char * name=nullptr, bool modal=false, WFlags f=0 );
     ~PaletteEditor();
 
     static TQPalette getPalette( bool *ok, const TQPalette &pal, BackgroundMode mode = PaletteBackground,
-				TQWidget* parent = 0, const char* name = 0, FormWindow *fw = 0 );
+				TQWidget* parent = nullptr, const char* name = nullptr, FormWindow *fw = nullptr );
 
 protected slots:
     void onChooseMainColor();

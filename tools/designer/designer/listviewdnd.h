@@ -48,7 +48,7 @@ class ListViewDnd : public ListDnd
 public:
     enum DragMode { Flat = 16 }; // see ListDnd::DragMode
 
-    ListViewDnd( TQListView * eventSource, const char * name = 0 );
+    ListViewDnd( TQListView * eventSource, const char * name = nullptr );
 
 signals:
     void dropped( TQListViewItem * );

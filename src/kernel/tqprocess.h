@@ -57,9 +57,9 @@ class TQ_EXPORT TQProcess : public TQObject
 {
     TQ_OBJECT
 public:
-    TQProcess( TQObject *parent=0, const char *name=0 );
-    TQProcess( const TQString& arg0, TQObject *parent=0, const char *name=0 );
-    TQProcess( const TQStringList& args, TQObject *parent=0, const char *name=0 );
+    TQProcess( TQObject *parent=nullptr, const char *name=nullptr );
+    TQProcess( const TQString& arg0, TQObject *parent=nullptr, const char *name=nullptr );
+    TQProcess( const TQStringList& args, TQObject *parent=nullptr, const char *name=nullptr );
     ~TQProcess();
 
     // set and get the arguments and working directory
@@ -78,9 +78,9 @@ public:
     int communication() const;
 
     // start the execution
-    virtual bool start( TQStringList *env=0 );
-    virtual bool launch( const TQString& buf, TQStringList *env=0  );
-    virtual bool launch( const TQByteArray& buf, TQStringList *env=0  );
+    virtual bool start( TQStringList *env=nullptr );
+    virtual bool launch( const TQString& buf, TQStringList *env=nullptr  );
+    virtual bool launch( const TQByteArray& buf, TQStringList *env=nullptr  );
 
     // inquire the status
     bool isRunning() const;

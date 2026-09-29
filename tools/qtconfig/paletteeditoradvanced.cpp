@@ -49,7 +49,7 @@
 class BoldListBoxText : public TQListBoxText
 {
 public:
-    BoldListBoxText( TQString text, TQListBox* lb = 0 );
+    BoldListBoxText( TQString text, TQListBox* lb = nullptr );
 
 protected:
     virtual void paint( TQPainter* );

@@ -33,7 +33,7 @@
 TQString buddyString( TQWidget *widget )
 {
     TQWidget *parent = widget->parentWidget();
-    TQObjectList *ol = parent->queryList( "TQLabel", 0, false, false );
+    TQObjectList *ol = parent->queryList( "TQLabel", nullptr, false, false );
     if ( !ol || !ol->count() ) {
 	delete ol;
 	return TQString::null;
@@ -139,13 +139,13 @@ int TQAccessibleWidget::controlAt( int x, int y ) const
 
     TQPoint rp = w->mapFromGlobal( TQPoint( x, y ) );
 
-    TQObjectList *list = w->queryList( "TQWidget", 0, false, false );
+    TQObjectList *list = w->queryList( "TQWidget", nullptr, false, false );
 
     if ( !list || list->isEmpty() )
 	return 0;
 
     TQObjectListIt it( *list );
-    TQWidget *child = 0;
+    TQWidget *child = nullptr;
     int index = 1;
     while ( ( child = (TQWidget*)it.current() ) ) {
 	if ( !child->isTopLevel() && !child->isHidden() && child->geometry().contains( rp ) ) {
@@ -187,14 +187,14 @@ int TQAccessibleWidget::navigate( NavDirection dir, int startControl ) const
     switch ( dir ) {
     case NavFirstChild:
 	{
-	    TQObjectList *list = w->queryList( "TQWidget", 0, false, false );
+	    TQObjectList *list = w->queryList( "TQWidget", nullptr, false, false );
 	    bool has = !list->isEmpty();
 	    delete list;
 	    return has ? 1 : -1;
 	}
     case NavLastChild:
 	{
-	    TQObjectList *list = w->queryList( "TQWidget", 0, false, false );
+	    TQObjectList *list = w->queryList( "TQWidget", nullptr, false, false );
 	    bool has = !list->isEmpty();
 	    delete list;
 	    return has ? childCount() : -1;
@@ -203,7 +203,7 @@ int TQAccessibleWidget::navigate( NavDirection dir, int startControl ) const
     case NavPrevious:
 	{
 	    TQWidget *parent = w->parentWidget();
-	    TQObjectList *sl = parent ? parent->queryList( "TQWidget", 0, false, false ) : 0;
+	    TQObjectList *sl = parent ? parent->queryList( "TQWidget", nullptr, false, false ) : nullptr;
 	    if ( !sl )
 		return -1;
 	    TQObject *sib;
@@ -243,7 +243,7 @@ int TQAccessibleWidget::navigate( NavDirection dir, int startControl ) const
 	    if ( !w2 )
 		return -1;
 
-	    TQObjectList *list = w->queryList( "TQWidget", 0, false, false );
+	    TQObjectList *list = w->queryList( "TQWidget", nullptr, false, false );
 	    int index = list->findRef( w2 );
 	    delete list;
 	    return ( index != -1 ) ? index+1 : -1;
@@ -258,7 +258,7 @@ int TQAccessibleWidget::navigate( NavDirection dir, int startControl ) const
 /*! \reimp */
 int TQAccessibleWidget::childCount() const
 {
-    TQObjectList *cl = widget()->queryList( "TQWidget", 0, false, false );
+    TQObjectList *cl = widget()->queryList( "TQWidget", nullptr, false, false );
     if ( !cl )
 	return 0;
 
@@ -270,12 +270,12 @@ int TQAccessibleWidget::childCount() const
 /*! \reimp */
 TQRESULT TQAccessibleWidget::queryChild( int control, TQAccessibleInterface **iface ) const
 {
-    *iface = 0;
-    TQObjectList *cl = widget()->queryList( "TQWidget", 0, false, false );
+    *iface = nullptr;
+    TQObjectList *cl = widget()->queryList( "TQWidget", nullptr, false, false );
     if ( !cl )
 	return TQS_FALSE;
 
-    TQObject *o = 0;
+    TQObject *o = nullptr;
     if ( cl->count() >= (uint)control )
 	o = cl->at( control-1 );
     delete cl;
@@ -719,7 +719,7 @@ int TQAccessibleSpinWidget::childCount() const
 /*! \reimp */
 TQRESULT TQAccessibleSpinWidget::queryChild( int /*control*/, TQAccessibleInterface **iface ) const
 {
-    *iface = 0;
+    *iface = nullptr;
     return TQS_FALSE;
 }
 
@@ -927,7 +927,7 @@ int TQAccessibleScrollBar::childCount() const
 /*! \reimp */
 TQRESULT	TQAccessibleScrollBar::queryChild( int /*control*/, TQAccessibleInterface **iface ) const
 {
-    *iface = 0;
+    *iface = nullptr;
     return TQS_FALSE;
 }
 
@@ -1111,7 +1111,7 @@ int TQAccessibleSlider::childCount() const
 /*! \reimp */
 TQRESULT	TQAccessibleSlider::queryChild( int /*control*/, TQAccessibleInterface **iface ) const
 {
-    *iface = 0;
+    *iface = nullptr;
     return TQS_FALSE;
 }
 
@@ -1392,7 +1392,7 @@ int TQAccessibleHeader::childCount() const
 /*! \reimp */
 TQRESULT TQAccessibleHeader::queryChild( int /*control*/, TQAccessibleInterface **iface ) const
 {
-    *iface = 0;
+    *iface = nullptr;
     return TQS_FALSE;
 }
 
@@ -1486,7 +1486,7 @@ TQRect TQAccessibleTabBar::rect( int control ) const
 /*! \reimp */
 TQRESULT	TQAccessibleTabBar::queryChild( int /*control*/, TQAccessibleInterface **iface ) const
 {
-    *iface = 0;
+    *iface = nullptr;
     return TQS_FALSE;
 }
 
@@ -1741,7 +1741,7 @@ int TQAccessibleComboBox::childCount() const
 /*! \reimp */
 TQRESULT	TQAccessibleComboBox::queryChild( int /*control*/, TQAccessibleInterface **iface ) const
 {
-    *iface = 0;
+    *iface = nullptr;
     return TQS_FALSE;
 }
 
@@ -1923,7 +1923,7 @@ int TQAccessibleTitleBar::childCount() const
 /*! \reimp */
 TQRESULT TQAccessibleTitleBar::queryChild( int /*control*/, TQAccessibleInterface **iface ) const
 {
-    *iface = 0;
+    *iface = nullptr;
     return TQS_FALSE;
 }
 
@@ -2046,7 +2046,7 @@ TQAccessibleViewport::TQAccessibleViewport( TQObject *o, TQObject *sv )
 
 TQAccessibleScrollView *TQAccessibleViewport::scrollView() const
 {
-    TQAccessibleInterface *iface = 0;
+    TQAccessibleInterface *iface = nullptr;
     queryAccessibleInterface( scrollview, &iface );
     Q_ASSERT(iface);
     return (TQAccessibleScrollView *)iface;

@@ -53,7 +53,7 @@
 #include <tqiconview.h>
 
 #if defined(DESIGNER)
-static ImageIconProvider *imageIconProvider = 0;
+static ImageIconProvider *imageIconProvider = nullptr;
 #endif
 
 PixmapView::PixmapView( TQWidget *parent )
@@ -114,7 +114,7 @@ TQStringList qChoosePixmaps( TQWidget *parent )
     TQString all;
     buildImageFormatList( filter, all );
 
-    TQFileDialog fd( TQString::null, filter, parent, 0, true );
+    TQFileDialog fd( TQString::null, filter, parent, nullptr, true );
     fd.setMode( TQFileDialog::ExistingFiles );
     fd.setContentsPreviewEnabled( true );
     PixmapView *pw = new PixmapView( &fd );
@@ -138,7 +138,7 @@ TQPixmap qChoosePixmap( TQWidget *parent, FormWindow *fw, const TQPixmap &old, T
 	TQString all;
 	buildImageFormatList( filter, all );
 
-	TQFileDialog fd( TQString::null, filter, parent, 0, true );
+	TQFileDialog fd( TQString::null, filter, parent, nullptr, true );
 	fd.setContentsPreviewEnabled( true );
 	PixmapView *pw = new PixmapView( &fd );
 	fd.setContentsPreview( pw, pw );
@@ -153,7 +153,7 @@ TQPixmap qChoosePixmap( TQWidget *parent, FormWindow *fw, const TQPixmap &old, T
 	    return pix;
 	}
     } else if ( fw && fw->savePixmapInProject() ) {
-	PixmapCollectionEditor dia( parent, 0, true );
+	PixmapCollectionEditor dia( parent, nullptr, true );
 	dia.setProject( fw->project() );
 	dia.setChooserMode( true );
 	dia.setCurrentItem( MetaDataBase::pixmapKey( fw, old.serialNumber() ) );
@@ -163,7 +163,7 @@ TQPixmap qChoosePixmap( TQWidget *parent, FormWindow *fw, const TQPixmap &old, T
 	    return pix;
 	}
     } else {
-	PixmapFunction dia( parent, 0, true );
+	PixmapFunction dia( parent, nullptr, true );
 	TQObject::connect( dia.helpButton, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
 	dia.labelFunction->setText( fw->pixmapLoaderFunction() + "(" );
 	dia.editArguments->setText( MetaDataBase::pixmapArgument( fw, old.serialNumber() ) );

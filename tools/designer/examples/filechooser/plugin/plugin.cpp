@@ -50,7 +50,7 @@ TQWidget* CustomWidgetPlugin::create( const TQString &key, TQWidget* parent, con
 {
     if ( key == "FileChooser" )
 	return new FileChooser( parent, name );
-    return 0;
+    return nullptr;
 }
 
 TQString CustomWidgetPlugin::group( const TQString& feature ) const

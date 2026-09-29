@@ -58,7 +58,7 @@ class TQ_EXPORT TQToolBox : public TQFrame
     TQ_PROPERTY( int count READ count )
 
 public:
-    TQToolBox( TQWidget *parent = 0, const char *name = 0, WFlags f = 0 );
+    TQToolBox( TQWidget *parent = nullptr, const char *name = nullptr, WFlags f = 0 );
     ~TQToolBox();
 
     int addItem( TQWidget *item, const TQString &label );

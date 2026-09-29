@@ -134,7 +134,7 @@ static const XlfdEncoding xlfd_encoding[] = {
     { "*-symbol", 34, 0, 0, make_tag('m','b','o','l') },
     { "*-fontspecific", 35, 0, 0, make_tag('i','f','i','c') },
     { "fontspecific-*", 36, 0, make_tag('f','o','n','t'), 0 },
-    { 0, 0, 0, 0, 0 }
+    { nullptr, 0, 0, 0, 0 }
 };
 
 static const char scripts_for_xlfd_encoding[37][61] = {
@@ -534,7 +534,7 @@ enum XLFDFieldNames {
 static bool parseXFontName( char *fontName, char **tokens )
 {
     if ( ! fontName || fontName[0] == '0' || fontName[0] != '-' ) {
-	tokens[0] = 0;
+	tokens[0] = nullptr;
 	return false;
     }
 
@@ -546,7 +546,7 @@ static bool parseXFontName( char *fontName, char **tokens )
 	    if ( *fontName == '-' )
 		break;
 	    if ( ! *fontName ) {
-		fontName = 0;
+		fontName = nullptr;
 		break;
 	    }
 	}
@@ -556,7 +556,7 @@ static bool parseXFontName( char *fontName, char **tokens )
 
     if ( i < NFontFields ) {
 	for ( int j = i ; j < NFontFields; ++j )
-	    tokens[j] = 0;
+	    tokens[j] = nullptr;
 	return false;
     }
 
@@ -632,10 +632,10 @@ bool tqt_fillFontDef( const TQCString &xlfd, TQFontDef *fd, int screen )
     if ( r && fd->pixelSize && TQPaintDevice::x11AppDpiY( screen ) &&
 	 r != TQPaintDevice::x11AppDpiY( screen ) ) {
 	// calculate actual pointsize for display DPI
-	fd->pointSize = tqRound(tqt_pointSize(fd->pixelSize, 0, screen) * 10.);
+	fd->pointSize = tqRound(tqt_pointSize(fd->pixelSize, nullptr, screen) * 10.);
     } else if ( fd->pixelSize == 0 && fd->pointSize ) {
 	// calculate pixel size from pointsize/dpi
-	fd->pixelSize = tqRound(tqt_pixelSize(fd->pointSize / 10., 0, screen));
+	fd->pixelSize = tqRound(tqt_pixelSize(fd->pointSize / 10., nullptr, screen));
     }
 
     return true;
@@ -707,7 +707,7 @@ static unsigned char encodingLoaded[numEncodings];
 
 static void loadXlfds( const char *reqFamily, int encoding_id )
 {
-    TQtFontFamily *fontFamily = reqFamily ? db->family( reqFamily ) : 0;
+    TQtFontFamily *fontFamily = reqFamily ? db->family( reqFamily ) : nullptr;
 
     // make sure we don't load twice
     if ( (encoding_id == -1 && xlfdsFullyLoaded) || (encoding_id != -1 && encodingLoaded[encoding_id]) )
@@ -850,7 +850,7 @@ static void loadXft()
 	{ "Serif", "serif", false },
 	{ "Sans Serif", "sans-serif", false },
         { "Monospace", "monospace", true },
-	{ 0, 0, false }
+	{ nullptr, nullptr, false }
     };
     const XftDefaultFont *f = defaults;
     while (f->qtname) {
@@ -934,7 +934,7 @@ static bool loadXftFont( FcPattern* font )
     int spacing_value;
     char *file_value;
     int index_value;
-    char *foundry_value = 0;
+    char *foundry_value = nullptr;
     FcBool scalable = FcTrue;
 
 	if (XftPatternGetString( font,
@@ -948,7 +948,7 @@ static bool loadXftFont( FcPattern* font )
 	slant_value = XFT_SLANT_ROMAN;
 	weight_value = XFT_WEIGHT_MEDIUM;
 	spacing_value = XFT_PROPORTIONAL;
-	file_value = 0;
+	file_value = nullptr;
 	index_value = 0;
 	XftPatternGetInteger (font, XFT_SLANT, 0, &slant_value);
 	XftPatternGetInteger (font, XFT_WEIGHT, 0, &weight_value);
@@ -956,13 +956,13 @@ static bool loadXftFont( FcPattern* font )
 	XftPatternGetString (font, XFT_FILE, 0, &file_value);
 	XftPatternGetInteger (font, XFT_INDEX, 0, &index_value);
 	FcPatternGetBool(font, FC_SCALABLE, 0, &scalable);
-	foundry_value = 0;
+	foundry_value = nullptr;
 	XftPatternGetString(font, FC_FOUNDRY, 0, &foundry_value);
 	TQtFontFamily *family = db->family( familyName, true );
 	family->rawName = rawName;
 	family->hasXft = true;
 
-	FcCharSet *charset = 0;
+	FcCharSet *charset = nullptr;
 	FcResult res = FcPatternGetCharSet(font, FC_CHARSET, 0, &charset);
 	if (res == FcResultMatch && FcCharSetCount(charset) > 1) {
 	    for (int i = 0; i < TQFont::LastPrivateScript; ++i) {
@@ -1063,11 +1063,11 @@ static void load( const TQString &family = TQString::null, int script = -1 )
             return;
 #endif // TQT_NO_XFTFREETYPE
 	if ( script == -1 )
-	    loadXlfds( 0, -1 );
+	    loadXlfds( nullptr, -1 );
 	else {
 	    for ( int i = 0; i < numEncodings; i++ ) {
 		if ( scripts_for_xlfd_encoding[i][script] )
-		    loadXlfds( 0, i );
+		    loadXlfds( nullptr, i );
 	    }
 	}
     } else {
@@ -1303,7 +1303,7 @@ TQFontEngine *loadEngine( TQFont::Script script,
 
 	XFontStruct *xfs;
 	if (! (xfs = XLoadQueryFont(TQPaintDevice::x11AppDisplay(), xlfd.data() ) ) )
-	    return 0;
+	    return nullptr;
 
 	TQFontEngine *fe = new TQFontEngineXLFD( xfs, xlfd.data(), 0 );
 	if ( ! tqt_fillFontDef( xfs, &fe->fontDef, TQPaintDevice::x11AppScreen() ) &&
@@ -1319,7 +1319,7 @@ TQFontEngine *loadEngine( TQFont::Script script,
 	FM_DEBUG( "    using Xft" );
 
 	XftPattern *pattern = XftPatternCreate();
-	if ( !pattern ) return 0;
+	if ( !pattern ) return nullptr;
 
 	bool symbol = (family->scripts[TQFont::UnknownScript] == TQtFontFamily::Supported);
 	if (!symbol && script != TQFont::Unicode) {
@@ -1370,7 +1370,7 @@ TQFontEngine *loadEngine( TQFont::Script script,
 	}
 	XftPatternDestroy(pattern);
 	if (!result)
-	    return 0;
+	    return nullptr;
 
         // somehow this gets lost in the XftMatch call, reset the anitaliasing property correctly.
         if (request.styleStrategy & (TQFont::PreferAntialias|TQFont::NoAntialias)) {
@@ -1385,7 +1385,7 @@ TQFontEngine *loadEngine( TQFont::Script script,
 	XftFont *xftfs = XftFontOpenPattern( TQPaintDevice::x11AppDisplay(), dup );
 
 	if ( ! xftfs ) // Xft couldn't find a font?
-	    return 0;
+	    return nullptr;
 
 	TQFontEngine *fe = new TQFontEngineXft( xftfs, result, symbol ? 1 : 0 );
 	if (fp->paintdevice
@@ -1450,9 +1450,9 @@ TQFontEngine *loadEngine( TQFont::Script script,
 
     XFontStruct *xfs;
     if (! (xfs = XLoadQueryFont(TQPaintDevice::x11AppDisplay(), xlfd.data() ) ) )
-	return 0;
+	return nullptr;
 
-    TQFontEngine *fe = 0;
+    TQFontEngine *fe = nullptr;
     const int mib = xlfd_encoding[ encoding->encoding ].mib;
     if (script == TQFont::Latin && encoding->encoding <= LAST_LATIN_ENCODING && !forced_encoding) {
 	fe = new TQFontEngineLatinXLFD( xfs, xlfd.data(), mib );
@@ -1488,7 +1488,7 @@ static void parseFontName(const TQString &name, TQString &foundry, TQString &fam
 static TQFontEngine *loadFontConfigFont(const TQFontPrivate *fp, const TQFontDef &request, TQFont::Script script)
 {
     if (!tqt_has_xft)
-	return 0;
+	return nullptr;
 
     TQStringList family_list;
     if (request.family.isEmpty()) {
@@ -1539,7 +1539,7 @@ static TQFontEngine *loadFontConfigFont(const TQFontPrivate *fp, const TQFontDef
 
     // XftFontMatch calls the right ConfigSubstitute variants, but as we use
     // FcFontMatch/Sort here we have to do it manually.
-    FcConfigSubstitute(0, pattern, FcMatchPattern);
+    FcConfigSubstitute(nullptr, pattern, FcMatchPattern);
     XftDefaultSubstitute(TQPaintDevice::x11AppDisplay(), TQPaintDevice::x11AppScreen(), pattern);
 
 //     tqDebug("1: pattern contains:");
@@ -1593,25 +1593,25 @@ static TQFontEngine *loadFontConfigFont(const TQFontPrivate *fp, const TQFontDef
 	FcPatternPrint(pattern);
 #endif
 
-    TQFontEngine *fe = 0;
+    TQFontEngine *fe = nullptr;
 
     for( int jj = (FcGetVersion() >= 20392 ? 0 : 1); jj < 2; ++jj ) {
         bool use_fontsort = ( jj == 1 );
 
     FcResult result;
-        FcFontSet *fs = 0;
-        FcPattern *fsp = 0;
+        FcFontSet *fs = nullptr;
+        FcPattern *fsp = nullptr;
 
     // Properly conform to fontconfig API. We need to call FcDefaultSubstitute()
     // before FcFontSort()/FcFontMatch().
     FcDefaultSubstitute(pattern);
 
         if( use_fontsort ) {
-            fs = FcFontSort(0, pattern, FcFalse, 0, &result);
+            fs = FcFontSort(nullptr, pattern, FcFalse, nullptr, &result);
     if (!fs)
                 continue;
         } else {
-            fsp = FcFontMatch(0, pattern, &result);
+            fsp = FcFontMatch(nullptr, pattern, &result);
             if (!fsp)
                 continue;
         }
@@ -1694,7 +1694,7 @@ static TQFontEngine *loadFontConfigFont(const TQFontPrivate *fp, const TQFontDef
 	    if ( script != TQFont::Unicode && !canRender(fe, script) ) {
 		FM_DEBUG( "  WARN: font loaded cannot render samples" );
 		delete fe;
-		fe = 0;
+		fe = nullptr;
 	    }else
 		FM_DEBUG( "  USE: %s", fe->fontDef.family.latin1() );
 	}

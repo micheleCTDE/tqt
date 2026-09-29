@@ -195,7 +195,7 @@ static int timer_interval = 10;			// timer interval (millisec)
 class GearWidget : public TQGLWidget
 {
 public:
-    GearWidget( TQWidget *parent=0, const char *name=0 );
+    GearWidget( TQWidget *parent=nullptr, const char *name=nullptr );
 protected:
     void initializeGL();
     void resizeGL( int, int );

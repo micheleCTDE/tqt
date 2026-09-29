@@ -27,7 +27,7 @@ TQStyle* WindowsStyle::create( const TQString& s )
     if ( s.lower() == "windows" )
 	return new TQWindowsStyle();
 
-    return 0;
+    return nullptr;
 }
 
 TQ_EXPORT_PLUGIN( WindowsStyle )

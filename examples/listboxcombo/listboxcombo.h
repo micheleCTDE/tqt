@@ -20,7 +20,7 @@ class ListBoxCombo : public TQVBox
     TQ_OBJECT
 
 public:
-    ListBoxCombo( TQWidget *parent = 0, const char *name = 0 );
+    ListBoxCombo( TQWidget *parent = nullptr, const char *name = nullptr );
 
 protected:
     TQListBox *lb1, *lb2;

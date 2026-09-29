@@ -147,10 +147,10 @@ void PhraseBookBox::newPhrase()
 void PhraseBookBox::removePhrase()
 {
     TQListViewItem *item = lv->currentItem();
-    TQListViewItem *next = item->itemBelow() != 0 ? item->itemBelow()
+    TQListViewItem *next = item->itemBelow() ? item->itemBelow()
 			  : item->itemAbove();
     delete item;
-    if ( next != 0 )
+    if ( next )
 	selectItem( next );
     enableDisable();
 }
@@ -159,7 +159,7 @@ void PhraseBookBox::save()
 {
     pb.clear();
     TQListViewItem *item = lv->firstChild();
-    while ( item != 0 ) {
+    while ( item ) {
 	if ( !item->text(PhraseLVI::SourceTextShown).isEmpty() &&
 	     item->text(PhraseLVI::SourceTextShown) != NewPhrase )
 	    pb.append( Phrase(((PhraseLVI *) item)->phrase()) );
@@ -172,7 +172,7 @@ void PhraseBookBox::save()
 
 void PhraseBookBox::sourceChanged( const TQString& source )
 {
-    if ( lv->currentItem() != 0 ) {
+    if ( lv->currentItem() ) {
 	lv->currentItem()->setText( PhraseLVI::SourceTextShown,
 				    source.stripWhiteSpace() );
 	lv->currentItem()->setText( PhraseLVI::SourceTextOriginal, source );
@@ -183,7 +183,7 @@ void PhraseBookBox::sourceChanged( const TQString& source )
 
 void PhraseBookBox::targetChanged( const TQString& target )
 {
-    if ( lv->currentItem() != 0 ) {
+    if ( lv->currentItem() ) {
 	lv->currentItem()->setText( PhraseLVI::TargetTextShown,
 				    target.stripWhiteSpace() );
 	lv->currentItem()->setText( PhraseLVI::TargetTextOriginal, target );
@@ -194,7 +194,7 @@ void PhraseBookBox::targetChanged( const TQString& target )
 
 void PhraseBookBox::definitionChanged( const TQString& definition )
 {
-    if ( lv->currentItem() != 0 ) {
+    if ( lv->currentItem() ) {
 	lv->currentItem()->setText( PhraseLVI::DefinitionText, definition );
 	lv->sort();
 	lv->ensureItemVisible( lv->currentItem() );
@@ -220,7 +220,7 @@ void PhraseBookBox::enableDisable()
     targetLed->blockSignals( true );
     definitionLed->blockSignals( true );
 
-    if ( item == 0 ) {
+    if ( !item ) {
 	sourceLed->setText( TQString::null );
 	targetLed->setText( TQString::null );
 	definitionLed->setText( TQString::null );
@@ -229,10 +229,10 @@ void PhraseBookBox::enableDisable()
 	targetLed->setText( item->text(1) );
 	definitionLed->setText( item->text(2) );
     }
-    sourceLed->setEnabled( item != 0 );
-    targetLed->setEnabled( item != 0 );
-    definitionLed->setEnabled( item != 0 );
-    removeBut->setEnabled( item != 0 );
+    sourceLed->setEnabled( item );
+    targetLed->setEnabled( item );
+    definitionLed->setEnabled( item );
+    removeBut->setEnabled( item );
 
     sourceLed->blockSignals( false );
     targetLed->blockSignals( false );

@@ -236,8 +236,8 @@ TQDir::TQDir( const TQString &path, const TQString &nameFilter,
 TQDir::TQDir( const TQDir &d )
 {
     dPath = d.dPath;
-    fList = 0;
-    fiList = 0;
+    fList = nullptr;
+    fiList = nullptr;
     nameFilt = d.nameFilt;
     dirty = true;
     allDirs = d.allDirs;
@@ -256,8 +256,8 @@ void TQDir::refresh() const
 
 void TQDir::init()
 {
-    fList = 0;
-    fiList = 0;
+    fList = nullptr;
+    fiList = nullptr;
     nameFilt = TQString::fromLatin1("*");
     dirty = true;
     allDirs = false;
@@ -915,7 +915,7 @@ const TQFileInfoList *TQDir::entryInfoList( const TQString &nameFilter,
     if ( that->readDirEntries(nameFilter, filterSpec, sortSpec) )
 	return that->fiList;
     else
-	return 0;
+	return nullptr;
 }
 
 /*!
@@ -967,9 +967,9 @@ TQDir &TQDir::operator=( const TQDir &d )
 {
     dPath    = d.dPath;
     delete fList;
-    fList    = 0;
+    fList    = nullptr;
     delete fiList;
-    fiList   = 0;
+    fiList   = nullptr;
     nameFilt = d.nameFilt;
     dirty    = true;
     allDirs  = d.allDirs;

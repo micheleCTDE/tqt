@@ -87,7 +87,7 @@ TQEditorFactory::~TQEditorFactory()
 
 }
 
-static TQEditorFactory * defaultfactory = 0;
+static TQEditorFactory * defaultfactory = nullptr;
 static TQCleanupHandler< TQEditorFactory > q_cleanup_editor_factory;
 
 /*!
@@ -96,7 +96,7 @@ static TQCleanupHandler< TQEditorFactory > q_cleanup_editor_factory;
 
 TQEditorFactory * TQEditorFactory::defaultFactory()
 {
-    if( defaultfactory == 0 ){
+    if( !defaultfactory ){
 	defaultfactory = new TQEditorFactory();
 	q_cleanup_editor_factory.add( &defaultfactory );
     }
@@ -112,9 +112,9 @@ TQEditorFactory * TQEditorFactory::defaultFactory()
 
 void TQEditorFactory::installDefaultFactory( TQEditorFactory * factory )
 {
-    if( factory == 0 || factory == defaultfactory ) return;
+    if( !factory || factory == defaultfactory ) return;
 
-    if( defaultfactory != 0 ){
+    if( defaultfactory ){
 	q_cleanup_editor_factory.remove( &defaultfactory );
 	delete defaultfactory;
     }
@@ -130,10 +130,10 @@ void TQEditorFactory::installDefaultFactory( TQEditorFactory * factory )
 
 TQWidget * TQEditorFactory::createEditor( TQWidget * parent, const TQVariant & v )
 {
-    TQWidget * w = 0;
+    TQWidget * w = nullptr;
     switch( v.type() ){
 	case TQVariant::Invalid:
-	    w = 0;
+	    w = nullptr;
 	    break;
 	case TQVariant::Bool:
 	    w = new TQComboBox( parent, "qt_editor_bool" );

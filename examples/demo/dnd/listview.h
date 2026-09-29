@@ -20,7 +20,7 @@ class ListView : public TQListView
     TQ_OBJECT
 
 public:
-    ListView( TQWidget* parent = 0, const char* name = 0 );
+    ListView( TQWidget* parent = nullptr, const char* name = nullptr );
     ~ListView();
 
     void dragEnterEvent( TQDragEnterEvent * );

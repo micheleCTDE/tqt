@@ -22,7 +22,7 @@ void MainForm::init()
     if ( clipboard->supportsSelection() )
 	clipboard->setSelectionMode( true );
 
-    findForm = 0;
+    findForm = nullptr;
     loadSettings();
     m_filename = "";
     m_changed = false;

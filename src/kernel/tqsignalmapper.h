@@ -52,7 +52,7 @@ struct TQSignalMapperRec;
 class TQ_EXPORT TQSignalMapper : public TQObject {
     TQ_OBJECT
 public:
-    TQSignalMapper( TQObject* parent, const char* name=0 );
+    TQSignalMapper( TQObject* parent, const char* name=nullptr );
     ~TQSignalMapper();
 
     virtual void setMapping( const TQObject* sender, int identifier );

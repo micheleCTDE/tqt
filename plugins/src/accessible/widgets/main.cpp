@@ -27,7 +27,7 @@ AccessibleFactory::AccessibleFactory()
 
 TQRESULT AccessibleFactory::queryInterface( const TQUuid &iid, TQUnknownInterface **iface )
 {
-    *iface = 0;
+    *iface = nullptr;
     if ( iid == IID_QUnknown )
 	*iface = (TQUnknownInterface*)(TQFeatureListInterface*)(TQAccessibleFactoryInterface*)this;
     else if ( iid == IID_QFeatureList )
@@ -96,7 +96,7 @@ TQStringList AccessibleFactory::featureList() const
 
 TQRESULT AccessibleFactory::createAccessibleInterface( const TQString &classname, TQObject *object, TQAccessibleInterface **iface )
 {
-    *iface = 0;
+    *iface = nullptr;
 
     if ( classname == "TQLineEdit" ) {
 	*iface = new TQAccessibleText( object, EditableText );

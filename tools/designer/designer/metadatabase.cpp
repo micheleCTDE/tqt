@@ -84,12 +84,12 @@ public:
     TQString exportMacro;
 };
 
-static TQPtrDict<MetaDataBaseRecord> *db = 0;
-static TQPtrList<MetaDataBase::CustomWidget> *cWidgets = 0;
+static TQPtrDict<MetaDataBaseRecord> *db = nullptr;
+static TQPtrList<MetaDataBase::CustomWidget> *cWidgets = nullptr;
 static bool doUpdate = true;
 static TQStringList langList;
 static TQStringList editorLangList;
-static TQPluginManager<LanguageInterface> *languageInterfaceManager = 0;
+static TQPluginManager<LanguageInterface> *languageInterfaceManager = nullptr;
 
 /*!
   \class MetaDataBase metadatabase.h
@@ -117,9 +117,9 @@ inline void setupDataBase()
 void MetaDataBase::clearDataBase()
 {
     delete db;
-    db = 0;
+    db = nullptr;
     delete cWidgets;
-    cWidgets = 0;
+    cWidgets = nullptr;
 }
 
 void MetaDataBase::addEntry( TQObject *o )
@@ -286,7 +286,7 @@ TQStringVariantMap* MetaDataBase::fakeProperties( TQObject* o )
     if ( !r ) {
 	tqWarning( "No entry for %p (%s, %s) found in MetaDataBase",
 		  o, o->name(), o->className() );
-	return 0;
+	return nullptr;
     }
     return &r->fakeProperties;
 }
@@ -304,7 +304,7 @@ void MetaDataBase::setSpacing( TQObject *o, int spacing )
     }
 
     r->spacing = spacing;
-    TQLayout * layout = 0;
+    TQLayout * layout = nullptr;
     WidgetFactory::layoutType( (TQWidget*)o, layout );
     if ( layout ) {
 	int spadef = 6;
@@ -347,7 +347,7 @@ void MetaDataBase::setMargin( TQObject *o, int margin )
     }
 
     r->margin = margin;
-    TQLayout * layout = 0;
+    TQLayout * layout = nullptr;
     WidgetFactory::layoutType( (TQWidget*)o, layout );
 
     bool isInnerLayout = true;
@@ -446,7 +446,7 @@ void MetaDataBase::addConnection( TQObject *o, TQObject *sender, const TQCString
 	TQString sen = sender->name();
 	if ( ::tqt_cast<FormWindow*>(o) && sender == ( (FormWindow*)o )->mainContainer() )
 	    sen = "this";
-	FormFile *ff = 0;
+	FormFile *ff = nullptr;
 	if ( ::tqt_cast<FormFile*>(o) )
 	    ff = (FormFile*)o;
 	else if ( ::tqt_cast<FormWindow*>(o) )
@@ -508,7 +508,7 @@ void MetaDataBase::setupConnections( TQObject *o, const TQValueList<LanguageInte
 	TQString senderName = (*cit).sender;
 	if ( senderName.find( '.' ) != -1 )
 	    senderName = senderName.mid( senderName.findRev( '.' ) + 1 );
-	TQObject *sender = 0;
+	TQObject *sender = nullptr;
 	if ( formfile->formWindow() )
 	    sender = formfile->formWindow()->child( senderName );
 	if ( !sender && formfile->isFake() )
@@ -621,15 +621,15 @@ void MetaDataBase::doConnections( TQObject *o )
 	return;
     }
 
-    TQObject *sender = 0, *receiver = 0;
-    TQObjectList *l = 0;
+    TQObject *sender = nullptr, *receiver = nullptr;
+    TQObjectList *l = nullptr;
     TQValueList<Connection>::Iterator it = r->connections.begin();
     for ( ; it != r->connections.end(); ++it ) {
 	Connection conn = *it;
 	if ( qstrcmp( conn.sender->name(), o->name() ) == 0 ) {
 	    sender = o;
 	} else {
-	    l = o->queryList( 0, conn.sender->name(), false );
+	    l = o->queryList( nullptr, conn.sender->name(), false );
 	    if ( !l || !l->first() ) {
 		delete l;
 		continue;
@@ -640,7 +640,7 @@ void MetaDataBase::doConnections( TQObject *o )
 	if ( qstrcmp( conn.receiver->name(), o->name() ) == 0 ) {
 	    receiver = o;
 	} else {
-	    l = o->queryList( 0, conn.receiver->name(), false );
+	    l = o->queryList( nullptr, conn.receiver->name(), false );
 	    if ( !l || !l->first() ) {
 		delete l;
 		continue;
@@ -1010,7 +1010,7 @@ MetaDataBase::CustomWidget *MetaDataBase::customWidget( int id )
 	if ( id == w->id )
 	    return w;
     }
-    return 0;
+    return nullptr;
 }
 
 bool MetaDataBase::isWidgetNameUsed( CustomWidget *wid )
@@ -1294,7 +1294,7 @@ MetaDataBase::CustomWidget::CustomWidget( const CustomWidget &w )
     if ( w.pixmap )
 	pixmap = new TQPixmap( *w.pixmap );
     else
-	pixmap = 0;
+	pixmap = nullptr;
     id = w.id;
     isContainer = w.isContainer;
 }
@@ -1345,7 +1345,7 @@ MetaDataBase::CustomWidget &MetaDataBase::CustomWidget::operator=( const CustomW
     if ( w.pixmap )
 	pixmap = new TQPixmap( *w.pixmap );
     else
-	pixmap = 0;
+	pixmap = nullptr;
     lstSignals = w.lstSignals;
     lstSlots = w.lstSlots;
     lstProperties = w.lstProperties;
@@ -1567,7 +1567,7 @@ TQString MetaDataBase::normalizeFunction( const TQString &f )
 
 LanguageInterface *MetaDataBase::languageInterface( const TQString &lang )
 {
-    LanguageInterface* iface = 0;
+    LanguageInterface* iface = nullptr;
     languageInterfaceManager->queryInterface( lang, &iface );
     return iface;
 }

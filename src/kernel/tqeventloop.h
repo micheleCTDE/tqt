@@ -69,7 +69,7 @@ class TQ_EXPORT TQEventLoop : public TQObject
     TQ_OBJECT
 
 public:
-    TQEventLoop( TQObject *parent = 0, const char *name = 0 );
+    TQEventLoop( TQObject *parent = nullptr, const char *name = nullptr );
     ~TQEventLoop();
 
     enum ProcessEvents {

@@ -267,7 +267,7 @@ void TQSqlPropertyMap::remove( const TQString & classname )
     d->propertyMap.remove( classname );
 }
 
-static TQSqlPropertyMap * defaultmap = 0;
+static TQSqlPropertyMap * defaultmap = nullptr;
 static TQCleanupHandler< TQSqlPropertyMap > tqsql_cleanup_property_map;
 
 /*!
@@ -275,7 +275,7 @@ static TQCleanupHandler< TQSqlPropertyMap > tqsql_cleanup_property_map;
 */
 TQSqlPropertyMap * TQSqlPropertyMap::defaultMap()
 {
-    if( defaultmap == 0 ){
+    if( !defaultmap ){
 	defaultmap = new TQSqlPropertyMap();
 	tqsql_cleanup_property_map.add( &defaultmap );
     }
@@ -291,9 +291,9 @@ TQSqlPropertyMap * TQSqlPropertyMap::defaultMap()
 */
 void TQSqlPropertyMap::installDefaultMap( TQSqlPropertyMap * map )
 {
-    if( map == 0 ) return;
+    if( !map ) return;
 
-    if( defaultmap != 0 ){
+    if( defaultmap ){
 	tqsql_cleanup_property_map.remove( &defaultmap );
 	delete defaultmap;
     }

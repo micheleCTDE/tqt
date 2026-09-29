@@ -61,7 +61,7 @@ public:
 };
 
 TQtSqlCachedResultPrivate::TQtSqlCachedResultPrivate():
-    cache(0), current(0), rowCacheEnd(0), colCount(0), forwardOnly(false)
+    cache(nullptr), current(nullptr), rowCacheEnd(0), colCount(0), forwardOnly(false)
 {
 }
 
@@ -71,11 +71,11 @@ void TQtSqlCachedResultPrivate::cleanup()
 	for (int i = 0; i < rowCacheEnd; ++i)
 	    delete (*cache)[i];
 	delete cache;
-	cache = 0;
+	cache = nullptr;
     }
     if (forwardOnly)
 	delete current;
-    current = 0;
+    current = nullptr;
     forwardOnly = false;
     colCount = 0;
     rowCacheEnd = 0;
@@ -121,7 +121,7 @@ void TQtSqlCachedResultPrivate::revertLast()
 	return;
     --rowCacheEnd;
     delete current;
-    current = 0;
+    current = nullptr;
 }
 
 //////////////
@@ -152,7 +152,7 @@ bool TQtSqlCachedResult::fetch(int i)
 	if (at() > i || at() == TQSql::AfterLast)
 	    return false;
 	while(at() < i - 1) {
-	    if (!gotoNext(0))
+	    if (!gotoNext(nullptr))
 		return false;
 	    setAt(at() + 1);
 	}

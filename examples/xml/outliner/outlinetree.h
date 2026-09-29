@@ -18,7 +18,7 @@ class OutlineTree : public TQListView
     TQ_OBJECT
 
 public:
-    OutlineTree( const TQString fileName, TQWidget *parent = 0, const char *name = 0 );
+    OutlineTree( const TQString fileName, TQWidget *parent = nullptr, const char *name = nullptr );
     ~OutlineTree();
 
 private:

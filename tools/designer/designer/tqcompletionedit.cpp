@@ -40,7 +40,7 @@
 TQCompletionEdit::TQCompletionEdit( TQWidget *parent, const char *name )
     : TQLineEdit( parent, name ), aAdd( false ), caseSensitive( false )
 {
-    popup = new TQVBox( 0, 0, WType_Popup );
+    popup = new TQVBox( nullptr, nullptr, WType_Popup );
     popup->setFrameStyle( TQFrame::Box | TQFrame::Plain );
     popup->setLineWidth( 1 );
     popup->hide();

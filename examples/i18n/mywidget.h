@@ -18,7 +18,7 @@ class MyWidget : public TQMainWindow
     TQ_OBJECT
 
 public:
-    MyWidget( TQWidget* parent=0, const char* name = 0 );
+    MyWidget( TQWidget* parent=nullptr, const char* name = nullptr );
 
 signals:
     void closed();

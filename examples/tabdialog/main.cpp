@@ -16,7 +16,7 @@ int main( int argc, char **argv )
 
     TQApplication a( argc, argv );
 
-    TabDialog tabdialog( 0, "tabdialog", TQString( argc < 2 ? "." : argv[1] ) );
+    TabDialog tabdialog( nullptr, "tabdialog", TQString( argc < 2 ? "." : argv[1] ) );
     tabdialog.resize( 450, 350 );
     tabdialog.setCaption( "TQt Example - Tabbed Dialog" );
     a.setMainWidget( &tabdialog );

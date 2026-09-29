@@ -52,7 +52,7 @@
 #include <tqptrstack.h>
 
 ListViewEditor::ListViewEditor( TQWidget *parent, TQListView *lv, FormWindow *fw )
-    : ListViewEditorBase( parent, 0, true ), listview( lv ), formwindow( fw )
+    : ListViewEditorBase( parent, nullptr, true ), listview( lv ), formwindow( fw )
 {
     connect( helpButton, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
     itemText->setEnabled( false );
@@ -94,7 +94,7 @@ ListViewEditor::ListViewEditor( TQWidget *parent, TQListView *lv, FormWindow *fw
     TQObjectList *l = parent->queryList( "TQLineEdit", "itemText" );
     TQObject *obj;
     TQObjectListIt itemsLineEditIt( *l );
-    while ( (obj = itemsLineEditIt.current()) != 0 ) {
+    while ( (obj = itemsLineEditIt.current()) ) {
         ++itemsLineEditIt;
 	TQObject::connect( this,
 			  TQ_SIGNAL( itemRenamed( const TQString & ) ),
@@ -119,7 +119,7 @@ ListViewEditor::ListViewEditor( TQWidget *parent, TQListView *lv, FormWindow *fw
     // Find TQLineEdit "colText" and connect
     l = parent->queryList( "TQLineEdit", "colText" );
     TQObjectListIt columnsLineEditIt( *l );
-    while ( (obj = columnsLineEditIt.current()) != 0 ) {
+    while ( (obj = columnsLineEditIt.current()) ) {
         ++columnsLineEditIt;
 	TQObject::connect( columnsRename,
 			  TQ_SIGNAL( itemTextChanged( const TQString & ) ),
@@ -412,7 +412,7 @@ void ListViewEditor::itemNewClicked()
 void ListViewEditor::itemNewSubClicked()
 {
     TQListViewItem *parent = itemsPreview->currentItem();
-    TQListViewItem *item = 0;
+    TQListViewItem *item = nullptr;
     if ( parent ) {
 	item = new TQListViewItem( parent );
 	parent->setOpen( true );
@@ -620,14 +620,14 @@ void ListViewEditor::setupItems()
 ListViewEditor::Column *ListViewEditor::findColumn( TQListBoxItem *i )
 {
     if ( !i )
-	return 0;
+	return nullptr;
 
     for ( TQValueList<Column>::Iterator it = columns.begin(); it != columns.end(); ++it ) {
 	if ( ( *it ).item == i )
 	    return &( *it );
     }
 
-    return 0;
+    return nullptr;
 }
 
 void ListViewEditor::initTabPage( const TQString &page )

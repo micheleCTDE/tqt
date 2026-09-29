@@ -74,17 +74,17 @@ class TQ_EXPORT TQAction : public TQObject
     TQ_PROPERTY( bool visible READ isVisible WRITE setVisible )
 
 public:
-    TQAction( TQObject* parent, const char* name = 0 );
+    TQAction( TQObject* parent, const char* name = nullptr );
 #ifndef TQT_NO_ACCEL
     TQAction( const TQString& menuText, TQKeySequence accel,
-	     TQObject* parent, const char* name = 0 );
+	     TQObject* parent, const char* name = nullptr );
     TQAction( const TQIconSet& icon, const TQString& menuText, TQKeySequence accel,
-	     TQObject* parent, const char* name = 0 );
+	     TQObject* parent, const char* name = nullptr );
 
     TQAction( const TQString& text, const TQIconSet& icon, const TQString& menuText, TQKeySequence accel,
-	     TQObject* parent, const char* name = 0, bool toggle = false ); // obsolete
+	     TQObject* parent, const char* name = nullptr, bool toggle = false ); // obsolete
     TQAction( const TQString& text, const TQString& menuText, TQKeySequence accel, TQObject* parent,
-	     const char* name = 0, bool toggle = false ); // obsolete
+	     const char* name = nullptr, bool toggle = false ); // obsolete
 #endif
     TQAction( TQObject* parent, const char* name , bool toggle ); // obsolete
     ~TQAction();
@@ -158,7 +158,7 @@ class TQ_EXPORT TQActionGroup : public TQAction
     TQ_PROPERTY( bool usesDropDown READ usesDropDown WRITE setUsesDropDown )
 
 public:
-    TQActionGroup( TQObject* parent, const char* name = 0 );
+    TQActionGroup( TQObject* parent, const char* name = nullptr );
     TQActionGroup( TQObject* parent, const char* name , bool exclusive  ); // obsolete
     ~TQActionGroup();
     void setExclusive( bool );

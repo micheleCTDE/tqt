@@ -69,9 +69,9 @@ public:
     bool  remove( void *k )		{ return TQGDict::remove_ptr(k); }
     type *take( void *k )		{ return (type*)TQGDict::take_ptr(k); }
     type *find( void *k ) const
-		{ return (type *)((TQGDict*)this)->TQGDict::look_ptr(k,0,0); }
+		{ return (type *)((TQGDict*)this)->TQGDict::look_ptr(k,nullptr,0); }
     type *operator[]( void *k ) const
-		{ return (type *)((TQGDict*)this)->TQGDict::look_ptr(k,0,0); }
+		{ return (type *)((TQGDict*)this)->TQGDict::look_ptr(k,nullptr,0); }
     void  clear()			{ TQGDict::clear(); }
     void  resize( uint n )		{ TQGDict::resize(n); }
     void  statistics() const		{ TQGDict::statistics(); }

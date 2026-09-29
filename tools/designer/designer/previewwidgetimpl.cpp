@@ -41,7 +41,7 @@ PreviewWidget::PreviewWidget( TQWidget *parent, const char *name )
     TQObjectList *l = queryList("TQWidget");
     TQObjectListIt it(*l);
     TQObject * obj;
-    while ((obj = it.current()) != 0) {
+    while ((obj = it.current())) {
         ++it;
         obj->installEventFilter(this);
 	((TQWidget*)obj)->setFocusPolicy(NoFocus);

@@ -57,17 +57,17 @@ public:
     };
 
     BorderLayout( TQWidget *parent, int border = 0, int autoBorder = -1,
-		  const char *name = 0 )
+		  const char *name = nullptr )
 	: TQLayout( parent, border, autoBorder, name ), cached( 0, 0 ), mcached( 0, 0 ),
 	  sizeDirty( true ), msizeDirty( true )
     {}
 
-    BorderLayout( TQLayout* parent, int autoBorder = -1, const char *name = 0 )
+    BorderLayout( TQLayout* parent, int autoBorder = -1, const char *name = nullptr )
 	: TQLayout( parent, autoBorder, name  ), cached( 0, 0 ), mcached( 0, 0 ),
 	  sizeDirty( true ), msizeDirty( true )
     {}
 
-    BorderLayout( int autoBorder = -1, const char *name = 0 )
+    BorderLayout( int autoBorder = -1, const char *name = nullptr )
 	: TQLayout( autoBorder, name ), cached( 0, 0 ), mcached( 0, 0 ),
 	  sizeDirty( true ), msizeDirty( true )
     {}

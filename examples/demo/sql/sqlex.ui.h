@@ -17,7 +17,7 @@
 #include <tqdatatable.h>
 #include "connect.h"
 
-static void showError( const TQSqlError& err, TQWidget* parent = 0 )
+static void showError( const TQSqlError& err, TQWidget* parent = nullptr )
 {
    TQString errStr ( "The database reported an error\n" );
     if ( !err.databaseText().isEmpty() )
@@ -27,7 +27,7 @@ static void showError( const TQSqlError& err, TQWidget* parent = 0 )
     TQMessageBox::warning( parent, "Error", errStr );
 }
 
-ConnectDialog* conDiag = 0;
+ConnectDialog* conDiag = nullptr;
 
 void SqlEx::init()
 {

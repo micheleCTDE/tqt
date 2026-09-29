@@ -228,7 +228,7 @@ struct DesignerFormWindow
     virtual void setCurrentWidget( TQWidget * ) = 0;
     virtual TQPtrList<TQAction> actionList() const = 0;
     virtual TQAction *createAction( const TQString& text, const TQIconSet& icon, const TQString& menuText, int accel,
-				   TQObject* parent, const char* name = 0, bool toggle = false ) = 0;
+				   TQObject* parent, const char* name = nullptr, bool toggle = false ) = 0;
     virtual void addAction( TQAction * ) = 0;
     virtual void removeAction( TQAction * ) = 0;
     virtual void preview() const = 0;

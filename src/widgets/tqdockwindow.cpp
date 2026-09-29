@@ -75,7 +75,7 @@ class TQDockWindowResizeHandle : public TQWidget
     TQ_OBJECT
 
 public:
-    TQDockWindowResizeHandle( TQt::Orientation o, TQWidget *parent, TQDockWindow *w, const char* /*name*/=0 );
+    TQDockWindowResizeHandle( TQt::Orientation o, TQWidget *parent, TQDockWindow *w, const char* /*name*/=nullptr );
     void setOrientation( TQt::Orientation o );
     TQt::Orientation orientation() const { return orient; }
 
@@ -103,7 +103,7 @@ private:
 
 TQDockWindowResizeHandle::TQDockWindowResizeHandle( TQt::Orientation o, TQWidget *parent,
 						  TQDockWindow *w, const char * )
-    : TQWidget( parent, "qt_dockwidget_internal" ), mousePressed( false ), unclippedPainter( 0 ), dockWindow( w )
+    : TQWidget( parent, "qt_dockwidget_internal" ), mousePressed( false ), unclippedPainter( nullptr ), dockWindow( w )
 {
     setOrientation( o );
 }
@@ -270,7 +270,7 @@ void TQDockWindowResizeHandle::endLineDraw()
     if ( !unclippedPainter )
 	return;
     delete unclippedPainter;
-    unclippedPainter = 0;
+    unclippedPainter = nullptr;
 }
 
 void TQDockWindowResizeHandle::drawLine( const TQPoint &globalPos )
@@ -388,7 +388,7 @@ private:
 
 TQDockWindowHandle::TQDockWindowHandle( TQDockWindow *dw )
     : TQWidget( dw, "qt_dockwidget_internal", WNoAutoErase ), dockWindow( dw ),
-      closeButton( 0 ), opaque( default_opaque ), mousePressed( false )
+      closeButton( nullptr ), opaque( default_opaque ), mousePressed( false )
 {
     ctrlDown = false;
     timer = new TQTimer( this );
@@ -571,7 +571,7 @@ void TQDockWindowHandle::mouseDoubleClickEvent( TQMouseEvent *e )
 }
 
 TQDockWindowTitleBar::TQDockWindowTitleBar( TQDockWindow *dw )
-    : TQTitleBar( 0, dw, "qt_dockwidget_internal" ), dockWindow( dw ),
+    : TQTitleBar( nullptr, dw, "qt_dockwidget_internal" ), dockWindow( dw ),
       mousePressed( false ), hadDblClick( false ), opaque( default_opaque )
 {
     setWFlags( getWFlags() | WStyle_Tool );
@@ -968,10 +968,10 @@ public:
 
 void TQDockWindow::init()
 {
-    wid = 0;
-    unclippedPainter = 0;
-    dockArea = 0;
-    tmpDockArea = 0;
+    wid = nullptr;
+    unclippedPainter = nullptr;
+    dockArea = nullptr;
+    tmpDockArea = nullptr;
     resizeEnabled = false;
     moveEnabled = true;
     nl = false;
@@ -979,7 +979,7 @@ void TQDockWindow::init()
     cMode = Never;
     offs = 0;
     fExtent = TQSize( -1, -1 );
-    dockWindowData = 0;
+    dockWindowData = nullptr;
     lastPos = TQPoint( -1, -1 );
     lastSize = TQSize( -1, -1 );
 
@@ -1123,7 +1123,7 @@ TQDockWindow::~TQDockWindow()
     TQDockArea *a = area();
     if ( !a && dockWindowData )
 	a = ( (TQDockArea::DockWindowData*)dockWindowData )->area;
-    TQMainWindow *mw = a ? ::tqt_cast<TQMainWindow*>(a->parentWidget()) : 0;
+    TQMainWindow *mw = a ? ::tqt_cast<TQMainWindow*>(a->parentWidget()) : nullptr;
     if ( mw )
 	mw->removeDockWindow( this );
 
@@ -1146,7 +1146,7 @@ void TQDockWindow::swapRect( TQRect &r, TQt::Orientation o, const TQPoint &offse
     bl->setDirection( o == Horizontal ? TQBoxLayout::LeftToRight : TQBoxLayout::TopToBottom );
     bl->activate();
     r.setSize( bl->sizeHint() );
-    bl->data = 0;
+    bl->data = nullptr;
     delete bl;
     bool reverse = TQApplication::reverseLayout();
     if ( o == TQt::Horizontal )
@@ -1177,7 +1177,7 @@ TQWidget *TQDockWindow::areaAt( const TQPoint &gp )
 	}
 	w = w->parentWidget( true );
     }
-    return 0;
+    return nullptr;
 }
 
 void TQDockWindow::handleMove( const TQPoint &pos, const TQPoint &gp, bool drawRect )
@@ -1195,7 +1195,7 @@ void TQDockWindow::handleMove( const TQPoint &pos, const TQPoint &gp, bool drawR
     currRect = TQRect( realWidgetPos( this ), size() );
     TQWidget *w = areaAt( gp );
     if ( titleBar->ctrlDown || horHandle->ctrlDown || verHandle->ctrlDown )
-	w = 0;
+	w = nullptr;
     currRect.moveBy( pos.x(), pos.y() );
     if ( !::tqt_cast<TQDockArea*>(w) ) {
         if ( startOrientation != Horizontal && ::tqt_cast<TQToolBar*>(this) )
@@ -1405,7 +1405,7 @@ void TQDockWindow::updatePosition( const TQPoint &globalPos )
 	    dockArea->removeDockWindow( this, true,
                                         startOrientation != Horizontal && ::tqt_cast<TQToolBar*>(this) );
 	}
-	dockArea = 0;
+	dockArea = nullptr;
 	TQPoint topLeft = currRect.topLeft();
 	TQRect screen = tqApp->desktop()->availableGeometry( topLeft );
 	if ( !screen.contains( topLeft ) ) {
@@ -1428,7 +1428,7 @@ void TQDockWindow::updatePosition( const TQPoint &globalPos )
     }
     if ( doOrientationChange )
 	emit orientationChanged( orientation() );
-    tmpDockArea = 0;
+    tmpDockArea = nullptr;
     if ( doAdjustSize ) {
 	TQApplication::sendPostedEvents( this, TQEvent::LayoutHint );
 	if ( ::tqt_cast<TQToolBar*>(this) )
@@ -1506,7 +1506,7 @@ void TQDockWindow::endRectDraw( bool drawRect )
 	unclippedPainter->drawRect( dr );
     }
     delete unclippedPainter;
-    unclippedPainter = 0;
+    unclippedPainter = nullptr;
 }
 
 /*!
@@ -1859,7 +1859,7 @@ TQSize TQDockWindow::minimumSizeHint() const
 /*! \internal */
 void TQDockWindow::undock( TQWidget *w )
 {
-    TQMainWindow *mw = 0;
+    TQMainWindow *mw = nullptr;
     if ( area() )
 	mw = ::tqt_cast<TQMainWindow*>(area()->parentWidget());
     if ( mw && !mw->isDockEnabled( this, DockTornOff ) )
@@ -1875,7 +1875,7 @@ void TQDockWindow::undock( TQWidget *w )
 	dockWindowData = dockArea->dockWindowData( this );
 	dockArea->removeDockWindow( this, true, orientation() != Horizontal && ::tqt_cast<TQToolBar*>(this) );
     }
-    dockArea = 0;
+    dockArea = nullptr;
     if ( lastPos != TQPoint( -1, -1 ) && lastPos.x() > 0 && lastPos.y() > 0 )
 	move( lastPos );
     else

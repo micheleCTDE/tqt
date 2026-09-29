@@ -73,7 +73,7 @@ class TQ_EXPORT TQTitleBar : public TQWidget
     TQ_PROPERTY( bool movable READ isMovable WRITE setMovable )
 
 public:
-    TQTitleBar (TQWidget* w, TQWidget* parent, const char* name=0);
+    TQTitleBar (TQWidget* w, TQWidget* parent, const char* name=nullptr);
     ~TQTitleBar();
 
     bool isActive() const;

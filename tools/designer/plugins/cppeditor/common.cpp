@@ -82,7 +82,7 @@ CommonInterface::~CommonInterface()
 
 TQRESULT CommonInterface::queryInterface( const TQUuid &uuid, TQUnknownInterface** iface )
 {
-    *iface = 0;
+    *iface = nullptr;
     if ( uuid == IID_QUnknown )
 	*iface = (TQUnknownInterface*)this;
     else if ( uuid == IID_QComponentInformation )

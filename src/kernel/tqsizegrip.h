@@ -51,7 +51,7 @@ class TQ_EXPORT TQSizeGrip: public TQWidget
 {
     TQ_OBJECT
 public:
-    TQSizeGrip( TQWidget* parent, const char* name=0 );
+    TQSizeGrip( TQWidget* parent, const char* name=nullptr );
     ~TQSizeGrip();
 
     TQSize sizeHint() const;

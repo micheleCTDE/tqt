@@ -21,7 +21,7 @@ class KAstTopLevel : public TQMainWindow
 {
     TQ_OBJECT
 public:
-    KAstTopLevel( TQWidget *parent=0, const char *name=0 );
+    KAstTopLevel( TQWidget *parent=nullptr, const char *name=nullptr );
     virtual ~KAstTopLevel();
 
 private:

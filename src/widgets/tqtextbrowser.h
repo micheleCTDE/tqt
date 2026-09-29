@@ -63,7 +63,7 @@ class TQ_EXPORT TQTextBrowser : public TQTextEdit
     TQ_OVERRIDE( bool undoRedoEnabled DESIGNABLE false SCRIPTABLE false )
 
 public:
-    TQTextBrowser( TQWidget* parent=0, const char* name=0 );
+    TQTextBrowser( TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQTextBrowser();
 
     TQString source() const;

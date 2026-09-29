@@ -92,9 +92,9 @@ public:
 	it = i.it;
 	return *this;
     }
-    TQLayoutItem *operator++() { return it ? it->next() : 0; }
-    TQLayoutItem *current() { return it ? it->current() : 0; }
-    TQLayoutItem *takeCurrent() { return it ? it->takeCurrent() : 0; }
+    TQLayoutItem *operator++() { return it ? it->next() : nullptr; }
+    TQLayoutItem *current() { return it ? it->current() : nullptr; }
+    TQLayoutItem *takeCurrent() { return it ? it->takeCurrent() : nullptr; }
     void deleteCurrent();
 
 private:
@@ -189,9 +189,9 @@ public:
     enum ResizeMode { FreeResize, Minimum, Fixed, Auto };
 
     TQLayout( TQWidget *parent, int margin = 0, int spacing = -1,
-	     const char *name = 0 );
-    TQLayout( TQLayout *parentLayout, int spacing = -1, const char *name = 0 );
-    TQLayout( int spacing = -1, const char *name = 0 );
+	     const char *name = nullptr );
+    TQLayout( TQLayout *parentLayout, int spacing = -1, const char *name = nullptr );
+    TQLayout( int spacing = -1, const char *name = nullptr );
     ~TQLayout();
 
     int margin() const { return outsideBorder; }
@@ -293,11 +293,11 @@ class TQ_EXPORT TQGridLayout : public TQLayout
     TQ_OBJECT
 public:
     TQGridLayout( TQWidget *parent, int nRows = 1, int nCols = 1, int border = 0,
-		 int spacing = -1, const char *name = 0 );
+		 int spacing = -1, const char *name = nullptr );
     TQGridLayout( int nRows = 1, int nCols = 1, int spacing = -1,
-		 const char *name = 0 );
+		 const char *name = nullptr );
     TQGridLayout( TQLayout *parentLayout, int nRows = 1, int nCols = 1,
-		 int spacing = -1, const char *name = 0 );
+		 int spacing = -1, const char *name = nullptr );
     ~TQGridLayout();
 
     TQSize sizeHint() const;
@@ -373,10 +373,10 @@ public:
 		     Down = TopToBottom, Up = BottomToTop };
 
     TQBoxLayout( TQWidget *parent, Direction, int border = 0, int spacing = -1,
-		const char *name = 0 );
+		const char *name = nullptr );
     TQBoxLayout( TQLayout *parentLayout, Direction, int spacing = -1,
-		const char *name = 0 );
-    TQBoxLayout( Direction, int spacing = -1, const char *name = 0 );
+		const char *name = nullptr );
+    TQBoxLayout( Direction, int spacing = -1, const char *name = nullptr );
     ~TQBoxLayout();
 
     void addItem( TQLayoutItem * );
@@ -436,10 +436,10 @@ class TQ_EXPORT TQHBoxLayout : public TQBoxLayout
     TQ_OBJECT
 public:
     TQHBoxLayout( TQWidget *parent, int border = 0,
-		 int spacing = -1, const char *name = 0 );
+		 int spacing = -1, const char *name = nullptr );
     TQHBoxLayout( TQLayout *parentLayout,
-		 int spacing = -1, const char *name = 0 );
-    TQHBoxLayout( int spacing = -1, const char *name = 0 );
+		 int spacing = -1, const char *name = nullptr );
+    TQHBoxLayout( int spacing = -1, const char *name = nullptr );
 
     ~TQHBoxLayout();
 
@@ -455,10 +455,10 @@ class TQ_EXPORT TQVBoxLayout : public TQBoxLayout
     TQ_OBJECT
 public:
     TQVBoxLayout( TQWidget *parent, int border = 0,
-		 int spacing = -1, const char *name = 0 );
+		 int spacing = -1, const char *name = nullptr );
     TQVBoxLayout( TQLayout *parentLayout,
-		 int spacing = -1, const char *name = 0 );
-    TQVBoxLayout( int spacing = -1, const char *name = 0 );
+		 int spacing = -1, const char *name = nullptr );
+    TQVBoxLayout( int spacing = -1, const char *name = nullptr );
 
     ~TQVBoxLayout();
 

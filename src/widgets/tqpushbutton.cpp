@@ -256,7 +256,7 @@ class TQPushButtonPrivate
 {
 public:
     TQPushButtonPrivate()
-	:iconset( 0 )
+	:iconset( nullptr )
     {}
     ~TQPushButtonPrivate()
     {
@@ -329,13 +329,13 @@ TQPushButton::~TQPushButton()
 
 void TQPushButton::init()
 {
-    d = 0;
+    d = nullptr;
     defButton = false;
     lastEnabled = false;
     hasMenuArrow = false;
     flt = false;
 #ifndef TQT_NO_DIALOG
-    autoDefButton = ::tqt_cast<TQDialog*>(topLevelWidget()) != 0;
+    autoDefButton = !!::tqt_cast<TQDialog*>(topLevelWidget());
 #else
     autoDefButton = false;
 #endif
@@ -630,7 +630,7 @@ void TQPushButton::focusOutEvent( TQFocusEvent *e )
 #ifndef TQT_NO_DIALOG
     if ( defButton && autoDefButton ) {
 	if ( ::tqt_cast<TQDialog*>(topLevelWidget()) )
-	    ((TQDialog*)topLevelWidget())->setDefault( 0 );
+	    ((TQDialog*)topLevelWidget())->setDefault( nullptr );
     }
 #endif
 
@@ -660,7 +660,7 @@ void TQPushButton::setPopup( TQPopupMenu* popup )
 	connect( this, TQ_SIGNAL( pressed() ), this, TQ_SLOT( popupPressed() ) );
 
     d->popup = popup;
-    setIsMenuButton( popup != 0 );
+    setIsMenuButton( popup );
 }
 #endif //TQT_NO_POPUPMENU
 #ifndef TQT_NO_ICONSET
@@ -675,7 +675,7 @@ void TQPushButton::setIconSet( const TQIconSet& icon )
 	    d->iconset = new TQIconSet( icon );
     } else if ( d->iconset) {
 	delete d->iconset;
-	d->iconset = 0;
+	d->iconset = nullptr;
     }
 
     update();
@@ -685,7 +685,7 @@ void TQPushButton::setIconSet( const TQIconSet& icon )
 
 TQIconSet* TQPushButton::iconSet() const
 {
-    return d ? d->iconset : 0;
+    return d ? d->iconset : nullptr;
 }
 #endif // TQT_NO_ICONSET
 #ifndef TQT_NO_POPUPMENU
@@ -697,12 +697,12 @@ TQIconSet* TQPushButton::iconSet() const
 */
 TQPopupMenu* TQPushButton::popup() const
 {
-    return d ? (TQPopupMenu*)d->popup : 0;
+    return d ? (TQPopupMenu*)d->popup : nullptr;
 }
 
 void TQPushButton::popupPressed()
 {
-    TQPopupMenu* popup = d ? (TQPopupMenu*) d->popup : 0;
+    TQPopupMenu* popup = d ? (TQPopupMenu*) d->popup : nullptr;
     TQGuardedPtr<TQPushButton> that = this;
     if ( isDown() && popup ) {
 	bool horizontal = true;

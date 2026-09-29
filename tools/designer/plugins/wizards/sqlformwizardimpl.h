@@ -44,8 +44,8 @@ class SqlFormWizard : public SqlFormWizardBase
     TQ_OBJECT
 
 public:
-    SqlFormWizard( TQUnknownInterface *aIface, TQWidget *w, TQWidget* parent = 0, DesignerFormWindow *fw = 0,
-		   const char* name = 0, bool modal = false, WFlags fl = 0 );
+    SqlFormWizard( TQUnknownInterface *aIface, TQWidget *w, TQWidget* parent = nullptr, DesignerFormWindow *fw = nullptr,
+		   const char* name = nullptr, bool modal = false, WFlags fl = 0 );
     ~SqlFormWizard();
 
     void accept() const;

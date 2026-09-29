@@ -64,10 +64,10 @@ public:
     enum Icon { NoIcon = 0, Information = 1, Warning = 2, Critical = 3,
 		Question = 4 };
 
-    TQMessageBox( TQWidget* parent=0, const char* name=0 );
+    TQMessageBox( TQWidget* parent=nullptr, const char* name=nullptr );
     TQMessageBox( const TQString& caption, const TQString &text, Icon icon,
 		 int button0, int button1, int button2,
-		 TQWidget* parent=0, const char* name=0, bool modal=true,
+		 TQWidget* parent=nullptr, const char* name=nullptr, bool modal=true,
 		 WFlags f=WStyle_DialogBorder  );
     ~TQMessageBox();
 
@@ -129,7 +129,7 @@ public:
     static int message( const TQString &caption,
 			const TQString& text,
 			const TQString& buttonText=TQString::null,
-			TQWidget *parent=0, const char * =0 ) {
+			TQWidget *parent=nullptr, const char * =nullptr ) {
 	return TQMessageBox::information( parent, caption, text,
 				     buttonText.isEmpty()
 				     ? tr("OK") : buttonText ) == 0;
@@ -140,7 +140,7 @@ public:
 		       const TQString& text,
 		       const TQString& yesButtonText=TQString::null,
 		       const TQString& noButtonText=TQString::null,
-		       TQWidget *parent=0, const char * = 0 ) {
+		       TQWidget *parent=nullptr, const char * = nullptr ) {
 	return TQMessageBox::information( parent, caption, text,
 				     yesButtonText.isEmpty()
 				     ? tr("OK") : yesButtonText,

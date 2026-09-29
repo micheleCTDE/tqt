@@ -214,9 +214,9 @@ class TQDialogPrivate : public TQt
 public:
 
     TQDialogPrivate()
-	: mainDef(0), orientation(Horizontal),extension(0), doShowExtension(false)
+	: mainDef(nullptr), orientation(Horizontal),extension(nullptr), doShowExtension(false)
 #ifndef TQT_NO_SIZEGRIP
-	,resizer(0)
+	,resizer(nullptr)
 #endif
 	{
     }
@@ -314,7 +314,7 @@ void TQDialog::setDefault( TQPushButton *pushButton )
 void TQDialog::setMainDefault( TQPushButton *pushButton )
 {
 #ifndef TQT_NO_PUSHBUTTON
-    d->mainDef = 0;
+    d->mainDef = nullptr;
     setDefault(pushButton);
 #endif
 }
@@ -483,7 +483,7 @@ void TQDialog::done( int r )
 	    widget = list->next();
 	}
 	delete list;
-	if ( widget == 0 )
+	if ( !widget )
 	    emit tqApp->lastWindowClosed();
     }
     if ( isMain )
@@ -540,7 +540,7 @@ void TQDialog::contextMenuEvent( TQContextMenuEvent *e )
 	    w = w->parentWidget(true);
     }
     if ( !s.isEmpty() ) {
-	TQPopupMenu p(0,"qt_whats_this_menu");
+	TQPopupMenu p(nullptr,"qt_whats_this_menu");
 	p.insertItem( tr("What's This?"), 42 );
 	if ( p.exec( e->globalPos() ) >= 42 )
 	    TQWhatsThis::display( s, w->mapToGlobal( w->rect().center() ), w );
@@ -819,7 +819,7 @@ void TQDialog::adjustPositionInternal( TQWidget*w, bool useRelPos)
     TQWidgetList  *list = TQApplication::topLevelWidgets();
     TQWidgetListIt it( *list );
     while ( (extraw == 0 || extrah == 0) &&
-	    it.current() != 0 ) {
+	    it.current() ) {
 	int framew, frameh;
 	TQWidget * current = it.current();
 	++it;
@@ -1156,7 +1156,7 @@ void TQDialog::setSizeGripEnabled(bool enabled)
 	    d->resizer->show();
 	} else {
 	    delete d->resizer;
-	    d->resizer = 0;
+	    d->resizer = nullptr;
 	}
     }
 #endif //TQT_NO_SIZEGRIP

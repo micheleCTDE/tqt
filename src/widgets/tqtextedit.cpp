@@ -103,7 +103,7 @@ public:
 	 clipboard_mode( TQClipboard::Clipboard ),
 #endif
 #ifdef QT_TEXTEDIT_OPTIMIZATION
-	 od(0), optimMode(false),
+	 od(nullptr), optimMode(false),
 	 maxLogLines(-1),
 	 logOffset(0),
 #endif
@@ -140,7 +140,7 @@ public:
 class TQRichTextDrag : public TQTextDrag
 {
 public:
-    TQRichTextDrag( TQWidget *dragSource = 0, const char *name = 0 );
+    TQRichTextDrag( TQWidget *dragSource = nullptr, const char *name = nullptr );
 
     void setPlainText( const TQString &txt ) { setText( txt ); }
     void setRichText( const TQString &txt ) { richTxt = txt; }
@@ -204,7 +204,7 @@ const char* TQRichTextDrag::format( int i ) const
 	return TQTextDrag::format( i );
     if ( TQTextDrag::format( i-1 ) )
 	return "application/x-qrichtext";
-    return 0;
+    return nullptr;
 }
 
 #endif
@@ -896,7 +896,7 @@ static bool block_set_alignment = false;
 
 TQTextEdit::TQTextEdit( TQWidget *parent, const char *name )
     : TQScrollView( parent, name, WStaticContents | WNoAutoErase ),
-      doc( new TQTextDocument( 0 ) ), undoRedoInfo( doc )
+      doc( new TQTextDocument( nullptr ) ), undoRedoInfo( doc )
 {
     init();
 }
@@ -924,7 +924,7 @@ TQTextEdit::TQTextEdit( TQWidget *parent, const char *name )
 TQTextEdit::TQTextEdit( const TQString& text, const TQString& context,
 		      TQWidget *parent, const char *name)
     : TQScrollView( parent, name, WStaticContents | WNoAutoErase ),
-      doc( new TQTextDocument( 0 ) ), undoRedoInfo( doc )
+      doc( new TQTextDocument( nullptr ) ), undoRedoInfo( doc )
 {
     init();
     setText( text, context );
@@ -937,7 +937,7 @@ TQTextEdit::TQTextEdit( const TQString& text, const TQString& context,
 TQTextEdit::~TQTextEdit()
 {
     delete undoRedoInfo.d;
-    undoRedoInfo.d = 0;
+    undoRedoInfo.d = nullptr;
     delete cursor;
     delete doc;
 #ifdef QT_TEXTEDIT_OPTIMIZATION
@@ -1946,7 +1946,7 @@ void TQTextEdit::removeSelectedText( int selNum )
 
     doc->removeSelectedText( selNum, cursor );
     if ( cursor->isValid() ) {
-	lastFormatted = 0; // make sync a noop
+	lastFormatted = nullptr; // make sync a noop
 	ensureCursorVisible();
 	lastFormatted = cursor->paragraph();
 	formatMore();
@@ -2203,7 +2203,7 @@ void TQTextEdit::drawCursor( bool visible )
     TQRect r( cursor->topParagraph()->rect() );
     cursor->paragraph()->setChanged( true );
     p.translate( -contentsX() + cursor->totalOffsetX(), -contentsY() + cursor->totalOffsetY() );
-    TQPixmap *pix = 0;
+    TQPixmap *pix = nullptr;
     TQColorGroup cg( colorGroup() );
     const TQColorGroup::ColorRole backRole = TQPalette::backgroundRoleFromMode(backgroundMode());
     if ( cursor->paragraph()->background() )
@@ -2423,7 +2423,7 @@ void TQTextEdit::copyToClipboard()
 	d->clipboard_mode = TQClipboard::Selection;
 
 	// don't listen to selection changes
-	disconnect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()), this, 0);
+	disconnect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()), this, nullptr);
 	copy();
 	// listen to selection changes
 	connect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()),
@@ -2788,7 +2788,7 @@ void TQTextEdit::contentsContextMenuEvent( TQContextMenuEvent *e )
 	    d->clipboard_mode = TQClipboard::Selection;
 
             // don't listen to selection changes
-            disconnect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()), this, 0);
+            disconnect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()), this, nullptr);
 	    copy();
             // listen to selection changes
             connect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()),
@@ -3310,7 +3310,7 @@ void TQTextEdit::undo()
 	drawCursor( true );
 	return;
     }
-    lastFormatted = 0;
+    lastFormatted = nullptr;
     repaintChanged();
     ensureCursorVisible();
     drawCursor( true );
@@ -3361,7 +3361,7 @@ void TQTextEdit::redo()
 	drawCursor( true );
 	return;
     }
-    lastFormatted = 0;
+    lastFormatted = nullptr;
     ensureCursorVisible();
     repaintChanged();
     ensureCursorVisible();
@@ -3437,7 +3437,7 @@ TQTextDrag *TQTextEdit::dragObject( TQWidget *parent ) const
 {
     if ( !doc->hasSelection( TQTextDocument::Standard ) ||
 	 doc->selectedText( TQTextDocument::Standard ).isEmpty() )
-	return 0;
+	return nullptr;
     if ( textFormat() != RichText )
 	return new TQTextDrag( doc->selectedText( TQTextDocument::Standard ), parent );
     TQRichTextDrag *drag = new TQRichTextDrag( parent );
@@ -3958,7 +3958,7 @@ void TQTextEdit::setText( const TQString &text, const TQString &context )
     undoRedoInfo.clear();
     doc->commands()->clear();
 
-    lastFormatted = 0;
+    lastFormatted = nullptr;
     int oldCursorPos = cursor->index();
     int oldCursorPar = cursor->paragraph()->paragId();
     cursor->restoreState();
@@ -4769,7 +4769,7 @@ TQMimeSourceFactory* TQTextEdit::mimeSourceFactory() const
 int TQTextEdit::heightForWidth( int w ) const
 {
     int oldw = doc->width();
-    doc->doLayout( 0, w );
+    doc->doLayout( nullptr, w );
     int h = doc->height();
     doc->setWidth( oldw );
     doc->invalidate();
@@ -5076,7 +5076,7 @@ void TQTextEdit::updateStyles()
 
 void TQTextEdit::setDocument( TQTextDocument *dc )
 {
-    if ( dc == 0 ) {
+    if ( !dc ) {
         tqWarning( "Q3TextEdit::setDocument() called with null Q3TextDocument pointer" );
         return;
     }
@@ -5088,7 +5088,7 @@ void TQTextEdit::setDocument( TQTextDocument *dc )
     cursor = new TQTextCursor( doc );
     clearUndoRedo();
     undoRedoInfo.doc = doc;
-    lastFormatted = 0;
+    lastFormatted = nullptr;
 }
 
 #ifndef TQT_NO_CLIPBOARD
@@ -5453,7 +5453,7 @@ void TQTextEdit::setWrapPolicy( WrapPolicy policy )
 	formatter = new TQTextFormatterBreakInWords;
     }
     formatter->setWrapAtColumn( document()->formatter()->wrapAtColumn() );
-    formatter->setWrapEnabled( document()->formatter()->isWrapEnabled( 0 ) );
+    formatter->setWrapEnabled( document()->formatter()->isWrapEnabled( nullptr ) );
     document()->setFormatter( formatter );
     doc->invalidate();
     updateContents();
@@ -5490,7 +5490,7 @@ void TQTextEdit::clear()
 	doc->clear( true );
 	delete cursor;
 	cursor = new TQTextCursor( doc );
-	lastFormatted = 0;
+	lastFormatted = nullptr;
     }
     updateContents();
 
@@ -5712,7 +5712,7 @@ TQPopupMenu *TQTextEdit::createPopupMenu( const TQPoint& pos )
 
 TQPopupMenu *TQTextEdit::createPopupMenu()
 {
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -6147,7 +6147,7 @@ void TQTextEdit::clipboardChanged()
 {
 #ifndef TQT_NO_CLIPBOARD
     // don't listen to selection changes
-    disconnect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()), this, 0);
+    disconnect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()), this, nullptr);
 #endif
     selectAll(false);
 }
@@ -6213,7 +6213,7 @@ bool TQTextEdit::checkOptimMode()
 	    connect( formatTimer, TQ_SIGNAL( timeout() ), this, TQ_SLOT( formatMore() ) );
 	    setText( optimText() );
 	    delete d->od;
-	    d->od = 0;
+	    d->od = nullptr;
 	}
     }
     return d->optimMode;
@@ -6231,7 +6231,7 @@ TQString TQTextEdit::optimText() const
     int i;
     int offset;
     TQMapConstIterator<int,TQTextEditOptimPrivate::Tag *> it;
-    TQTextEditOptimPrivate::Tag * ftag = 0;
+    TQTextEditOptimPrivate::Tag * ftag = nullptr;
     for ( i = 0; i < d->od->numLines; i++ ) {
 	if ( d->od->lines[ LOGOFFSET(i) ].isEmpty() ) { // CR lines are empty
 	    str += "\n";
@@ -6289,18 +6289,18 @@ TQTextEditOptimPrivate::Tag * TQTextEdit::optimAppendTag( int index, const TQStr
 {
     TQTextEditOptimPrivate::Tag * t = new TQTextEditOptimPrivate::Tag, * tmp;
 
-    if ( d->od->tags == 0 )
+    if ( !d->od->tags )
 	d->od->tags = t;
     t->bold = t->italic = t->underline = false;
     t->line  = d->od->numLines;
     t->index = index;
     t->tag   = tag;
-    t->leftTag = 0;
-    t->parent  = 0;
+    t->leftTag = nullptr;
+    t->parent  = nullptr;
     t->prev = d->od->lastTag;
     if ( d->od->lastTag )
 	d->od->lastTag->next = t;
-    t->next = 0;
+    t->next = nullptr;
     d->od->lastTag = t;
     tmp = d->od->tagIndex[ LOGOFFSET(t->line) ];
     if ( !tmp || (tmp && tmp->index > t->index) ) {
@@ -6318,16 +6318,16 @@ TQTextEditOptimPrivate::Tag *TQTextEdit::optimInsertTag(int line, int index, con
 {
     TQTextEditOptimPrivate::Tag *t = new TQTextEditOptimPrivate::Tag, *tmp;
 
-    if (d->od->tags == 0)
+    if (!d->od->tags)
 	d->od->tags = t;
     t->bold = t->italic = t->underline = false;
     t->line  = line;
     t->index = index;
     t->tag   = tag;
-    t->leftTag = 0;
-    t->parent  = 0;
-    t->next = 0;
-    t->prev = 0;
+    t->leftTag = nullptr;
+    t->parent  = nullptr;
+    t->next = nullptr;
+    t->prev = nullptr;
 
     // find insertion pt. in tag struct.
     TQMap<int,TQTextEditOptimPrivate::Tag *>::ConstIterator it;
@@ -6344,11 +6344,11 @@ TQTextEditOptimPrivate::Tag *TQTextEdit::optimInsertTag(int line, int index, con
 	while (tmp && tmp->next && tmp->next->line < line)
 	    tmp = tmp->next;
 	if (tmp == d->od->tags)
-	    tmp = 0;
+	    tmp = nullptr;
     }
 
     t->prev = tmp;
-    t->next = tmp ? tmp->next : 0;
+    t->next = tmp ? tmp->next : nullptr;
     if (t->next)
 	t->next->prev = t;
     if (tmp)
@@ -6693,7 +6693,7 @@ void TQTextEdit::optimInsert(const TQString& text, int line, int index)
 
     TQStringList strl = TQStringList::split('\n', text, true);
     int numNewLines = (int)strl.count() - 1;
-    TQTextEditOptimPrivate::Tag *tag = 0;
+    TQTextEditOptimPrivate::Tag *tag = nullptr;
     TQMap<int,TQTextEditOptimPrivate::Tag *>::ConstIterator ii;
     int x;
 
@@ -6810,7 +6810,7 @@ void TQTextEdit::optimInsert(const TQString& text, int line, int index)
  */
 TQTextEditOptimPrivate::Tag * TQTextEdit::optimPreviousLeftTag( int line )
 {
-    TQTextEditOptimPrivate::Tag * ftag = 0;
+    TQTextEditOptimPrivate::Tag * ftag = nullptr;
     TQMapConstIterator<int,TQTextEditOptimPrivate::Tag *> it;
     if ( (it = d->od->tagIndex.find( LOGOFFSET(line) )) != d->od->tagIndex.end() )
 	ftag = it.data();
@@ -6818,7 +6818,7 @@ TQTextEditOptimPrivate::Tag * TQTextEdit::optimPreviousLeftTag( int line )
 	// start searching for an open tag
 	ftag = d->od->tags;
 	while ( ftag ) {
-	    if ( ftag->line > line || ftag->next == 0 ) {
+	    if ( ftag->line > line || !ftag->next ) {
 		if ( ftag->line > line )
 		    ftag = ftag->prev;
 		break;
@@ -6833,7 +6833,7 @@ TQTextEditOptimPrivate::Tag * TQTextEdit::optimPreviousLeftTag( int line )
 	if ( ftag && ftag->parent ) // use the open parent tag
 	    ftag = ftag->parent;
 	else if ( ftag && ftag->leftTag ) // this is a right-tag with no parent
-	    ftag = 0;
+	    ftag = nullptr;
     }
     return ftag;
 }
@@ -6919,7 +6919,7 @@ void TQTextEdit::optimDrawContents( TQPainter * p, int clipx, int clipy,
     for ( i = startLine; i < (startLine + nLines); i++ )
 	str.append( d->od->lines[ LOGOFFSET(i) ] + "\n" );
 
-    TQTextDocument * td = new TQTextDocument( 0 );
+    TQTextDocument * td = new TQTextDocument( nullptr );
     td->setDefaultFormat( TQScrollView::font(), TQColor() );
     td->setPlainText( str );
     td->setFormatter( new TQTextFormatterBreakWords ); // deleted by TQTextDoc
@@ -6939,7 +6939,7 @@ void TQTextEdit::optimDrawContents( TQPainter * p, int clipx, int clipy,
     if ( d->od->tags ) {
 	int i = startLine;
 	TQMapConstIterator<int,TQTextEditOptimPrivate::Tag *> it;
-	TQTextEditOptimPrivate::Tag * tag = 0, * tmp = 0;
+	TQTextEditOptimPrivate::Tag * tag = nullptr, * tmp = nullptr;
 	TQTextCursor cur( td );
 	// Step 1 - find previous left-tag
 	tmp = optimPreviousLeftTag( i );
@@ -6949,7 +6949,7 @@ void TQTextEdit::optimDrawContents( TQPainter * p, int clipx, int clipy,
 	    // Step 2 - iterate over tags on the current line
 	    int lastIndex = 0;
 	    while ( tag && tag->line == i ) {
-		tmp = 0;
+		tmp = nullptr;
 		if ( tag->prev && !tag->prev->leftTag ) {
 		    tmp = tag->prev;
 		} else if ( tag->prev && tag->prev->parent ) {
@@ -7421,9 +7421,9 @@ void TQTextEdit::optimCheckLimit( const TQString& str )
 	while ( itr ){
 	    for ( tmp = lst.first(); tmp; tmp = lst.next() ) {
 		if ( itr->parent == tmp )
-		    itr->parent = 0;
+		    itr->parent = nullptr;
 		if ( itr->leftTag == tmp )
-		    itr->leftTag = 0;
+		    itr->leftTag = nullptr;
 	    }
 	    itr = itr->next;
 	}
@@ -7477,7 +7477,7 @@ TQSyntaxHighlighter * TQTextEdit::syntaxHighlighter() const
     if (document()->preProcessor())
 	return ((TQSyntaxHighlighterInternal *) document()->preProcessor())->highlighter;
     else
-	return 0;
+	return nullptr;
 }
 
 #endif //TQT_NO_TEXTEDIT

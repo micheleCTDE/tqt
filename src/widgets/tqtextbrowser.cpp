@@ -439,7 +439,7 @@ class TQTextDetailPopup : public TQWidget
 {
 public:
     TQTextDetailPopup()
-	: TQWidget ( 0, "automatic TQText detail widget", WType_Popup | WDestructiveClose )
+	: TQWidget ( nullptr, "automatic TQText detail widget", WType_Popup | WDestructiveClose )
 	{
 	}
 
@@ -499,7 +499,7 @@ void TQTextBrowser::popupDetail( const TQString& contents, const TQPoint& pos )
     p.drawRect( 1, 1, w-2, h-2 );
     p.setPen( black );
 
-    doc->draw( &p, hMargin, vMargin, r, popup->colorGroup(), 0 );
+    doc->draw( &p, hMargin, vMargin, r, popup->colorGroup(), nullptr );
     delete doc;
 
     p.drawPoint( w + 5, 6 );

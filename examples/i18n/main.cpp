@@ -30,12 +30,12 @@
 
 class TQVDialog : public TQDialog {
 public:
-    TQVDialog(TQWidget *parent=0, const char *name=0, bool modal=false,
+    TQVDialog(TQWidget *parent=nullptr, const char *name=nullptr, bool modal=false,
              WFlags f=0) : TQDialog(parent,name,modal,f)
     {
 	TQVBoxLayout* vb = new TQVBoxLayout(this,8);
 	vb->setAutoAdd(true);
-	hb = 0;
+	hb = nullptr;
 	sm = new TQSignalMapper(this);
 	connect(sm,TQ_SIGNAL(mapped(int)),this,TQ_SLOT(done(int)));
     }
@@ -69,7 +69,7 @@ private:
 MyWidget* showLang(TQString lang)
 {
 
-    static TQTranslator *translator = 0;
+    static TQTranslator *translator = nullptr;
 
     tqApp->setPalette(TQPalette(TQColor(220-rand()%64,220-rand()%64,220-rand()%64)));
 
@@ -77,16 +77,16 @@ MyWidget* showLang(TQString lang)
     TQFileInfo fi( lang );
 
     if ( !fi.exists() ) {
-	TQMessageBox::warning( 0, "File error",
+	TQMessageBox::warning( nullptr, "File error",
 			      TQString("Cannot find translation for language: "+lang+
 				      "\n(try eg. 'de', 'ko' or 'no')") );
-	return 0;
+	return nullptr;
     }
     if ( translator ) {
 	tqApp->removeTranslator( translator );
 	delete translator;
     }
-    translator = new TQTranslator( 0 );
+    translator = new TQTranslator( nullptr );
     translator->load( lang, "." );
     tqApp->installTranslator( translator );
     MyWidget *m = new MyWidget;
@@ -99,7 +99,7 @@ int main( int argc, char** argv )
     TQApplication app( argc, argv );
 
     const char* qm[]=
-	{ "ar", "cs", "de", "el", "en", "eo", "fr", "it", "jp", "ko", "no", "ru", "sk", "zh", 0 };
+	{ "ar", "cs", "de", "el", "en", "eo", "fr", "it", "jp", "ko", "no", "ru", "sk", "zh", nullptr };
 
 #if defined(Q_OS_UNIX)
     srand( getpid() << 2 );
@@ -110,7 +110,7 @@ int main( int argc, char** argv )
         lang = argv[1];
 
     if ( argc != 2 || lang == "all" ) {
-	TQVDialog dlg(0,0,true);
+	TQVDialog dlg(nullptr,nullptr,true);
 	TQCheckBox* qmb[sizeof(qm)/sizeof(qm[0])];
 	int r;
 	if ( lang == "all" ) {
@@ -134,7 +134,7 @@ int main( int argc, char** argv )
 		if ( r == 2 || qmb[i]->isChecked() ) {
 		    MyWidget* w = showLang((const char*)qm[i]);
 
-		    if( w == 0 ) exit( 0 );
+		    if( !w ) exit( 0 );
 		    TQObject::connect(w, TQ_SIGNAL(closed()), tqApp, TQ_SLOT(quit()));
 		    w->setGeometry(x,y,197,356);
 		    w->show();

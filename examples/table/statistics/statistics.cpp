@@ -25,11 +25,11 @@ const char* dirs[] = {
     "network",
     "opengl",
     "canvas",
-    0
+    nullptr
 };
 
 Table::Table()
-    : TQTable( 10, 100, 0, "table" )
+    : TQTable( 10, 100, nullptr, "table" )
 {
     setSorting( true );
     horizontalHeader()->setLabel( 0, tr( "File" ) );
@@ -130,7 +130,7 @@ void TableItem::paint( TQPainter *p, const TQColorGroup &cg, const TQRect &cr, b
 
 
 ComboItem::ComboItem( TQTable *t, EditType et )
-    : TQTableItem( t, et, "Yes" ), cb( 0 )
+    : TQTableItem( t, et, "Yes" ), cb( nullptr )
 {
     // we do not want this item to be replaced
     setReplaceable( false );

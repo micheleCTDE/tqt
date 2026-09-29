@@ -161,7 +161,7 @@ extern bool qt_file_access( const TQString& fn, int t );
 */
 
 TQFile::TQFile()
-: d(0)
+: d(nullptr)
 {
     init();
 }
@@ -173,7 +173,7 @@ TQFile::TQFile()
 */
 
 TQFile::TQFile( const TQString &name )
-    : fn(name), d(0)
+    : fn(name), d(nullptr)
 {
     init();
 }
@@ -202,7 +202,7 @@ void TQFile::init()
     setFlags( IO_Direct );
     setStatus( IO_Ok );
     setErrorString( qt_fileerr_unknown );
-    fh	   = 0;
+    fh	   = nullptr;
     fd	   = 0;
     length = 0;
     ioIndex = 0;

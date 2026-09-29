@@ -152,7 +152,7 @@ public:
 
 public slots:
     void hide();
-    inline void widgetDestroyed() { widget = 0; }
+    inline void widgetDestroyed() { widget = nullptr; }
 
 protected:
     void mousePressEvent( TQMouseEvent* );
@@ -180,7 +180,7 @@ public:
     // an item for storing texts
     struct WhatsThisItem: public TQShared
     {
-	WhatsThisItem(): TQShared() { whatsthis = 0; }
+	WhatsThisItem(): TQShared() { whatsthis = nullptr; }
 	~WhatsThisItem();
 	TQString s;
 	TQWhatsThis* whatsthis;
@@ -225,7 +225,7 @@ private slots:
 };
 
 // static, but static the less-typing way
-static TQWhatsThisPrivate * wt = 0;
+static TQWhatsThisPrivate * wt = nullptr;
 
 // shadowWidth not const, for XP drop-shadow-fu turns it to 0
 static int shadowWidth = 6;   // also used as '5' and '6' and even '8' below
@@ -257,7 +257,7 @@ TQWhatsThat::TQWhatsThat( TQWidget* w, const TQString& txt, TQWidget* parent, co
 
     TQRect r;
 #ifndef TQT_NO_RICHTEXT
-    doc = 0;
+    doc = nullptr;
     if ( TQStyleSheet::mightBeRichText( text ) ) {
 	TQFont f = TQApplication::font( this );
 	doc = new TQSimpleRichText( text, f );
@@ -290,7 +290,7 @@ TQWhatsThat::TQWhatsThat( TQWidget* w, const TQString& txt, TQWidget* parent, co
 TQWhatsThat::~TQWhatsThat()
 {
     if ( wt && wt->whatsThat == this )
-	wt->whatsThat = 0;
+	wt->whatsThat = nullptr;
 #ifndef TQT_NO_RICHTEXT
     if ( doc )
 	delete doc;
@@ -404,7 +404,7 @@ void TQWhatsThat::paintEvent( TQPaintEvent* )
 
 #ifndef TQT_NO_RICHTEXT
     if ( doc ) {
-	doc->draw( &p, r.x(), r.y(), r, colorGroup(), 0 );
+	doc->draw( &p, r.x(), r.y(), r, colorGroup(), nullptr );
     }
     else
 #endif
@@ -483,15 +483,15 @@ static void tqWhatsThisPrivateCleanup()
 {
     if( wt ) {
 	delete wt;
-	wt = 0;
+	wt = nullptr;
     }
 }
 
 // the what's this manager class
 TQWhatsThisPrivate::TQWhatsThisPrivate()
-    : TQObject( 0, "global what's this object" )
+    : TQObject( nullptr, "global what's this object" )
 {
-    whatsThat = 0;
+    whatsThat = nullptr;
     dict = new TQPtrDict<TQWhatsThisPrivate::WhatsThisItem>;
     tlw = new TQPtrDict<TQWidget>;
     wt = this;
@@ -513,7 +513,7 @@ TQWhatsThisPrivate::~TQWhatsThisPrivate()
     TQPtrDictIterator<WhatsThisItem> it( *dict );
     WhatsThisItem * i;
     TQWidget * w;
-    while( (i=it.current()) != 0 ) {
+    while( (i=it.current()) ) {
 	w = (TQWidget *)it.currentKey();
 	++it;
 	dict->take( w );
@@ -525,7 +525,7 @@ TQWhatsThisPrivate::~TQWhatsThisPrivate()
 	delete whatsThat;
     }
     // and finally lose wt
-    wt = 0;
+    wt = nullptr;
 }
 
 bool TQWhatsThisPrivate::eventFilter( TQObject * o, TQEvent * e )
@@ -538,7 +538,7 @@ bool TQWhatsThisPrivate::eventFilter( TQObject * o, TQEvent * e )
 		return false; // ignore RMB
 	    if ( w->customWhatsThis() )
 		return false;
-	    TQWhatsThisPrivate::WhatsThisItem * i = 0;
+	    TQWhatsThisPrivate::WhatsThisItem * i = nullptr;
 	    TQMouseEvent* me = (TQMouseEvent*) e;
 	    TQPoint p = me->pos();
 	    while( w && !i ) {
@@ -635,7 +635,7 @@ void TQWhatsThisPrivate::leaveWhatsThisMode()
     if ( state == Waiting ) {
 	TQPtrDictIterator<TQWhatsThisButton> it( *(wt->buttons) );
 	TQWhatsThisButton * b;
-	while( (b=it.current()) != 0 ) {
+	while( (b=it.current()) ) {
 	    ++it;
 	    b->setOn( false );
 	}
@@ -813,7 +813,7 @@ void TQWhatsThis::remove( TQWidget * widget )
 TQString TQWhatsThis::textFor( TQWidget * w, const TQPoint& pos, bool includeParents )
 {
     TQWhatsThisPrivate::setUpWhatsThis();
-    TQWhatsThisPrivate::WhatsThisItem * i = 0;
+    TQWhatsThisPrivate::WhatsThisItem * i = nullptr;
     TQPoint p = pos;
     while( w && !i ) {
 	i = wt->dict->find( w );

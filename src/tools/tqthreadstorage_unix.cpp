@@ -107,7 +107,7 @@ TQThreadStorageData::~TQThreadStorageData()
 
     pthread_mutex_lock( &thread_storage_mutex );
     thread_storage_usage[id].used = false;
-    thread_storage_usage[id].func = 0;
+    thread_storage_usage[id].func = nullptr;
 
 #ifdef TQTHREADSTORAGE_DEBUG
     tqDebug( "TQThreadStorageData: released id %d", id );
@@ -121,10 +121,10 @@ void **TQThreadStorageData::get() const
     TQThreadInstance *d = TQThreadInstance::current();
     if (!d) {
         tqWarning("TQThreadStorage can only be used with threads started with TQThread");
-        return 0;
+        return nullptr;
     }
     TQMutexLocker locker( d->mutex() );
-    return d->thread_storage && d->thread_storage[id] ? &d->thread_storage[id] : 0;
+    return d->thread_storage && d->thread_storage[id] ? &d->thread_storage[id] : nullptr;
 }
 
 void **TQThreadStorageData::set( void *p )
@@ -132,7 +132,7 @@ void **TQThreadStorageData::set( void *p )
     TQThreadInstance *d = TQThreadInstance::current();
     if (!d) {
         tqWarning("TQThreadStorage can only be used with threads started with TQThread");
-        return 0;
+        return nullptr;
     }
     TQMutexLocker locker( d->mutex() );
     if ( !d->thread_storage ) {

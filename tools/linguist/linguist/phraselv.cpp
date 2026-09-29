@@ -63,7 +63,7 @@ WhatPhrase::WhatPhrase( PhraseLV *w )
 TQString WhatPhrase::text( const TQPoint& p )
 {
     TQListViewItem *item = parent->itemAt( p );
-    if ( item == 0 )
+    if ( !item )
 	return PhraseLV::tr( "This is a list of phrase entries relevant to the"
 		  " source text.  Each phrase is supplemented with a suggested"
 		  " translation and a definition." );

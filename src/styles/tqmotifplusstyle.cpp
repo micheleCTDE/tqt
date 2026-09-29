@@ -74,14 +74,14 @@ struct TQMotifPlusStylePrivate
     TQPoint mousePos;
 };
 
-static TQMotifPlusStylePrivate * singleton = 0;
+static TQMotifPlusStylePrivate * singleton = nullptr;
 
 
 static void drawMotifPlusShade(TQPainter *p,
 			       const TQRect &r,
 			       const TQColorGroup &g,
 			       bool sunken, bool mouseover,
-			       const TQBrush *fill = 0)
+			       const TQBrush *fill = nullptr)
 {
     TQPen oldpen = p->pen();
     TQPointArray a(4);

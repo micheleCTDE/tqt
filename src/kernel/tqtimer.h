@@ -50,7 +50,7 @@ class TQ_EXPORT TQTimer : public TQObject
 {
     TQ_OBJECT
 public:
-    TQTimer( TQObject *parent=0, const char *name=0 );
+    TQTimer( TQObject *parent=nullptr, const char *name=nullptr );
    ~TQTimer();
 
     bool	isActive() const;

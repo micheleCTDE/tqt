@@ -71,7 +71,7 @@ class TQ_EXPORT TQDataBrowser : public TQWidget
     TQ_PROPERTY( bool autoEdit READ autoEdit WRITE setAutoEdit )
 
 public:
-    TQDataBrowser( TQWidget* parent=0, const char* name=0, WFlags fl = 0 );
+    TQDataBrowser( TQWidget* parent=nullptr, const char* name=nullptr, WFlags fl = 0 );
     ~TQDataBrowser();
 
     enum Boundary {

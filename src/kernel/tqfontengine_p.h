@@ -87,7 +87,7 @@ public:
     TQFontEngine() {
 	count = 0; cache_count = 0;
 #ifdef TQ_WS_X11
-	transformed_fonts = 0;
+	transformed_fonts = nullptr;
 #endif
     }
     virtual ~TQFontEngine();
@@ -98,7 +98,7 @@ public:
 
 #ifdef TQ_WS_X11
     virtual int cmap() const { return -1; }
-    virtual TQOpenType *openType() const { return 0; }
+    virtual TQOpenType *openType() const { return nullptr; }
 #endif
 
     virtual void draw( TQPainter *p, int x, int y, const TQTextEngine *engine, const TQScriptItem *si, int textFlags ) = 0;
@@ -431,9 +431,9 @@ public:
         Q_ASSERT(script < TQFont::NScripts);
         return supported_scripts[script];
     }
-    void selectScript(unsigned int script, const Features *features = 0);
+    void selectScript(unsigned int script, const Features *features = nullptr);
 
-    bool shape(TQShaperItem *item, const unsigned int *properties = 0);
+    bool shape(TQShaperItem *item, const unsigned int *properties = nullptr);
     bool positionAndAdd(TQShaperItem *item, int availableGlyphs, bool doLogClusters = true);
 
     OTL_GlyphItem glyphs() const { return otl_buffer->in_string; }

@@ -22,7 +22,7 @@ class Wizard : public TQWizard
     TQ_OBJECT
 
 public:
-    Wizard( TQWidget *parent = 0, const char *name = 0 );
+    Wizard( TQWidget *parent = nullptr, const char *name = nullptr );
 
     void showPage(TQWidget* page);
 

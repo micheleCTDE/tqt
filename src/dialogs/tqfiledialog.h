@@ -71,7 +71,7 @@ class TQ_EXPORT TQFileIconProvider : public TQObject
 {
     TQ_OBJECT
 public:
-    TQFileIconProvider( TQObject * parent = 0, const char* name = 0 );
+    TQFileIconProvider( TQObject * parent = nullptr, const char* name = nullptr );
     virtual const TQPixmap * pixmap( const TQFileInfo & );
 
 private:	// Disabled copy constructor and operator=
@@ -108,36 +108,36 @@ class TQ_EXPORT TQFileDialog : public TQDialog
 
 public:
     TQFileDialog( const TQString& dirName, const TQString& filter = TQString::null,
-		 TQWidget* parent=0, const char* name=0, bool modal = false );
-    TQFileDialog( TQWidget* parent=0, const char* name=0, bool modal = false );
+		 TQWidget* parent=nullptr, const char* name=nullptr, bool modal = false );
+    TQFileDialog( TQWidget* parent=nullptr, const char* name=nullptr, bool modal = false );
     ~TQFileDialog();
 
     // recommended static functions
 
     static TQString getOpenFileName( const TQString &initially = TQString::null,
 				    const TQString &filter = TQString::null,
-				    TQWidget *parent = 0, const char* name = 0,
+				    TQWidget *parent = nullptr, const char* name = nullptr,
 				    const TQString &caption = TQString::null,
-				    TQString *selectedFilter = 0,
+				    TQString *selectedFilter = nullptr,
 				    bool resolveSymlinks = true);
     static TQString getSaveFileName( const TQString &initially = TQString::null,
 				    const TQString &filter = TQString::null,
-				    TQWidget *parent = 0, const char* name = 0,
+				    TQWidget *parent = nullptr, const char* name = nullptr,
 				    const TQString &caption = TQString::null,
-				    TQString *selectedFilter = 0,
+				    TQString *selectedFilter = nullptr,
 				    bool resolveSymlinks = true);
     static TQString getExistingDirectory( const TQString &dir = TQString::null,
-					 TQWidget *parent = 0,
-					 const char* name = 0,
+					 TQWidget *parent = nullptr,
+					 const char* name = nullptr,
 					 const TQString &caption = TQString::null,
 					 bool dirOnly = true,
 					 bool resolveSymlinks = true);
     static TQStringList getOpenFileNames( const TQString &filter= TQString::null,
 					 const TQString &dir = TQString::null,
-					 TQWidget *parent = 0,
-					 const char* name = 0,
+					 TQWidget *parent = nullptr,
+					 const char* name = nullptr,
 					 const TQString &caption = TQString::null,
-					 TQString *selectedFilter = 0,
+					 TQString *selectedFilter = nullptr,
 					 bool resolveSymlinks = true);
 
     // other static functions
@@ -301,26 +301,26 @@ private:
     static TQString winGetOpenFileName( const TQString &initialSelection,
 				       const TQString &filter,
 				       TQString* workingDirectory,
-				       TQWidget *parent = 0,
-				       const char* name = 0,
+				       TQWidget *parent = nullptr,
+				       const char* name = nullptr,
 				       const TQString& caption = TQString::null,
-				       TQString* selectedFilter = 0 );
+				       TQString* selectedFilter = nullptr );
     static TQString winGetSaveFileName( const TQString &initialSelection,
 				       const TQString &filter,
 				       TQString* workingDirectory,
-				       TQWidget *parent = 0,
-				       const char* name = 0,
+				       TQWidget *parent = nullptr,
+				       const char* name = nullptr,
 				       const TQString& caption = TQString::null,
-    				       TQString* selectedFilter = 0 );
+    				       TQString* selectedFilter = nullptr );
     static TQStringList winGetOpenFileNames( const TQString &filter,
 					    TQString* workingDirectory,
-					    TQWidget *parent = 0,
-					    const char* name = 0,
+					    TQWidget *parent = nullptr,
+					    const char* name = nullptr,
 					    const TQString& caption = TQString::null,
-					    TQString* selectedFilter = 0 );
+					    TQString* selectedFilter = nullptr );
     static TQString winGetExistingDirectory( const TQString &initialDirectory,
-					    TQWidget* parent = 0,
-					    const char* name = 0,
+					    TQWidget* parent = nullptr,
+					    const char* name = nullptr,
 					    const TQString& caption = TQString::null);
     static TQString resolveLinkFile( const TQString& linkfile );
 #endif

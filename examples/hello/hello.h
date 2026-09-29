@@ -17,7 +17,7 @@ class Hello : public TQWidget
 {
     TQ_OBJECT
 public:
-    Hello( const char *text, TQWidget *parent=0, const char *name=0 );
+    Hello( const char *text, TQWidget *parent=nullptr, const char *name=nullptr );
 signals:
     void clicked();
 protected:

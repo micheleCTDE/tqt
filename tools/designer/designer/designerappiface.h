@@ -213,7 +213,7 @@ public:
     void setCurrentWidget( TQWidget * );
     TQPtrList<TQAction> actionList() const;
     TQAction *createAction( const TQString& text, const TQIconSet& icon, const TQString& menuText, int accel,
-			   TQObject* parent, const char* name = 0, bool toggle = false );
+			   TQObject* parent, const char* name = nullptr, bool toggle = false );
     void addAction( TQAction * );
     void removeAction( TQAction * );
     void preview() const;

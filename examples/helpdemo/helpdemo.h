@@ -13,7 +13,7 @@ class HelpDemo : public HelpDemoBase
     TQ_OBJECT
 
 public:
-    HelpDemo( TQWidget *parent = 0, const char *name = 0 );
+    HelpDemo( TQWidget *parent = nullptr, const char *name = nullptr );
     ~HelpDemo();
 
 protected:

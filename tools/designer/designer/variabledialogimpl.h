@@ -43,7 +43,7 @@ class VariableDialog : public VariableDialogBase
 {
     TQ_OBJECT
 public:
-    VariableDialog( FormWindow *fw, TQWidget* parent = 0 );
+    VariableDialog( FormWindow *fw, TQWidget* parent = nullptr );
     ~VariableDialog();
 
     void setCurrentItem( TQString text );

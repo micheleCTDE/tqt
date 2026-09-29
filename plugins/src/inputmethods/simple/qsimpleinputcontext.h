@@ -73,7 +73,7 @@ public:
     virtual void reset();
     virtual void setFocus();
     virtual void unsetFocus();
-    virtual void setMicroFocus( int x, int y, int w, int h, TQFont *f = 0 );
+    virtual void setMicroFocus( int x, int y, int w, int h, TQFont *f = nullptr );
     virtual void mouseHandler( int x, TQEvent::Type type,
 			       TQt::ButtonState button, TQt::ButtonState state );
 

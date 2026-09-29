@@ -41,7 +41,7 @@ class TQWidget;
 class PreferenceInterfaceImpl : public PreferenceInterface
 {
 public:
-    PreferenceInterfaceImpl( TQUnknownInterface *outer = 0 );
+    PreferenceInterfaceImpl( TQUnknownInterface *outer = nullptr );
     virtual ~PreferenceInterfaceImpl();
 
     ulong addRef();

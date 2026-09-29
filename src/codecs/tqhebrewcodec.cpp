@@ -423,7 +423,7 @@ static TQString visualOrder(TQString logical, TQChar::Direction basicDir)
 {
     logical.replace(TQChar('\n'), TQChar(0x2028));
 
-    TQTextEngine e(logical, 0);
+    TQTextEngine e(logical, nullptr);
     e.direction = basicDir;
     e.itemize();
     TQ_UINT8 l[256];

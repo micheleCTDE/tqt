@@ -57,7 +57,7 @@ class TQ_EXPORT TQWidgetStack: public TQFrame
 {
     TQ_OBJECT
 public:
-    TQWidgetStack( TQWidget* parent=0, const char* name=0 );
+    TQWidgetStack( TQWidget* parent=nullptr, const char* name=nullptr );
     TQWidgetStack( TQWidget* parent, const char* name, WFlags f);
 
     ~TQWidgetStack();

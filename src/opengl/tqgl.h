@@ -56,7 +56,7 @@
 #define TQGL_VERSION	450
 #define TQGL_VERSION_STR	"4.5"
 TQM_EXPORT_OPENGL inline const char *qGLVersion() {
-    tqObsolete( 0, "qGLVersion", "qVersion" );
+    tqObsolete( nullptr, "qGLVersion", "qVersion" );
     return TQGL_VERSION_STR;
 }
 #endif
@@ -180,7 +180,7 @@ public:
     TQGLContext( const TQGLFormat& format );
     virtual ~TQGLContext();
 
-    virtual bool create( const TQGLContext* shareContext = 0 );
+    virtual bool create( const TQGLContext* shareContext = nullptr );
     bool isValid() const;
     bool isSharing() const;
     virtual void reset();
@@ -199,7 +199,7 @@ public:
     static const TQGLContext* currentContext();
 
 protected:
-    virtual bool chooseContext( const TQGLContext* shareContext = 0 );
+    virtual bool chooseContext( const TQGLContext* shareContext = nullptr );
     virtual void doneCurrent(); // ### 4.0: make this public - needed for multithreading stuff
 
 #if defined(TQ_WS_WIN)
@@ -243,7 +243,7 @@ protected:
     static TQGLContext*	currentCtx;
 
 private:
-    void init( TQPaintDevice *dev = 0 );
+    void init( TQPaintDevice *dev = nullptr );
     class Private {
     public:
 	bool valid;
@@ -276,12 +276,12 @@ class TQM_EXPORT_OPENGL TQGLWidget : public TQWidget, public TQGL
 {
     TQ_OBJECT
 public:
-    TQGLWidget( TQWidget* parent=0, const char* name=0,
-	       const TQGLWidget* shareWidget = 0, WFlags f=0 );
-    TQGLWidget( TQGLContext *context, TQWidget* parent, const char* name=0,
-	       const TQGLWidget* shareWidget = 0, WFlags f=0 );
-    TQGLWidget( const TQGLFormat& format, TQWidget* parent=0, const char* name=0,
-	       const TQGLWidget* shareWidget = 0, WFlags f=0 );
+    TQGLWidget( TQWidget* parent=nullptr, const char* name=nullptr,
+	       const TQGLWidget* shareWidget = nullptr, WFlags f=0 );
+    TQGLWidget( TQGLContext *context, TQWidget* parent, const char* name=nullptr,
+	       const TQGLWidget* shareWidget = nullptr, WFlags f=0 );
+    TQGLWidget( const TQGLFormat& format, TQWidget* parent=nullptr, const char* name=nullptr,
+	       const TQGLWidget* shareWidget = nullptr, WFlags f=0 );
     ~TQGLWidget();
 
     void qglColor( const TQColor& c ) const;
@@ -303,7 +303,7 @@ public:
     const TQGLContext* context() const;
 #ifndef Q_QDOC
     virtual void setContext( TQGLContext* context,
-			     const TQGLContext* shareContext = 0,
+			     const TQGLContext* shareContext = nullptr,
 			     bool deleteOldContext = true );
 #endif
 

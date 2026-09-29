@@ -153,7 +153,7 @@ void TQLocalFs::operationListChildren( TQNetworkOperation *op )
     TQFileInfoListIterator it( *filist );
     TQFileInfo *fi;
     TQValueList<TQUrlInfo> infos;
-    while ( ( fi = it.current() ) != 0 ) {
+    while ( ( fi = it.current() ) ) {
 	++it;
 	infos << TQUrlInfo( fi->fileName(), convertPermissions(fi), fi->owner(), fi->group(),
 			   fi->size(), fi->lastModified(), fi->lastRead(), fi->isDir(), fi->isFile(),

@@ -323,7 +323,7 @@ TQUrl::TQUrl( const TQUrl& url, const TQString& relUrl, bool checkSlash )
 TQUrl::~TQUrl()
 {
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 /*!

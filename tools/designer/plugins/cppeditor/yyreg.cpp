@@ -125,7 +125,7 @@ static void stopTokenizer()
 {
     delete yyIn;
     delete[] yyLexBuf;
-    yyLexBuf = 0;
+    yyLexBuf = nullptr;
 }
 
 /*

@@ -130,7 +130,7 @@ public:
     {
 	if ( i < (int)fi.count() )
 	    return &fi[i];
-	return 0;
+	return nullptr;
     }
     uint count() const
     {
@@ -212,7 +212,7 @@ void TQSqlRecord::deref()
 {
     if ( sh->deref() ) {
 	delete sh;
-	sh = 0;
+	sh = nullptr;
     }
 }
 
@@ -318,7 +318,7 @@ TQSqlField* TQSqlRecord::field( int i )
 #ifdef QT_CHECK_RANGE
 	tqWarning( "TQSqlRecord::field: index out of range: %d", i );
 #endif
-	return 0;
+	return nullptr;
     }
     return &sh->d->fieldInfo( i )->field;
 }
@@ -334,7 +334,7 @@ TQSqlField* TQSqlRecord::field( const TQString& name )
 {
     checkDetach();
     if ( !sh->d->contains( position( name ) ) )
-	return 0;
+	return nullptr;
     return &sh->d->fieldInfo( position( name ) )->field;
 }
 
@@ -349,7 +349,7 @@ const TQSqlField* TQSqlRecord::field( int i ) const
 #ifdef QT_CHECK_RANGE
 	tqWarning( "TQSqlRecord::field: index out of range: %d", i  );
 #endif // QT_CHECK_RANGE
-	return 0;
+	return nullptr;
     }
     return &sh->d->fieldInfo( i )->field;
 }
@@ -364,7 +364,7 @@ const TQSqlField* TQSqlRecord::field( int i ) const
 const TQSqlField* TQSqlRecord::field( const TQString& name ) const
 {
     if( !sh->d->contains( position( name ) ) )
-	return 0;
+	return nullptr;
     return &sh->d->fieldInfo( position( name ) )->field;
 }
 

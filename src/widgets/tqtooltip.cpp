@@ -144,7 +144,7 @@ private:
 
 // We have a global, internal TQTipManager object
 
-static TQTipManager *tipManager	  = 0;
+static TQTipManager *tipManager	  = nullptr;
 
 static void initTipManager()
 {
@@ -160,9 +160,9 @@ TQTipManager::TQTipManager()
 {
     wakeUpDelay = 700;
     tips = new TQPtrDict<TQTipManager::Tip>( 313 );
-    currentTip = 0;
-    previousTip = 0;
-    label = 0;
+    currentTip = nullptr;
+    previousTip = nullptr;
+    label = nullptr;
     preventAnimation = false;
     isApplicationFilter = false;
     connect( &wakeUp, TQ_SIGNAL(timeout()), TQ_SLOT(showTip()) );
@@ -179,13 +179,13 @@ TQTipManager::~TQTipManager()
     }
 
     delete label;
-    label = 0;
+    label = nullptr;
 
     if ( tips ) {
 	TQPtrDictIterator<TQTipManager::Tip> i( *tips );
 	TQTipManager::Tip *t, *n;
 	void *k;
-	while( (t = i.current()) != 0 ) {
+	while( (t = i.current()) ) {
 	    k = i.currentKey();
 	    ++i;
 	    tips->take( k );
@@ -198,7 +198,7 @@ TQTipManager::~TQTipManager()
 	delete tips;
     }
 
-    tipManager = 0;
+    tipManager = nullptr;
 }
 
 void TQTipManager::add( const TQRect &gm, TQWidget *w,
@@ -259,7 +259,7 @@ void TQTipManager::add( TQWidget *w, const TQRect &r, const TQString &s,
 void TQTipManager::remove( TQWidget *w, const TQRect & r, bool delayhide )
 {
     TQTipManager::Tip *t = (*tips)[ w ];
-    if ( t == 0 )
+    if ( !t )
 	return;
 
     if ( t == currentTip ) {
@@ -270,7 +270,7 @@ void TQTipManager::remove( TQWidget *w, const TQRect & r, bool delayhide )
 	}
 
     if ( t == previousTip )
-	previousTip = 0;
+	previousTip = nullptr;
 
     if ( ( currentTip != t || !delayhide ) && t->rect == r ) {
 	tips->take( w );
@@ -287,7 +287,7 @@ void TQTipManager::remove( TQWidget *w, const TQRect & r, bool delayhide )
 	}
     }
 
-    if ( (*tips)[ w ] == 0 )
+    if ( !(*tips)[ w ] )
 	disconnect( w, TQ_SIGNAL(destroyed()), this, TQ_SLOT(clientWidgetDestroyed()) );
 #if 0 // not needed, leads sometimes to crashes
     if ( tips->isEmpty() ) {
@@ -305,7 +305,7 @@ void TQTipManager::remove( TQWidget *w, const TQRect & r, bool delayhide )
 
 void TQTipManager::labelDestroyed()
 {
-    label = 0;
+    label = nullptr;
 }
 
 
@@ -324,7 +324,7 @@ void TQTipManager::clientWidgetDestroyed()
 void TQTipManager::remove( TQWidget *w )
 {
     TQTipManager::Tip *t = (*tips)[ w ];
-    if ( t == 0 )
+    if ( !t )
 	return;
 
     tips->take( w );
@@ -351,14 +351,14 @@ void TQTipManager::removeFromGroup( TQToolTipGroup *g )
 {
     TQPtrDictIterator<TQTipManager::Tip> i( *tips );
     TQTipManager::Tip *t;
-    while( (t = i.current()) != 0 ) {
+    while( (t = i.current()) ) {
 	++i;
 	while ( t ) {
 	    if ( t->group == g ) {
 		if ( t->group )
 		    disconnect( removeTimer, TQ_SIGNAL( timeout() ),
 				t->group, TQ_SIGNAL( removeTip() ) );
-		t->group = 0;
+		t->group = nullptr;
 	    }
 	    t = t->next;
 	}
@@ -392,11 +392,11 @@ bool TQTipManager::eventFilter( TQObject *obj, TQEvent *e )
 	return false;
     }
 
-    TQTipManager::Tip *t = 0;
+    TQTipManager::Tip *t = nullptr;
     while( w && !t ) {
 	t = (*tips)[ w ];
 	if ( !t )
-	    w = w->isTopLevel() ? 0 : w->parentWidget();
+	    w = w->isTopLevel() ? nullptr : w->parentWidget();
     }
     if ( !w )
 	return false;
@@ -440,7 +440,7 @@ bool TQTipManager::eventFilter( TQObject *obj, TQEvent *e )
 		    if ( fallAsleep.isActive() ) {
 			wakeUp.start( 1, true );
 		    } else {
-			previousTip = 0;
+			previousTip = nullptr;
 			wakeUp.start( wakeUpDelay, true );
 		    }
 		    if ( t->group && t->group->ena &&
@@ -484,7 +484,7 @@ void TQTipManager::showTip()
     TQTipManager::Tip *t = (*tips)[ widget ];
     while ( t && !t->rect.contains( pos ) )
 	t = t->next;
-    if ( t == 0 )
+    if ( !t )
 	return;
 
     if ( t == currentTip && label && label->isVisible() )
@@ -592,7 +592,7 @@ void TQTipManager::showTip()
     }
 
     currentTip = t;
-    previousTip = 0;
+    previousTip = nullptr;
 }
 
 
@@ -617,10 +617,10 @@ void TQTipManager::hideTip()
     }
 
     previousTip = currentTip;
-    currentTip = 0;
+    currentTip = nullptr;
     if ( previousTip && previousTip->autoDelete )
 	remove( widget, previousTip->rect );
-    widget = 0;
+    widget = nullptr;
 }
 
 void  TQTipManager::hideTipAndSleep()
@@ -749,7 +749,7 @@ void TQTipManager::setWakeUpDelay ( int i )
 
 TQFont TQToolTip::font()
 {
-    TQTipLabel l(0,"");
+    TQTipLabel l(nullptr,"");
     return TQApplication::font( &l );
 }
 
@@ -774,7 +774,7 @@ void TQToolTip::setFont( const TQFont &font )
 
 TQPalette TQToolTip::palette()
 {
-    TQTipLabel l(0,"");
+    TQTipLabel l(nullptr,"");
     return TQApplication::palette( &l );
 }
 
@@ -842,7 +842,7 @@ void TQToolTip::add( TQWidget *widget, const TQString &text )
 {
     initTipManager();
     tipManager->add( widget, entireWidget(),
-		     text, 0, TQString::null, 0, false );
+		     text, nullptr, TQString::null, nullptr, false );
 }
 
 
@@ -862,7 +862,7 @@ void TQToolTip::add( TQWidget *widget, const TQString &text,
 		    TQToolTipGroup *group, const TQString& longText )
 {
     initTipManager();
-    tipManager->add( widget, entireWidget(), text, group, longText, 0, false );
+    tipManager->add( widget, entireWidget(), text, group, longText, nullptr, false );
 }
 
 
@@ -889,7 +889,7 @@ void TQToolTip::remove( TQWidget * widget )
 void TQToolTip::add( TQWidget * widget, const TQRect & rect, const TQString &text )
 {
     initTipManager();
-    tipManager->add( widget, rect, text, 0, TQString::null, 0, false );
+    tipManager->add( widget, rect, text, nullptr, TQString::null, nullptr, false );
 }
 
 
@@ -912,7 +912,7 @@ void TQToolTip::add( TQWidget *widget, const TQRect &rect,
 		    TQToolTipGroup *group, const TQString& groupText )
 {
     initTipManager();
-    tipManager->add( widget, rect, text, group, groupText, 0, false );
+    tipManager->add( widget, rect, text, group, groupText, nullptr, false );
 }
 
 
@@ -1003,7 +1003,7 @@ void TQToolTip::hide()
 void TQToolTip::tip( const TQRect & rect, const TQString &text )
 {
     initTipManager();
-    tipManager->add( parentWidget(), rect, text, 0, TQString::null, 0, true );
+    tipManager->add( parentWidget(), rect, text, nullptr, TQString::null, nullptr, true );
 }
 
 /*!
@@ -1022,7 +1022,7 @@ void TQToolTip::tip( const TQRect & rect, const TQString &text,
 		    const TQString& groupText )
 {
     initTipManager();
-    tipManager->add( parentWidget(), rect, text, group(), groupText, 0, true );
+    tipManager->add( parentWidget(), rect, text, group(), groupText, nullptr, true );
 }
 
 /*!
@@ -1042,7 +1042,7 @@ void TQToolTip::tip( const TQRect & rect, const TQString &text,
 void TQToolTip::tip( const TQRect &rect, const TQString &text, const TQRect &geometry )
 {
     initTipManager();
-    tipManager->add( geometry, parentWidget(), rect, text, 0, TQString::null, 0, true );
+    tipManager->add( geometry, parentWidget(), rect, text, nullptr, TQString::null, nullptr, true );
 }
 
 /*!
@@ -1063,7 +1063,7 @@ void TQToolTip::tip( const TQRect &rect, const TQString &text, const TQRect &geo
 void TQToolTip::tip( const TQRect &rect, const TQString &text, const TQString& groupText, const TQRect &geometry )
 {
     initTipManager();
-    tipManager->add( geometry, parentWidget(), rect, text, group(), groupText, 0, true );
+    tipManager->add( geometry, parentWidget(), rect, text, group(), groupText, nullptr, true );
 }
 
 

@@ -108,9 +108,9 @@ void WorkspaceItem::init()
 {
     autoOpen = false;
     useOddColor = false;
-    project = 0;
-    sourceFile = 0;
-    formFile = 0;
+    project = nullptr;
+    sourceFile = nullptr;
+    formFile = nullptr;
 }
 
 void WorkspaceItem::paintCell( TQPainter *p, const TQColorGroup &cg, int column, int width, int align )
@@ -273,15 +273,15 @@ void WorkspaceItem::setAutoOpen( bool b )
 }
 
 Workspace::Workspace( TQWidget *parent, MainWindow *mw )
-    : TQListView( parent, 0, WStyle_Customize | WStyle_NormalBorder | WStyle_Title |
+    : TQListView( parent, nullptr, WStyle_Customize | WStyle_NormalBorder | WStyle_Title |
 		 WStyle_Tool | WStyle_MinMax | WStyle_SysMenu ), mainWindow( mw ),
-	project( 0 ), completionDirty( false )
+	project( nullptr ), completionDirty( false )
 {
     init_colors();
 
     setDefaultRenameAction( Accept );
     blockNewForms = false;
-    bufferEdit = 0;
+    bufferEdit = nullptr;
     header()->setStretchEnabled( true );
     header()->hide();
     setSorting( 0 );
@@ -311,7 +311,7 @@ Workspace::Workspace( TQWidget *parent, MainWindow *mw )
 void Workspace::projectDestroyed( TQObject* o )
 {
     if ( o == project ) {
-	project = 0;
+	project = nullptr;
 	clear();
     }
 }
@@ -473,7 +473,7 @@ WorkspaceItem *Workspace::findItem( FormFile* ff)
 	if ( ( (WorkspaceItem*)it.current() )->formFile == ff )
 	    return (WorkspaceItem*)it.current();
     }
-    return 0;
+    return nullptr;
 }
 
 WorkspaceItem *Workspace::findItem( SourceFile *sf )
@@ -483,7 +483,7 @@ WorkspaceItem *Workspace::findItem( SourceFile *sf )
 	if ( ( (WorkspaceItem*)it.current() )->sourceFile == sf )
 	    return (WorkspaceItem*)it.current();
     }
-    return 0;
+    return nullptr;
 }
 
 WorkspaceItem *Workspace::findItem( TQObject *o )
@@ -493,7 +493,7 @@ WorkspaceItem *Workspace::findItem( TQObject *o )
 	if ( ( (WorkspaceItem*)it.current() )->object == o )
 	    return (WorkspaceItem*)it.current();
     }
-    return 0;
+    return nullptr;
 }
 
 void Workspace::closeAutoOpenItems()

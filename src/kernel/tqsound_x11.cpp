@@ -52,7 +52,7 @@
 #include <audio/audiolib.h>
 #include <audio/soundlib.h>
 
-static AuServer *nas=0;
+static AuServer *nas=nullptr;
 
 static AuBool eventPred(AuServer *, AuEvent *e, AuPointer p)
 {
@@ -135,7 +135,7 @@ TQAuServerNAS::~TQAuServerNAS()
     nas = 0;
 }
 
-static TQPtrDict<void> *inprogress=0;
+static TQPtrDict<void> *inprogress=nullptr;
 
 void TQAuServerNAS::soundDestroyed(TQObject *o)
 {

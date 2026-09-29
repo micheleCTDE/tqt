@@ -206,7 +206,7 @@ public:
 
     TQStringList featureList() const;
 
-    TQWidget* create( const TQString &classname, TQWidget* parent = 0, const char* name = 0 );
+    TQWidget* create( const TQString &classname, TQWidget* parent = nullptr, const char* name = nullptr );
     TQString group( const TQString& ) const;
     TQIconSet iconSet( const TQString& ) const;
     TQString includeFile( const TQString& ) const;
@@ -233,7 +233,7 @@ TQStringList OpenGLWidgetInterface::featureList() const
 
 TQWidget* OpenGLWidgetInterface::create( const TQString &description, TQWidget* parent, const char* name )
 {
-    TQWidget* w = 0;
+    TQWidget* w = nullptr;
 
     if ( description == "GLWidget" )
 	w = new GLWidget( parent, name );
@@ -284,7 +284,7 @@ bool OpenGLWidgetInterface::isContainer( const TQString& ) const
 
 TQRESULT OpenGLWidgetInterface::queryInterface( const TQUuid& uuid, TQUnknownInterface **iface )
 {
-    *iface = 0;
+    *iface = nullptr;
 
     if ( uuid == IID_QUnknown )
 	*iface = (TQUnknownInterface*)this;

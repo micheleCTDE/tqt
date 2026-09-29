@@ -103,7 +103,7 @@ class TQGListIteratorList
 {
 public:
     TQGListIteratorList()
-	: list(0), iterator(0) {
+	: list(nullptr), iterator(nullptr) {
     }
     ~TQGListIteratorList() {
 	notifyClear( true );
@@ -123,12 +123,12 @@ public:
 
     void remove( TQGListIterator* i ) {
 	if ( iterator == i ) {
-	    iterator = 0;
+	    iterator = nullptr;
 	} else if ( list ) {
 	    list->remove( i );
 	    if ( list->isEmpty() ) {
 		delete list;
-		list = 0;
+		list = nullptr;
 	    }
 	}
     }
@@ -136,14 +136,14 @@ public:
     void notifyClear( bool zeroList ) {
 	if ( iterator ) {
 	    if ( zeroList )
-		iterator->list = 0;
-	    iterator->curNode = 0;
+		iterator->list = nullptr;
+	    iterator->curNode = nullptr;
 	}
 	if ( list ) {
 	    for ( TQValueList<TQGListIterator*>::Iterator i = list->begin(); i != list->end(); ++i ) {
 		if ( zeroList )
-		    (*i)->list = 0;
-		(*i)->curNode = 0;
+		    (*i)->list = nullptr;
+		(*i)->curNode = nullptr;
 	    }
 	}
     }
@@ -195,7 +195,7 @@ int TQGList::compareItems( TQPtrCollection::Item item1, TQPtrCollection::Item it
 
 TQDataStream &TQGList::read( TQDataStream &s, TQPtrCollection::Item &item )
 {
-    item = 0;
+    item = nullptr;
     return s;
 }
 
@@ -228,10 +228,10 @@ TQGList::TQGList()
 #if defined(TQT_THREAD_SUPPORT)
     //mutex = new TQMutex(true);
 #endif
-    firstNode = lastNode = curNode = 0;		// initialize list
+    firstNode = lastNode = curNode = nullptr;		// initialize list
     numNodes  = 0;
     curIndex  = -1;
-    iterators = 0;				// initialize iterator list
+    iterators = nullptr;				// initialize iterator list
 }
 
 /*!
@@ -244,10 +244,10 @@ TQGList::TQGList( const TQGList & list )
 #if defined(TQT_THREAD_SUPPORT)
     //mutex = new TQMutex(true);
 #endif
-    firstNode = lastNode = curNode = 0;		// initialize list
+    firstNode = lastNode = curNode = nullptr;		// initialize list
     numNodes  = 0;
     curIndex  = -1;
-    iterators = 0;				// initialize iterator list
+    iterators = nullptr;				// initialize iterator list
     TQLNode *n = list.firstNode;
     while ( n ) {				// copy all items from list
 	append( n->data );
@@ -267,7 +267,7 @@ TQGList::~TQGList()
     // instances twice on the same address and therefore tries to destruct
     // twice on the same address! This is insane but let's try not to crash
     // here.
-    iterators = 0;
+    iterators = nullptr;
 #if defined(TQT_THREAD_SUPPORT)
     //delete mutex;
 #endif
@@ -358,7 +358,7 @@ TQLNode *TQGList::locate( uint index )
 #if defined(TQT_THREAD_SUPPORT)
 	//mutex->unlock();
 #endif
-	return 0;
+	return nullptr;
     }
 
     if ( distance < 0 ) {
@@ -428,7 +428,7 @@ void TQGList::prepend( TQPtrCollection::Item d )
 #endif
     TQLNode *n = new TQLNode( newItem(d) );
     TQ_CHECK_PTR( n );
-    n->prev = 0;
+    n->prev = nullptr;
     if ( (n->next = firstNode) )		// list is not empty
 	firstNode->prev = n;
     else					// initialize list
@@ -453,7 +453,7 @@ void TQGList::append( TQPtrCollection::Item d )
 #endif
     TQLNode *n = new TQLNode( newItem(d) );
     TQ_CHECK_PTR( n );
-    n->next = 0;
+    n->next = nullptr;
     if ( (n->prev = lastNode) ) {		// list is not empty
 	lastNode->next = n;
     }
@@ -533,7 +533,7 @@ void TQGList::relinkNode( TQLNode *n )
     }
     curNode = n;
     unlink();
-    n->prev = 0;
+    n->prev = nullptr;
     if ( (n->next = firstNode) ) {		// list is not empty
 	firstNode->prev = n;
     }
@@ -558,24 +558,24 @@ TQLNode *TQGList::unlink()
 #if defined(TQT_THREAD_SUPPORT)
     //mutex->lock();
 #endif
-    if ( curNode == 0 ) {			// null current node
+    if ( !curNode ) {			// null current node
 #if defined(TQT_THREAD_SUPPORT)
 	//mutex->unlock();
 #endif
-	return 0;
+	return nullptr;
     }
     TQLNode *n = curNode;		// unlink this node
     if ( n == firstNode ) {			// removing first node ?
 	if ( (firstNode = n->next) ) {
-	    firstNode->prev = 0;
+	    firstNode->prev = nullptr;
 	} else {
-	    lastNode = curNode = 0;		// list becomes empty
+	    lastNode = curNode = nullptr;		// list becomes empty
 	    curIndex = -1;
 	}
     } else {
 	if ( n == lastNode ) {			// removing last node ?
 	    lastNode = n->prev;
-	    lastNode->next = 0;
+	    lastNode->next = nullptr;
 	} else {				// neither last nor first node
 	    n->prev->next = n->next;
 	    n->next->prev = n->prev;
@@ -610,7 +610,7 @@ bool TQGList::removeNode( TQLNode *n )
     //mutex->lock();
 #endif
 #if defined(QT_CHECK_NULL)
-    if ( n == 0 || (n->prev && n->prev->next != n) ||
+    if ( !n || (n->prev && n->prev->next != n) ||
 	 (n->next && n->next->prev != n) ) {
 	tqWarning( "TQGList::removeNode: Corrupted node" );
 	return false;
@@ -770,13 +770,13 @@ TQPtrCollection::Item TQGList::takeNode( TQLNode *n )
     //mutex->lock();
 #endif
 #if defined(QT_CHECK_NULL)
-    if ( n == 0 || (n->prev && n->prev->next != n) ||
+    if ( !n || (n->prev && n->prev->next != n) ||
 	 (n->next && n->next->prev != n) ) {
 	tqWarning( "TQGList::takeNode: Corrupted node" );
 #if defined(TQT_THREAD_SUPPORT)
 	//mutex->unlock();
 #endif
-	return 0;
+	return nullptr;
     }
 #endif
     curNode = n;
@@ -801,7 +801,7 @@ TQPtrCollection::Item TQGList::take()
     //mutex->lock();
 #endif
     TQLNode *n = unlink();			// unlink node
-    Item d = n ? n->data : 0;
+    Item d = n ? n->data : nullptr;
     delete n;					// delete node, keep contents
 #if defined(TQT_THREAD_SUPPORT)
     //mutex->unlock();
@@ -822,10 +822,10 @@ TQPtrCollection::Item TQGList::takeAt( uint index )
 #if defined(TQT_THREAD_SUPPORT)
 	//mutex->unlock();
 #endif
-	return 0;
+	return nullptr;
     }
     TQLNode *n = unlink();			// unlink node
-    Item d = n ? n->data : 0;
+    Item d = n ? n->data : nullptr;
     delete n;					// delete node, keep contents
 #if defined(TQT_THREAD_SUPPORT)
     //mutex->unlock();
@@ -844,7 +844,7 @@ TQPtrCollection::Item TQGList::takeFirst()
 #endif
     first();
     TQLNode *n = unlink();			// unlink node
-    Item d = n ? n->data : 0;
+    Item d = n ? n->data : nullptr;
     delete n;
 #if defined(TQT_THREAD_SUPPORT)
     //mutex->unlock();
@@ -863,7 +863,7 @@ TQPtrCollection::Item TQGList::takeLast()
 #endif
     last();
     TQLNode *n = unlink();			// unlink node
-    Item d = n ? n->data : 0;
+    Item d = n ? n->data : nullptr;
     delete n;
 #if defined(TQT_THREAD_SUPPORT)
     //mutex->unlock();
@@ -883,7 +883,7 @@ void TQGList::clear()
 #endif
     TQLNode *n = firstNode;
 
-    firstNode = lastNode = curNode = 0;		// initialize list
+    firstNode = lastNode = curNode = nullptr;		// initialize list
     numNodes = 0;
     curIndex = -1;
 
@@ -1071,7 +1071,7 @@ TQPtrCollection::Item TQGList::first()
 #if defined(TQT_THREAD_SUPPORT)
     //mutex->unlock();
 #endif
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -1093,7 +1093,7 @@ TQPtrCollection::Item TQGList::last()
 #if defined(TQT_THREAD_SUPPORT)
     //mutex->unlock();
 #endif
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -1115,12 +1115,12 @@ TQPtrCollection::Item TQGList::next()
 	    return curNode->data;
 	}
 	curIndex = -1;
-	curNode = 0;
+	curNode = nullptr;
     }
 #if defined(TQT_THREAD_SUPPORT)
     //mutex->unlock();
 #endif
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -1142,12 +1142,12 @@ TQPtrCollection::Item TQGList::prev()
 	    return curNode->data;
 	}
 	curIndex = -1;
-	curNode = 0;
+	curNode = nullptr;
     }
 #if defined(TQT_THREAD_SUPPORT)
     //mutex->unlock();
 #endif
-    return 0;
+    return nullptr;
 }
 
 
@@ -1250,7 +1250,7 @@ void TQGList::sort()
     TQPtrCollection::Item* heap = realheap - 1;
     int size = 0;
     TQLNode* insert = firstNode;
-    for( ; insert != 0; insert = insert->next ) {
+    for( ; insert; insert = insert->next ) {
 	heap[++size] = insert->data;
 	int i = size;
 	while( i > 1 && compareItems( heap[i], heap[ i / 2 ] ) < 0 ) {
@@ -1316,7 +1316,7 @@ TQDataStream &TQGList::read( TQDataStream &s )
 	TQ_CHECK_PTR( n );
 	if ( !n )				// no memory
 	    break;
-	n->next = 0;
+	n->next = nullptr;
 	if ( (n->prev = lastNode) )		// list is not empty
 	    lastNode->next = n;
 	else					// initialize list
@@ -1472,9 +1472,9 @@ TQPtrCollection::Item TQGListIterator::toFirst()
 #if defined(QT_CHECK_NULL)
 	tqWarning( "TQGListIterator::toFirst: List has been deleted" );
 #endif
-	return 0;
+	return nullptr;
     }
-    return list->firstNode ? (curNode = list->firstNode)->getData() : 0;
+    return list->firstNode ? (curNode = list->firstNode)->getData() : nullptr;
 }
 
 /*!
@@ -1488,9 +1488,9 @@ TQPtrCollection::Item TQGListIterator::toLast()
 #if defined(QT_CHECK_NULL)
 	tqWarning( "TQGListIterator::toLast: List has been deleted" );
 #endif
-	return 0;
+	return nullptr;
     }
-    return list->lastNode ? (curNode = list->lastNode)->getData() : 0;
+    return list->lastNode ? (curNode = list->lastNode)->getData() : nullptr;
 }
 
 
@@ -1509,7 +1509,7 @@ TQPtrCollection::Item TQGListIterator::toLast()
 TQPtrCollection::Item TQGListIterator::operator()()
 {
     if ( !curNode )
-	return 0;
+	return nullptr;
     TQPtrCollection::Item d = curNode->getData();
     curNode = curNode->next;
     return  d;
@@ -1523,9 +1523,9 @@ TQPtrCollection::Item TQGListIterator::operator()()
 TQPtrCollection::Item TQGListIterator::operator++()
 {
     if ( !curNode )
-	return 0;
+	return nullptr;
     curNode = curNode->next;
-    return curNode ? curNode->getData() : 0;
+    return curNode ? curNode->getData() : nullptr;
 }
 
 /*!
@@ -1537,7 +1537,7 @@ TQPtrCollection::Item TQGListIterator::operator+=( uint jumps )
 {
     while ( curNode && jumps-- )
 	curNode = curNode->next;
-    return curNode ? curNode->getData() : 0;
+    return curNode ? curNode->getData() : nullptr;
 }
 
 /*!
@@ -1548,9 +1548,9 @@ TQPtrCollection::Item TQGListIterator::operator+=( uint jumps )
 TQPtrCollection::Item TQGListIterator::operator--()
 {
     if ( !curNode )
-	return 0;
+	return nullptr;
     curNode = curNode->prev;
-    return curNode ? curNode->getData() : 0;
+    return curNode ? curNode->getData() : nullptr;
 }
 
 /*!
@@ -1562,5 +1562,5 @@ TQPtrCollection::Item TQGListIterator::operator-=( uint jumps )
 {
     while ( curNode && jumps-- )
 	curNode = curNode->prev;
-    return curNode ? curNode->getData() : 0;
+    return curNode ? curNode->getData() : nullptr;
 }

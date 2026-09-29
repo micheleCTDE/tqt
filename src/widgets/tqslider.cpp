@@ -177,7 +177,7 @@ TQSlider::~TQSlider()
 void TQSlider::init()
 {
     d = new TQSliderPrivate;
-    timer = 0;
+    timer = nullptr;
     sliderPos = 0;
     sliderVal = 0;
     clickOffset = 0;
@@ -518,7 +518,7 @@ void TQSlider::wheelEvent( TQWheelEvent * e )
 	return;
 
     static float offset = 0;
-    static TQSlider* offset_owner = 0;
+    static TQSlider* offset_owner = nullptr;
     if (offset_owner != this){
 	offset_owner = this;
 	offset = 0;

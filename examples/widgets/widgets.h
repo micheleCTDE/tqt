@@ -29,8 +29,8 @@ class MyListView : public TQListView
 {
     TQ_OBJECT
 public:
-    MyListView( TQWidget * parent = 0, const char *name = 0 )
-	: TQListView( parent, name ), selected(0)
+    MyListView( TQWidget * parent = nullptr, const char *name = nullptr )
+	: TQListView( parent, name ), selected(nullptr)
     {}
     ~MyListView()
     {}
@@ -66,7 +66,7 @@ class WidgetView : public TQMainWindow
 {
     TQ_OBJECT
 public:
-    WidgetView( TQWidget *parent=0, const char *name=0 );
+    WidgetView( TQWidget *parent=nullptr, const char *name=nullptr );
 
 public slots:
     void	setStatus(const TQString&);

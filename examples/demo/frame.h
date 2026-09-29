@@ -20,7 +20,7 @@ class Frame : public TQMainWindow
     TQ_OBJECT
 
 public:
-    Frame( TQWidget *parent=0, const char *name=0 );
+    Frame( TQWidget *parent=nullptr, const char *name=nullptr );
     void setCategories( const TQPtrList<CategoryInterface> &l );
 
     static void updateTranslators();

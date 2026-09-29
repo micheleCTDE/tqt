@@ -129,7 +129,7 @@ extern void set_splash_status( const TQString &txt );
 extern TQObject* qwf_form_object;
 extern TQString *qwf_plugin_dir;
 
-TQ_EXPORT MainWindow *MainWindow::self = 0;
+TQ_EXPORT MainWindow *MainWindow::self = nullptr;
 
 TQString assistantPath()
 {
@@ -151,7 +151,7 @@ static TQString textNoAccel( const TQString& text)
 
 
 TQ_EXPORT MainWindow::MainWindow( bool asClient, bool single, const TQString &plgDir )
-    : TQMainWindow( 0, "designer_mainwindow", WType_TopLevel | (single ? 0 : WDestructiveClose) | WGroupLeader ),
+    : TQMainWindow( nullptr, "designer_mainwindow", WType_TopLevel | (single ? 0 : WDestructiveClose) | WGroupLeader ),
       grd( 10, 10 ), sGrid( true ), snGrid( true ), restoreConfig( true ), splashScreen( true ),
       fileFilter( tr( "TQt User-Interface Files (*.ui)" ) ), client( asClient ),
       previewing( false ), databaseAutoEdit( false ), autoSaveEnabled( false ), autoSaveInterval( 1800 )
@@ -161,7 +161,7 @@ TQ_EXPORT MainWindow::MainWindow( bool asClient, bool single, const TQString &pl
 
     self = this;
     setPluginDirectory( plgDir );
-    customWidgetToolBar = customWidgetToolBar2 = 0;
+    customWidgetToolBar = customWidgetToolBar2 = nullptr;
     guiStuffVisible = true;
     editorsReadOnly = false;
     sSignalHandlers = true;
@@ -191,14 +191,14 @@ TQ_EXPORT MainWindow::MainWindow( bool asClient, bool single, const TQString &pl
     setIcon( TQPixmap::fromMimeSource( "designer_appicon.png" ) );
 #endif
 
-    actionGroupTools = 0;
-    prefDia = 0;
-    windowMenu = 0;
-    hierarchyView = 0;
-    actionEditor = 0;
-    currentProject = 0;
-    wspace = 0;
-    oWindow = 0;
+    actionGroupTools = nullptr;
+    prefDia = nullptr;
+    windowMenu = nullptr;
+    hierarchyView = nullptr;
+    actionEditor = nullptr;
+    currentProject = nullptr;
+    wspace = nullptr;
+    oWindow = nullptr;
     singleProject = single;
 
     statusBar()->clear();
@@ -217,7 +217,7 @@ TQ_EXPORT MainWindow::MainWindow( bool asClient, bool single, const TQString &pl
     layoutToolBar = new TQToolBar( this, "Layout" );
     layoutToolBar->setCloseMode( TQDockWindow::Undocked );
     addToolBar( layoutToolBar, tr( "Layout" ) );
-    interpreterPluginManager = 0;
+    interpreterPluginManager = nullptr;
     setupToolActions();
     setupLayoutActions();
     setupPreviewActions();
@@ -240,7 +240,7 @@ TQ_EXPORT MainWindow::MainWindow( bool asClient, bool single, const TQString &pl
     emit hasActiveForm( false );
     emit hasActiveWindow( false );
 
-    lastPressWidget = 0;
+    lastPressWidget = nullptr;
     tqApp->installEventFilter( this );
 
     TQSize as( tqApp->desktop()->size() );
@@ -258,15 +258,15 @@ TQ_EXPORT MainWindow::MainWindow( bool asClient, bool single, const TQString &pl
     set_splash_status( "Loading User Settings..." );
     readConfig();
     // hack to make WidgetFactory happy (so it knows TQWidget and TQDialog for resetting properties)
-    TQWidget *w = WidgetFactory::create( WidgetDatabase::idFromClassName( "TQWidget" ), this, 0, false );
+    TQWidget *w = WidgetFactory::create( WidgetDatabase::idFromClassName( "TQWidget" ), this, nullptr, false );
     delete w;
-    w = WidgetFactory::create( WidgetDatabase::idFromClassName( "TQDialog" ), this, 0, false );
+    w = WidgetFactory::create( WidgetDatabase::idFromClassName( "TQDialog" ), this, nullptr, false );
     delete w;
-    w = WidgetFactory::create( WidgetDatabase::idFromClassName( "TQLabel" ), this, 0, false );
+    w = WidgetFactory::create( WidgetDatabase::idFromClassName( "TQLabel" ), this, nullptr, false );
     delete w;
-    w = WidgetFactory::create( WidgetDatabase::idFromClassName( "TQTabWidget" ), this, 0, false );
+    w = WidgetFactory::create( WidgetDatabase::idFromClassName( "TQTabWidget" ), this, nullptr, false );
     delete w;
-    w = WidgetFactory::create( WidgetDatabase::idFromClassName( "TQFrame" ), this, 0, false );
+    w = WidgetFactory::create( WidgetDatabase::idFromClassName( "TQFrame" ), this, nullptr, false );
     delete w;
     setAppropriate( (TQDockWindow*)actionEditor->parentWidget(), false );
     actionEditor->parentWidget()->hide();
@@ -303,10 +303,10 @@ MainWindow::~MainWindow()
     projects.clear();
 
     delete oWindow;
-    oWindow = 0;
+    oWindow = nullptr;
 
     desInterface->release();
-    desInterface = 0;
+    desInterface = nullptr;
 
     delete actionPluginManager;
     delete preferencePluginManager;
@@ -318,7 +318,7 @@ MainWindow::~MainWindow()
 
     MetaDataBase::clearDataBase();
     if(self == this)
-	self = 0;
+	self = nullptr;
 }
 
 void MainWindow::setupMDI()
@@ -333,7 +333,7 @@ void MainWindow::setupMDI()
     qworkspace->setScrollBarsEnabled( true );
     connect( qworkspace, TQ_SIGNAL( windowActivated( TQWidget * ) ),
 	     this, TQ_SLOT( activeWindowChanged( TQWidget * ) ) );
-    lastActiveFormWindow = 0;
+    lastActiveFormWindow = nullptr;
     qworkspace->setAcceptDrops( true );
 }
 
@@ -434,7 +434,7 @@ void MainWindow::setupWorkspace()
 
 void MainWindow::setupActionEditor()
 {
-    TQDockWindow *dw = new TQDockWindow( TQDockWindow::OutsideDock, this, 0 );
+    TQDockWindow *dw = new TQDockWindow( TQDockWindow::OutsideDock, this, nullptr );
     addDockWindow( dw, TQt::DockTornOff );
     dw->setResizeEnabled( true );
     dw->setCloseMode( TQDockWindow::Always );
@@ -466,7 +466,7 @@ void MainWindow::setupToolbox()
     dw->show();
     setDockEnabled( dw, TQt::DockTop, false );
     setDockEnabled( dw, TQt::DockBottom, false );
-    commonWidgetsToolBar = new TQToolBar( "Common Widgets", 0, toolBox, false, "Common Widgets" );
+    commonWidgetsToolBar = new TQToolBar( "Common Widgets", nullptr, toolBox, false, "Common Widgets" );
     commonWidgetsToolBar->setFrameStyle( TQFrame::NoFrame );
     commonWidgetsToolBar->setOrientation( TQt::Vertical );
     commonWidgetsToolBar->setBackgroundMode(PaletteBase);
@@ -570,7 +570,7 @@ TQWidget* MainWindow::previewFormInternal( TQStyle* style, TQPalette* palet )
 
     FormWindow *fw = formWindow();
     if ( !fw )
-	return 0;
+	return nullptr;
 
     TQStringList databases;
     TQPtrDictIterator<TQWidget> wit( *fw->widgets() );
@@ -627,7 +627,7 @@ TQWidget* MainWindow::previewFormInternal( TQStyle* style, TQPalette* palet )
 	return w;
     }
     TQApplication::restoreOverrideCursor();
-    return 0;
+    return nullptr;
 }
 
 void MainWindow::previewForm()
@@ -640,7 +640,7 @@ void MainWindow::previewForm()
 void MainWindow::previewForm( const TQString & style )
 {
     TQStyle* st = TQStyleFactory::create( style );
-    TQWidget* w = 0;
+    TQWidget* w = nullptr;
     if ( style == "Motif" ) {
 	TQPalette p( TQColor( 192, 192, 192 ) );
 	w = previewFormInternal( st, &p );
@@ -806,7 +806,7 @@ void MainWindow::helpManual()
 
 void MainWindow::helpAbout()
 {
-    AboutDialog dlg( this, 0, true );
+    AboutDialog dlg( this, nullptr, true );
     if ( singleProjectMode() ) {
 	dlg.aboutPixmap->setText( "" );
 	dlg.aboutVersion->setText( "" );
@@ -881,7 +881,7 @@ void MainWindow::showProperties( TQObject *o )
 	if ( lastActiveFormWindow )
 	    hierarchyView->setFormWindow( lastActiveFormWindow, lastActiveFormWindow->mainContainer() );
 	else
-	    hierarchyView->setFormWindow( 0, 0 );
+	    hierarchyView->setFormWindow( nullptr, nullptr );
 	return;
     }
     TQWidget *w = (TQWidget*)o;
@@ -900,8 +900,8 @@ void MainWindow::showProperties( TQObject *o )
 	}
 	hierarchyView->setFormWindow( fw, w );
     } else {
-	propertyEditor->setWidget( 0, 0 );
-	hierarchyView->setFormWindow( 0, 0 );
+	propertyEditor->setWidget( nullptr, nullptr );
+	hierarchyView->setFormWindow( nullptr, nullptr );
     }
 
     if ( currentTool() == POINTER_TOOL && fw &&
@@ -947,7 +947,7 @@ bool MainWindow::eventFilter( TQObject *o, TQEvent *e )
     if ( !o || !e || !o->isWidgetType() )
 	return TQMainWindow::eventFilter( o, e );
 
-    TQWidget *w = 0;
+    TQWidget *w = nullptr;
     bool passiveInteractor;
     switch ( e->type() ) {
     case TQEvent::AccelOverride:
@@ -1039,7 +1039,7 @@ bool MainWindow::eventFilter( TQObject *o, TQEvent *e )
 	    return true;
 	return !passiveInteractor;
     case TQEvent::MouseButtonRelease:
-	lastPressWidget = 0;
+	lastPressWidget = nullptr;
 	if ( isAToolBarChild( o )  && currentTool() != CONNECT_TOOL && currentTool() != BUDDY_TOOL )
 	    break;
 	if ( ::tqt_cast<TQSizeGrip*>(o) )
@@ -1227,13 +1227,13 @@ bool MainWindow::eventFilter( TQObject *o, TQEvent *e )
 TQWidget *MainWindow::isAFormWindowChild( TQObject *o ) const
 {
     if ( ::tqt_cast<TQWizard*>(o->parent()) && !::tqt_cast<TQPushButton*>(o) )
-	return 0;
+	return nullptr;
     while ( o ) {
 	if ( ::tqt_cast<FormWindow*>(o) )
 	    return (TQWidget*)o;
 	o = o->parent();
     }
-    return 0;
+    return nullptr;
 }
 
 TQWidget *MainWindow::isAToolBarChild( TQObject *o ) const
@@ -1242,16 +1242,16 @@ TQWidget *MainWindow::isAToolBarChild( TQObject *o ) const
 	if ( ::tqt_cast<TQDesignerToolBar*>(o) )
 	    return (TQWidget*)o;
 	if ( ::tqt_cast<FormWindow*>(o) )
-	    return 0;
+	    return nullptr;
 	o = o->parent();
     }
-    return 0;
+    return nullptr;
 }
 
 FormWindow *MainWindow::formWindow()
 {
     if ( qworkspace->activeWindow() ) {
-	FormWindow *fw = 0;
+	FormWindow *fw = nullptr;
 	if ( ::tqt_cast<FormWindow*>(qworkspace->activeWindow()) )
 	    fw = (FormWindow*)qworkspace->activeWindow();
 	else if ( lastActiveFormWindow &&
@@ -1259,7 +1259,7 @@ FormWindow *MainWindow::formWindow()
 	    fw = lastActiveFormWindow;
 	return fw;
     }
-    return 0;
+    return nullptr;
 }
 
 void MainWindow::emitProjectSignals()
@@ -1332,7 +1332,7 @@ void MainWindow::createNewProject( const TQString &lang )
     }
 
     TQAction *a = new TQAction( pro->makeRelative( pro->fileName() ),
-			      pro->makeRelative( pro->fileName() ), 0, actionGroupProjects, 0, true );
+			      pro->makeRelative( pro->fileName() ), 0, actionGroupProjects, nullptr, true );
     projects.insert( a, pro );
     addRecentlyOpened( pro->makeAbsolute( pro->fileName() ), recentlyProjects );
     projectSelected( a );
@@ -1344,7 +1344,7 @@ bool MainWindow::unregisterClient( FormWindow *w )
     propertyEditor->closed( w );
     objectHierarchy()->closed( w );
     if ( w == lastActiveFormWindow )
-	lastActiveFormWindow = 0;
+	lastActiveFormWindow = nullptr;
 
     TQPtrList<SourceEditor> waitingForDelete;
     waitingForDelete.setAutoDelete( true );
@@ -1354,7 +1354,7 @@ bool MainWindow::unregisterClient( FormWindow *w )
     }
 
     if ( actionEditor->form() == w ) {
-	actionEditor->setFormWindow( 0 );
+	actionEditor->setFormWindow( nullptr );
 	actionEditor->parentWidget()->hide();
     }
 
@@ -1383,7 +1383,7 @@ void MainWindow::activeWindowChanged( TQWidget *w )
 	    if ( actionEditor->wantToBeShown() )
 		actionEditor->parentWidget()->show();
 	} else {
-	    TQWidget *mc = 0;
+	    TQWidget *mc = nullptr;
 	    if ( ofw && (mc = ofw->mainContainer()) && ::tqt_cast<TQMainWindow*>(mc) )
 		actionEditor->setWantToBeShown( !actionEditor->parentWidget()->isHidden() );
 	    actionEditor->parentWidget()->hide();
@@ -1444,7 +1444,7 @@ void MainWindow::activeWindowChanged( TQWidget *w )
 	actionEditRedo->setToolTip( textNoAccel( actionEditRedo->menuText()) );
 	if ( hierarchyView->sourceEditor() != w )
 	    hierarchyView->showClasses( se );
-	actionEditor->setFormWindow( 0 );
+	actionEditor->setFormWindow( nullptr );
 	if ( wspace && se->project() && se->project() != currentProject ) {
 	    for ( TQMap<TQAction*, Project *>::ConstIterator it = projects.begin(); it != projects.end(); ++it ) {
 		if ( *it == se->project() ) {
@@ -1551,18 +1551,18 @@ void MainWindow::setupRMBProperties( TQValueList<uint> &ids, TQMap<TQString, int
 {
     const TQMetaProperty* text = w->metaObject()->property( w->metaObject()->findProperty( "text", true ), true );
     if ( text && qstrcmp( text->type(), "TQString") != 0 )
-	text = 0;
+	text = nullptr;
     const TQMetaProperty* title = w->metaObject()->property( w->metaObject()->findProperty( "title", true ), true );
     if ( title && qstrcmp( title->type(), "TQString") != 0 )
-	title = 0;
+	title = nullptr;
     const TQMetaProperty* pagetitle =
 	w->metaObject()->property( w->metaObject()->findProperty( "pageTitle", true ), true );
     if ( pagetitle && qstrcmp( pagetitle->type(), "TQString") != 0 )
-	pagetitle = 0;
+	pagetitle = nullptr;
     const TQMetaProperty* pixmap =
 	w->metaObject()->property( w->metaObject()->findProperty( "pixmap", true ), true );
     if ( pixmap && qstrcmp( pixmap->type(), "TQPixmap") != 0 )
-	pixmap = 0;
+	pixmap = nullptr;
 
     if ( ( text && text->designable(w) ) ||
 	 ( title && title->designable(w) ) ||
@@ -1593,11 +1593,11 @@ void MainWindow::setupRMBProperties( TQValueList<uint> &ids, TQMap<TQString, int
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
 static TQWidgetContainerInterfacePrivate *containerWidgetInterface( TQWidget *w )
 {
-    WidgetInterface *iface = 0;
+    WidgetInterface *iface = nullptr;
     widgetManager()->queryInterface( WidgetFactory::classNameOf( w ), &iface );
     if ( !iface )
 	return 0;
-    TQWidgetContainerInterfacePrivate *iface2 = 0;
+    TQWidgetContainerInterfacePrivate *iface2 = nullptr;
     iface->queryInterface( IID_QWidgetContainer, (TQUnknownInterface**)&iface2 );
     if ( !iface2 )
 	return 0;
@@ -2823,7 +2823,7 @@ void MainWindow::openProject( const TQString &fn )
     TQApplication::setOverrideCursor( waitCursor );
     Project *pro = new Project( fn, "", projectSettingsPluginManager );
     pro->setModified( false );
-    TQAction *a = new TQAction( pro->projectName(), pro->projectName(), 0, actionGroupProjects, 0, true );
+    TQAction *a = new TQAction( pro->projectName(), pro->projectName(), 0, actionGroupProjects, nullptr, true );
     projects.insert( a, pro );
     projectSelected( a );
     TQApplication::restoreOverrideCursor();
@@ -2918,7 +2918,7 @@ void MainWindow::setupActionManager()
 
     TQStringList lst = actionPluginManager->featureList();
     for ( TQStringList::ConstIterator ait = lst.begin(); ait != lst.end(); ++ait ) {
-	ActionInterface *iface = 0;
+	ActionInterface *iface = nullptr;
 	actionPluginManager->queryInterface( *ait, &iface );
 	if ( !iface )
 	    continue;
@@ -2931,8 +2931,8 @@ void MainWindow::setupActionManager()
 	TQString grp = iface->group( *ait );
 	if ( grp.isEmpty() )
 	    grp = "3rd party actions";
-	TQPopupMenu *menu = 0;
-	TQToolBar *tb = 0;
+	TQPopupMenu *menu = nullptr;
+	TQToolBar *tb = nullptr;
 
 	if ( !( menu = (TQPopupMenu*)child( grp.latin1(), "TQPopupMenu" ) ) ) {
 	    menu = new TQPopupMenu( this, grp.latin1() );
@@ -3037,7 +3037,7 @@ Project *MainWindow::findProject( const TQString &projectName ) const
 	if ( (*it)->projectName() == projectName )
 	    return *it;
     }
-    return 0;
+    return nullptr;
 }
 
 void MainWindow::setCurrentProject( Project *pro )
@@ -3107,7 +3107,7 @@ void MainWindow::addRecentlyOpened( const TQString &fn, TQStringList &lst )
 
 TemplateWizardInterface * MainWindow::templateWizardInterface( const TQString& className )
 {
-    TemplateWizardInterface* iface = 0;
+    TemplateWizardInterface* iface = nullptr;
     templateWizardPluginManager->queryInterface( className, & iface );
     return iface;
 }
@@ -3131,7 +3131,7 @@ void MainWindow::setupPluginManagers()
     if ( preferencePluginManager ) {
 	TQStringList lst = preferencePluginManager->featureList();
 	for ( TQStringList::ConstIterator it = lst.begin(); it != lst.end(); ++it ) {
-	    PreferenceInterface *i = 0;
+	    PreferenceInterface *i = nullptr;
 	    preferencePluginManager->queryInterface( *it, &i );
 	    if ( !i )
 		continue;
@@ -3147,7 +3147,7 @@ void MainWindow::setupPluginManagers()
     if ( projectSettingsPluginManager ) {
 	TQStringList lst = projectSettingsPluginManager->featureList();
 	for ( TQStringList::ConstIterator it = lst.begin(); it != lst.end(); ++it ) {
-	    ProjectSettingsInterface *i = 0;
+	    ProjectSettingsInterface *i = nullptr;
 	    projectSettingsPluginManager->queryInterface( *it, &i );
 	    if ( !i )
 		continue;
@@ -3312,9 +3312,9 @@ void MainWindow::showSourceLine( TQObject *o, int line, LineMode lm )
 {
     TQWidgetList windows = qworkspace->windowList();
     for ( TQWidget *w = windows.first(); w; w = windows.next() ) {
-	FormWindow *fw = 0;
-	SourceEditor *se = 0;
-	SourceFile *sf = 0;
+	FormWindow *fw = nullptr;
+	SourceEditor *se = nullptr;
+	SourceFile *sf = nullptr;
 	if ( ::tqt_cast<FormWindow*>(w) ) {
 	    fw = (FormWindow*)w;
 	} else if ( ::tqt_cast<SourceEditor*>(w) ) {
@@ -3410,7 +3410,7 @@ void MainWindow::showSourceLine( TQObject *o, int line, LineMode lm )
     }
 
     FormFile *ff = currentProject->fakeFormFileFor( o );
-    FormWindow *fw = 0;
+    FormWindow *fw = nullptr;
     if ( ff )
 	fw = ff->formWindow();
 
@@ -3456,7 +3456,7 @@ TQObject *MainWindow::findRealObject( TQObject *o )
 		  ( (SourceEditor*)w )->sourceFile() == o )
 	    return o;
     }
-    return 0;
+    return nullptr;
 }
 
 void MainWindow::formNameChanged( FormWindow *fw )
@@ -3488,10 +3488,10 @@ void MainWindow::breakPointsChanged()
 						      "/qsa" );
     }
 
-    InterpreterInterface *iiface = 0;
+    InterpreterInterface *iiface = nullptr;
     if ( interpreterPluginManager ) {
 	TQString lang = currentProject->language();
-	iiface = 0;
+	iiface = nullptr;
 	interpreterPluginManager->queryInterface( lang, &iiface );
 	if ( !iiface )
 	    return;
@@ -3552,12 +3552,12 @@ SourceFile *MainWindow::sourceFile()
 		return e->sourceFile();
 	}
     }
-    return 0;
+    return nullptr;
 }
 
 bool MainWindow::openProjectSettings( Project *pro )
 {
-    ProjectSettings dia( pro, this, 0, true );
+    ProjectSettings dia( pro, this, nullptr, true );
     SenderObject *senderObject = new SenderObject( designerInterface() );
     TQValueList<Tab>::ConstIterator it;
     for ( it = projectTabs.begin(); it != projectTabs.end(); ++it ) {
@@ -3584,7 +3584,7 @@ bool MainWindow::openProjectSettings( Project *pro )
     for ( it = projectTabs.begin(); it != projectTabs.end(); ++it ) {
 	Tab t = *it;
 	dia.tabWidget->removePage( t.w );
-	t.w->reparent( 0, TQPoint(0,0), false );
+	t.w->reparent( nullptr, TQPoint(0,0), false );
     }
 
     return res == TQDialog::Accepted;
@@ -3602,7 +3602,7 @@ TQStringList MainWindow::sourceTemplates() const
 
 SourceTemplateInterface* MainWindow::sourceTemplateInterface( const TQString& templ )
 {
-    SourceTemplateInterface *iface = 0;
+    SourceTemplateInterface *iface = nullptr;
     sourceTemplatePluginManager->queryInterface( templ, &iface);
     return iface;
 }
@@ -3653,14 +3653,14 @@ void MainWindow::setSingleProject( Project *pro )
 	hierarchyView->clear();
 	windows = qWorkspace()->windowList();
 	qWorkspace()->blockSignals( false );
-	currentProject = 0;
+	currentProject = nullptr;
 	updateUndoRedo( false, false, TQString::null, TQString::null );
     }
 
     singleProject = true;
     projects.clear();
     TQAction *a = new TQAction( tr( pro->name() ), tr( pro->name() ), 0,
-			      actionGroupProjects, 0, true );
+			      actionGroupProjects, nullptr, true );
     eProject = pro;
     projects.insert( a, eProject );
     a->setOn( true );

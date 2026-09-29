@@ -19,7 +19,7 @@
 
 class SecretDrag: public TQStoredDrag {
 public:
-    SecretDrag( uchar, TQWidget * parent = 0, const char * name = 0 );
+    SecretDrag( uchar, TQWidget * parent = nullptr, const char * name = nullptr );
     ~SecretDrag() {};
 
     static bool canDecode( TQDragMoveEvent* e );
@@ -30,7 +30,7 @@ public:
 class SecretSource: public TQLabel
 {
 public:
-    SecretSource( int secret, TQWidget *parent = 0, const char * name = 0 );
+    SecretSource( int secret, TQWidget *parent = nullptr, const char * name = nullptr );
     ~SecretSource();
 
 protected:

@@ -126,7 +126,7 @@ TQRangeControl::TQRangeControl()
     page    = 10;
     val	    = 0;
     prevVal = -1;
-    d	    = 0;
+    d	    = nullptr;
 }
 
 /*!
@@ -147,7 +147,7 @@ TQRangeControl::TQRangeControl( int minValue, int maxValue,
     page    = TQABS( pageStep );
     prevVal = minVal - 1;
     val	    = bound( value );
-    d	    = 0;
+    d	    = nullptr;
 }
 
 /*!

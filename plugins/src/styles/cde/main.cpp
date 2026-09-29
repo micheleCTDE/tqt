@@ -27,7 +27,7 @@ TQStyle* CDEStyle::create( const TQString& s )
     if ( s.lower() == "cde" )
 	return new TQCDEStyle();
 
-    return 0;
+    return nullptr;
 }
 
 TQ_EXPORT_PLUGIN( CDEStyle )

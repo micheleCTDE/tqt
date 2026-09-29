@@ -10,8 +10,8 @@ static const TQ_UINT16 ipcPort = 54923;
 
 StartUp::StartUp()
 {
-    remoteCtrl = 0;
-    mainDialog = 0;
+    remoteCtrl = nullptr;
+    mainDialog = nullptr;
 
     socket = new TQSocket( this );
     connect( socket, TQ_SIGNAL(connected()), TQ_SLOT(startRemoteCtrl()) );

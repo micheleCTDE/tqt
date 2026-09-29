@@ -179,7 +179,7 @@ void LineEdits::slotValidatorChanged( int i )
 {
     switch ( i ) {
     case 0:
-	lined2->setValidator( 0 );
+	lined2->setValidator( nullptr );
         break;
     case 1:
 	lined2->setValidator( new TQIntValidator( lined2 ) );

@@ -67,8 +67,8 @@
 
 #include <stdlib.h>
 
-static TQTextCursor* richTextExportStart = 0;
-static TQTextCursor* richTextExportEnd = 0;
+static TQTextCursor* richTextExportStart = nullptr;
+static TQTextCursor* richTextExportEnd = nullptr;
 
 class TQTextFormatCollection;
 
@@ -149,7 +149,7 @@ TQTextCursor *TQTextCommandHistory::undo( TQTextCursor *c )
 	--current;
 	return c2;
     }
-    return 0;
+    return nullptr;
 }
 
 TQTextCursor *TQTextCommandHistory::redo( TQTextCursor *c )
@@ -165,7 +165,7 @@ TQTextCursor *TQTextCommandHistory::redo( TQTextCursor *c )
 	    return history.at( current )->execute( c );
 	}
     }
-    return 0;
+    return nullptr;
 }
 
 bool TQTextCommandHistory::isUndoAvailable()
@@ -182,7 +182,7 @@ bool TQTextCommandHistory::isRedoAvailable()
 
 TQTextDeleteCommand::TQTextDeleteCommand( TQTextDocument *d, int i, int idx, const TQMemArray<TQTextStringChar> &str,
 					const TQByteArray& oldStyleInfo )
-    : TQTextCommand( d ), id( i ), index( idx ), parag( 0 ), text( str ), styleInformation( oldStyleInfo )
+    : TQTextCommand( d ), id( i ), index( idx ), parag( nullptr ), text( str ), styleInformation( oldStyleInfo )
 {
     for ( int j = 0; j < (int)text.size(); ++j ) {
 	if ( text[ j ].format() )
@@ -191,7 +191,7 @@ TQTextDeleteCommand::TQTextDeleteCommand( TQTextDocument *d, int i, int idx, con
 }
 
 TQTextDeleteCommand::TQTextDeleteCommand( TQTextParagraph *p, int idx, const TQMemArray<TQTextStringChar> &str )
-    : TQTextCommand( 0 ), id( -1 ), index( idx ), parag( p ), text( str )
+    : TQTextCommand( nullptr ), id( -1 ), index( idx ), parag( p ), text( str )
 {
     for ( int i = 0; i < (int)text.size(); ++i ) {
 	if ( text[ i ].format() )
@@ -213,7 +213,7 @@ TQTextCursor *TQTextDeleteCommand::execute( TQTextCursor *c )
     TQTextParagraph *s = doc ? doc->paragAt( id ) : parag;
     if ( !s ) {
 	tqWarning( "can't locate parag at %d, last parag: %d", id, doc->lastParagraph()->paragId() );
-	return 0;
+	return nullptr;
     }
 
     cursor.setParagraph( s );
@@ -248,7 +248,7 @@ TQTextCursor *TQTextDeleteCommand::unexecute( TQTextCursor *c )
     TQTextParagraph *s = doc ? doc->paragAt( id ) : parag;
     if ( !s ) {
 	tqWarning( "can't locate parag at %d, last parag: %d", id, doc->lastParagraph()->paragId() );
-	return 0;
+	return nullptr;
     }
 
     cursor.setParagraph( s );
@@ -333,7 +333,7 @@ TQTextCursor *TQTextFormatCommand::unexecute( TQTextCursor *c )
     TQTextParagraph *sp = doc->paragAt( startId );
     TQTextParagraph *ep = doc->paragAt( endId );
     if ( !sp || !ep )
-	return 0;
+	return nullptr;
 
     int idx = startIndex;
     int fIndex = 0;
@@ -431,7 +431,7 @@ TQTextCursor::TQTextCursor( TQTextDocument *d )
     : idx( 0 ), tmpX( -1 ), ox( 0 ), oy( 0 ),
       valid( true )
 {
-    para = d ? d->firstParagraph() : 0;
+    para = d ? d->firstParagraph() : nullptr;
 }
 
 TQTextCursor::TQTextCursor( const TQTextCursor &c )
@@ -705,7 +705,7 @@ bool TQTextCursor::place( const TQPoint &p, TQTextParagraph *s, bool link, bool 
     setParagraph( s );
     int y = s->rect().y();
     int lines = s->lines();
-    TQTextStringChar *chr = 0;
+    TQTextStringChar *chr = nullptr;
     int index = 0;
     int i = 0;
     int cy = 0;
@@ -1155,7 +1155,7 @@ void TQTextCursor::splitAndInsertEmptyParagraph( bool ind, bool updateIds )
     if ( !para->document() )
 	return;
     tmpX = -1;
-    TQTextFormat *f = 0;
+    TQTextFormat *f = nullptr;
     if ( para->document()->useFormatCollection() ) {
 	f = para->at( idx )->format();
 	if ( idx == para->length() - 1 && idx > 0 )
@@ -1303,7 +1303,7 @@ void TQTextCursor::fixCursorPosition()
 	return;
 
     int lineIdx;
-    TQTextStringChar *start = para->lineStartOfChar( idx, &lineIdx, 0 );
+    TQTextStringChar *start = para->lineStartOfChar( idx, &lineIdx, nullptr );
     int x = para->string()->at( idx ).x;
     int diff = TQABS(start->x - x);
     int best = lineIdx;
@@ -1330,11 +1330,11 @@ void TQTextCursor::fixCursorPosition()
 // +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 TQTextDocument::TQTextDocument( TQTextDocument *p )
-    : par( p ), parentPar( 0 )
+    : par( p ), parentPar( nullptr )
 #ifndef TQT_NO_TEXTCUSTOMITEM
-    , tc( 0 )
+    , tc( nullptr )
 #endif
-    , tArray( 0 ), tStopWidth( 0 )
+    , tArray( nullptr ), tStopWidth( 0 )
 {
     fCollection = par ? par->fCollection : new TQTextFormatCollection;
     init();
@@ -1346,18 +1346,18 @@ void TQTextDocument::init()
     mightHaveCustomItems = false;
     if ( par )
 	par->insertChild( this );
-    pProcessor = 0;
+    pProcessor = nullptr;
     useFC = true;
-    pFormatter = 0;
-    indenter = 0;
-    fParag = 0;
+    pFormatter = nullptr;
+    indenter = nullptr;
+    fParag = nullptr;
     txtFormat = TQt::AutoText;
     preferRichText = false;
     pages = false;
-    focusIndicator.parag = 0;
+    focusIndicator.parag = nullptr;
     minw = 0;
     wused = 0;
-    minwParag = curParag = 0;
+    minwParag = curParag = nullptr;
     align = AlignAuto;
     nSelections = 1;
 
@@ -1368,8 +1368,8 @@ void TQTextDocument::init()
     contxt = TQString::null;
 
     underlLinks = par ? par->underlLinks : true;
-    backBrush = 0;
-    buf_pixmap = 0;
+    backBrush = nullptr;
+    buf_pixmap = nullptr;
     nextDoubleBuffered = false;
 
     if ( par )
@@ -1377,7 +1377,7 @@ void TQTextDocument::init()
     else
 	withoutDoubleBuffer = false;
 
-    lParag = fParag = createParagraph( this, 0, 0 );
+    lParag = fParag = createParagraph( this, nullptr, nullptr );
 
     cx = 0;
     cy = 2;
@@ -1427,10 +1427,10 @@ void TQTextDocument::clear( bool createEmptyParag )
     }
     if ( flow_ )
 	flow_->clear();
-    fParag = lParag = 0;
+    fParag = lParag = nullptr;
     if ( createEmptyParag )
 	fParag = lParag = createParagraph( this );
-    focusIndicator.parag = 0;
+    focusIndicator.parag = nullptr;
     selections.clear();
     oText = TQString::null;
     oTextValid = false;
@@ -1462,7 +1462,7 @@ bool TQTextDocument::setMinimumWidth( int needed, int used, TQTextParagraph *p )
     if ( needed == -1 ) {
 	minw = 0;
 	wused = 0;
-	p = 0;
+	p = nullptr;
     }
     if ( p == minwParag ) {
 	if (minw > needed) {
@@ -1498,7 +1498,7 @@ void TQTextDocument::setPlainText( const TQString &text )
     int lastNl = 0;
     int nl = text.find( '\n' );
     if ( nl == -1 ) {
-	lParag = createParagraph( this, lParag, 0 );
+	lParag = createParagraph( this, lParag, nullptr );
 	if ( !fParag )
 	    fParag = lParag;
 	TQString s = text;
@@ -1509,7 +1509,7 @@ void TQTextDocument::setPlainText( const TQString &text )
 	}
     } else {
 	for (;;) {
-	    lParag = createParagraph( this, lParag, 0 );
+	    lParag = createParagraph( this, lParag, nullptr );
 	    if ( !fParag )
 		fParag = lParag;
 	    int l = nl - lastNl;
@@ -1528,7 +1528,7 @@ void TQTextDocument::setPlainText( const TQString &text )
 	}
     }
     if ( !lParag )
-	lParag = fParag = createParagraph( this, 0, 0 );
+	lParag = fParag = createParagraph( this, nullptr, nullptr );
 }
 
 struct TQ_EXPORT TQTextDocumentTag {
@@ -1573,7 +1573,7 @@ struct TQ_EXPORT TQTextDocumentTag {
 #define NEWPAR       do{ if ( !hasNewPar) { \
 		    if ( !textEditMode && curpar && curpar->length()>1 && curpar->at( curpar->length()-2)->c == TQChar_linesep ) \
 			curpar->remove( curpar->length()-2, 1 ); \
-		    curpar = createParagraph( this, curpar, curpar->next() ); styles.append( vec ); vec = 0;} \
+		    curpar = createParagraph( this, curpar, curpar->next() ); styles.append( vec ); vec = nullptr;} \
 		    hasNewPar = true; \
 		    curpar->rtext = true;  \
 		    curpar->align = curtag.alignment; \
@@ -1599,7 +1599,7 @@ void TQTextDocument::setRichText( const TQString &text, const TQString &context,
     fParag = lParag = createParagraph( this );
     oTextValid = true;
     oText = text;
-    setRichTextInternal( text, 0, initialFormat );
+    setRichTextInternal( text, nullptr, initialFormat );
     fParag->rtext = true;
 }
 
@@ -1627,7 +1627,7 @@ void TQTextDocument::setRichTextInternal( const TQString &text, TQTextCursor* cu
 
     // style sheet handling for margin and line spacing calculation below
     TQTextParagraph* stylesPar = curpar;
-    TQPtrVector<TQStyleSheetItem>* vec = 0;
+    TQPtrVector<TQStyleSheetItem>* vec = nullptr;
     TQPtrList< TQPtrVector<TQStyleSheetItem> > styles;
     styles.setAutoDelete( true );
 
@@ -1707,7 +1707,7 @@ void TQTextDocument::setRichTextInternal( const TQString &text, TQTextCursor* cu
 		}
 
 #ifndef TQT_NO_TEXTCUSTOMITEM
-		TQTextCustomItem* custom =  0;
+		TQTextCustomItem* custom =  nullptr;
 #else
 		bool custom = false;
 #endif
@@ -1778,7 +1778,7 @@ void TQTextDocument::setRichTextInternal( const TQString &text, TQTextCursor* cu
 				    }
 				}
 			    }
-			    nstyle = 0; // ignore body in textEditMode
+			    nstyle = nullptr; // ignore body in textEditMode
 			}
 			// end qt- and body-tag handling
 		    } else if ( tagname == "meta" ) {
@@ -2096,7 +2096,7 @@ void TQTextDocument::setRichTextInternal( const TQString &text, TQTextCursor* cu
 void TQTextDocument::setRichTextMarginsInternal( TQPtrList< TQPtrVector<TQStyleSheetItem> >& styles, TQTextParagraph* stylesPar )
 {
     // margin and line spacing calculation
-    TQPtrVector<TQStyleSheetItem>* prevStyle = 0;
+    TQPtrVector<TQStyleSheetItem>* prevStyle = nullptr;
     TQPtrVector<TQStyleSheetItem>* curStyle = styles.first();
     TQPtrVector<TQStyleSheetItem>* nextStyle = styles.next();
     while ( stylesPar ) {
@@ -2109,7 +2109,7 @@ void TQTextDocument::setRichTextMarginsInternal( TQPtrList< TQPtrVector<TQStyleS
 	}
 
 	int i, mar;
-	TQStyleSheetItem* mainStyle = curStyle->size() ? (*curStyle)[curStyle->size()-1] : 0;
+	TQStyleSheetItem* mainStyle = curStyle->size() ? (*curStyle)[curStyle->size()-1] : nullptr;
 	if ( mainStyle && mainStyle->displayMode() == TQStyleSheetItem::DisplayListItem )
 	    stylesPar->setListItem( true );
 	int numLists = 0;
@@ -2254,7 +2254,7 @@ void TQTextDocument::setRichTextMarginsInternal( TQPtrList< TQPtrVector<TQStyleS
 
 void TQTextDocument::setText( const TQString &text, const TQString &context )
 {
-    focusIndicator.parag = 0;
+    focusIndicator.parag = nullptr;
     selections.clear();
     if ( ( txtFormat == TQt::AutoText && TQStyleSheet::mightBeRichText( text ) ) ||
 	 txtFormat == TQt::RichText )
@@ -2732,7 +2732,7 @@ bool TQTextDocument::removeSelection( int id )
 
     TQTextCursor start = sel.swapped ? sel.endCursor : sel.startCursor;
     TQTextCursor end = sel.swapped ? sel.startCursor : sel.endCursor;
-    TQTextParagraph* p = 0;
+    TQTextParagraph* p = nullptr;
     while ( start != end ) {
 	if ( p != start.paragraph() ) {
 	    p = start.paragraph();
@@ -2814,7 +2814,7 @@ TQString TQTextDocument::selectedText( int id, bool asRichText ) const
 	    if ( from <= to )
 		sel = "<!--StartFragment-->" + prevspan + sel.mid( from, to - from );
 	}
-	richTextExportStart = richTextExportEnd = 0;
+	richTextExportStart = richTextExportEnd = nullptr;
 	return sel;
     }
 
@@ -3030,7 +3030,7 @@ TQTextCursor *TQTextDocument::redo( TQTextCursor *c )
 bool TQTextDocument::find( TQTextCursor& cursor, const TQString &expr, bool cs, bool wo, bool forward )
 {
     removeSelection( Standard );
-    TQTextParagraph *p = 0;
+    TQTextParagraph *p = nullptr;
     if ( expr.isEmpty() )
 	return false;
     for (;;) {
@@ -3137,8 +3137,8 @@ void TQTextDocument::doLayout( TQPainter *p, int w )
 {
     minw = wused = 0;
     if ( !is_printer( p ) )
-	p = 0;
-    withoutDoubleBuffer = ( p != 0 );
+	p = nullptr;
+    withoutDoubleBuffer = ( p != nullptr );
     TQPainter * oldPainter = TQTextFormat::painter();
     TQTextFormat::setPainter( p );
     tStopWidth = formatCollection()->defaultFormat()->width( 'x' ) * 8;
@@ -3197,9 +3197,9 @@ void TQTextDocument::draw( TQPainter *p, const TQRect &rect, const TQColorGroup 
 	}
 	p->translate( 0, y );
 	if ( rect.isValid() )
-	    parag->paint( *p, cg, 0, false, rect.x(), rect.y(), rect.width(), rect.height() );
+	    parag->paint( *p, cg, nullptr, false, rect.x(), rect.y(), rect.width(), rect.height() );
 	else
-	    parag->paint( *p, cg, 0, false );
+	    parag->paint( *p, cg, nullptr, false );
 	p->translate( 0, -y );
 	parag = parag->next();
 	if ( !flow()->isEmpty() )
@@ -3212,7 +3212,7 @@ void TQTextDocument::drawParagraph( TQPainter *p, TQTextParagraph *parag, int cx
 			       TQPixmap *&doubleBuffer, const TQColorGroup &cg,
 			       bool drawCursor, TQTextCursor *cursor, bool resetChanged )
 {
-    TQPainter *painter = 0;
+    TQPainter *painter = nullptr;
     if ( resetChanged )
 	parag->setChanged( false );
     TQRect ir( parag->rect() );
@@ -3250,11 +3250,11 @@ void TQTextDocument::drawParagraph( TQPainter *p, TQTextParagraph *parag, int cx
 
     painter->translate( -( ir.x() - parag->rect().x() ),
 			-( ir.y() - parag->rect().y() ) );
-    parag->paint( *painter, cg, drawCursor ? cursor : 0, true, cx, cy, cw, ch );
+    parag->paint( *painter, cg, drawCursor ? cursor : nullptr, true, cx, cy, cw, ch );
 
     if ( uDoubleBuffer ) {
 	delete painter;
-	painter = 0;
+	painter = nullptr;
 	p->drawPixmap( ir.topLeft(), *doubleBuffer, TQRect( TQPoint( 0, 0 ), ir.size() ) );
     } else {
 	painter->translate( -ir.x(), -ir.y() );
@@ -3270,12 +3270,12 @@ TQTextParagraph *TQTextDocument::draw( TQPainter *p, int cx, int cy, int cw, int
 	withoutDoubleBuffer = true;
 	TQRect r;
 	draw( p, r, cg );
-	return 0;
+	return nullptr;
     }
     withoutDoubleBuffer = false;
 
     if ( !firstParagraph() )
-	return 0;
+	return nullptr;
 
     TQPainter * oldPainter = TQTextFormat::painter();
     TQTextFormat::setPainter( p );
@@ -3289,10 +3289,10 @@ TQTextParagraph *TQTextDocument::draw( TQPainter *p, int cx, int cy, int cw, int
 	ch = height();
     }
 
-    TQTextParagraph *lastFormatted = 0;
+    TQTextParagraph *lastFormatted = nullptr;
     TQTextParagraph *parag = firstParagraph();
 
-    TQPixmap *doubleBuffer = 0;
+    TQPixmap *doubleBuffer = nullptr;
 
     while ( parag ) {
 	lastFormatted = parag;
@@ -3332,7 +3332,7 @@ TQTextParagraph *TQTextDocument::draw( TQPainter *p, int cx, int cy, int cw, int
 
     if ( buf_pixmap && buf_pixmap->height() > 300 ) {
 	delete buf_pixmap;
-	buf_pixmap = 0;
+	buf_pixmap = nullptr;
     }
 
     TQTextFormat::setPainter(oldPainter);
@@ -3380,7 +3380,7 @@ void TQTextDocument::registerCustomItem( TQTextCustomItem *i, TQTextParagraph *p
 void TQTextDocument::unregisterCustomItem( TQTextCustomItem *i, TQTextParagraph *p )
 {
     p->unregisterFloatingItem( i );
-    i->setParagraph( 0 );
+    i->setParagraph( nullptr );
     flow_->unregisterFloatingItem( i );
 }
 #endif
@@ -3560,7 +3560,7 @@ bool TQTextDocument::focusNextPrevChild( bool next )
 	}
     }
 
-    focusIndicator.parag = 0;
+    focusIndicator.parag = nullptr;
 
     return false;
 }
@@ -3692,7 +3692,7 @@ void TQTextString::insert( int index, const TQChar *unicode, int len, TQTextForm
     for ( int i = 0; i < len; ++i ) {
 	ch->x = 0;
 	ch->lineStart = 0;
-	ch->d.format = 0;
+	ch->d.format = nullptr;
 	ch->nobreak = false;
 	ch->type = TQTextStringChar::Regular;
  	ch->d.format = f;
@@ -3721,7 +3721,7 @@ void TQTextString::insert( int index, TQTextStringChar *c, bool doAddRefFormat  
     ch.x = 0;
     ch.lineStart = 0;
     ch.rightToLeft = 0;
-    ch.d.format = 0;
+    ch.d.format = nullptr;
     ch.type = TQTextStringChar::Regular;
     ch.nobreak = false;
     if ( doAddRefFormat && c->format() )
@@ -3762,7 +3762,7 @@ int TQTextString::appendParagraphs( TQTextParagraph *start, TQTextParagraph *end
         d[i].lineStart = 0;
         d[i].nobreak = false;
         d[i].type = TQTextStringChar::Regular;
-        d[i].d.format = 0;
+        d[i].d.format = nullptr;
         d[i].rightToLeft = 0;
         d[i].c = '\n';
         d += p->length();
@@ -3785,7 +3785,7 @@ void TQTextString::truncate( int index )
 		if ( ch.d.custom->format )
 		    ch.d.custom->format->removeRef();
 		delete ch.d.custom;
-		ch.d.custom = 0;
+		ch.d.custom = nullptr;
 	    } else
 #endif
 		if ( ch.format() ) {
@@ -3807,7 +3807,7 @@ void TQTextString::remove( int index, int len )
 	    if ( ch.d.custom->format )
 		ch.d.custom->format->removeRef();
 	    delete ch.d.custom;
-	    ch.d.custom = 0;
+	    ch.d.custom = nullptr;
 	} else
 #endif
 	    if ( ch.format() ) {
@@ -3831,7 +3831,7 @@ void TQTextString::clear()
 	    if ( ch.d.custom->format )
 		ch.d.custom->format->removeRef();
 	    delete ch.d.custom;
-	    ch.d.custom = 0;
+	    ch.d.custom = nullptr;
 	} else
 #endif
 	    if ( ch.format() ) {
@@ -3867,7 +3867,7 @@ void TQTextString::checkBidi() const
 
 
     // determines the properties we need for layouting
-    TQTextEngine textEngine( toString(), 0 );
+    TQTextEngine textEngine( toString(), nullptr );
     textEngine.direction = (TQChar::Direction) dir;
     textEngine.itemize(TQTextEngine::SingleLine);
     const TQCharAttributes *ca = textEngine.attributes() + length-1;
@@ -3945,7 +3945,7 @@ void TQTextStringChar::setFormat( TQTextFormat *f )
 #ifndef TQT_NO_TEXTCUSTOMITEM
  	if ( !d.custom ) {
  	    d.custom = new CustomData;
- 	    d.custom->custom = 0;
+ 	    d.custom->custom = nullptr;
  	}
  	d.custom->format = f;
 #endif
@@ -3970,12 +3970,12 @@ void TQTextStringChar::loseCustomItem()
 {
     if ( type == Custom ) {
 	TQTextFormat *f = d.custom->format;
-	d.custom->custom = 0;
+	d.custom->custom = nullptr;
 	delete d.custom;
 	type = Regular;
 	d.format = f;
     } else if ( type == CustomAnchor ) {
-	d.custom->custom = 0;
+	d.custom->custom = nullptr;
 	type = Anchor;
     }
 }
@@ -4004,7 +4004,7 @@ void TQTextStringChar::setAnchor( const TQString& name, const TQString& href )
 	TQTextFormat *f = format();
 	d.custom = new CustomData;
 #ifndef TQT_NO_TEXTCUSTOMITEM
-	d.custom->custom = 0;
+	d.custom->custom = nullptr;
 #endif
 	d.custom->format = f;
 	type = Anchor;
@@ -4051,20 +4051,20 @@ TQTextParagraph::TQTextParagraph( TQTextDocument *d, TQTextParagraph *pr, TQText
     : p( pr ), n( nx ), docOrPseudo( d ),
       changed(false), firstFormat(true), firstPProcess(true), needPreProcess(false), fullWidth(true),
       lastInFrame(false), visible(true), breakable(true), movedDown(false),
-      mightHaveCustomItems(false), hasdoc( d != 0 ), litem(false), rtext(false),
-      align( 0 ), lstyle( TQStyleSheetItem::ListDisc ), invalid( 0 ), mSelections( 0 ),
+      mightHaveCustomItems(false), hasdoc( !!d ), litem(false), rtext(false),
+      align( 0 ), lstyle( TQStyleSheetItem::ListDisc ), invalid( 0 ), mSelections( nullptr ),
 #ifndef TQT_NO_TEXTCUSTOMITEM
-      mFloatingItems( 0 ),
+      mFloatingItems( nullptr ),
 #endif
       utm( 0 ), ubm( 0 ), ulm( 0 ), urm( 0 ), uflm( 0 ), ulinespacing( 0 ),
-      tabStopWidth(0), minwidth(0), tArray(0), eData( 0 ), ldepth( 0 )
+      tabStopWidth(0), minwidth(0), tArray(nullptr), eData( nullptr ), ldepth( 0 )
 {
     lstyle = TQStyleSheetItem::ListDisc;
     if ( !hasdoc )
 	docOrPseudo = new TQTextParagraphPseudoDocument;
-    bgcol = 0;
+    bgcol = nullptr;
     list_val = -1;
-    paintdevice = 0;
+    paintdevice = nullptr;
     TQTextFormat* defFormat = formatCollection()->defaultFormat();
     if ( !hasdoc ) {
 	tabStopWidth = defFormat->width( 'x' ) * 8;
@@ -4107,11 +4107,11 @@ TQTextParagraph::~TQTextParagraph()
     if ( hasdoc ) {
 	TQTextDocument *doc = document();
 	if ( this == doc->minwParag ) {
-	    doc->minwParag = 0;
+	    doc->minwParag = nullptr;
 	    doc->minw = 0;
 	}
 	if ( this == doc->curParag )
-	    doc->curParag = 0;
+	    doc->curParag = nullptr;
     } else {
 	delete pseudoDocument();
     }
@@ -4249,7 +4249,7 @@ void TQTextParagraph::join( TQTextParagraph *s )
 
     if ( !extraData() && s->extraData() ) {
 	setExtraData( s->extraData() );
-	s->setExtraData( 0 );
+	s->setExtraData( nullptr );
     } else if ( extraData() && s->extraData() ) {
 	extraData()->join( s->extraData() );
     }
@@ -4456,7 +4456,7 @@ TQTextStringChar *TQTextParagraph::lineStartOfChar( int i, int *index, int *line
     }
 
     tqWarning( "TQTextParagraph::lineStartOfChar: couldn't find %d", i );
-    return 0;
+    return nullptr;
 }
 
 int TQTextParagraph::lines() const
@@ -4483,7 +4483,7 @@ TQTextStringChar *TQTextParagraph::lineStartOfLine( int line, int *index ) const
     }
 
     tqWarning( "TQTextParagraph::lineStartOfLine: couldn't find %d", line );
-    return 0;
+    return nullptr;
 }
 
 int TQTextParagraph::leftGap() const
@@ -4523,7 +4523,7 @@ void TQTextParagraph::setFormat( int index, int len, TQTextFormat *f, bool useCo
     if ( index + len >= str->length() )
 	len = str->length() - index;
 
-    TQTextFormatCollection *fc = 0;
+    TQTextFormatCollection *fc = nullptr;
     if ( useCollection )
 	fc = formatCollection();
     TQTextFormat *of;
@@ -4572,7 +4572,7 @@ void TQTextParagraph::paint( TQPainter &painter, const TQColorGroup &cg, TQTextC
     int i, y, h, baseLine, xstart, xend = 0;
     i = y =h = baseLine = 0;
     TQRect cursorRect;
-    drawSelections &= ( mSelections != 0 );
+    drawSelections &= ( mSelections != nullptr );
     // macintosh full-width selection style
     bool fullWidthStyle = TQApplication::style().styleHint(TQStyle::SH_RichText_FullWidthSelection);
     int fullSelectionWidth = 0;
@@ -4592,7 +4592,7 @@ void TQTextParagraph::paint( TQPainter &painter, const TQColorGroup &cg, TQTextC
 
     int line = -1;
     int paintStart = 0;
-    TQTextStringChar *chr = 0;
+    TQTextStringChar *chr = nullptr;
     TQTextStringChar *nextchr = at( 0 );
     for ( i = 0; i < length(); i++ ) {
 	chr = nextchr;
@@ -5120,7 +5120,7 @@ TQTextFormatCollection *TQTextParagraph::formatCollection() const
 TQString TQTextParagraph::richText() const
 {
     TQString s;
-    TQTextStringChar *formatChar = 0;
+    TQTextStringChar *formatChar = nullptr;
     TQString spaces;
     bool doStart = richTextExportStart && richTextExportStart->paragraph() == this;
     bool doEnd = richTextExportEnd && richTextExportEnd->paragraph() == this;
@@ -5144,7 +5144,7 @@ TQString TQTextParagraph::richText() const
 	}
 	if ( !formatChar ) {
 	    s += c->format()->makeFormatChangeTags( formatCollection()->defaultFormat(),
-						    0, TQString::null, c->anchorHref() );
+						    nullptr, TQString::null, c->anchorHref() );
 	    formatChar = c;
 	} else if ( ( formatChar->format()->key() != c->format()->key() ) ||
 		  (c->anchorHref() != formatChar->anchorHref() ) )  {
@@ -5593,8 +5593,8 @@ int TQTextFormatterBreakInWords::format( TQTextDocument *doc,TQTextParagraph *pa
     // make sure bidi information is correct.
     (void )parag->string()->isBidi();
 
-    TQTextStringChar *c = 0;
-    TQTextStringChar *firstChar = 0;
+    TQTextStringChar *c = nullptr;
+    TQTextStringChar *firstChar = nullptr;
     int left = doc ? parag->leftMargin() + doc->leftMargin() : 0;
     int x = left + ( doc ? parag->firstLineMargin() : 0 );
     int dw = parag->documentVisibleWidth() - ( doc ? doc->rightMargin() : 0 );
@@ -5729,8 +5729,8 @@ int TQTextFormatterBreakWords::format( TQTextDocument *doc, TQTextParagraph *par
     // make sure bidi information is correct.
     (void )parag->string()->isBidi();
 
-    TQTextStringChar *c = 0;
-    TQTextStringChar *firstChar = 0;
+    TQTextStringChar *c = nullptr;
+    TQTextStringChar *firstChar = nullptr;
     TQTextString *string = parag->string();
     int left = doc ? parag->leftMargin() + doc->leftMargin() : 0;
     int x = left + ( doc ? parag->firstLineMargin() : 0 );
@@ -6063,14 +6063,14 @@ TQTextIndent::TQTextIndent()
 // ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 TQTextFormatCollection::TQTextFormatCollection()
-    : cKey( 307 ), paintdevice( 0 )
+    : cKey( 307 ), paintdevice( nullptr )
 {
     defFormat = new TQTextFormat( TQApplication::font(),
 				 TQApplication::palette().color( TQPalette::Active, TQColorGroup::Text ) );
-    lastFormat = cres = 0;
+    lastFormat = cres = nullptr;
     cflags = -1;
     cKey.setAutoDelete( true );
-    cachedFormat = 0;
+    cachedFormat = nullptr;
 }
 
 TQTextFormatCollection::~TQTextFormatCollection()
@@ -6090,7 +6090,7 @@ void TQTextFormatCollection::setPaintDevice( TQPaintDevice *pd )
 
     TQDictIterator<TQTextFormat> it( cKey );
     TQTextFormat *format;
-    while ( ( format = it.current() ) != 0 ) {
+    while ( ( format = it.current() ) ) {
 	++it;
 	format->fn.x11SetScreen( scr );
 	format->update();
@@ -6206,11 +6206,11 @@ TQTextFormat *TQTextFormatCollection::format( const TQFont &f, const TQColor &c 
 void TQTextFormatCollection::remove( TQTextFormat *f )
 {
     if ( lastFormat == f )
-	lastFormat = 0;
+	lastFormat = nullptr;
     if ( cres == f )
-	cres = 0;
+	cres = nullptr;
     if ( cachedFormat == f )
-	cachedFormat = 0;
+	cachedFormat = nullptr;
     if (cKey.find(f->key()) == f)
 	cKey.remove( f->key() );
 }
@@ -6584,7 +6584,7 @@ struct TQPixmapInt
     int	    ref;
 };
 
-static TQMap<TQString, TQPixmapInt> *pixmap_map = 0;
+static TQMap<TQString, TQPixmapInt> *pixmap_map = nullptr;
 
 TQTextImage::TQTextImage( TQTextDocument *p, const TQMap<TQString, TQString> &attr, const TQString& context,
 			TQMimeSourceFactory &factory )
@@ -6596,7 +6596,7 @@ TQTextImage::TQTextImage( TQTextDocument *p, const TQMap<TQString, TQString> &at
     if ( attr.contains("height") )
 	height = attr["height"].toInt();
 
-    reg = 0;
+    reg = nullptr;
     TQString imageName = attr["src"];
 
     if (!imageName)
@@ -6684,7 +6684,7 @@ TQTextImage::~TQTextImage()
 	    pixmap_map->remove( imgId );
 	    if ( pixmap_map->isEmpty() ) {
 		delete pixmap_map;
-		pixmap_map = 0;
+		pixmap_map = nullptr;
 	    }
 	}
     }
@@ -6716,7 +6716,7 @@ void TQTextImage::adjustToPainter( TQPainter* p )
 #if !defined(TQ_WS_X11)
 #include <tqbitmap.h>
 #include <tqcleanuphandler.h>
-static TQPixmap *qrt_selection = 0;
+static TQPixmap *qrt_selection = nullptr;
 static TQSingleCleanupHandler<TQPixmap> qrt_cleanup_pixmap;
 static void qrt_createSelectionPixmap( const TQColorGroup &cg )
 {
@@ -7238,11 +7238,11 @@ static const Entity entitylist [] = {
 
 
 
-static TQMap<TQString, TQChar> *html_map = 0;
+static TQMap<TQString, TQChar> *html_map = nullptr;
 static void tqt_cleanup_html_map()
 {
     delete html_map;
-    html_map = 0;
+    html_map = nullptr;
 }
 
 static TQMap<TQString, TQChar> *htmlMap()
@@ -8118,7 +8118,7 @@ TQTextTableCell::TQTextTableCell( TQTextTable* table,
     if ( attr.contains("rowspan") )
 	rowspan_ = attr["rowspan"].toInt();
 
-    background = 0;
+    background = nullptr;
     if ( attr.contains("bgcolor") ) {
 	background = new TQBrush(TQColor( attr["bgcolor"] ));
     }
@@ -8148,9 +8148,9 @@ TQTextTableCell::TQTextTableCell( TQTextTable* table,
 TQTextTableCell::~TQTextTableCell()
 {
     delete background;
-    background = 0;
+    background = nullptr;
     delete richtext;
-    richtext = 0;
+    richtext = nullptr;
 }
 
 TQSize TQTextTableCell::sizeHint() const
@@ -8267,9 +8267,9 @@ void TQTextTableCell::draw( TQPainter* p, int x, int y, int cx, int cy, int cw, 
     if ( cx >= 0 && cy >= 0 )
 	richtext->draw( p, cx - ( x + horizontalAlignmentOffset() + geom.x() ),
 			cy - ( y + geom.y() + verticalAlignmentOffset() ),
-			cw, ch, g, false, false, 0 );
+			cw, ch, g, false, false, nullptr );
     else
-	richtext->draw( p, -1, -1, -1, -1, g, false, false, 0 );
+	richtext->draw( p, -1, -1, -1, -1, g, false, false, nullptr );
 
     p->restore();
 }

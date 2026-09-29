@@ -242,7 +242,7 @@ public:
 
     // TQFontEngine cache
     struct Engine {
-	Engine() : data( 0 ), timestamp( 0 ), hits( 0 ) { }
+	Engine() : data( nullptr ), timestamp( 0 ), hits( 0 ) { }
 	Engine( TQFontEngine *d ) : data( d ), timestamp( 0 ), hits( 0 ) { }
 
 	TQFontEngine *data;

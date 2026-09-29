@@ -223,7 +223,7 @@ int TQEucKrCodec::heuristicNameMatch(const char* hint) const
   const char *p;
   if (ko) {
     p = strchr(hint, '.');
-    if (p == 0) {
+    if (!p) {
       return score;
     }
     p++;

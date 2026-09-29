@@ -23,7 +23,7 @@ class ShowNextPiece : public TQFrame
     TQ_OBJECT
     friend class TQTetrix;
 public:
-    ShowNextPiece( TQWidget *parent=0, const char *name=0  );
+    ShowNextPiece( TQWidget *parent=nullptr, const char *name=nullptr  );
 public slots:
     void drawNextSquare( int x, int y,TQColor *color );
 signals:
@@ -41,7 +41,7 @@ class TQTetrix : public TQWidget
 {
     TQ_OBJECT
 public:
-    TQTetrix( TQWidget *parent=0, const char *name=0 );
+    TQTetrix( TQWidget *parent=nullptr, const char *name=nullptr );
     void startGame() { board->startGame(); }
 
 public slots:

@@ -134,7 +134,7 @@ int TQGVector::compareItems( Item d1, Item d2 )
 
 TQDataStream &TQGVector::read( TQDataStream &s, Item &d )
 {						// read item from stream
-    d = 0;
+    d = nullptr;
     return s;
 }
 
@@ -159,7 +159,7 @@ TQDataStream &TQGVector::write( TQDataStream &s, Item ) const
 
 TQGVector::TQGVector()				// create empty vector
 {
-    vec = 0;
+    vec = nullptr;
     len = numItems = 0;
 }
 
@@ -168,7 +168,7 @@ TQGVector::TQGVector( uint size )			// create vectors with nullptrs
     len = size;
     numItems = 0;
     if ( len == 0 ) {				// zero length
-	vec = 0;
+	vec = nullptr;
 	return;
     }
     vec = NEW(Item,len);
@@ -182,7 +182,7 @@ TQGVector::TQGVector( const TQGVector &a )		// make copy of other vector
     len = a.len;
     numItems = a.numItems;
     if ( len == 0 ) {
-	vec = 0;
+	vec = nullptr;
 	return;
     }
     vec = NEW( Item, len );
@@ -192,7 +192,7 @@ TQGVector::TQGVector( const TQGVector &a )		// make copy of other vector
 	    vec[i] = newItem( a.vec[i] );
 	    TQ_CHECK_PTR( vec[i] );
 	} else {
-	    vec[i] = 0;
+	    vec[i] = nullptr;
 	}
     }
 }
@@ -211,7 +211,7 @@ TQGVector& TQGVector::operator=( const TQGVector &v )
     len = v.len;
     numItems = v.numItems;
     if ( len == 0 ) {
-	vec = 0;
+	vec = nullptr;
 	return *this;
     }
     vec = NEW( Item, len );
@@ -221,7 +221,7 @@ TQGVector& TQGVector::operator=( const TQGVector &v )
 	    vec[i] = newItem( v.vec[i] );
 	    TQ_CHECK_PTR( vec[i] );
 	} else {
-	    vec[i] = 0;
+	    vec[i] = nullptr;
 	}
     }
     return *this;
@@ -244,9 +244,9 @@ bool TQGVector::insert( uint index, Item d )	// insert item at index
 	vec[index] = newItem( d );
 	TQ_CHECK_PTR( vec[index] );
 	numItems++;
-	return vec[index] != 0;
+	return vec[index];
     } else {
-	vec[index] = 0;				// reset item
+	vec[index] = nullptr;				// reset item
     }
     return true;
 }
@@ -261,7 +261,7 @@ bool TQGVector::remove( uint index )		// remove item at index
 #endif
     if ( vec[index] ) {				// valid item
 	deleteItem( vec[index] );		// delete it
-	vec[index] = 0;				// reset pointer
+	vec[index] = nullptr;				// reset pointer
 	numItems--;
     }
     return true;
@@ -272,13 +272,13 @@ TQPtrCollection::Item TQGVector::take( uint index )		// take out item
 #if defined(QT_CHECK_RANGE)
     if ( index >= len ) {			// range error
 	tqWarning( "TQGVector::take: Index %d out of range", index );
-	return 0;
+	return nullptr;
     }
 #endif
     Item d = vec[index];				// don't delete item
     if ( d )
 	numItems--;
-    vec[index] = 0;
+    vec[index] = nullptr;
     return d;
 }
 
@@ -290,7 +290,7 @@ void TQGVector::clear()				// clear vector
 		deleteItem( vec[i] );
 	}
 	DELETE(vec);
-	vec = 0;
+	vec = nullptr;
 	len = numItems = 0;
     }
 }
@@ -312,7 +312,7 @@ bool TQGVector::resize( uint newsize )		// resize array
 	}
 	if ( newsize == 0 ) {			// vector becomes empty
 	    DELETE(vec);
-	    vec = 0;
+	    vec = nullptr;
 	    len = numItems = 0;
 	    return true;
 	}
@@ -359,7 +359,7 @@ bool TQGVector::fill( Item d, int flen )		// resize and fill vector
 }
 
 
-static TQGVector *sort_vec=0;			// current sort vector
+static TQGVector *sort_vec=nullptr;			// current sort vector
 
 
 #if defined(Q_C_CALLBACKS)
@@ -388,9 +388,9 @@ void TQGVector::sort()				// sort vector
     Item *end	= &vec[len-1];
     Item tmp;
     for (;;) {				// put all zero elements behind
-	while ( start < end && *start != 0 )
+	while ( start < end && *start )
 	    start++;
-	while ( end > start && *end == 0 )
+	while ( end > start && !*end )
 	    end--;
 	if ( start < end ) {
 	    tmp = *start;
@@ -408,7 +408,7 @@ void TQGVector::sort()				// sort vector
 
     sort_vec = (TQGVector*)this;
     qsort( vec, count(), sizeof(Item), cmp_vec );
-    sort_vec = 0;
+    sort_vec = nullptr;
 }
 
 int TQGVector::bsearch( Item d ) const		// binary search; when sorted
@@ -428,7 +428,7 @@ int TQGVector::bsearch( Item d ) const		// binary search; when sorted
     while ( n1 <= n2 ) {
 	int  res;
 	mid = (n1 + n2)/2;
-	if ( vec[mid] == 0 )			// null item greater
+	if ( !vec[mid] )			// null item greater
 	    res = -1;
 	else
 	    res = ((TQGVector*)this)->compareItems( d, vec[mid] );
@@ -473,7 +473,7 @@ int TQGVector::find( Item d, uint index ) const	// find equal item in vector
     }
 #endif
     for ( uint i=index; i<len; i++ ) {
-	if ( vec[i] == 0 && d == 0 )		// found null item
+	if ( !vec[i] && !d )		// found null item
 	    return i;
 	if ( vec[i] && ((TQGVector*)this)->compareItems( vec[i], d ) == 0 )
 	    return i;
@@ -495,7 +495,7 @@ uint TQGVector::contains( Item d ) const		// get number of equal matches
 {
     uint count = 0;
     for ( uint i=0; i<len; i++ ) {
-	if ( vec[i] == 0 && d == 0 )		// count null items
+	if ( !vec[i] && !d )		// count null items
 	    count++;
 	if ( vec[i] && ((TQGVector*)this)->compareItems( vec[i], d ) == 0 )
 	    count++;

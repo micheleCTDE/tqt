@@ -71,7 +71,7 @@ template <class T>
 class TQGuardedPtr
 {
 public:
-    TQGuardedPtr() : priv( new TQGuardedPtrPrivate( 0 ) ) {}
+    TQGuardedPtr() : priv( new TQGuardedPtrPrivate( nullptr ) ) {}
 
     TQGuardedPtr( T* o) {
 	priv = new TQGuardedPtrPrivate( (TQObject*)o );
@@ -113,11 +113,11 @@ public:
 
     bool isNull() const { return !priv || !priv->object(); }
 
-    T* operator->() const { return (T*)(priv?priv->object():0); }
+    T* operator->() const { return (T*)(priv?priv->object():nullptr); }
 
-    T& operator*() const { return *((T*)(priv?priv->object():0)); }
+    T& operator*() const { return *((T*)(priv?priv->object():nullptr)); }
 
-    operator T*() const { return (T*)(priv?priv->object():0); }
+    operator T*() const { return (T*)(priv?priv->object():nullptr); }
 
 private:
 

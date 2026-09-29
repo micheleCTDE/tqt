@@ -602,7 +602,7 @@ TQStyle::TQStyle()
 TQStyle::~TQStyle()
 {
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 /*
@@ -2476,13 +2476,13 @@ bool TQStyle::widgetActionRequest( const TQStyleControlElementData &ceData, Cont
 				TQWidgetList *list = TQApplication::topLevelWidgets();
 				TQWidgetListIt it( *list );
 				TQWidget * widget;
-				while ((widget=it.current()) != 0) {
+				while ((widget=it.current())) {
 					++it;
 
 					TQObjectList *l = widget->queryList("TQWidget");
 					TQObjectListIt it2( *l );
 					TQWidget *w;
-					while ( (w = (TQWidget*)it2.current()) != 0 ) {
+					while ( (w = (TQWidget*)it2.current()) ) {
 						++it2;
 						if (w->isTopLevel() || !w->isVisible() || w->style().styleHint(SH_UnderlineAccelerator, TQStyleControlElementData(), CEF_None, w)) {
 							l->removeRef(w);
@@ -2491,7 +2491,7 @@ bool TQStyle::widgetActionRequest( const TQStyleControlElementData &ceData, Cont
 
 					// Repaint all relevant widgets
 					it2.toFirst();
-					while ( (w = (TQWidget*)it2.current()) != 0 ) {
+					while ( (w = (TQWidget*)it2.current()) ) {
 						++it2;
 						w->repaint(false);
 					}
@@ -2637,7 +2637,7 @@ void TQStyle::drawPrimitive( PrimitiveElement pe,
 				  SFlags flags,
 				  const TQStyleOption& opt ) const
 {
-	const TQWidget* widget = 0;
+	const TQWidget* widget = nullptr;
 
 	// Determine if the request needs widget information and set widget appropriately
 	// FIXME
@@ -2832,7 +2832,7 @@ TQSize TQStyle::scrollBarExtent() const
 
 TQStyleControlElementData::TQStyleControlElementData() {
 	isNull = true;
-	activePainter = 0;
+	activePainter = nullptr;
 	tickMarkSetting = 0;
 	comboBoxLineEditFlags = 0;
 	frameStyle = 0;

@@ -160,7 +160,7 @@ template <class T>
 T* qAutoDeleterData( TQAutoDeleter<T>* ad )
 {
     if ( !ad )
-	return 0;
+	return nullptr;
     return ad->data();
 }
 
@@ -205,7 +205,7 @@ inline TQByteArray TQMembuf::readAll()
 { TQByteArray ba(_size); consumeBytes(_size,ba.data()); return ba; }
 
 inline bool TQMembuf::canReadLine() const
-{ return ((TQMembuf*)this)->scanNewline( 0 ); }
+{ return ((TQMembuf*)this)->scanNewline( nullptr ); }
 
 inline TQIODevice::Offset TQMembuf::size() const
 { return _size; }

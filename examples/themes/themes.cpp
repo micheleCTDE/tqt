@@ -54,7 +54,7 @@ Themes::Themes( TQWidget *parent, const char *name, WFlags f )
     menuBar()->insertItem( "&Style" , style );
 
     style->setCheckable( true );
-    TQActionGroup *ag = new TQActionGroup( this, 0 );
+    TQActionGroup *ag = new TQActionGroup( this, nullptr );
     ag->setExclusive( true );
     TQSignalMapper *styleMapper = new TQSignalMapper( this );
     connect( styleMapper, TQ_SIGNAL( mapped( const TQString& ) ), this, TQ_SLOT( makeStyle( const TQString& ) ) );
@@ -80,7 +80,7 @@ Themes::Themes( TQWidget *parent, const char *name, WFlags f )
 	    stylesDict.insert(styleAccel.left(1), (const int *)1);
 	    styleAccel = "&"+styleAccel;
 	}
-	TQAction *a = new TQAction( styleStr, TQIconSet(), styleAccel, 0, ag, 0, ag->isExclusive() );
+	TQAction *a = new TQAction( styleStr, TQIconSet(), styleAccel, 0, ag, nullptr, ag->isExclusive() );
 	connect( a, TQ_SIGNAL( activated() ), styleMapper, TQ_SLOT(map()) );
 	styleMapper->setMapping( a, a->text() );
     }

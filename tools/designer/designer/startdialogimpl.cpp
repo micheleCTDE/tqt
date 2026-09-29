@@ -33,7 +33,7 @@ void FileDialog::accept()
 
 
 StartDialog::StartDialog( TQWidget *parent, const TQString &templatePath )
-    : StartDialogBase( parent, 0 )
+    : StartDialogBase( parent, nullptr )
 {
     newForm = new NewForm( templateView, templatePath );
     recentFiles.clear();
@@ -149,7 +149,7 @@ void StartDialog::initFileOpen()
     TQObjectList *l = fd->queryList( "TQPushButton" );
     TQObjectListIt it( *l );
     TQObject *obj;
-    while ( (obj = it.current()) != 0 ) {
+    while ( (obj = it.current()) ) {
         ++it;
 	((TQPushButton*)obj)->hide();
     }

@@ -96,7 +96,7 @@
     Constructs an empty TQObjectCleanupHandler.
 */
 TQObjectCleanupHandler::TQObjectCleanupHandler()
-: TQObject(), cleanupObjects( 0 )
+: TQObject(), cleanupObjects( nullptr )
 {
 }
 
@@ -116,7 +116,7 @@ TQObjectCleanupHandler::~TQObjectCleanupHandler()
 TQObject* TQObjectCleanupHandler::add( TQObject* object )
 {
     if ( !object )
-	return 0;
+	return nullptr;
 
     if ( !cleanupObjects ) {
 	cleanupObjects = new TQObjectList;
@@ -157,7 +157,7 @@ bool TQObjectCleanupHandler::isEmpty() const
 void TQObjectCleanupHandler::clear()
 {
     delete cleanupObjects;
-    cleanupObjects = 0;
+    cleanupObjects = nullptr;
 }
 
 void TQObjectCleanupHandler::objectDestroyed( TQObject*object )

@@ -48,7 +48,7 @@ public:
 		      const TQColorGroup &cg,
 		      SFlags how = Style_Default,
 		      const TQStyleOption& = TQStyleOption::Default,
-		      const TQWidget *widget = 0 ) const;
+		      const TQWidget *widget = nullptr ) const;
 
     void drawControlMask( ControlElement element,
 			  TQPainter *p,
@@ -56,7 +56,7 @@ public:
 			  ControlElementFlags elementFlags,
 			  const TQRect &r,
 			  const TQStyleOption& = TQStyleOption::Default,
-			  const TQWidget *widget = 0 ) const;
+			  const TQWidget *widget = nullptr ) const;
 
     void drawComplexControl( ComplexControl cc,
 			     TQPainter *p,
@@ -68,7 +68,7 @@ public:
 			     SCFlags sub = SC_All,
 			     SCFlags subActive = SC_None,
 			     const TQStyleOption& = TQStyleOption::Default,
-			     const TQWidget *widget = 0 ) const;
+			     const TQWidget *widget = nullptr ) const;
 
     void drawComplexControlMask( ComplexControl control,
 				 TQPainter *p,
@@ -76,14 +76,14 @@ public:
 				 const ControlElementFlags elementFlags,
 				 const TQRect &r,
 				 const TQStyleOption& = TQStyleOption::Default,
-				 const TQWidget *widget = 0 ) const;
+				 const TQWidget *widget = nullptr ) const;
 
     TQRect querySubControlMetrics( ComplexControl control,
 				  const TQStyleControlElementData &ceData,
 				  ControlElementFlags elementFlags,
 				  SubControl sc,
 				  const TQStyleOption& = TQStyleOption::Default,
-				  const TQWidget *widget = 0 ) const;
+				  const TQWidget *widget = nullptr ) const;
 
     TQRect subRect( SubRect r, const TQStyleControlElementData &ceData, const ControlElementFlags elementFlags, const TQWidget *widget ) const;
 

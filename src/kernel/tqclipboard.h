@@ -54,7 +54,7 @@ class TQ_EXPORT TQClipboard : public TQObject
 {
     TQ_OBJECT
 private:
-    TQClipboard( TQObject *parent=0, const char *name=0 );
+    TQClipboard( TQObject *parent=nullptr, const char *name=nullptr );
     ~TQClipboard();
 
 public:

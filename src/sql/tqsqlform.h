@@ -65,7 +65,7 @@ class TQM_EXPORT_SQL TQSqlForm : public TQObject
 {
     TQ_OBJECT
 public:
-    TQSqlForm( TQObject * parent = 0, const char * name = 0 );
+    TQSqlForm( TQObject * parent = nullptr, const char * name = nullptr );
     ~TQSqlForm();
 
     virtual void insert( TQWidget * widget, const TQString& field );

@@ -838,8 +838,8 @@ void TQUic::createFormImpl( const TQDomElement &e )
 
     // find out what images are required
     TQStringList requiredImages;
-    static const char *imgTags[] = { "pixmap", "iconset", 0 };
-    for ( i = 0; imgTags[i] != 0; i++ ) {
+    static const char *imgTags[] = { "pixmap", "iconset", nullptr };
+    for ( i = 0; imgTags[i]; i++ ) {
 	nl = e.parentNode().toElement().elementsByTagName( imgTags[i] );
 	for ( int j = 0; j < (int) nl.length(); j++ ) {
 	    TQDomNode nn = nl.item(j);

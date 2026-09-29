@@ -6,7 +6,7 @@ class Vcr : public TQWidget
 {
     TQ_OBJECT
 public:
-    Vcr( TQWidget *parent = 0, const char *name = 0 );
+    Vcr( TQWidget *parent = nullptr, const char *name = nullptr );
     ~Vcr() {}
 signals:
     void rewind();

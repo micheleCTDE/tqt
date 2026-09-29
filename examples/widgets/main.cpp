@@ -15,7 +15,7 @@ class MyWidgetView : public WidgetView
 {
     int s;
 public:
-    MyWidgetView( TQWidget *parent=0, const char *name=0 )
+    MyWidgetView( TQWidget *parent=nullptr, const char *name=nullptr )
 	:WidgetView(parent, name), s(0)
     {
 	setToolBarsMovable( true );

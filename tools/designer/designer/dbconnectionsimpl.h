@@ -44,8 +44,8 @@ class DatabaseConnectionsEditor : public DatabaseConnectionBase
     TQ_OBJECT
 
 public:
-    DatabaseConnectionsEditor( Project *pro, TQWidget* parent = 0,
-			       const char* name = 0, bool modal = false, WFlags fl = 0 );
+    DatabaseConnectionsEditor( Project *pro, TQWidget* parent = nullptr,
+			       const char* name = nullptr, bool modal = false, WFlags fl = 0 );
     ~DatabaseConnectionsEditor();
 
 protected slots:

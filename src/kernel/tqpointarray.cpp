@@ -1058,7 +1058,7 @@ struct TQShortPoint {			// Binary compatible with XPoint
 };
 
 uint TQPointArray::splen = 0;
-void* TQPointArray::sp = 0;		// Really a TQShortPoint*
+void* TQPointArray::sp = nullptr;		// Really a TQShortPoint*
 
 /*!
   \internal
@@ -1073,7 +1073,7 @@ void* TQPointArray::shortPoints( int index, int nPoints ) const
 {
 
     if ( isNull() || !nPoints )
-	return 0;
+	return nullptr;
     TQPoint* p = data();
     p += index;
     uint i = nPoints < 0 ? size() : nPoints;
@@ -1104,6 +1104,6 @@ void TQPointArray::cleanBuffers()
 {
     if ( sp )
 	delete[] ((TQShortPoint*)sp);
-    sp = 0;
+    sp = nullptr;
     splen = 0;
 }

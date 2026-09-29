@@ -21,7 +21,7 @@ class MyOrientation : public TQFrame
 {
     TQ_OBJECT
 public:
-    MyOrientation( TQWidget *parent = 0, const char *name = 0 );
+    MyOrientation( TQWidget *parent = nullptr, const char *name = nullptr );
     virtual ~MyOrientation();
 
 public slots:
@@ -33,7 +33,7 @@ class StatsCanvas : public Canvas
 {
     TQ_OBJECT
 public:
-    StatsCanvas( TQWidget *parent = 0, const char* name = 0 );
+    StatsCanvas( TQWidget *parent = nullptr, const char* name = nullptr );
     ~StatsCanvas();
 signals:
     void signalNewPressure( int );

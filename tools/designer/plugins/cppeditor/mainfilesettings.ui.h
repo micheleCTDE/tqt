@@ -14,7 +14,7 @@ void CppMainFile::init()
 
 void CppMainFile::setup( TQUnknownInterface *appIface )
 {
-    DesignerInterface *dIface = 0;
+    DesignerInterface *dIface = nullptr;
     appIface->queryInterface( IID_Designer, (TQUnknownInterface**)&dIface );
     if ( !dIface )
 	return;

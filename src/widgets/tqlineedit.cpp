@@ -92,7 +92,7 @@ struct TQLineEditPrivate : public TQt
 	  direction(TQChar::DirON), dragEnabled(1), alignment(0),
 	  echoMode(0), textDirty(0), selDirty(0), validInput(1),
 	  ascent(0), maxLength(32767), menuId(0),
-	  hscroll(0), validator(0), maskData(0),
+	  hscroll(0), validator(nullptr), maskData(nullptr),
 	  undoState(0), selstart(0), selend(0),
 	  imstart(0), imend(0), imselstart(0), imselend(0)
 #ifndef TQT_NO_DRAGANDDROP
@@ -1221,7 +1221,7 @@ void TQLineEdit::deselect()
 
 void TQLineEdit::clearValidator()
 {
-    setValidator( 0 );
+    setValidator( nullptr );
 }
 
 /*!
@@ -1357,7 +1357,7 @@ void TQLineEditPrivate::copy( bool clipboard ) const
 {
     TQString t = q->selectedText();
     if ( !t.isEmpty() && echoMode == TQLineEdit::Normal ) {
-	q->disconnect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()), q, 0);
+	q->disconnect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()), q, nullptr);
 	TQApplication::clipboard()->setText( t, clipboard ? TQClipboard::Clipboard : TQClipboard::Selection );
 	q->connect( TQApplication::clipboard(), TQ_SIGNAL(selectionChanged()),
 		 q, TQ_SLOT(clipboardChanged()) );
@@ -2637,7 +2637,7 @@ void TQLineEditPrivate::parseInputMask( const TQString &maskFields )
     if ( maskFields.isEmpty() || maskFields.section( ';', 0, 0 ).isEmpty() ) {
 	if ( maskData ) {
 	    delete [] maskData;
-	    maskData = 0;
+	    maskData = nullptr;
 	    maxLength = 32767;
 	    q->setText( TQString::null );
 	}

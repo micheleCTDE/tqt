@@ -306,7 +306,7 @@ public:		   \
 #ifndef Q_CREATE_INSTANCE
 #    define Q_CREATE_INSTANCE( IMPLEMENTATION )		\
 	IMPLEMENTATION *i = new IMPLEMENTATION;		\
-	TQUnknownInterface* iface = 0; 			\
+	TQUnknownInterface* iface = nullptr; 			\
 	i->queryInterface( IID_QUnknown, &iface );	\
 	return iface;
 #endif // Q_CREATE_INSTANCE

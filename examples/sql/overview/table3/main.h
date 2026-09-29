@@ -21,7 +21,7 @@ class StatusPicker : public TQComboBox
     TQ_OBJECT
     TQ_PROPERTY( int statusid READ statusId WRITE setStatusId )
     public:
-	StatusPicker( TQWidget *parent=0, const char *name=0 );
+	StatusPicker( TQWidget *parent=nullptr, const char *name=nullptr );
 	int statusId() const;
 	void setStatusId( int id );
     private:

@@ -83,7 +83,7 @@ public:
     TQSignalVec &operator=(const TQSignalVec &dict)
 	{ return (TQSignalVec&)TQPtrVector<TQConnectionList>::operator=(dict); }
     TQConnectionList* at( uint index ) const  {
-	return index >= size()? 0 : TQPtrVector<TQConnectionList>::at(index);
+	return index >= size()? nullptr : TQPtrVector<TQConnectionList>::at(index);
     }
     bool  insert( uint index, const TQConnectionList* d ) {
 	if (index >= size() )

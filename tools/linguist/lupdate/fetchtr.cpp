@@ -337,7 +337,7 @@ static int getToken()
 			} else {
 			    const char *p = strchr( tab, yyCh );
 			    if ( yyStringLen < sizeof(yyString) - 1 )
-				yyString[yyStringLen++] = ( p == 0 ) ?
+				yyString[yyStringLen++] = ( !p ) ?
 					(char) yyCh : backTab[p - tab];
 			    yyCh = getChar();
 			}
@@ -672,7 +672,7 @@ void fetchtr_cpp( const char *fileName, MetaTranslator *tor,
 		  const char *defaultContext, bool mustExist )
 {
     yyInFile = fopen( fileName, "r" );
-    if ( yyInFile == 0 ) {
+    if ( !yyInFile ) {
 	if ( mustExist )
 	    fprintf( stderr,
 		     "lupdate error: Cannot open C++ source file '%s': %s\n",
@@ -681,7 +681,7 @@ void fetchtr_cpp( const char *fileName, MetaTranslator *tor,
     }
 
     startTokenizer( fileName, getCharFromFile );
-    parse( tor, 0, defaultContext );
+    parse( tor, nullptr, defaultContext );
     fclose( yyInFile );
 }
 
@@ -698,7 +698,7 @@ void fetchtr_inlined_cpp( const char *fileName, const TQString& in,
 {
     yyInStr = in;
     startTokenizer( fileName, getCharFromString );
-    parse( tor, context, 0 );
+    parse( tor, context, nullptr );
     yyInStr = TQString::null;
 }
 
@@ -817,8 +817,8 @@ void fetchtr_ui( const char *fileName, MetaTranslator *tor,
 
     if ( !reader.parse(in) )
 	fprintf( stderr, "%s: Parse error in UI file\n", fileName );
-    reader.setContentHandler( 0 );
-    reader.setErrorHandler( 0 );
+    reader.setContentHandler( nullptr );
+    reader.setErrorHandler( nullptr );
     delete hand;
     f.close();
 }

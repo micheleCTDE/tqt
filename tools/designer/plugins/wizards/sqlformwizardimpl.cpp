@@ -354,7 +354,7 @@ void SqlFormWizard::accept()
     }
 
     TQPtrList<DesignerDatabase> databases = proIface->databaseConnections();
-    DesignerDatabase *database = 0;
+    DesignerDatabase *database = nullptr;
     for ( DesignerDatabase *d = databases.first(); d; d = databases.next() ) {
 	if ( d->name() == listBoxConnection->currentText() || ( ( d->name() == "(default)" || d->name().isEmpty() ) && listBoxConnection->currentText() == "(default)" ) ) {
 	    database = d;

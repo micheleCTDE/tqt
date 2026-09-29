@@ -934,7 +934,7 @@ TQString TQUic::createSpacerImpl( const TQDomElement &e, const TQString& /*paren
 static const char* const ColorRole[] = {
     "Foreground", "Button", "Light", "Midlight", "Dark", "Mid",
     "Text", "BrightText", "ButtonText", "Base", "Background", "Shadow",
-    "Highlight", "HighlightedText", "Link", "LinkVisited", 0
+    "Highlight", "HighlightedText", "Link", "LinkVisited", nullptr
 };
 
 

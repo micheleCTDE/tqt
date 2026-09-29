@@ -95,8 +95,8 @@ public:
     // ### TQt 4.0: remove Auto from public API
     enum ResizeMode { Stretch, KeepSize, FollowSizeHint, Auto };
 
-    TQSplitter( TQWidget* parent = 0, const char* name = 0 );
-    TQSplitter( Orientation, TQWidget* parent = 0, const char* name = 0 );
+    TQSplitter( TQWidget* parent = nullptr, const char* name = nullptr );
+    TQSplitter( Orientation, TQWidget* parent = nullptr, const char* name = nullptr );
     ~TQSplitter();
 
     virtual void setOrientation( Orientation );
@@ -195,7 +195,7 @@ class TQ_EXPORT TQSplitterHandle : public TQWidget
     TQ_OBJECT
 public:
     TQSplitterHandle( Orientation o,
-		     TQSplitter *parent, const char* name=0 );
+		     TQSplitter *parent, const char* name=nullptr );
     void setOrientation( Orientation o );
     Orientation orientation() const { return orient; }
 

@@ -19,7 +19,7 @@ class WhatsThis : public TQObject, public TQWhatsThis
 {
     TQ_OBJECT
 public:
-    WhatsThis( TQWidget *w, TQWidget *watch = 0 );
+    WhatsThis( TQWidget *w, TQWidget *watch = nullptr );
 
     bool clicked( const TQString &link );
     TQWidget *parentWidget() const;

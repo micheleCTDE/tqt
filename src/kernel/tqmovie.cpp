@@ -214,11 +214,11 @@ public:
 TQMoviePrivate::TQMoviePrivate()
 {
     dirty_cache = false;
-    buffer = 0;
-    pump = 0;
-    source = 0;
-    decoder = 0;
-    display_widget=0;
+    buffer = nullptr;
+    pump = nullptr;
+    source = nullptr;
+    decoder = nullptr;
+    display_widget=nullptr;
     buf_size = 0;
     init(false);
 }
@@ -229,14 +229,14 @@ TQMoviePrivate::TQMoviePrivate(TQDataSource* src, TQMovie* movie, int bufsize) :
     buf_size(bufsize)
 {
     frametimer = new TQTimer(this);
-    pump = src ? new TQDataPump(src, this) : 0;
+    pump = src ? new TQDataPump(src, this) : nullptr;
     TQObject::connect(frametimer, TQ_SIGNAL(timeout()), this, TQ_SLOT(refresh()));
     dirty_cache = false;
     source = src;
-    buffer = 0;
-    decoder = 0;
+    buffer = nullptr;
+    decoder = nullptr;
     speed = 100;
-    display_widget=0;
+    display_widget=nullptr;
     init(true);
 }
 
@@ -270,12 +270,12 @@ void TQMoviePrivate::init(bool fully)
     buf_usage = buf_r = buf_w = 0;
     if ( buffer )				// Avoid purify complaint
 	delete [] buffer;
-    buffer = fully ? new uchar[buf_size] : 0;
+    buffer = fully ? new uchar[buf_size] : nullptr;
     if ( buffer )
 	memset( buffer, 0, buf_size );
 
     delete decoder;
-    decoder = fully ? new TQImageDecoder(this) : 0;
+    decoder = fully ? new TQImageDecoder(this) : nullptr;
 
 #ifdef AVOID_OPEN_FDS
     if ( source && !source->isOpen() )
@@ -557,10 +557,10 @@ void TQMoviePrivate::eof()
 	movie_ended = false;
     } else {
 	delete decoder;
-	decoder = 0;
+	decoder = nullptr;
 	if ( buffer )				// Avoid purify complaint
 	    delete [] buffer;
-	buffer = 0;
+	buffer = nullptr;
 	emit dataStatus(TQMovie::EndOfMovie);
 #ifdef AVOID_OPEN_FDS
 	if ( source )
@@ -629,7 +629,7 @@ TQMovie::TQMovie()
 */
 TQMovie::TQMovie(int bufsize)
 {
-    d = new TQMoviePrivate(0, this, bufsize);
+    d = new TQMoviePrivate(nullptr, this, bufsize);
 }
 
 /*!

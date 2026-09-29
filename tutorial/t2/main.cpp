@@ -13,7 +13,7 @@ int main( int argc, char **argv )
 {
     TQApplication a( argc, argv );
 
-    TQPushButton quit( "Quit", 0 );
+    TQPushButton quit( "Quit", nullptr );
     quit.resize( 75, 30 );
     quit.setFont( TQFont( "Times", 18, TQFont::Bold ) );
 

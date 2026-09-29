@@ -129,7 +129,7 @@ TQTextCodecPluginPrivate::~TQTextCodecPluginPrivate()
 
 TQRESULT TQTextCodecPluginPrivate::queryInterface( const TQUuid &iid, TQUnknownInterface **iface )
 {
-    *iface = 0;
+    *iface = nullptr;
 
     if ( iid == IID_QUnknown )
 	*iface = this;

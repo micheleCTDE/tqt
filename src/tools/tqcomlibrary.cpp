@@ -60,7 +60,7 @@
 
 
 TQComLibrary::TQComLibrary( const TQString &filename )
-    : TQLibrary( filename ), entry( 0 ), libiface( 0 ), tqt_version( 0 )
+    : TQLibrary( filename ), entry( nullptr ), libiface( nullptr ), tqt_version( 0 )
 {
 }
 
@@ -77,7 +77,7 @@ TQComLibrary::~TQComLibrary()
 bool TQComLibrary::unload()
 {
     int refs = entry ? entry->release() : 0;
-    entry = 0;
+    entry = nullptr;
     if (refs || !libiface)
 	return false;
 
@@ -85,7 +85,7 @@ bool TQComLibrary::unload()
     if ( !libiface->canUnload() )
 	return false;
     libiface->release();
-    libiface = 0;
+    libiface = nullptr;
 
     return TQLibrary::unload();
 }
@@ -135,7 +135,7 @@ struct qt_token_info
     qt_token_info( const char *f, const ulong fc )
 	: fields( f ), field_count( fc ), results( fc ), lengths( fc )
     {
-	results.fill( 0 );
+	results.fill( nullptr );
 	lengths.fill( 0 );
     }
 
@@ -332,11 +332,11 @@ static bool qt_unix_query( const TQString &library, uint *version, uint *flags,
     }
 
     TQByteArray data;
-    char *filedata = 0;
+    char *filedata = nullptr;
     ulong fdlen = 0;
 
 #ifdef USE_MMAP
-    char *mapaddr = 0;
+    char *mapaddr = nullptr;
     size_t maplen = file.size();
     mapaddr = (char *) mmap( mapaddr, maplen, PROT_READ, MAP_PRIVATE, file.handle(), 0 );
     if ( mapaddr != MAP_FAILED ) {
@@ -378,7 +378,7 @@ static bool qt_unix_query( const TQString &library, uint *version, uint *flags,
 #endif // Q_OS_UNIX
 
 
-static TQSettings *cache = 0;
+static TQSettings *cache = nullptr;
 static TQSingleCleanupHandler<TQSettings> cleanup_cache;
 
 void TQComLibrary::createInstanceInternal()
@@ -400,7 +400,7 @@ void TQComLibrary::createInstanceInternal()
 
 #ifdef TQT_THREAD_SUPPORT
     TQMutexLocker locker( tqt_global_mutexpool ?
-			 tqt_global_mutexpool->get( &cache ) : 0 );
+			 tqt_global_mutexpool->get( &cache ) : nullptr );
 #endif // TQT_THREAD_SUPPORT
 
     if ( ! cache ) {
@@ -413,8 +413,8 @@ void TQComLibrary::createInstanceInternal()
     if ( reg.count() == 4 ) {
 	// check timestamp
 	if ( lastModified == reg[3] ) {
-	    tqt_version = reg[0].toUInt(0, 16);
-	    flags = reg[1].toUInt(0, 16);
+	    tqt_version = reg[0].toUInt(nullptr, 16);
+	    flags = reg[1].toUInt(nullptr, 16);
 	    key = reg[2].latin1();
 
 	    query_done = true;
@@ -465,7 +465,7 @@ void TQComLibrary::createInstanceInternal()
 	cache->writeEntry( regkey, queried );
 	// delete the cache, which forces the settings to be written
 	delete cache;
-	cache = 0;
+	cache = nullptr;
     }
 
     if ( ! query_done ) {
@@ -481,7 +481,7 @@ void TQComLibrary::createInstanceInternal()
 	unload();
 	return;
     } else if ( !isLoaded() ) {
-	Q_ASSERT( entry == 0 );
+	Q_ASSERT( !entry );
 	if ( !load() )
 	    return;
     }
@@ -493,13 +493,13 @@ void TQComLibrary::createInstanceInternal()
     if ( !ucmInstanceProc )
 	tqWarning( "%s: Not a UCOM library.", (const char*) TQFile::encodeName(library()) );
 #endif
-    entry = ucmInstanceProc ? ucmInstanceProc() : 0;
+    entry = ucmInstanceProc ? ucmInstanceProc() : nullptr;
 
     if ( entry ) {
 	if ( entry->queryInterface( IID_QLibrary, (TQUnknownInterface**)&libiface ) == TQS_OK ) {
 	    if ( libiface && !libiface->init() ) {
 		libiface->release();
-		libiface = 0;
+		libiface = nullptr;
 		unload();
 		return;
 	    }

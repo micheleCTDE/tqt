@@ -103,12 +103,12 @@
 */
 
 
-static TQPtrList<TQComLibrary> *libraries = 0;
+static TQPtrList<TQComLibrary> *libraries = nullptr;
 
 static void cleanup()
 {
     delete libraries;
-    libraries = 0;
+    libraries = nullptr;
 }
 
 static TQPtrList<TQComLibrary> *liblist()
@@ -170,7 +170,7 @@ TQRESULT TQComponentFactory::createInstance( const TQString &cid, const TQUuid &
     TQComLibrary *library = new TQComLibrary( file );
     library->setAutoUnload( false );
 
-    TQComponentFactoryInterface *cfIface =0;
+    TQComponentFactoryInterface *cfIface =nullptr;
     library->queryInterface( IID_QComponentFactory, (TQUnknownInterface**)&cfIface );
 
     if ( cfIface ) {
@@ -179,7 +179,7 @@ TQRESULT TQComponentFactory::createInstance( const TQString &cid, const TQUuid &
     } else {
 	res = library->queryInterface( iid, iface );
     }
-    TQLibraryInterface *libiface = 0;
+    TQLibraryInterface *libiface = nullptr;
     if ( library->queryInterface( IID_QLibrary, (TQUnknownInterface**)&libiface ) != TQS_OK || !tqApp ) {
 	delete library; // only deletes the object, thanks to TQLibrary::Manual
     } else {
@@ -203,7 +203,7 @@ TQRESULT TQComponentFactory::registerServer( const TQString &filename )
 {
     TQComLibrary lib( filename );
     lib.load();
-    TQComponentRegistrationInterface *iface = 0;
+    TQComponentRegistrationInterface *iface = nullptr;
     TQRESULT res = lib.queryInterface( IID_QComponentRegistration, (TQUnknownInterface**)&iface );
     if ( res != TQS_OK )
 	return res;
@@ -226,7 +226,7 @@ TQRESULT TQComponentFactory::unregisterServer( const TQString &filename )
 {
     TQComLibrary lib( filename );
     lib.load();
-    TQComponentRegistrationInterface *iface = 0;
+    TQComponentRegistrationInterface *iface = nullptr;
     TQRESULT res = lib.queryInterface( IID_QComponentRegistration, (TQUnknownInterface**)&iface );
     if ( res != TQS_OK )
 	return res;

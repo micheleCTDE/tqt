@@ -15,7 +15,7 @@
 class LCDRange : public TQVBox
 {
 public:
-    LCDRange( TQWidget *parent=0, const char *name=0 );
+    LCDRange( TQWidget *parent=nullptr, const char *name=nullptr );
 };
 
 LCDRange::LCDRange( TQWidget *parent, const char *name )
@@ -31,7 +31,7 @@ LCDRange::LCDRange( TQWidget *parent, const char *name )
 class MyWidget : public TQVBox
 {
 public:
-    MyWidget( TQWidget *parent=0, const char *name=0 );
+    MyWidget( TQWidget *parent=nullptr, const char *name=nullptr );
 };
 
 

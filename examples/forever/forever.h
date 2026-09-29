@@ -24,7 +24,7 @@ class Forever : public TQWidget
 {
     TQ_OBJECT
 public:
-    Forever( TQWidget *parent=0, const char *name=0 );
+    Forever( TQWidget *parent=nullptr, const char *name=nullptr );
 protected:
     void	paintEvent( TQPaintEvent * );
     void	timerEvent( TQTimerEvent * );

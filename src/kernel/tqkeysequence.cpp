@@ -180,7 +180,7 @@ static struct {
     { TQt::Key_Escape,      TQT_TRANSLATE_NOOP( "TQAccel", "Escape" ) },
     { TQt::Key_SysReq,      TQT_TRANSLATE_NOOP( "TQAccel", "System Request" ) },
 
-    { 0, 0 }
+    { 0, nullptr }
 };
 
 

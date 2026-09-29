@@ -21,7 +21,7 @@ class FigureEditor : public TQCanvasView {
     TQ_OBJECT
 
 public:
-    FigureEditor(TQCanvas&, TQWidget* parent=0, const char* name=0, WFlags f=0);
+    FigureEditor(TQCanvas&, TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0);
     void clear();
 
 protected:
@@ -40,7 +40,7 @@ class Main : public TQMainWindow {
     TQ_OBJECT
 
 public:
-    Main(TQCanvas&, TQWidget* parent=0, const char* name=0, WFlags f=0);
+    Main(TQCanvas&, TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0);
     ~Main();
 
 public slots:

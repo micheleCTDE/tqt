@@ -76,9 +76,9 @@ private:
 
 public:
 #ifdef QT_WORKSPACE_WINDOWMODE
-    TQWorkspace( WindowMode mode, TQWidget* parent=0, const char* name=0 );
+    TQWorkspace( WindowMode mode, TQWidget* parent=nullptr, const char* name=nullptr );
 #endif
-    TQWorkspace( TQWidget* parent=0, const char* name=0 );
+    TQWorkspace( TQWidget* parent=nullptr, const char* name=nullptr );
 
     ~TQWorkspace();
 

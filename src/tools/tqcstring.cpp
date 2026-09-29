@@ -103,7 +103,7 @@ void *tqmemmove( void *dst, const void *src, uint len )
 char *tqstrdup( const char *src )
 {
     if ( !src )
-	return 0;
+	return nullptr;
     char *dst = new char[strlen(src)+1];
     TQ_CHECK_PTR( dst );
     return strcpy( dst, src );
@@ -136,7 +136,7 @@ char *tqstrdup( const char *src )
 char *tqstrncpy( char *dst, const char *src, uint len )
 {
     if ( !src || !dst )
-	return 0;
+	return nullptr;
     strncpy( dst, src, len );
     if ( len > 0 )
 	dst[len-1] = '\0';
@@ -721,7 +721,7 @@ TQCString::TQCString( const char *str )
 
 TQCString::TQCString( const char *str, uint maxsize )
 {
-    if ( str == 0 )
+    if ( !str )
 	return;
     uint len; // index of first '\0'
     for ( len = 0; len < maxsize - 1; len++ ) {
@@ -949,7 +949,7 @@ int TQCString::find( char c, int index, bool cs ) const
 	while ( *d && tolower((uchar) *d) != c )
 	    d++;
 	if ( !*d && c )				// not found
-	    d = 0;
+	    d = nullptr;
     }
     return d ? (int)(d - data()) : -1;
 }
@@ -2064,7 +2064,7 @@ double TQCString::toDouble( bool *ok ) const
     char *end;
     double val = strtod( data() ? data() : "", &end );
     if ( ok )
-	*ok = ( data() && *data() && ( end == 0 || *end == '\0' ) );
+	*ok = ( data() && *data() && ( !end || *end == '\0' ) );
     return val;
 }
 

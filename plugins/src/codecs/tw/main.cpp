@@ -28,7 +28,7 @@ TQTextCodec *TWTextCodecs::createForMib( int mib )
 	;
     }
 
-    return 0;
+    return nullptr;
 }
 
 
@@ -39,7 +39,7 @@ TQTextCodec *TWTextCodecs::createForName( const TQString &name )
     if (name == "big5*-0")
 	return new TQFontBig5Codec;
 
-    return 0;
+    return nullptr;
 }
 
 

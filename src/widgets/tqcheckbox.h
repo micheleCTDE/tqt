@@ -55,8 +55,8 @@ class TQ_EXPORT TQCheckBox : public TQButton
     TQ_OVERRIDE( bool autoMask DESIGNABLE true SCRIPTABLE true )
 
 public:
-    TQCheckBox( TQWidget *parent, const char* name=0 );
-    TQCheckBox( const TQString &text, TQWidget *parent, const char* name=0 );
+    TQCheckBox( TQWidget *parent, const char* name=nullptr );
+    TQCheckBox( const TQString &text, TQWidget *parent, const char* name=nullptr );
 
     bool    isChecked() const;
 

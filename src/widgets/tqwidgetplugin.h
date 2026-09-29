@@ -69,7 +69,7 @@ public:
     ~TQWidgetPlugin();
 
     virtual TQStringList keys() const = 0;
-    virtual TQWidget *create( const TQString &key, TQWidget *parent = 0, const char *name = 0 ) = 0;
+    virtual TQWidget *create( const TQString &key, TQWidget *parent = nullptr, const char *name = nullptr ) = 0;
 
     virtual TQString group( const TQString &key ) const;
     virtual TQIconSet iconSet( const TQString &key ) const;

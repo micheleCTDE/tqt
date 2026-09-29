@@ -250,8 +250,8 @@ private:
 
 
 ProdCons::ProdCons()
-    : TQWidget(0, "producer consumer widget"),
-      prod(0), cons(0), stopped(false), redraw(true)
+    : TQWidget(nullptr, "producer consumer widget"),
+      prod(nullptr), cons(nullptr), stopped(false), redraw(true)
 {
     startbutton = new TQPushButton("&Start", this);
     connect(startbutton, TQ_SIGNAL(clicked()), TQ_SLOT(go()));
@@ -285,12 +285,12 @@ ProdCons::~ProdCons()
 
     if (prod) {
 	delete prod;
-	prod = 0;
+	prod = nullptr;
     }
 
     if (cons) {
 	delete cons;
-	cons = 0;
+	cons = nullptr;
     }
 }
 

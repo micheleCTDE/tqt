@@ -38,7 +38,7 @@
 ProjectSettingsInterfaceImpl::ProjectSettingsInterfaceImpl( TQUnknownInterface *outer )
     : parent( outer ),
       ref( 0 ),
-      settingsTab( 0 )
+      settingsTab( nullptr )
 {
 }
 
@@ -61,10 +61,10 @@ ulong ProjectSettingsInterfaceImpl::release()
 ProjectSettingsInterface::ProjectSettings *ProjectSettingsInterfaceImpl::projectSetting()
 {
     if ( !settingsTab ) {
-	settingsTab = new CppProjectSettings( 0 );
+	settingsTab = new CppProjectSettings( nullptr );
 	settingsTab->hide();
     }
-    ProjectSettings *pf = 0;
+    ProjectSettings *pf = nullptr;
     pf = new ProjectSettings;
     pf->tab = settingsTab;
     pf->title = "C++";
@@ -93,7 +93,7 @@ TQRESULT ProjectSettingsInterfaceImpl::queryInterface( const TQUuid &uuid, TQUnk
     if ( parent )
 	return parent->queryInterface( uuid, iface );
 
-    *iface = 0;
+    *iface = nullptr;
     if ( uuid == IID_QUnknown )
 	*iface = (TQUnknownInterface*)this;
     else if ( uuid == IID_ProjectSettings )

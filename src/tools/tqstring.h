@@ -315,16 +315,16 @@ public:
 #endif
     TQString    &replace( TQChar, TQChar );
 
-    short       toShort( bool *ok=0, int base=10 )      const;
-    ushort      toUShort( bool *ok=0, int base=10 )     const;
-    int         toInt( bool *ok=0, int base=10 )        const;
-    uint        toUInt( bool *ok=0, int base=10 )       const;
-    long        toLong( bool *ok=0, int base=10 )       const;
-    ulong       toULong( bool *ok=0, int base=10 )      const;
-    TQ_LLONG     toLongLong( bool *ok=0, int base=10 )   const;
-    TQ_ULLONG    toULongLong( bool *ok=0, int base=10 )  const;
-    float       toFloat( bool *ok=0 )   const;
-    double      toDouble( bool *ok=0 )  const;
+    short       toShort( bool *ok=nullptr, int base=10 )      const;
+    ushort      toUShort( bool *ok=nullptr, int base=10 )     const;
+    int         toInt( bool *ok=nullptr, int base=10 )        const;
+    uint        toUInt( bool *ok=nullptr, int base=10 )       const;
+    long        toLong( bool *ok=nullptr, int base=10 )       const;
+    ulong       toULong( bool *ok=nullptr, int base=10 )      const;
+    TQ_LLONG     toLongLong( bool *ok=nullptr, int base=10 )   const;
+    TQ_ULLONG    toULongLong( bool *ok=nullptr, int base=10 )  const;
+    float       toFloat( bool *ok=nullptr )   const;
+    double      toDouble( bool *ok=nullptr )  const;
 
     TQString    &setNum( short, int base=10 );
     TQString    &setNum( ushort, int base=10 );
@@ -588,7 +588,7 @@ inline TQString &TQString::operator=( char c )
 { *this = TQString(TQChar(c)); return *this; }
 
 inline bool TQString::isNull() const
-{ return unicode() == 0; }
+{ return !unicode(); }
 
 inline bool TQString::operator!() const
 { return isNull(); }

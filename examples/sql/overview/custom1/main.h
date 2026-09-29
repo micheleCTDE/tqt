@@ -24,7 +24,7 @@ class CustomEdit : public TQLineEdit
     TQ_OBJECT
     TQ_PROPERTY( TQString upperLine READ upperLine WRITE setUpperLine )
     public:
-	CustomEdit( TQWidget *parent=0, const char *name=0 );
+	CustomEdit( TQWidget *parent=nullptr, const char *name=nullptr );
 	TQString upperLine() const;
 	void setUpperLine( const TQString &line );
     public slots:

@@ -157,7 +157,7 @@ void DatabaseConnectionsEditor::currentConnectionChanged( const TQString &s )
 #ifndef TQT_NO_SQL
     DatabaseConnection *conn = project->databaseConnection( s );
     blockChanges = true;
-    enableAll( conn != 0 );
+    enableAll( conn );
     connectionWidget->editName->setEnabled( false );
     blockChanges = false;
     if ( !conn )

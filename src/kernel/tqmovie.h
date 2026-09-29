@@ -91,10 +91,10 @@ public:
     void setSpeed(int);
 
     void connectResize(TQObject* receiver, const char *member);
-    void disconnectResize(TQObject* receiver, const char *member=0);
+    void disconnectResize(TQObject* receiver, const char *member=nullptr);
 
     void connectUpdate(TQObject* receiver, const char *member);
-    void disconnectUpdate(TQObject* receiver, const char *member=0);
+    void disconnectUpdate(TQObject* receiver, const char *member=nullptr);
 
     enum Status { SourceEmpty=-2,
 		  UnrecognizedFormat=-1,
@@ -104,7 +104,7 @@ public:
 		  EndOfMovie=4,
 		  SpeedChanged=5 };
     void connectStatus(TQObject* receiver, const char *member);
-    void disconnectStatus(TQObject* receiver, const char *member=0);
+    void disconnectStatus(TQObject* receiver, const char *member=nullptr);
 
 private:
     TQMoviePrivate *d;

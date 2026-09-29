@@ -106,7 +106,7 @@
 */
 TQGLColormap::TQGLColormap()
 {
-    d = 0;
+    d = nullptr;
 }
 
 
@@ -128,7 +128,7 @@ TQGLColormap::~TQGLColormap()
 {
     if ( d && d->deref() ) {
 	delete d;
-	d = 0;
+	d = nullptr;
     }
 }
 
@@ -137,7 +137,7 @@ TQGLColormap::~TQGLColormap()
 */
 TQGLColormap & TQGLColormap::operator=( const TQGLColormap & map )
 {
-    if ( map.d != 0 )
+    if ( map.d )
 	map.d->ref();
 
     if ( d && d->deref() )
@@ -239,7 +239,7 @@ TQColor TQGLColormap::entryColor( int idx ) const
 */
 bool TQGLColormap::isEmpty() const
 {
-    return (d == 0) || (d->cells.size() == 0)  || (d->cmapHandle == 0);
+    return (!d) || (d->cells.size() == 0)  || (d->cmapHandle == 0);
 }
 
 
@@ -248,7 +248,7 @@ bool TQGLColormap::isEmpty() const
 */
 int TQGLColormap::size() const
 {
-    return d != 0 ? d->cells.size() : 0;
+    return d ? d->cells.size() : 0;
 }
 
 /*!

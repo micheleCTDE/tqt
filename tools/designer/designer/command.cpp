@@ -68,7 +68,7 @@ CommandHistory::CommandHistory( int s )
 {
     history.setAutoDelete( true );
     modified = false;
-    compressedCommand = 0;
+    compressedCommand = nullptr;
 }
 
 void CommandHistory::addCommand( Command *cmd, bool tryCompress )
@@ -78,7 +78,7 @@ void CommandHistory::addCommand( Command *cmd, bool tryCompress )
 	     compressedCommand->type() != cmd->type() ||
 	     !compressedCommand->canMerge( cmd ) ) {
 	    checkCompressedCommand();
-	    compressedCommand = 0;
+	    compressedCommand = nullptr;
 	}
 
 	if ( compressedCommand ) {
@@ -127,7 +127,7 @@ void CommandHistory::addCommand( Command *cmd, bool tryCompress )
 void CommandHistory::undo()
 {
     checkCompressedCommand();
-    compressedCommand = 0;
+    compressedCommand = nullptr;
     if ( current > -1 ) {
 	history.at( current )->unexecute();
 	--current;
@@ -140,7 +140,7 @@ void CommandHistory::undo()
 void CommandHistory::redo()
 {
     checkCompressedCommand();
-    compressedCommand = 0;
+    compressedCommand = nullptr;
     if ( current > -1 ) {
 	if ( current < (int)history.count() - 1 ) {
 	    ++current;
@@ -159,19 +159,19 @@ void CommandHistory::redo()
 
 void CommandHistory::emitUndoRedo()
 {
-    Command *undoCmd = 0;
-    Command *redoCmd = 0;
+    Command *undoCmd = nullptr;
+    Command *redoCmd = nullptr;
 
     if ( current >= 0 && current < (int)history.count() )
 	undoCmd = history.at( current );
     if ( current + 1 >= 0 && current + 1 < (int)history.count() )
 	redoCmd = history.at( current + 1 );
 
-    bool ua = (undoCmd != 0);
+    bool ua = (undoCmd);
     TQString uc;
     if ( ua )
 	uc = undoCmd->name();
-    bool ra = (redoCmd != 0);
+    bool ra = (redoCmd);
     TQString rc;
     if ( ra )
 	rc = redoCmd->name();
@@ -195,7 +195,7 @@ void CommandHistory::checkCompressedCommand()
 {
     if ( compressedCommand && compressedCommand->type() == Command::SetProperty ) {
 	Command *c = compressedCommand;
-	compressedCommand = 0;
+	compressedCommand = nullptr;
 	if ( !( (SetPropertyCommand*)c )->checkProperty() ) {
 	    history.remove( current );
 	    --current;
@@ -804,11 +804,11 @@ BreakLayoutCommand::BreakLayoutCommand( const TQString &n, FormWindow *fw,
     WidgetFactory::LayoutType lay = WidgetFactory::layoutType( layoutBase );
     spacing = MetaDataBase::spacing( layoutBase );
     margin = MetaDataBase::margin( layoutBase );
-    layout = 0;
+    layout = nullptr;
     if ( lay == WidgetFactory::HBox )
-	layout = new HorizontalLayout( wl, layoutBase, fw, layoutBase, false, ::tqt_cast<TQSplitter*>(layoutBase) != 0 );
+	layout = new HorizontalLayout( wl, layoutBase, fw, layoutBase, false, ::tqt_cast<TQSplitter*>(layoutBase) );
     else if ( lay == WidgetFactory::VBox )
-	layout = new VerticalLayout( wl, layoutBase, fw, layoutBase, false, ::tqt_cast<TQSplitter*>(layoutBase) != 0 );
+	layout = new VerticalLayout( wl, layoutBase, fw, layoutBase, false, ::tqt_cast<TQSplitter*>(layoutBase) );
     else if ( lay == WidgetFactory::Grid )
 	layout = new GridLayout( wl, layoutBase, fw, layoutBase, TQSize( TQMAX( 5, fw->grid().x()), TQMAX( 5, fw->grid().y()) ), false );
 }
@@ -955,7 +955,7 @@ void AddWidgetStackPageCommand::execute()
 {
     index = widgetStack->insertPage( stackPage, index );
     formWindow()->emitUpdateProperties( formWindow()->currentWidget() );
-    formWindow()->mainWindow()->objectHierarchy()->tabsChanged( 0 );
+    formWindow()->mainWindow()->objectHierarchy()->tabsChanged( nullptr );
 }
 
 void AddWidgetStackPageCommand::unexecute()
@@ -963,7 +963,7 @@ void AddWidgetStackPageCommand::unexecute()
     index = widgetStack->removePage( stackPage );
     stackPage->hide();
     formWindow()->emitUpdateProperties( formWindow()->currentWidget() );
-    formWindow()->mainWindow()->objectHierarchy()->tabsChanged( 0 );
+    formWindow()->mainWindow()->objectHierarchy()->tabsChanged( nullptr );
 }
 
 DeleteWidgetStackPageCommand::DeleteWidgetStackPageCommand( const TQString &n, FormWindow *fw,
@@ -1498,7 +1498,7 @@ PopulateListBoxCommand::PopulateListBoxCommand( const TQString &n, FormWindow *f
 						TQListBox *lb, const TQValueList<Item> &items )
     : Command( n, fw ), newItems( items ), listbox( lb )
 {
-    TQListBoxItem *i = 0;
+    TQListBoxItem *i = nullptr;
     for ( i = listbox->firstItem(); i; i = i->next() ) {
 	Item item;
 	if ( i->pixmap() )
@@ -1541,7 +1541,7 @@ PopulateIconViewCommand::PopulateIconViewCommand( const TQString &n, FormWindow 
     : Command( n, fw ), newItems( items ), iconview( iv )
 {
 #ifndef TQT_NO_ICONVIEW
-    TQIconViewItem *i = 0;
+    TQIconViewItem *i = nullptr;
     for ( i = iconview->firstItem(); i; i = i->nextItem() ) {
 	Item item;
 	if ( i->pixmap() )
@@ -1616,11 +1616,11 @@ void PopulateListViewCommand::transferItems( TQListView *from, TQListView *to )
 
     TQListViewItemIterator it( from );
     TQPtrStack<TQListViewItem> fromParents, toParents;
-    fromParents.push( 0 );
-    toParents.push( 0 );
+    fromParents.push( nullptr );
+    toParents.push( nullptr );
     TQPtrStack<TQListViewItem> toLasts;
-    TQListViewItem *fromLast = 0;
-    toLasts.push( 0 );
+    TQListViewItem *fromLast = nullptr;
+    toLasts.push( nullptr );
     int cols = from->columns();
     to->setSorting( -1 );
     from->setSorting( -1 );
@@ -1628,7 +1628,7 @@ void PopulateListViewCommand::transferItems( TQListView *from, TQListView *to )
 	TQListViewItem *i = it.current();
 	if ( i->parent() == fromParents.top() ) {
 	    TQListViewItem *pi = toParents.top();
-	    TQListViewItem *ni = 0;
+	    TQListViewItem *ni = nullptr;
 	    if ( pi )
 		ni = new TQListViewItem( pi, toLasts.top() );
 	    else
@@ -1646,9 +1646,9 @@ void PopulateListViewCommand::transferItems( TQListView *from, TQListView *to )
 	    if ( i->parent() == fromLast ) {
 		fromParents.push( fromLast );
 		toParents.push( toLasts.top() );
-		toLasts.push( 0 );
+		toLasts.push( nullptr );
 		TQListViewItem *pi = toParents.top();
-		TQListViewItem *ni = 0;
+		TQListViewItem *ni = nullptr;
 		if ( pi )
 		    ni = new TQListViewItem( pi );
 		else
@@ -1670,7 +1670,7 @@ void PopulateListViewCommand::transferItems( TQListView *from, TQListView *to )
 		}
 
 		TQListViewItem *pi = toParents.top();
-		TQListViewItem *ni = 0;
+		TQListViewItem *ni = nullptr;
 		if ( pi )
 		    ni = new TQListViewItem( pi, toLasts.top() );
 		else
@@ -1881,7 +1881,7 @@ void AddActionToToolBarCommand::unexecute()
 // ------------------------------------------------------------
 
 AddToolBarCommand::AddToolBarCommand( const TQString &n, FormWindow *fw, TQMainWindow *mw )
-    : Command( n, fw ), toolBar( 0 ), mainWindow( mw )
+    : Command( n, fw ), toolBar( nullptr ), mainWindow( mw )
 {
 }
 
@@ -1918,7 +1918,7 @@ AddContainerPageCommand::AddContainerPageCommand( const TQString &n, FormWindow 
 						  TQWidget *c, const TQString &label )
     : Command( n, fw ), container( c ), index( -1 ), pageLabel( label ), page( 0 )
 {
-    WidgetInterface *iface = 0;
+    WidgetInterface *iface = nullptr;
     widgetManager()->queryInterface( WidgetFactory::classNameOf( container ), &iface );
     if ( !iface )
 	return;
@@ -1965,7 +1965,7 @@ DeleteContainerPageCommand::DeleteContainerPageCommand( const TQString &n, FormW
 							TQWidget *c, int idx )
     : Command( n, fw ), container( c ), index( idx )
 {
-    WidgetInterface *iface = 0;
+    WidgetInterface *iface = nullptr;
     widgetManager()->queryInterface( WidgetFactory::classNameOf( container ), &iface );
     if ( !iface )
 	return;
@@ -2012,7 +2012,7 @@ RenameContainerPageCommand::RenameContainerPageCommand( const TQString &n, FormW
 							const TQString &label )
     : Command( n, fw ), container( c ), index( idx ), newLabel( label )
 {
-    WidgetInterface *iface = 0;
+    WidgetInterface *iface = nullptr;
     widgetManager()->queryInterface( WidgetFactory::classNameOf( container ), &iface );
     if ( !iface )
 	return;
@@ -2077,7 +2077,7 @@ RemoveActionFromPopupCommand::RemoveActionFromPopupCommand( const TQString &n,
 							    FormWindow *fw,
 							    PopupMenuEditor *m,
 							    int idx )
-    : AddActionToPopupCommand( n, fw, m, 0, idx )
+    : AddActionToPopupCommand( n, fw, m, nullptr, idx )
 {
     item = menu->at( index );
 }
@@ -2117,7 +2117,7 @@ void ExchangeActionInPopupCommand::unexecute()
 ActionEditor *ActionCommand::actionEditor()
 {
     // FIXME: handle multiple action editors
-    return (ActionEditor *) formWindow()->mainWindow()->child( 0, "ActionEditor" );
+    return (ActionEditor *) formWindow()->mainWindow()->child( nullptr, "ActionEditor" );
 }
 
 // ------------------------------------------------------------
@@ -2187,17 +2187,17 @@ AddMenuCommand::AddMenuCommand( const TQString &n,
 				MenuBarEditor *b,
 				MenuBarEditorItem *i,
 				int idx )
-    : Command( n, fw ), mb( b ), item( i ), name( 0 ), index( idx )
+    : Command( n, fw ), mb( b ), item( i ), name( nullptr ), index( idx )
 { }
 
 AddMenuCommand::AddMenuCommand( const TQString &n,
 				FormWindow *fw,
 				TQMainWindow *mw,
 				const TQString &nm )
-    : Command( n, fw ), mb( 0 ), item( 0 ), name( nm ), index( -1 )
+    : Command( n, fw ), mb( nullptr ), item( nullptr ), name( nm ), index( -1 )
 {
     if ( mw )
-	mb = (MenuBarEditor *)mw->child( 0, "MenuBarEditor" );
+	mb = (MenuBarEditor *)mw->child( nullptr, "MenuBarEditor" );
 }
 
 void AddMenuCommand::execute()
@@ -2244,7 +2244,7 @@ RemoveMenuCommand::RemoveMenuCommand( const TQString &n,
 				      FormWindow *fw,
 				      MenuBarEditor *b,
 				      int idx )
-    : AddMenuCommand( n, fw, b, 0, idx )
+    : AddMenuCommand( n, fw, b, nullptr, idx )
 {
     item = mb->item( index );
 }

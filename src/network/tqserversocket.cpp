@@ -46,7 +46,7 @@
 
 class TQServerSocketPrivate {
 public:
-    TQServerSocketPrivate(): s(0), n(0) {}
+    TQServerSocketPrivate(): s(nullptr), n(nullptr) {}
     ~TQServerSocketPrivate() { delete n; delete s; }
     TQSocketDevice *s;
     TQSocketNotifier *n;
@@ -178,7 +178,7 @@ void TQServerSocket::init( const TQHostAddress & address, TQ_UINT16 port, int ba
     } else {
 	tqWarning( "TQServerSocket: failed to bind or listen to the socket" );
 	delete d->s;
-	d->s = 0;
+	d->s = nullptr;
     }
 }
 
@@ -270,7 +270,7 @@ TQHostAddress TQServerSocket::address() const
 TQSocketDevice *TQServerSocket::socketDevice()
 {
     if ( !d )
-	return 0;
+	return nullptr;
 
     return d->s;
 }

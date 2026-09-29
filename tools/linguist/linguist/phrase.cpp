@@ -155,8 +155,8 @@ bool PhraseBook::load( const TQString& filename )
     reader.setErrorHandler( hand );
 
     bool ok = reader.parse( in );
-    reader.setContentHandler( 0 );
-    reader.setErrorHandler( 0 );
+    reader.setContentHandler( nullptr );
+    reader.setErrorHandler( nullptr );
     delete hand;
     f.close();
     if ( !ok )

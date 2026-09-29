@@ -63,8 +63,8 @@ class TQ_EXPORT TQProgressBar : public TQFrame
     TQ_PROPERTY( Orientation orientation READ orientation WRITE setOrientation )
 
 public:
-    TQProgressBar( TQWidget* parent=0, const char* name=0, WFlags f=0 );
-    TQProgressBar( int totalSteps, TQWidget* parent=0, const char* name=0, WFlags f=0 );
+    TQProgressBar( TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0 );
+    TQProgressBar( int totalSteps, TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0 );
     virtual ~TQProgressBar();
 
     int		totalSteps() const;

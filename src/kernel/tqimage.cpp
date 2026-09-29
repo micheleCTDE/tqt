@@ -417,7 +417,7 @@ TQImage::TQImage( const char * const xpm[] )
 {
     init();
 #ifndef TQT_NO_IMAGEIO_XPM
-    read_xpm_image_or_array( 0, xpm, *this );
+    read_xpm_image_or_array( nullptr, xpm, *this );
 #else
     // We use a tqFatal rather than disabling the whole function, as this
     // constructor may be ambiguous.
@@ -603,7 +603,7 @@ TQImage TQImage::copy() const
 {
     if ( isNull() ) {
 	// maintain the fields of invalid TQImages when copied
-	return TQImage( 0, width(), height(), depth(), colorTable(), numColors(), bitOrder() );
+	return TQImage( nullptr, width(), height(), depth(), colorTable(), numColors(), bitOrder() );
     } else {
 	TQImage image;
 	image.create( width(), height(), depth(), numColors(), bitOrder() );
@@ -1086,7 +1086,7 @@ void TQImage::setNumColors( int numColors )
 		free( data->ctbl );
 	    else
 		data->ctbl_mine = true;
-	    data->ctbl = 0;
+	    data->ctbl = nullptr;
 	}
 	data->ncols = 0;
 	return;
@@ -1101,7 +1101,7 @@ void TQImage::setNumColors( int numColors )
         TQ_CHECK_PTR(data->ctbl);
 	data->ctbl_mine = true;
     }
-    data->ncols = data->ctbl == 0 ? 0 : numColors;
+    data->ncols = !data->ctbl ? 0 : numColors;
 }
 
 
@@ -1268,12 +1268,12 @@ void TQImage::reinit()
 {
     data->w = data->h = data->d = data->ncols = 0;
     data->nbytes = 0;
-    data->ctbl = 0;
-    data->bits = 0;
+    data->ctbl = nullptr;
+    data->bits = nullptr;
     data->bitordr = TQImage::IgnoreEndian;
     data->alpha = false;
 #ifndef TQT_NO_IMAGE_TEXT
-    data->misc = 0;
+    data->misc = nullptr;
 #endif
     data->dpmx = 0;
     data->dpmy = 0;
@@ -1289,7 +1289,7 @@ void TQImage::freeBits()
 {
     if ( data->bits ) {				// dealloc image bits
 	free( data->bits );
-	data->bits = 0;
+	data->bits = nullptr;
     }
 }
 
@@ -1314,7 +1314,7 @@ struct TQRgbMap {
     TQRgb  rgb;
 };
 
-static bool convert_32_to_8( const TQImage *src, TQImage *dst, int conversion_flags, TQRgb* palette=0, int palette_count=0 )
+static bool convert_32_to_8( const TQImage *src, TQImage *dst, int conversion_flags, TQRgb* palette=nullptr, int palette_count=0 )
 {
     TQRgb *p;
     uchar  *b;
@@ -2376,8 +2376,8 @@ bool TQImage::isGrayscale() const
 static
 void pnmscale(const TQImage& src, TQImage& dst)
 {
-    TQRgb* xelrow = 0;
-    TQRgb* tempxelrow = 0;
+    TQRgb* xelrow = nullptr;
+    TQRgb* tempxelrow = nullptr;
     TQRgb* xP;
     TQRgb* nxP;
     int rows, cols, rowsread, newrows, newcols;
@@ -2433,7 +2433,7 @@ void pnmscale(const TQImage& src, TQImage& dst)
 	for ( col = 0; col < cols; ++col )
 	    as[col] = HALFSCALE;
     } else {
-	as = 0;
+	as = nullptr;
     }
     rs = new long[cols];
     gs = new long[cols];
@@ -3061,11 +3061,11 @@ TQImage TQImage::createHeuristicMask( bool clipTight ) const
     while( !done ) {
 	done = true;
 	ypn = m.scanLine(0);
-	ypc = 0;
+	ypc = nullptr;
 	for ( y = 0; y < h; y++ ) {
 	    ypp = ypc;
 	    ypc = ypn;
-	    ypn = (y == h-1) ? 0 : m.scanLine(y+1);
+	    ypn = (y == h-1) ? nullptr : m.scanLine(y+1);
 	    TQRgb *p = (TQRgb *)scanLine(y);
 	    for ( x = 0; x < w; x++ ) {
 		// slowness here - it's possible to do six of these tests
@@ -3087,11 +3087,11 @@ TQImage TQImage::createHeuristicMask( bool clipTight ) const
 
     if ( !clipTight ) {
 	ypn = m.scanLine(0);
-	ypc = 0;
+	ypc = nullptr;
 	for ( y = 0; y < h; y++ ) {
 	    ypp = ypc;
 	    ypc = ypn;
-	    ypn = (y == h-1) ? 0 : m.scanLine(y+1);
+	    ypn = (y == h-1) ? nullptr : m.scanLine(y+1);
 	    TQRgb *p = (TQRgb *)scanLine(y);
 	    for ( x = 0; x < w; x++ ) {
 		if ( (*p & 0x00ffffff) != background ) {
@@ -3551,7 +3551,7 @@ TQDataStream &operator>>( TQDataStream &s, TQImage &image )
 	    return s;
 	}
     }
-    TQImageIO io( s.device(), 0 );
+    TQImageIO io( s.device(), nullptr );
     if ( io.read() )
 	image = io.image();
     return s;
@@ -3726,11 +3726,11 @@ TQImageIO::TQImageIO( const TQString &fileName, const char* format )
 void TQImageIO::init()
 {
     d = new TQImageIOData();
-    d->parameters = 0;
+    d->parameters = nullptr;
     d->quality = -1; // default quality of the current format
     d->gamma=0.0f;
     iostat = 0;
-    iodev  = 0;
+    iodev  = nullptr;
 }
 
 /*!
@@ -3777,11 +3777,11 @@ TQImageHandler::TQImageHandler( const char *f, const char *h, const TQCString& f
 }
 
 typedef TQPtrList<TQImageHandler> TQIHList;// list of image handlers
-static TQIHList *imageHandlers = 0;
+static TQIHList *imageHandlers = nullptr;
 #ifndef TQT_NO_COMPONENT
-static TQPluginManager<TQImageFormatInterface> *plugin_manager = 0;
+static TQPluginManager<TQImageFormatInterface> *plugin_manager = nullptr;
 #else
-static void *plugin_manager = 0;
+static void *plugin_manager = nullptr;
 #endif
 
 void tqt_init_image_plugins()
@@ -3809,10 +3809,10 @@ static void cleanup()
 {
     // make sure that image handlers are delete before plugin manager
     delete imageHandlers;
-    imageHandlers = 0;
+    imageHandlers = nullptr;
 #ifndef TQT_NO_COMPONENT
     delete plugin_manager;
-    plugin_manager = 0;
+    plugin_manager = nullptr;
 #endif
 }
 
@@ -3824,7 +3824,7 @@ void tqt_init_image_handlers()		// initialize image handlers
 	imageHandlers->setAutoDelete( true );
 	tqAddPostRoutine( cleanup );
 #ifndef TQT_NO_IMAGEIO_BMP
-	TQImageIO::defineIOHandler( "BMP", "^BM", 0,
+	TQImageIO::defineIOHandler( "BMP", "^BM", nullptr,
 				   read_bmp_image, write_bmp_image );
 #endif
 #ifndef TQT_NO_IMAGEIO_PPM
@@ -3871,7 +3871,7 @@ static TQImageHandler *get_image_handler( const char *format )
 	    return p;
 	p = imageHandlers->next();
     }
-    return 0;					// no such handler
+    return nullptr;					// no such handler
 }
 
 
@@ -4175,7 +4175,7 @@ const char* TQImageIO::imageFormat( const TQString &fileName )
 {
     TQFile file( fileName );
     if ( !file.open(IO_ReadOnly) )
-	return 0;
+	return nullptr;
     const char* format = imageFormat( &file );
     file.close();
     return format;
@@ -4207,11 +4207,11 @@ const char *TQImageIO::imageFormat( TQIODevice *d )
     int rdlen = d->readBlock( buf, buflen );	// read a few bytes
 
     if ( rdlen != buflen )
-	return 0;
+	return nullptr;
 
     memcpy( buf2, buf, buflen );
 
-    const char* format = 0;
+    const char* format = nullptr;
     for ( int n = 0; n < rdlen; n++ )
 	if ( buf[n] == '\0' )
 	    buf[n] = '\001';
@@ -4350,7 +4350,7 @@ bool TQImageIO::read()
 	if ( !image_format ) {
 	    if ( file.isOpen() ) {			// unknown format
 		file.close();
-		iodev = 0;
+		iodev = nullptr;
 	    }
 	    return false;
 	}
@@ -4383,7 +4383,7 @@ bool TQImageIO::read()
 
     if ( file.isOpen() ) {			// image was read using file
 	file.close();
-	iodev = 0;
+	iodev = nullptr;
     }
     return iostat == 0;				// image successfully read?
 }
@@ -4443,7 +4443,7 @@ bool TQImageIO::write()
     (*h->write_image)( this );
     if ( file.isOpen() ) {			// image was written using file
 	file.close();
-	iodev = 0;
+	iodev = nullptr;
     }
     return iostat == 0;				// image successfully written?
 }
@@ -5381,7 +5381,7 @@ static void read_async_image( TQImageIO *iio )
 	}
     }
 
-    consumer->decoder = 0;
+    consumer->decoder = nullptr;
     delete decoder;
     delete consumer;
 }
@@ -5456,7 +5456,7 @@ static void read_xbm_image( TQImageIO *iio )
 	    return;
 	}
 	buf[readBytes] = '\0';
-	if ( strstr(buf,"0x") != 0 )		// does line contain data?
+	if ( strstr(buf,"0x") )		// does line contain data?
 	    break;
     }
 
@@ -5643,14 +5643,14 @@ static void read_xpm_image_or_array( TQImageIO * iio, const char * const * sourc
 				     TQImage & image)
 {
     TQCString buf;
-    TQIODevice *d = 0;
+    TQIODevice *d = nullptr;
     buf.resize( 200 );
 
     int i, cpp, ncols, w, h, index = 0;
 
     if ( iio ) {
 	iio->setStatus( 1 );
-	d = iio ? iio->ioDevice() : 0;
+	d = iio ? iio->ioDevice() : nullptr;
 	d->readLine( buf.data(), buf.size() );	// "/* XPM */"
 	TQRegExp r( TQString::fromLatin1("/\\*.XPM.\\*/") );
 	if ( buf.find(r) == -1 )
@@ -5783,7 +5783,7 @@ static void read_xpm_image_or_array( TQImageIO * iio, const char * const * sourc
 static void read_xpm_image( TQImageIO * iio )
 {
     TQImage i;
-    (void)read_xpm_image_or_array( iio, 0, i );
+    (void)read_xpm_image_or_array( iio, nullptr, i );
     return;
 }
 

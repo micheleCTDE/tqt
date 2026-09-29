@@ -52,7 +52,7 @@
 #include <tqcheckbox.h>
 
 EditFunctions::EditFunctions( TQWidget *parent, FormWindow *fw, bool justSlots )
-    : EditFunctionsBase( parent, 0, true ), formWindow( fw )
+    : EditFunctionsBase( parent, nullptr, true ), formWindow( fw )
 {
     connect( helpButton, TQ_SIGNAL( clicked() ), MainWindow::self, TQ_SLOT( showDialogHelp() ) );
 
@@ -121,7 +121,7 @@ EditFunctions::EditFunctions( TQWidget *parent, FormWindow *fw, bool justSlots )
     TQObjectList *l = parent->queryList( "TQLineEdit", "functionName" );
     TQObject *obj;
     TQObjectListIt itemsLineEditIt( *l );
-    while ( (obj = itemsLineEditIt.current()) != 0 ) {
+    while ( (obj = itemsLineEditIt.current()) ) {
         ++itemsLineEditIt;
 	TQObject::connect( this,
 			  TQ_SIGNAL( itemRenamed( const TQString & ) ),

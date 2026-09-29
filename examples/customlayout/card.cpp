@@ -28,7 +28,7 @@ private:
 
 TQLayoutItem *CardLayoutIterator::current()
 {
-    return idx < int( list->count() ) ? list->at( idx ) : 0;
+    return idx < int( list->count() ) ? list->at( idx ) : nullptr;
 }
 
 TQLayoutItem *CardLayoutIterator::next()
@@ -38,7 +38,7 @@ TQLayoutItem *CardLayoutIterator::next()
 
 TQLayoutItem *CardLayoutIterator::takeCurrent()
 {
-    return idx < int( list->count() ) ?list->take( idx ) : 0;
+    return idx < int( list->count() ) ?list->take( idx ) : nullptr;
 }
 
 
@@ -73,7 +73,7 @@ void CardLayout::setGeometry( const TQRect &rct )
     int w = rct.width() - ( list.count() - 1 ) * spacing();
     int h = rct.height() - ( list.count() - 1 ) * spacing();
 
-    while ( ( o=it.current() ) != 0 ) {
+    while ( ( o=it.current() ) ) {
 	++it;
 	TQRect geom( rct.x() + i * spacing(), rct.y() + i * spacing(),
 		    w, h  );
@@ -90,7 +90,7 @@ TQSize CardLayout::sizeHint() const
 	s = TQSize(100,70); //start with a nice default size
     TQPtrListIterator<TQLayoutItem> it(list);
     TQLayoutItem *o;
-    while ( (o=it.current()) != 0 ) {
+    while ( (o=it.current()) ) {
 	++it;
 	s = s.expandedTo( o->minimumSize() );
     }
@@ -103,7 +103,7 @@ TQSize CardLayout::minimumSize() const
     int n = list.count();
     TQPtrListIterator<TQLayoutItem> it(list);
     TQLayoutItem *o;
-    while ( (o=it.current()) != 0 ) {
+    while ( (o=it.current()) ) {
 	++it;
 	s = s.expandedTo( o->minimumSize() );
     }

@@ -715,7 +715,7 @@ void TQSpinBox::wheelEvent( TQWheelEvent * e )
 {
     e->accept();
     static float offset = 0;
-    static TQSpinBox* offset_owner = 0;
+    static TQSpinBox* offset_owner = nullptr;
     if (offset_owner != this) {
 	offset_owner = this;
 	offset = 0;
@@ -790,7 +790,7 @@ void TQSpinBox::setValidator( const TQValidator* v )
 
 const TQValidator * TQSpinBox::validator() const
 {
-    return vi ? vi->validator() : 0;
+    return vi ? vi->validator() : nullptr;
 }
 
 /*!

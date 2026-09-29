@@ -74,7 +74,7 @@ public:
 			const TQColorGroup &cg,
 			SFlags how = Style_Default,
 			const TQStyleOption& = TQStyleOption::Default,
-			const TQWidget *widget = 0 ) const;
+			const TQWidget *widget = nullptr ) const;
 
     // New API
     void drawControlMask( ControlElement element,
@@ -83,7 +83,7 @@ public:
 			ControlElementFlags elementFlags,
 			const TQRect &r,
 			const TQStyleOption& = TQStyleOption::Default,
-			const TQWidget *widget = 0 ) const;
+			const TQWidget *widget = nullptr ) const;
 
     // New API
     TQRect subRect( SubRect r, const TQStyleControlElementData &ceData, const ControlElementFlags elementFlags, const TQWidget *widget ) const;
@@ -103,7 +103,7 @@ public:
 #endif
 			     SCFlags subActive = SC_None,
 			     const TQStyleOption& = TQStyleOption::Default,
-			     const TQWidget *widget = 0 ) const;
+			     const TQWidget *widget = nullptr ) const;
 
     // New API
     void drawComplexControlMask( ComplexControl control,
@@ -112,7 +112,7 @@ public:
 				 const ControlElementFlags elementFlags,
 				 const TQRect &r,
 				 const TQStyleOption& = TQStyleOption::Default,
-				 const TQWidget *widget = 0 ) const;
+				 const TQWidget *widget = nullptr ) const;
 
     // New API
     TQRect querySubControlMetrics( ComplexControl control,
@@ -120,7 +120,7 @@ public:
 				  ControlElementFlags elementFlags,
 				  SubControl sc,
 				  const TQStyleOption& = TQStyleOption::Default,
-				  const TQWidget *widget = 0 ) const;
+				  const TQWidget *widget = nullptr ) const;
 
     // New API
     SubControl querySubControl( ComplexControl control,
@@ -128,10 +128,10 @@ public:
 				ControlElementFlags elementFlags,
 				const TQPoint &pos,
 				const TQStyleOption& = TQStyleOption::Default,
-				const TQWidget *widget = 0 ) const;
+				const TQWidget *widget = nullptr ) const;
 
     // New API
-    int pixelMetric( PixelMetric m, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget *widget = 0 ) const;
+    int pixelMetric( PixelMetric m, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget *widget = nullptr ) const;
 
     // New API
     TQSize sizeFromContents( ContentsType s,
@@ -139,7 +139,7 @@ public:
 			    ControlElementFlags elementFlags,
 			    const TQSize &contentsSize,
 			    const TQStyleOption& = TQStyleOption::Default,
-			    const TQWidget *widget = 0 ) const;
+			    const TQWidget *widget = nullptr ) const;
 
     // New API
     int styleHint(StyleHint sh, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQStyleOption &, TQStyleHintReturn *, const TQWidget * w) const;
@@ -149,7 +149,7 @@ public:
 			 const TQStyleControlElementData &ceData,
 			 ControlElementFlags elementFlags,
 			 const TQStyleOption& = TQStyleOption::Default,
-			 const TQWidget *widget = 0 ) const;
+			 const TQWidget *widget = nullptr ) const;
 
 private:
     // Disabled copy constructor and operator=

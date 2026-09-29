@@ -131,7 +131,7 @@ bool TQFontDef::operator==( const TQFontDef &other ) const
 
 
 TQFontPrivate::TQFontPrivate()
-    : engineData( 0 ), paintdevice( 0 ),
+    : engineData( nullptr ), paintdevice( nullptr ),
       rawMode( false ), underline( false ), overline( false ), strikeOut( false ),
       mask( 0 )
 {
@@ -143,7 +143,7 @@ TQFontPrivate::TQFontPrivate()
 }
 
 TQFontPrivate::TQFontPrivate( const TQFontPrivate &other )
-    : TQShared(), request( other.request ), engineData( 0 ),
+    : TQShared(), request( other.request ), engineData( nullptr ),
       paintdevice( other.paintdevice ), screen( other.screen ),
       rawMode( other.rawMode ), underline( other.underline ), overline( other.overline ),
       strikeOut( other.strikeOut ), mask( other.mask )
@@ -154,13 +154,13 @@ TQFontPrivate::~TQFontPrivate()
 {
     if ( engineData )
 	engineData->deref();
-    engineData = 0;
+    engineData = nullptr;
 }
 
 void TQFontPrivate::resolve( const TQFontPrivate *other )
 {
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( other != 0 );
+    Q_ASSERT( other );
 #endif
 
     if ( ( mask & Complete ) == Complete ) return;
@@ -224,7 +224,7 @@ TQFontEngineData::~TQFontEngineData()
     for ( int i = 0; i < TQFont::LastPrivateScript; i++ ) {
 	if ( engines[i] )
 	    engines[i]->deref();
-	engines[i] = 0;
+	engines[i] = nullptr;
     }
 #else
     if ( engine )
@@ -550,7 +550,7 @@ void TQFont::detach()
     if (d->count == 1) {
 	if ( d->engineData )
 	    d->engineData->deref();
-	d->engineData = 0;
+	d->engineData = nullptr;
 
 	return;
     }
@@ -643,7 +643,7 @@ TQFont::~TQFont()
 {
     if ( d->deref() )
 	delete d;
-    d = 0;
+    d = nullptr;
 }
 
 /*!
@@ -1255,7 +1255,7 @@ bool TQFont::exactMatch() const
 {
     TQFontEngine *engine = d->engineForScript( TQFont::NoScript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
     return d->rawMode ? engine->type() != TQFontEngine::Box
@@ -1376,7 +1376,7 @@ void TQFont::setDefaultFont( const TQFont &f )
  *****************************************************************************/
 
 typedef TQDict<TQStringList> TQFontSubst;
-static TQFontSubst *fontSubst = 0;
+static TQFontSubst *fontSubst = nullptr;
 static TQSingleCleanupHandler<TQFontSubst> tqfont_cleanup_fontsubst;
 
 
@@ -1396,7 +1396,7 @@ static void initFontSubst()
 	"helvetica",    "Arial",
 #endif
 
-	0,              0
+	nullptr,              nullptr
     };
 
     if (fontSubst)
@@ -1407,7 +1407,7 @@ static void initFontSubst()
     fontSubst->setAutoDelete( true );
     tqfont_cleanup_fontsubst.set(&fontSubst);
 
-    for ( int i=0; initTbl[i] != 0; i += 2 )
+    for ( int i=0; initTbl[i]; i += 2 )
 	TQFont::insertSubstitution(TQString::fromLatin1(initTbl[i]),
 				  TQString::fromLatin1(initTbl[i+1]));
 }
@@ -1550,7 +1550,7 @@ TQStringList TQFont::substitutions()
 static TQ_UINT8 get_font_bits( const TQFontPrivate *f )
 {
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( f != 0 );
+    Q_ASSERT( f );
 #endif
 
     TQ_UINT8 bits = 0;
@@ -1581,7 +1581,7 @@ static TQ_UINT8 get_font_bits( const TQFontPrivate *f )
 static void set_font_bits( TQ_UINT8 bits, TQFontPrivate *f )
 {
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( f != 0 );
+    Q_ASSERT( f );
 #endif
 
     f->request.italic        = (bits & 0x01) != 0;
@@ -1887,7 +1887,7 @@ TQDataStream &operator>>( TQDataStream &s, TQFont &font )
   that is not screen-compatible.
 */
 TQFontMetrics::TQFontMetrics( const TQFont &font )
-    : d( font.d ), painter( 0 ), fscript( TQFont::NoScript )
+    : d( font.d ), painter( nullptr ), fscript( TQFont::NoScript )
 {
     d->ref();
 }
@@ -1899,7 +1899,7 @@ TQFontMetrics::TQFontMetrics( const TQFont &font )
     script.
 */
 TQFontMetrics::TQFontMetrics( const TQFont &font, TQFont::Script script )
-    : d( font.d ), painter( 0 ), fscript( script )
+    : d( font.d ), painter( nullptr ), fscript( script )
 {
     d->ref();
 }
@@ -1938,7 +1938,7 @@ TQFontMetrics::TQFontMetrics( const TQPainter *p )
     Constructs a copy of \a fm.
 */
 TQFontMetrics::TQFontMetrics( const TQFontMetrics &fm )
-    : d( fm.d ), painter( 0 ),  fscript( fm.fscript )
+    : d( fm.d ), painter( nullptr ),  fscript( fm.fscript )
 {
     d->ref();
 }
@@ -1985,8 +1985,8 @@ int TQFontMetrics::ascent() const
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
     TQFontEngine *latin_engine = d->engineForScript( TQFont::Latin );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
-    Q_ASSERT( latin_engine != 0 );
+    Q_ASSERT( engine );
+    Q_ASSERT( latin_engine );
 #endif // QT_CHECK_STATE
 
     return TQMAX(engine->ascent(), latin_engine->ascent());
@@ -2009,8 +2009,8 @@ int TQFontMetrics::descent() const
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
     TQFontEngine *latin_engine = d->engineForScript( TQFont::Latin );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
-    Q_ASSERT( latin_engine != 0 );
+    Q_ASSERT( engine );
+    Q_ASSERT( latin_engine );
 #endif // QT_CHECK_STATE
 
     return TQMAX(engine->descent(), latin_engine->descent());
@@ -2029,8 +2029,8 @@ int TQFontMetrics::height() const
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
     TQFontEngine *latin_engine = d->engineForScript( TQFont::Latin );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
-    Q_ASSERT( latin_engine != 0 );
+    Q_ASSERT( engine );
+    Q_ASSERT( latin_engine );
 #endif // QT_CHECK_STATE
 
     return (TQMAX(engine->ascent(), latin_engine->ascent()) +
@@ -2049,8 +2049,8 @@ int TQFontMetrics::leading() const
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
     TQFontEngine *latin_engine = d->engineForScript( TQFont::Latin );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
-    Q_ASSERT( latin_engine != 0 );
+    Q_ASSERT( engine );
+    Q_ASSERT( latin_engine );
 #endif // QT_CHECK_STATE
 
     return TQMAX(engine->leading(), latin_engine->leading());
@@ -2068,8 +2068,8 @@ int TQFontMetrics::lineSpacing() const
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
     TQFontEngine *latin_engine = d->engineForScript( TQFont::Latin );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
-    Q_ASSERT( latin_engine != 0 );
+    Q_ASSERT( engine );
+    Q_ASSERT( latin_engine );
 #endif // QT_CHECK_STATE
 
     return (TQMAX(engine->leading(), latin_engine->leading()) +
@@ -2092,8 +2092,8 @@ int TQFontMetrics::minLeftBearing() const
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
     TQFontEngine *latin_engine = d->engineForScript( TQFont::Latin );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
-    Q_ASSERT( latin_engine != 0 );
+    Q_ASSERT( engine );
+    Q_ASSERT( latin_engine );
 #endif // QT_CHECK_STATE
 
     return TQMIN(engine->minLeftBearing(), latin_engine->minLeftBearing());
@@ -2114,8 +2114,8 @@ int TQFontMetrics::minRightBearing() const
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
     TQFontEngine *latin_engine = d->engineForScript( TQFont::Latin );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
-    Q_ASSERT( latin_engine != 0 );
+    Q_ASSERT( engine );
+    Q_ASSERT( latin_engine );
 #endif // QT_CHECK_STATE
 
     return TQMIN(engine->minRightBearing(), latin_engine->minRightBearing());
@@ -2129,8 +2129,8 @@ int TQFontMetrics::maxWidth() const
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
     TQFontEngine *lengine = d->engineForScript( TQFont::Latin );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
-    Q_ASSERT( lengine != 0 );
+    Q_ASSERT( engine );
+    Q_ASSERT( lengine );
 #endif // QT_CHECK_STATE
 
     return TQMAX(engine->maxCharWidth(), lengine->maxCharWidth());
@@ -2147,7 +2147,7 @@ bool TQFontMetrics::inFont(TQChar ch) const
 
     TQFontEngine *engine = d->engineForScript( script );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
     if ( engine->type() == TQFontEngine::Box ) return false;
@@ -2174,14 +2174,14 @@ int TQFontMetrics::leftBearing(TQChar ch) const
 
     TQFontEngine *engine = d->engineForScript( script );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
     if ( engine->type() == TQFontEngine::Box ) return 0;
 
     glyph_t glyphs[10];
     int nglyphs = 9;
-    engine->stringToCMap( &ch, 1, glyphs, 0, &nglyphs, false );
+    engine->stringToCMap( &ch, 1, glyphs, nullptr, &nglyphs, false );
     // ### can nglyphs != 1 happen at all? Not currently I think
     glyph_metrics_t gi = engine->boundingBox( glyphs[0] );
     return gi.x;
@@ -2208,14 +2208,14 @@ int TQFontMetrics::rightBearing(TQChar ch) const
 
     TQFontEngine *engine = d->engineForScript( script );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
     if ( engine->type() == TQFontEngine::Box ) return 0;
 
     glyph_t glyphs[10];
     int nglyphs = 9;
-    engine->stringToCMap( &ch, 1, glyphs, 0, &nglyphs, false );
+    engine->stringToCMap( &ch, 1, glyphs, nullptr, &nglyphs, false );
     // ### can nglyphs != 1 happen at all? Not currently I think
     glyph_metrics_t gi = engine->boundingBox( glyphs[0] );
     return gi.xoff - gi.x - gi.width;
@@ -2260,7 +2260,7 @@ int TQFontMetrics::width( const TQString &str, int len ) const
             if ( ::category( *ch ) != TQChar::Mark_NonSpacing && !qIsZeroWidthChar(ch->unicode())) {
                 TQFontEngine *engine = d->engineForScript( script );
 #ifdef QT_CHECK_STATE
-                Q_ASSERT( engine != 0 );
+                Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
                 glyph_t glyphs[8];
@@ -2390,12 +2390,12 @@ TQRect TQFontMetrics::boundingRect( TQChar ch ) const
 
     TQFontEngine *engine = d->engineForScript( script );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
     glyph_t glyphs[10];
     int nglyphs = 9;
-    engine->stringToCMap( &ch, 1, glyphs, 0, &nglyphs, false );
+    engine->stringToCMap( &ch, 1, glyphs, nullptr, &nglyphs, false );
     glyph_metrics_t gi = engine->boundingBox( glyphs[0] );
     return TQRect( gi.x, gi.y, gi.width, gi.height );
 }
@@ -2478,7 +2478,7 @@ TQRect TQFontMetrics::boundingRect( int x, int y, int w, int h, int flgs,
     TQRect rb;
     TQRect r(x, y, w, h);
     tqt_format_text( TQFont( d, d->paintdevice ), r, flgs|TQt::DontPrint, str, len, &rb,
-		    tabstops, tabarray, tabarraylen, intern, 0 );
+		    tabstops, tabarray, tabarraylen, intern, nullptr );
 
     return rb;
 }
@@ -2529,7 +2529,7 @@ int TQFontMetrics::underlinePos() const
 {
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
     return engine->underlinePosition();
@@ -2569,7 +2569,7 @@ int TQFontMetrics::lineWidth() const
 {
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
     return engine->lineThickness();
@@ -2642,7 +2642,7 @@ int TQFontMetrics::lineWidth() const
     that is not screen-compatible.
 */
 TQFontInfo::TQFontInfo( const TQFont &font )
-    : d( font.d ), painter( 0 ), fscript( TQFont::NoScript )
+    : d( font.d ), painter( nullptr ), fscript( TQFont::NoScript )
 {
     d->ref();
 }
@@ -2652,7 +2652,7 @@ TQFontInfo::TQFontInfo( const TQFont &font )
     script.
 */
 TQFontInfo::TQFontInfo( const TQFont &font, TQFont::Script script )
-    : d( font.d ), painter( 0 ), fscript( script )
+    : d( font.d ), painter( nullptr ), fscript( script )
 {
     d->ref();
 }
@@ -2662,7 +2662,7 @@ TQFontInfo::TQFontInfo( const TQFont &font, TQFont::Script script )
   Constructs a font info object from the painter's font \a p.
 */
 TQFontInfo::TQFontInfo( const TQPainter *p )
-    : painter( 0 ), fscript( TQFont::NoScript )
+    : painter( nullptr ), fscript( TQFont::NoScript )
 {
     TQPainter *painter = (TQPainter *) p;
 
@@ -2686,7 +2686,7 @@ TQFontInfo::TQFontInfo( const TQPainter *p )
     Constructs a copy of \a fi.
 */
 TQFontInfo::TQFontInfo( const TQFontInfo &fi )
-    : d(fi.d), painter(0), fscript( fi.fscript )
+    : d(fi.d), painter(nullptr), fscript( fi.fscript )
 {
     d->ref();
 }
@@ -2711,7 +2711,7 @@ TQFontInfo &TQFontInfo::operator=( const TQFontInfo &fi )
 	d = fi.d;
 	d->ref();
     }
-    painter = 0;
+    painter = nullptr;
     fscript = fi.fscript;
     return *this;
 }
@@ -2725,7 +2725,7 @@ TQString TQFontInfo::family() const
 {
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
     return engine->fontDef.family;
 }
@@ -2739,7 +2739,7 @@ int TQFontInfo::pointSize() const
 {
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
     return ( engine->fontDef.pointSize + 5 ) / 10;
 }
@@ -2753,7 +2753,7 @@ int TQFontInfo::pixelSize() const
 {
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
     return engine->fontDef.pixelSize;
 }
@@ -2767,7 +2767,7 @@ bool TQFontInfo::italic() const
 {
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
     return engine->fontDef.italic;
 }
@@ -2781,7 +2781,7 @@ int TQFontInfo::weight() const
 {
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
     return engine->fontDef.weight;
 
@@ -2848,7 +2848,7 @@ bool TQFontInfo::fixedPitch() const
 {
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 #ifdef Q_OS_MAC
     if (!engine->fontDef.fixedPitchComputed) {
@@ -2875,7 +2875,7 @@ TQFont::StyleHint TQFontInfo::styleHint() const
 {
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
     return (TQFont::StyleHint) engine->fontDef.styleHint;
 }
@@ -2905,7 +2905,7 @@ bool TQFontInfo::exactMatch() const
 {
     TQFontEngine *engine = d->engineForScript( (TQFont::Script) fscript );
 #ifdef QT_CHECK_STATE
-    Q_ASSERT( engine != 0 );
+    Q_ASSERT( engine );
 #endif // QT_CHECK_STATE
 
     return d->rawMode ? engine->type() != TQFontEngine::Box
@@ -2928,7 +2928,7 @@ static const int fast_timeout =  10000; // 10s
 static const int slow_timeout = 300000; //  5m
 #endif // TQFONTCACHE_DEBUG
 
-TQFontCache *TQFontCache::instance = 0;
+TQFontCache *TQFontCache::instance = nullptr;
 const uint TQFontCache::min_cost = 4*1024; // 4mb
 
 static TQSingleCleanupHandler<TQFontCache> cleanup_fontcache;
@@ -2938,7 +2938,7 @@ TQFontCache::TQFontCache()
     : TQObject( tqApp, "global font cache" ), total_cost( 0 ), max_cost( min_cost ),
       current_timestamp( 0 ), fast( false ), timer_id( -1 )
 {
-    Q_ASSERT( instance == 0 );
+    Q_ASSERT( !instance );
     instance = this;
     cleanup_fontcache.set( &instance );
 }
@@ -2975,14 +2975,14 @@ TQFontCache::~TQFontCache()
 	}
 	++it;
     }
-    instance = 0;
+    instance = nullptr;
 }
 
 TQFontEngineData *TQFontCache::findEngineData( const Key &key ) const
 {
     EngineDataCache::ConstIterator it = engineDataCache.find( key ),
 				  end = engineDataCache.end();
-    if ( it == end ) return 0;
+    if ( it == end ) return nullptr;
 
     // found
     return it.data();
@@ -3000,7 +3000,7 @@ TQFontEngine *TQFontCache::findEngine( const Key &key )
 {
     EngineCache::Iterator it = engineCache.find( key ),
 			 end = engineCache.end();
-    if ( it == end ) return 0;
+    if ( it == end ) return nullptr;
 
     // found... update the hitcount and timestamp
     it.data().hits++;

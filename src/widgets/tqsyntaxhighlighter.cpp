@@ -78,7 +78,7 @@
 */
 
 TQSyntaxHighlighter::TQSyntaxHighlighter( TQTextEdit *textEdit )
-    : para( 0 ), edit( textEdit ), d( new TQSyntaxHighlighterPrivate )
+    : para( nullptr ), edit( textEdit ), d( new TQSyntaxHighlighterPrivate )
 {
     textEdit->document()->setPreProcessor( new TQSyntaxHighlighterInternal( this ) );
     textEdit->document()->invalidate();
@@ -92,7 +92,7 @@ TQSyntaxHighlighter::TQSyntaxHighlighter( TQTextEdit *textEdit )
 TQSyntaxHighlighter::~TQSyntaxHighlighter()
 {
     delete d;
-    textEdit()->document()->setPreProcessor( 0 );
+    textEdit()->document()->setPreProcessor( nullptr );
 }
 
 /*!
@@ -152,7 +152,7 @@ void TQSyntaxHighlighter::setFormat( int start, int count, const TQFont &font, c
 {
     if ( !para || count <= 0 )
 	return;
-    TQTextFormat *f = 0;
+    TQTextFormat *f = nullptr;
     f = para->document()->formatCollection()->format( font, color );
     para->setFormat( start, count, f );
     f->removeRef();
@@ -164,7 +164,7 @@ void TQSyntaxHighlighter::setFormat( int start, int count, const TQColor &color 
 {
     if ( !para || count <= 0 )
 	return;
-    TQTextFormat *f = 0;
+    TQTextFormat *f = nullptr;
     TQFont fnt = textEdit()->TQWidget::font();
     f = para->document()->formatCollection()->format( fnt, color );
     para->setFormat( start, count, f );
@@ -177,7 +177,7 @@ void TQSyntaxHighlighter::setFormat( int start, int count, const TQFont &font )
 {
     if ( !para || count <= 0 )
 	return;
-    TQTextFormat *f = 0;
+    TQTextFormat *f = nullptr;
     TQColor c = textEdit()->viewport()->paletteForegroundColor();
     f = para->document()->formatCollection()->format( font, c );
     para->setFormat( start, count, f );

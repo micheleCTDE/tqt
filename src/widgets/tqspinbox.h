@@ -69,9 +69,9 @@ class TQ_EXPORT TQSpinBox: public TQWidget, public TQRangeControl
     TQ_PROPERTY( int value READ value WRITE setValue )
 
 public:
-    TQSpinBox( TQWidget* parent=0, const char* name=0 );
+    TQSpinBox( TQWidget* parent=nullptr, const char* name=nullptr );
     TQSpinBox( int minValue, int maxValue, int step = 1,
-	      TQWidget* parent=0, const char* name=0 );
+	      TQWidget* parent=nullptr, const char* name=nullptr );
     ~TQSpinBox();
 
     TQString		text() const;

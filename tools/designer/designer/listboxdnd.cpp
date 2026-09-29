@@ -42,7 +42,7 @@
 class ListBoxItemDrag : public TQStoredDrag
 {
 public:
-    ListBoxItemDrag( ListBoxItemList & items, bool sendPtr = false, TQListBox * parent = 0, const char * name = 0 );
+    ListBoxItemDrag( ListBoxItemList & items, bool sendPtr = false, TQListBox * parent = nullptr, const char * name = nullptr );
     ~ListBoxItemDrag() {};
     static bool canDecode( TQDragMoveEvent * event );
     static bool decode( TQDropEvent * event, TQListBox * parent, TQListBoxItem * insertPoint );
@@ -64,7 +64,7 @@ bool ListBoxDnd::dropEvent( TQDropEvent * event )
     
 	if ( dMode & NullDrop ) { // combined with Move, a NullDrop will delete an item
 	    event->accept();
-	    emit dropped( 0 ); // a NullDrop
+	    emit dropped( nullptr ); // a NullDrop
 	    return true;
 	}
 	
@@ -259,7 +259,7 @@ bool ListBoxItemDrag::decode( TQDropEvent * event, TQListBox * parent, TQListBox
 	TQ_UINT8 recievePtr = 0; // data contains just item pointers; no data
 	stream >> recievePtr;
 
-	TQListBoxItem * item = 0;
+	TQListBoxItem * item = nullptr;
 
 	if ( recievePtr ) {
 	    

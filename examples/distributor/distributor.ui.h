@@ -100,7 +100,7 @@ void Distributor::browseLibFilename()
 static char *find_pattern( char *h, const char *n, ulong hlen )
 {
     if ( ! h || ! n || hlen == 0 )
-	return 0;
+	return nullptr;
 
 #ifdef Q_OS_UNIX
     size_t nlen;
@@ -116,11 +116,11 @@ static char *find_pattern( char *h, const char *n, ulong hlen )
 	do {
 	    hc = *h++;
 	    if ( hlen-- < 1 )
-		return 0;
+		return nullptr;
 	} while ( hc != nc );
 
 	if ( nlen > hlen )
-	    return 0;
+	    return nullptr;
     } while ( tqstrncmp( h, n, nlen ) != 0 );
     return h + nlen;
 }

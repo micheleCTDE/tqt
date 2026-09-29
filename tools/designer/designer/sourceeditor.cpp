@@ -46,7 +46,7 @@
 #include <tqtextstream.h>
 
 SourceEditor::SourceEditor( TQWidget *parent, EditorInterface *iface, LanguageInterface *liface )
-    : TQVBox( parent, 0, WDestructiveClose ), iFace( iface ), lIface( liface ), obj( 0 ), pro( 0 )
+    : TQVBox( parent, nullptr, WDestructiveClose ), iFace( iface ), lIface( liface ), obj( nullptr ), pro( nullptr )
 {
     iFace->addRef();
     lIface->addRef();
@@ -60,14 +60,14 @@ SourceEditor::SourceEditor( TQWidget *parent, EditorInterface *iface, LanguageIn
 SourceEditor::~SourceEditor()
 {
     saveBreakPoints();
-    editor = 0;
+    editor = nullptr;
     if ( formWindow() ) {
 	formWindow()->formFile()->setCodeEdited( false );
-	formWindow()->formFile()->setEditor( 0 );
+	formWindow()->formFile()->setEditor( nullptr );
     } else if ( sourceFile() ) {
-	sourceFile()->setEditor( 0 );
+	sourceFile()->setEditor( nullptr );
 	if ( MainWindow::self->objectHierarchy()->sourceEditor() == this )
-	    MainWindow::self->objectHierarchy()->setFormWindow( 0, 0 );
+	    MainWindow::self->objectHierarchy()->setFormWindow( nullptr, nullptr );
     }
     iFace->release();
     lIface->release();
@@ -77,10 +77,10 @@ SourceEditor::~SourceEditor()
 void SourceEditor::setObject( TQObject *o, Project *p )
 {
     if ( sourceFile() )
-	sourceFile()->setEditor( 0 );
+	sourceFile()->setEditor( nullptr );
     if ( formWindow() ) {
 	formWindow()->formFile()->setCodeEdited( false );
-	formWindow()->formFile()->setEditor( 0 );
+	formWindow()->formFile()->setEditor( nullptr );
     }
     if ( ::tqt_cast<FormWindow*>(o) )
 	( (FormWindow*)o )->formFile()->setCodeEdited( true );
@@ -111,7 +111,7 @@ void SourceEditor::setObject( TQObject *o, Project *p )
 	else
 	    iFace->setContext( formWindow()->mainContainer() );
     } else {
-	iFace->setContext( 0 );
+	iFace->setContext( nullptr );
     }
     if ( changed || sourceFile() )
 	iFace->setBreakPoints( MetaDataBase::breakPoints( o ) );
@@ -242,7 +242,7 @@ void SourceEditor::resetContext()
 	else
 	    iFace->setContext( formWindow()->mainContainer() );
     } else {
-	iFace->setContext( 0 );
+	iFace->setContext( nullptr );
     }
 }
 
@@ -313,13 +313,13 @@ bool SourceEditor::saveAs()
 SourceFile *SourceEditor::sourceFile() const
 {
     if ( !::tqt_cast<SourceFile*>((TQObject *)obj) )
-	return 0;
+	return nullptr;
     return (SourceFile*)(TQObject*)obj;
 }
 
 FormWindow *SourceEditor::formWindow() const
 {
     if ( !::tqt_cast<FormWindow*>((TQObject *)obj) )
-	return 0;
+	return nullptr;
     return (FormWindow*)(TQObject*)obj;
 }

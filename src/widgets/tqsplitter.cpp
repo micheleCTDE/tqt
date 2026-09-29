@@ -368,7 +368,7 @@ TQSplitterLayoutStruct *TQSplitter::findWidget( TQWidget *w )
 TQSplitterLayoutStruct *TQSplitter::addWidget( TQWidget *w, bool prepend )
 {
     TQSplitterLayoutStruct *s;
-    TQSplitterHandle *newHandle = 0;
+    TQSplitterHandle *newHandle = nullptr;
     if ( d->list.count() > 0 ) {
 	s = new TQSplitterLayoutStruct;
 	s->resizeMode = KeepSize;
@@ -421,7 +421,7 @@ void TQSplitter::childEvent( TQChildEvent *c )
 	addWidget( (TQWidget*)c->child() );
 	recalc( isVisible() );
     } else if ( c->type() == TQEvent::ChildRemoved ) {
-	TQSplitterLayoutStruct *prev = 0;
+	TQSplitterLayoutStruct *prev = nullptr;
 	if ( d->list.count() > 1 )
 	    prev = d->list.at( 1 );  // yes, this is correct
 	TQSplitterLayoutStruct *curr = d->list.first();
@@ -719,7 +719,7 @@ void TQSplitter::getRange( int id, int *farMin, int *min, int *max, int *farMax 
 
 void TQSplitter::getRange( int id, int *min, int *max )
 {
-    getRange( id, min, 0, 0, max );
+    getRange( id, min, nullptr, nullptr, max );
 }
 
 
@@ -872,7 +872,7 @@ void TQSplitter::recalc( bool update )
     for ( int i = 0; i < n; i++ ) {
 	TQSplitterLayoutStruct *s = d->list.at( i );
 	if ( !s->isHandle ) {
-	    TQSplitterLayoutStruct *p = 0;
+	    TQSplitterLayoutStruct *p = nullptr;
 	    if ( i > 0 )
 		p = d->list.at( i - 1 );
 
@@ -1062,7 +1062,7 @@ TQSize TQSplitter::sizeHint() const
 	TQObjectListIt it( *c );
 	TQObject * o;
 
-	while( (o = it.current()) != 0 ) {
+	while( (o = it.current()) ) {
 	    ++it;
 	    if ( o->isWidgetType() && !((TQWidget*)o)->isHidden() ) {
 		TQSize s = ((TQWidget*)o)->sizeHint();
@@ -1091,7 +1091,7 @@ TQSize TQSplitter::minimumSizeHint() const
 	TQObjectListIt it( *c );
 	TQObject * o;
 
-	while ( (o = it.current()) != 0 ) {
+	while ( (o = it.current()) ) {
 	    ++it;
 	    if ( o->isWidgetType() && !((TQWidget*)o)->isHidden() ) {
 		TQSize s = qSmartMinSize( (TQWidget*)o );
@@ -1287,7 +1287,7 @@ TQTextStream& operator<<( TQTextStream& ts, const TQSplitter& splitter )
     bool first = true;
     ts << "[";
 
-    while ( s != 0 ) {
+    while ( s ) {
 	if ( !s->isHandle ) {
 	    if ( !first )
 		ts << ",";
@@ -1334,9 +1334,9 @@ TQTextStream& operator>>( TQTextStream& ts, TQSplitter& splitter )
 	i++;
 	SKIP_SPACES();
 	while ( line[i] != ']' ) {
-	    while ( s != 0 && s->isHandle )
+	    while ( s && s->isHandle )
 		s = splitter.d->list.next();
-	    if ( s == 0 )
+	    if ( !s )
 		break;
 
 	    if ( line[i].upper() == 'H' ) {

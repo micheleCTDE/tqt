@@ -38,7 +38,7 @@
 #include <tqstylefactory.h>
 #include <tqstyle.h>
 
-static TQStyle *windowsStyle = 0;
+static TQStyle *windowsStyle = nullptr;
 
 void WidgetAction::addedTo( TQWidget *w, TQWidget *container )
 {

@@ -20,7 +20,7 @@ class KAsteroidsView : public TQWidget
 {
     TQ_OBJECT
 public:
-    KAsteroidsView( TQWidget *parent = 0, const char *name = 0 );
+    KAsteroidsView( TQWidget *parent = nullptr, const char *name = nullptr );
     virtual ~KAsteroidsView();
 
     int refreshRate;

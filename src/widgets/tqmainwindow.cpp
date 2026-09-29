@@ -73,7 +73,7 @@ class TQMainWindowPrivate
 {
 public:
     TQMainWindowPrivate()
-	:  mb(0), sb(0), ttg(0), mc(0), tll(0), mwl(0), ubp( false ), utl( false ),
+	:  mb(nullptr), sb(nullptr), ttg(nullptr), mc(nullptr), tll(nullptr), mwl(nullptr), ubp( false ), utl( false ),
 	   justify( false ), movable( true ), opaque( false ), dockMenu( true )
     {
 	docks.insert( TQt::DockTop, true );
@@ -131,7 +131,7 @@ class TQMainWindowLayout : public TQLayout
     TQ_OBJECT
 
 public:
-    TQMainWindowLayout( TQMainWindow *mw, TQLayout* parent = 0 );
+    TQMainWindowLayout( TQMainWindow *mw, TQLayout* parent = nullptr );
     ~TQMainWindowLayout() {}
 
     void addItem( TQLayoutItem * );
@@ -208,7 +208,7 @@ TQSize TQMainWindowLayout::minimumSize() const
 }
 
 TQMainWindowLayout::TQMainWindowLayout( TQMainWindow *mw, TQLayout* parent )
-    : TQLayout( parent ), left( 0 ), right( 0 ), central( 0 )
+    : TQLayout( parent ), left( nullptr ), right( nullptr ), central( nullptr )
 {
     mainWindow = mw;
 }
@@ -277,7 +277,7 @@ void TQMainWindowLayout::addItem( TQLayoutItem * /* item */ )
 
 TQLayoutIterator TQMainWindowLayout::iterator()
 {
-    return 0;
+    return nullptr;
 }
 
 
@@ -956,7 +956,7 @@ TQMenuBar * TQMainWindow::menuBar() const
 	return d->mb;
 
     TQObjectList * l
-	= ((TQObject*)this)->queryList( "TQMenuBar", 0, false, false );
+	= ((TQObject*)this)->queryList( "TQMenuBar", nullptr, false, false );
     TQMenuBar * b;
     if ( l && l->count() ) {
 	b = (TQMenuBar *)l->first();
@@ -1019,7 +1019,7 @@ TQStatusBar * TQMainWindow::statusBar() const
 	return d->sb;
 
     TQObjectList * l
-	= ((TQObject*)this)->queryList( "TQStatusBar", 0, false, false );
+	= ((TQObject*)this)->queryList( "TQStatusBar", nullptr, false, false );
     TQStatusBar * s;
     if ( l && l->count() ) {
 	s = (TQStatusBar *)l->first();
@@ -1430,7 +1430,7 @@ void TQMainWindow::setUpLayout()
     if ( !d->mb ) {
 	// slightly evil hack here.  reconsider this
 	TQObjectList * l
-	    = ((TQObject*)this)->queryList( "TQMenuBar", 0, false, false );
+	    = ((TQObject*)this)->queryList( "TQMenuBar", nullptr, false, false );
 	if ( l && l->count() )
 	    d->mb = menuBar();
 	delete l;
@@ -1439,7 +1439,7 @@ void TQMainWindow::setUpLayout()
     if ( !d->sb ) {
 	// as above.
 	TQObjectList * l
-	    = ((TQObject*)this)->queryList( "TQStatusBar", 0, false, false );
+	    = ((TQObject*)this)->queryList( "TQStatusBar", nullptr, false, false );
 	if ( l && l->count() )
 	    d->sb = statusBar();
 	delete l;
@@ -1449,7 +1449,7 @@ void TQMainWindow::setUpLayout()
         d->tll = new TQBoxLayout( this, TQBoxLayout::Down );
         d->tll->setResizeMode( minimumSize().isNull() ? TQLayout::Minimum : TQLayout::FreeResize );
     } else {
-        d->tll->setMenuBar( 0 );
+        d->tll->setMenuBar( nullptr );
         TQLayoutIterator it = d->tll->iterator();
         TQLayoutItem *item;
         while ( (item = it.takeCurrent()) )
@@ -1642,19 +1642,19 @@ bool TQMainWindow::eventFilter( TQObject* o, TQEvent *e )
 void TQMainWindow::childEvent( TQChildEvent* e)
 {
     if ( e->type() == TQEvent::ChildRemoved ) {
-	if ( e->child() == 0 ||
+	if ( !e->child() ||
 	     !e->child()->isWidgetType() ||
 	     ((TQWidget*)e->child())->testWFlags( WType_TopLevel ) ) {
 	    // nothing
 	} else if ( e->child() == d->sb ) {
-	    d->sb = 0;
+	    d->sb = nullptr;
 	    triggerLayout();
 	} else if ( e->child() == d->mb ) {
-	    d->mb = 0;
+	    d->mb = nullptr;
 	    triggerLayout();
 	} else if ( e->child() == d->mc ) {
-	    d->mc = 0;
-	    d->mwl->setCentralWidget( 0 );
+	    d->mc = nullptr;
+	    d->mwl->setCentralWidget( nullptr );
 	    triggerLayout();
 	} else if ( ::tqt_cast<TQDockWindow*>(e->child()) ) {
 	    removeDockWindow( (TQDockWindow *)(e->child()) );
@@ -1682,8 +1682,8 @@ bool TQMainWindow::event( TQEvent * e )
 {
     if ( e->type() == TQEvent::ChildRemoved && ( (TQChildEvent*)e )->child() == d->mc ) {
 	d->mc->removeEventFilter( this );
-	d->mc = 0;
-	d->mwl->setCentralWidget( 0 );
+	d->mc = nullptr;
+	d->mwl->setCentralWidget( nullptr );
     }
 
     return TQWidget::event( e );
@@ -2156,7 +2156,7 @@ TQPopupMenu *TQMainWindow::createDockWindowMenu( DockWindows dockWindows ) const
     TQObjectList *l = queryList( "TQDockWindow" );
 
     if ( !l || l->isEmpty() )
-	return 0;
+	return nullptr;
 
     delete l;
 
@@ -2194,7 +2194,7 @@ void TQMainWindow::menuAboutToShow()
     bool empty = true;
     if ( l && !l->isEmpty() ) {
 
-	TQObject *o = 0;
+	TQObject *o = nullptr;
 	if ( dockWindows == AllDockWindows || dockWindows == NoToolBars ) {
 	    for ( o = l->first(); o; o = l->next() ) {
 		TQDockWindow *dw = (TQDockWindow*)o;
@@ -2303,7 +2303,7 @@ TQDockArea *TQMainWindow::dockingArea( const TQPoint &p )
 	return d->topDock;
     if ( p.y() >= height() - sh - 100 && p.y() <= height() + 5 && p.x() >= 0 && p.x() <= width() )
 	return d->bottomDock;
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -2469,7 +2469,7 @@ static void saveDockArea( TQTextStream &ts, TQDockArea *a )
 TQTextStream &operator<<( TQTextStream &ts, const TQMainWindow &mainWindow )
 {
     TQPtrList<TQDockWindow> l = mainWindow.dockWindows( TQt::DockMinimized );
-    TQDockWindow *dw = 0;
+    TQDockWindow *dw = nullptr;
     for ( dw = l.first(); dw; dw = l.next() ) {
 	ts << dw->caption();
 	ts << ",";
@@ -2586,11 +2586,11 @@ TQTextStream &operator>>( TQTextStream &ts, TQMainWindow &mainWindow )
 
     TQString s = ts.readLine();
     TQStringList names = TQStringList::split( ',', s );
-    loadDockArea( names, 0, TQt::DockMinimized, l, &mainWindow, ts );
+    loadDockArea( names, nullptr, TQt::DockMinimized, l, &mainWindow, ts );
 
     s = ts.readLine();
     names = TQStringList::split( ',', s );
-    loadDockArea( names, 0, TQt::DockTornOff, l, &mainWindow, ts );
+    loadDockArea( names, nullptr, TQt::DockTornOff, l, &mainWindow, ts );
 
     int i = 0;
     TQDockArea *areas[] = { mainWindow.topDock(), mainWindow.bottomDock(), mainWindow.rightDock(), mainWindow.leftDock() };

@@ -226,10 +226,10 @@ private:
 class TQM_EXPORT_XML TQXmlReader
 {
 public:
-    virtual bool feature( const TQString& name, bool *ok = 0 ) const = 0;
+    virtual bool feature( const TQString& name, bool *ok = nullptr ) const = 0;
     virtual void setFeature( const TQString& name, bool value ) = 0;
     virtual bool hasFeature( const TQString& name ) const = 0;
-    virtual void* property( const TQString& name, bool *ok = 0 ) const = 0;
+    virtual void* property( const TQString& name, bool *ok = nullptr ) const = 0;
     virtual void setProperty( const TQString& name, void* value ) = 0;
     virtual bool hasProperty( const TQString& name ) const = 0;
     virtual void setEntityResolver( TQXmlEntityResolver* handler ) = 0;
@@ -254,11 +254,11 @@ public:
     TQXmlSimpleReader();
     virtual ~TQXmlSimpleReader();
 
-    bool feature( const TQString& name, bool *ok = 0 ) const;
+    bool feature( const TQString& name, bool *ok = nullptr ) const;
     void setFeature( const TQString& name, bool value );
     bool hasFeature( const TQString& name ) const;
 
-    void* property( const TQString& name, bool *ok = 0 ) const;
+    void* property( const TQString& name, bool *ok = nullptr ) const;
     void setProperty( const TQString& name, void* value );
     bool hasProperty( const TQString& name ) const;
 

@@ -18,7 +18,7 @@ void ListEditor::init()
 
 void ListEditor::setList( const TQStringList &l )
 {
-    TQListViewItem *i = 0;
+    TQListViewItem *i = nullptr;
     for ( TQStringList::ConstIterator it = l.begin(); it != l.end(); ++it ) {
 	i = new TQListViewItem( listview, i );
 	i->setText( 0, *it );
@@ -43,7 +43,7 @@ void ListEditor::renamed( TQListViewItem *i )
 void ListEditor::removeItems()
 {
     TQListViewItemIterator it( listview );
-    TQListViewItem *i = 0;
+    TQListViewItem *i = nullptr;
     while ( ( i = it.current() ) ) {
 	++it;
 	if ( i->isSelected() )
@@ -55,7 +55,7 @@ TQStringList ListEditor::items()
 {
     TQStringList l;
     TQListViewItemIterator it( listview );
-    TQListViewItem *i = 0;
+    TQListViewItem *i = nullptr;
     while ( ( i = it.current() ) ) {
 	++it;
 	if ( !i->text( 0 ).isEmpty() )

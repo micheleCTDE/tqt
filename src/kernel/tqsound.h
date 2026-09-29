@@ -54,7 +54,7 @@ public:
     static bool isAvailable();
     static void play(const TQString& filename);
 
-    TQSound(const TQString& filename, TQObject* parent=0, const char* name=0);
+    TQSound(const TQString& filename, TQObject* parent=nullptr, const char* name=nullptr);
     ~TQSound();
 
     /* Coming soon...

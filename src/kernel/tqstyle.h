@@ -302,8 +302,8 @@ class TQ_EXPORT TQStyleWidgetActionRequestData {
 	public:
 		TQStyleWidgetActionRequestData();
 		TQStyleWidgetActionRequestData(int metric1, int metric2=0);
-		TQStyleWidgetActionRequestData(TQPalette palette, bool informWidgets = false, const char* className = 0);
-		TQStyleWidgetActionRequestData(TQFont font, bool informWidgets = false, const char* className = 0);
+		TQStyleWidgetActionRequestData(TQPalette palette, bool informWidgets = false, const char* className = nullptr);
+		TQStyleWidgetActionRequestData(TQFont font, bool informWidgets = false, const char* className = nullptr);
 		TQStyleWidgetActionRequestData(TQRect rect);
 		TQStyleWidgetActionRequestData(TQPaintEvent* paintEvent);
 		~TQStyleWidgetActionRequestData();
@@ -407,7 +407,7 @@ public:
     virtual void drawItem( TQPainter *p, const TQRect &r,
 			   int flags, const TQColorGroup &g, bool enabled,
 			   const TQPixmap *pixmap, const TQString &text,
-			   int len = -1, const TQColor *penColor = 0 ) const;
+			   int len = -1, const TQColor *penColor = nullptr ) const;
 
     enum PrimitiveElement {
 	PE_ButtonCommand,
@@ -589,7 +589,7 @@ public:
 			      const TQColorGroup &cg,
 			      SFlags how = Style_Default,
 			      const TQStyleOption& = TQStyleOption::Default,
-			      const TQWidget *widget = 0 /* compat, will likely go away */ ) const = 0;
+			      const TQWidget *widget = nullptr /* compat, will likely go away */ ) const = 0;
 
     // Old API
     // DEPRECATED
@@ -606,7 +606,7 @@ public:
 				  ControlElementFlags elementFlags,
 				  const TQRect &r,
 				  const TQStyleOption& = TQStyleOption::Default,
-				  const TQWidget *widget = 0 /* compat, will likely go away */ ) const = 0;
+				  const TQWidget *widget = nullptr /* compat, will likely go away */ ) const = 0;
 
     enum SubRect {
 	SR_PushButtonContents,
@@ -747,7 +747,7 @@ public:
 #endif
 				     SCFlags subActive = SC_None,
 				     const TQStyleOption& = TQStyleOption::Default,
-				     const TQWidget *widget = 0 ) const = 0;
+				     const TQWidget *widget = nullptr ) const = 0;
 
     // Old API
     // DEPRECATED
@@ -764,7 +764,7 @@ public:
 					 const ControlElementFlags elementFlags,
 					 const TQRect &r,
 					 const TQStyleOption& = TQStyleOption::Default,
-					 const TQWidget *widget = 0 ) const = 0;
+					 const TQWidget *widget = nullptr ) const = 0;
 
     // Old API
     // DEPRECATED
@@ -779,7 +779,7 @@ public:
 					  ControlElementFlags elementFlags,
 					  SubControl sc,
 					  const TQStyleOption& = TQStyleOption::Default,
-					  const TQWidget *widget = 0 ) const = 0;
+					  const TQWidget *widget = nullptr ) const = 0;
 
     // Old API
     // DEPRECATED
@@ -794,7 +794,7 @@ public:
 					ControlElementFlags elementFlags,
 					const TQPoint &pos,
 					const TQStyleOption& = TQStyleOption::Default,
-					const TQWidget *widget = 0 ) const = 0;
+					const TQWidget *widget = nullptr ) const = 0;
 
 
     enum PixelMetric {
@@ -875,13 +875,13 @@ public:
     // Old API
     // DEPRECATED
     virtual int pixelMetric( PixelMetric metric,
-			     const TQWidget *widget = 0 ) const;
+			     const TQWidget *widget = nullptr ) const;
 
     // New API
     virtual int pixelMetric( PixelMetric metric,
 			     const TQStyleControlElementData &ceData,
 			     ControlElementFlags elementFlags,
-			     const TQWidget *widget = 0 ) const = 0;
+			     const TQWidget *widget = nullptr ) const = 0;
 
 
     enum ContentsType {
@@ -920,7 +920,7 @@ public:
 				    ControlElementFlags elementFlags,
 				    const TQSize &contentsSize,
 				    const TQStyleOption& = TQStyleOption::Default,
-				    const TQWidget *widget = 0 ) const = 0;
+				    const TQWidget *widget = nullptr ) const = 0;
 
     enum StyleHint  {
 	// ...
@@ -1095,9 +1095,9 @@ public:
     // Old API
     // DEPRECATED
     virtual int styleHint( StyleHint stylehint,
-			   const TQWidget *widget = 0,
+			   const TQWidget *widget = nullptr,
 			   const TQStyleOption& = TQStyleOption::Default,
-			   TQStyleHintReturn* returnData = 0
+			   TQStyleHintReturn* returnData = nullptr
 			   ) const;
 
     // New API
@@ -1105,8 +1105,8 @@ public:
 			   const TQStyleControlElementData &ceData,
 			   ControlElementFlags elementFlags,
 			   const TQStyleOption& = TQStyleOption::Default,
-			   TQStyleHintReturn* returnData = 0,
-			   const TQWidget *widget = 0
+			   TQStyleHintReturn* returnData = nullptr,
+			   const TQWidget *widget = nullptr
 			   ) const = 0;
 
 
@@ -1130,14 +1130,14 @@ public:
     // Old API
     // DEPRECATED
     virtual TQPixmap stylePixmap( StylePixmap stylepixmap,
-				 const TQWidget *widget = 0,
+				 const TQWidget *widget = nullptr,
 				 const TQStyleOption& = TQStyleOption::Default ) const;
 
     virtual TQPixmap stylePixmap( StylePixmap stylepixmap,
 				 const TQStyleControlElementData &ceData,
 				 ControlElementFlags elementFlags,
 				 const TQStyleOption& = TQStyleOption::Default,
-				 const TQWidget *widget = 0 ) const = 0;
+				 const TQWidget *widget = nullptr ) const = 0;
 
 
     // Old API

@@ -25,7 +25,7 @@ class GLBox : public TQGLWidget
 
 public:
 
-    GLBox( TQWidget* parent, const char* name, const TQGLWidget* shareWidget=0 );
+    GLBox( TQWidget* parent, const char* name, const TQGLWidget* shareWidget=nullptr );
     ~GLBox();
 
 public slots:

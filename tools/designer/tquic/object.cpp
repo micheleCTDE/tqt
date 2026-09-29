@@ -307,12 +307,12 @@ TQString TQUic::createObjectImpl( const TQDomElement &e, const TQString& parentC
 	    }
 	}
      } else if ( objClass != "TQToolBar" && objClass != "TQMenuBar" ) { // standard widgets
-	 WidgetInterface *iface = 0;
+	 WidgetInterface *iface = nullptr;
 	 widgetManager()->queryInterface( objClass, &iface );
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
 	 int id = WidgetDatabase::idFromClassName( objClass );
 	 if ( WidgetDatabase::isContainer( id ) && WidgetDatabase::isCustomPluginWidget( id ) && iface ) {
-	     TQWidgetContainerInterfacePrivate *iface2 = 0;
+	     TQWidgetContainerInterfacePrivate *iface2 = nullptr;
 	     iface->queryInterface( IID_QWidgetContainer, (TQUnknownInterface**)&iface2 );
 	     if ( iface2 ) {
 		 bool supportsPages = iface2->supportsPages( objClass );

@@ -100,7 +100,7 @@ struct PrinterDefaults {
     int numCopies;
 };
 
-static PrinterDefaults * globalPrinterDefaults = 0;
+static PrinterDefaults * globalPrinterDefaults = nullptr;
 
 /*!
     Constructs a printer paint device with mode \a m.
@@ -111,7 +111,7 @@ static PrinterDefaults * globalPrinterDefaults = 0;
 TQPrinter::TQPrinter( PrinterMode m )
     : TQPaintDevice( TQInternal::Printer | TQInternal::ExternalDevice )
 {
-    pdrv = 0;
+    pdrv = nullptr;
     pid = 0;
     orient = Portrait;
     page_size = A4;
@@ -153,7 +153,7 @@ TQPrinter::~TQPrinter()
     delete pdrv;
     if ( pid ) {
 	(void)::kill( pid, 6 );
-	(void)::wait( 0 );
+	(void)::wait( nullptr );
 	pid = 0;
     }
     delete d;
@@ -168,7 +168,7 @@ TQPrinter::~TQPrinter()
 bool TQPrinter::newPage()
 {
     if ( state == PST_ACTIVE && pdrv )
-	return ((TQPSPrinter*)pdrv)->cmd( TQPSPrinter::NewPage, 0, 0 );
+	return ((TQPSPrinter*)pdrv)->cmd( TQPSPrinter::NewPage, nullptr, nullptr );
     return false;
 }
 
@@ -183,11 +183,11 @@ bool TQPrinter::newPage()
 bool TQPrinter::abort()
 {
     if ( state == PST_ACTIVE && pdrv ) {
-	((TQPSPrinter*)pdrv)->cmd( TQPSPrinter::AbortPrinting, 0, 0 );
+	((TQPSPrinter*)pdrv)->cmd( TQPSPrinter::AbortPrinting, nullptr, nullptr );
 	state = PST_ABORTED;
 	if ( pid ) {
 	    (void)::kill( pid, 6 );
-	    (void)::wait( 0 );
+	    (void)::wait( nullptr );
 	    pid = 0;
 	}
     }
@@ -232,7 +232,7 @@ void TQPrinter::setPrinterName( const TQString &name )
 static void deleteGlobalPrinterDefaults()
 {
     delete globalPrinterDefaults;
-    globalPrinterDefaults = 0;
+    globalPrinterDefaults = nullptr;
 }
 
 /*!
@@ -298,7 +298,7 @@ static const char * const psToStr[TQPrinter::NPageSize+1] =
 { "A4", "B5", "Letter", "Legal", "Executive",
   "A0", "A1", "A2", "A3", "A5", "A6", "A7", "A8", "A9", "B0", "B1",
   "B10", "B2", "B3", "B4", "B6", "B7", "B8", "B9", "C5E", "Comm10E",
-  "DLE", "Folio", "Ledger", "Tabloid", 0
+  "DLE", "Folio", "Ledger", "Tabloid", nullptr
 };
 
 
@@ -420,12 +420,12 @@ bool TQPrinter::cmd( int c, TQPainter *paint, TQPDevCmdParam *p )
                             media += psToStr[page_size];
                             lpargs[++i] = (char *)media.ascii();
                         }
-                        lpargs[++i] = 0;
+                        lpargs[++i] = nullptr;
                         char **lprargs = new char *[lprhack.size()+1];
                         lprargs[0] = (char *)"lpr";
                         for (uint x = 0; x < lprhack.size(); ++x)
                             lprargs[x+1] = (char *)lprhack[x].ascii();
-                        lprargs[lprhack.size() + 1] = 0;
+                        lprargs[lprhack.size() + 1] = nullptr;
 			(void)execvp( "lp", lpargs );
 			(void)execvp( "lpr", lprargs );
 			(void)execv( "/bin/lp", lpargs);
@@ -459,9 +459,9 @@ bool TQPrinter::cmd( int c, TQPainter *paint, TQPDevCmdParam *p )
 	    if ( c == PdcEnd ) {
 		state = PST_IDLE;
 		delete pdrv;
-		pdrv = 0;
+		pdrv = nullptr;
 		if ( pid ) {
-		    (void)::waitpid( pid, 0, 0 );
+		    (void)::waitpid( pid, nullptr, 0 );
 		    pid = 0;
 		}
 	    }

@@ -19,7 +19,7 @@ class OptionsForm : public TQDialog
 {
     TQ_OBJECT
 public:
-    OptionsForm( TQWidget* parent = 0, const char* name = "options form",
+    OptionsForm( TQWidget* parent = nullptr, const char* name = "options form",
 		 bool modal = false, WFlags f = 0 );
     ~OptionsForm() {}
 

@@ -52,7 +52,7 @@ TellMe::TellMe( TQWidget * parent , const char * name  )
 TellMe::~TellMe()
 {
     delete t;
-    t = 0;
+    t = nullptr;
 }
 
 

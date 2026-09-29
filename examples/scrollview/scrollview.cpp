@@ -88,7 +88,7 @@ public:
 	bg.load("bg.ppm");
 	resizeContents(400000,300000);
 
-	dragging = 0;
+	dragging = nullptr;
     }
 
     void viewportMousePressEvent(TQMouseEvent* e)
@@ -104,7 +104,7 @@ public:
 
     void viewportMouseReleaseEvent(TQMouseEvent*)
     {
-	dragging = 0;
+	dragging = nullptr;
     }
 
     void viewportMouseMoveEvent(TQMouseEvent* e)
@@ -198,7 +198,7 @@ class ScrollViewExample : public TQWidget {
     TQ_OBJECT
 
 public:
-    ScrollViewExample(int technique, TQWidget* parent=0, const char* name=0) :
+    ScrollViewExample(int technique, TQWidget* parent=nullptr, const char* name=nullptr) :
 	TQWidget(parent,name)
     {
 	TQMenuBar* menubar = new TQMenuBar(this);
@@ -228,7 +228,7 @@ public:
 
 	if (technique == 1) {
 	    vp = new TQScrollView(this);
-	    BigShrinker *bs = new BigShrinker(0);//(vp->viewport());
+	    BigShrinker *bs = new BigShrinker(nullptr);//(vp->viewport());
 	    vp->addChild(bs);
 	    bs->setAcceptDrops(true);
 	    TQObject::connect(bs, TQ_SIGNAL(clicked(int,int)),
@@ -328,7 +328,7 @@ private slots:
 	    vp->setHScrollBarMode(TQScrollView::AlwaysOn);
 	} else if (id == corn_id) {
 	    bool corn = !vp->cornerWidget();
-	    vp->setCornerWidget(corn ? corner : 0);
+	    vp->setCornerWidget(corn ? corner : nullptr);
 	} else {
 	    return; // Not for us to process.
 	}
@@ -423,9 +423,9 @@ int main( int argc, char **argv )
 {
     TQApplication a( argc, argv );
 
-    ScrollViewExample ve1(1,0,"ve1");
-    ScrollViewExample ve2(2,0,"ve2");
-    ScrollViewExample ve3(3,0,"ve3");
+    ScrollViewExample ve1(1,nullptr,"ve1");
+    ScrollViewExample ve2(2,nullptr,"ve2");
+    ScrollViewExample ve3(3,nullptr,"ve3");
     ve1.setCaption("TQt Example - Scrollviews");
     ve1.show();
     ve2.setCaption("TQt Example - Scrollviews");

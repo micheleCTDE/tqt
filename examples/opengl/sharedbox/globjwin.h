@@ -24,7 +24,7 @@ class GLObjectWindow : public TQWidget
 {
     TQ_OBJECT
 public:
-    GLObjectWindow( TQWidget* parent = 0, const char* name = 0 );
+    GLObjectWindow( TQWidget* parent = nullptr, const char* name = nullptr );
 
 protected slots:
 

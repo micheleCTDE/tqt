@@ -27,7 +27,7 @@ int TQAccessiblePopup::childCount() const
 
 TQRESULT TQAccessiblePopup::queryChild( int /*control*/, TQAccessibleInterface **iface ) const
 {
-    *iface = 0;
+    *iface = nullptr;
     return TQS_FALSE;
 }
 
@@ -78,7 +78,7 @@ TQString TQAccessiblePopup::text( Text t, int control ) const
 	return tx;
 
     int id;
-    TQMenuItem *item = 0;
+    TQMenuItem *item = nullptr;
     if ( control ) {
 	id = popupMenu()->idAt( control - 1 );
 	item = popupMenu()->findItem( id );
@@ -191,7 +191,7 @@ int TQAccessibleMenuBar::childCount() const
 
 TQRESULT TQAccessibleMenuBar::queryChild( int /*control*/, TQAccessibleInterface **iface ) const
 {
-    *iface = 0;
+    *iface = nullptr;
     return TQS_FALSE;
 }
 

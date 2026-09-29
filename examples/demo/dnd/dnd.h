@@ -26,7 +26,7 @@ class DnDDemo : public DnDDemoBase
     TQ_OBJECT
 
 public:
-    DnDDemo( TQWidget* parent = 0, const char* name = 0 );
+    DnDDemo( TQWidget* parent = nullptr, const char* name = nullptr );
     ~DnDDemo();
 
     IconItem findItem( const TQString& tag );

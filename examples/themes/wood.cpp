@@ -757,7 +757,7 @@ static void get_combo_parameters( const TQRect &r,
 				  int &ay, int &sh, int &dh,
 				  int &sy );
 
-static int get_combo_extra_width( int h, int *return_awh = 0 );
+static int get_combo_extra_width( int h, int *return_awh = nullptr );
 
 enum { PointUp, PointDown, PointLeft, PointRight };
 
@@ -1206,7 +1206,7 @@ TQRect NorwegianWoodStyle::querySubControlMetrics( ComplexControl control,
 	    case SC_ComboBoxEditField:
 		{
 		    rect = subRect( SR_PushButtonContents, ceData, elementFlags, widget );
-		    int ew = get_combo_extra_width( rect.height(), 0 );
+		    int ew = get_combo_extra_width( rect.height(), nullptr );
 		    rect.setRect( rect.x() + 1, rect.y() + 1,
 				  rect.width() - 2 - ew, rect.height() - 2 );
 		    break;

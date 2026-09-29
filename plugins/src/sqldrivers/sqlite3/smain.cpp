@@ -57,7 +57,7 @@ TQSqlDriver* TQSQLite3DriverPlugin::create( const TQString &name )
 	TQSQLite3Driver* driver = new TQSQLite3Driver();
 	return driver;
     }
-    return 0;
+    return nullptr;
 }
 
 TQStringList TQSQLite3DriverPlugin::keys() const

@@ -201,7 +201,7 @@ struct TQScriptItem
 			   isObject( false ), hasPositioning( false ),
 			   descent( -1 ), ascent( -1 ), width( -1 ),
 			   x( 0 ), y( 0 ), num_glyphs( 0 ), glyph_data_offset( 0 ),
-			   fontEngine( 0 ) { }
+			   fontEngine( nullptr ) { }
     int position;
     TQScriptAnalysis analysis;
     unsigned short isSpace  : 1;
@@ -231,7 +231,7 @@ struct TQScriptItemArrayPrivate
 class TQScriptItemArray
 {
 public:
-    TQScriptItemArray() : d( 0 ) {}
+    TQScriptItemArray() : d( nullptr ) {}
     ~TQScriptItemArray();
 
     inline TQScriptItem &operator[] (int i) const {return d->items[i];   }

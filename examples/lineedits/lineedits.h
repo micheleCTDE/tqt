@@ -20,7 +20,7 @@ class LineEdits : public TQGroupBox
     TQ_OBJECT
 
 public:
-    LineEdits( TQWidget *parent = 0, const char *name = 0 );
+    LineEdits( TQWidget *parent = nullptr, const char *name = nullptr );
 
 protected:
     TQLineEdit *lined1, *lined2, *lined3, *lined4, *lined5;

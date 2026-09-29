@@ -26,8 +26,8 @@
 #include <tqbuttongroup.h>
 #include <tqtoolbutton.h>
 
-static TQTranslator *translator = 0;
-static TQTranslator *qt_translator = 0;
+static TQTranslator *translator = nullptr;
+static TQTranslator *qt_translator = nullptr;
 
 Frame::Frame( TQWidget *parent, const char *name )
     : TQMainWindow( parent, name )

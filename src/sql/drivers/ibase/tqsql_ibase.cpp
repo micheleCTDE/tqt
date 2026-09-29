@@ -61,8 +61,8 @@ static void createDA(XSQLDA *&sqlda)
     sqlda->sqln = 1;
     sqlda->sqld = 0;
     sqlda->version = SQLDA_VERSION1;
-    sqlda->sqlvar[0].sqlind = 0;
-    sqlda->sqlvar[0].sqldata = 0;
+    sqlda->sqlvar[0].sqlind = nullptr;
+    sqlda->sqlvar[0].sqldata = nullptr;
 }
 
 static void enlargeDA(XSQLDA *&sqlda, int n)
@@ -94,14 +94,14 @@ static void initDA(XSQLDA *sqlda)
 	    break;
 	default:
 	    // not supported - do not bind.
-	    sqlda->sqlvar[i].sqldata = 0;
+	    sqlda->sqlvar[i].sqldata = nullptr;
 	    break;
 	}
 	if (sqlda->sqlvar[i].sqltype & 1) {
 	    sqlda->sqlvar[i].sqlind = (short*)malloc(sizeof(short));
 	    *(sqlda->sqlvar[i].sqlind) = 0;
 	} else {
-	    sqlda->sqlvar[i].sqlind = 0;
+	    sqlda->sqlvar[i].sqlind = nullptr;
 	}
     }
 }
@@ -115,7 +115,7 @@ static void delDA(XSQLDA *&sqlda)
 	free(sqlda->sqlvar[i].sqldata);
     }
     free(sqlda);
-    sqlda = 0;    
+    sqlda = nullptr;    
 }
 
 static TQVariant::Type qIBaseTypeName(int iType)
@@ -280,7 +280,7 @@ public:
 };
 
 TQIBaseResultPrivate::TQIBaseResultPrivate(TQIBaseResult *d, const TQIBaseDriver *ddb):
-    q(d), db(ddb), trans(0), stmt(0), ibase(ddb->d->ibase), sqlda(0), inda(0), queryType(-1)
+    q(d), db(ddb), trans(0), stmt(0), ibase(ddb->d->ibase), sqlda(nullptr), inda(nullptr), queryType(-1)
 {
     localTransaction = (ddb->d->ibase == 0);
 }
@@ -307,7 +307,7 @@ void TQIBaseResultPrivate::writeBlob(int i, const TQByteArray &ba)
 {
     isc_blob_handle handle = 0;
     ISC_QUAD *bId = (ISC_QUAD*)inda->sqlvar[i].sqldata;
-    isc_create_blob2(status, &ibase, &trans, &handle, bId, 0, 0);
+    isc_create_blob2(status, &ibase, &trans, &handle, bId, 0, nullptr);
     if (!isError("Unable to create BLOB", TQSqlError::Statement)) {
 	uint i = 0;
 	while (i < ba.size()) {
@@ -324,7 +324,7 @@ TQVariant TQIBaseResultPrivate::fetchBlob(ISC_QUAD *bId)
 {
     isc_blob_handle handle = 0;
 
-    isc_open_blob2(status, &ibase, &trans, &handle, bId, 0, 0);
+    isc_open_blob2(status, &ibase, &trans, &handle, bId, 0, nullptr);
     if (isError("Unable to open BLOB", TQSqlError::Statement))
 	return TQVariant();
 
@@ -455,7 +455,7 @@ bool TQIBaseResult::prepare(const TQString& query)
     setSelect(d->isSelect());
     if (!isSelect()) {
 	free(d->sqlda);
-	d->sqlda = 0;
+	d->sqlda = nullptr;
     }
 
     return true;
@@ -550,7 +550,7 @@ bool TQIBaseResult::exec()
     }
     if (d->sqlda)
 	init(d->sqlda->sqld);
-    isc_dsql_execute2(d->status, &d->trans, &d->stmt, 1, d->inda, 0);
+    isc_dsql_execute2(d->status, &d->trans, &d->stmt, 1, d->inda, nullptr);
     if (d->isError("Unable to execute query"))
 	return false;
 
@@ -599,10 +599,10 @@ bool TQIBaseResult::reset (const TQString& query)
 	init(d->sqlda->sqld);
     } else {
 	free(d->sqlda);
-	d->sqlda = 0;
+	d->sqlda = nullptr;
     }
     
-    isc_dsql_execute(d->status, &d->trans, &d->stmt, 1, 0);
+    isc_dsql_execute(d->status, &d->trans, &d->stmt, 1, nullptr);
     if (d->isError("Unable to execute query"))
 	return false;
 

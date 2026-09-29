@@ -84,7 +84,7 @@ public:
 
     void setFocus();
     void unsetFocus();
-    void setMicroFocus( int x, int y, int w, int h, TQFont *f = 0 );
+    void setMicroFocus( int x, int y, int w, int h, TQFont *f = nullptr );
     void mouseHandler( int x, TQEvent::Type type,
 		       TQt::ButtonState button, TQt::ButtonState state );
     bool isPreeditRelocationEnabled();

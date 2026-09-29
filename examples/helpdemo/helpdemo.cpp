@@ -51,12 +51,12 @@ TQWidget* HelpDemo::lookForWidget()
 {
     TQPtrDictIterator<char> it( widgets );
     TQWidget *w;
-    while ( (w = (TQWidget*)(it.currentKey())) != 0 ) {
+    while ( (w = (TQWidget*)(it.currentKey())) ) {
 	++it;
 	if ( w->hasMouse() )
 	    return w;
     }
-    return 0;
+    return nullptr;
 }
 
 void HelpDemo::showHelp()

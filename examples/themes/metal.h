@@ -48,7 +48,7 @@ public:
 		      const TQColorGroup &cg,
 		      SFlags how = Style_Default,
 		      const TQStyleOption& = TQStyleOption::Default,
-		      const TQWidget *widget = 0 ) const;
+		      const TQWidget *widget = nullptr ) const;
 
     void drawComplexControl( ComplexControl cc,
 			     TQPainter *p,
@@ -60,8 +60,8 @@ public:
 			     SCFlags sub = SC_All,
 			     SCFlags subActive = SC_None,
 			     const TQStyleOption& = TQStyleOption::Default,
-			     const TQWidget *widget = 0 ) const;
-    int pixelMetric( PixelMetric, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget * = 0 ) const;
+			     const TQWidget *widget = nullptr ) const;
+    int pixelMetric( PixelMetric, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget * = nullptr ) const;
 
 
 private:

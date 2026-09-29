@@ -323,27 +323,27 @@ void tqt_init( int *, char **, Display* dpy, TQt::HANDLE, TQt::HANDLE );
 #endif
 TQ_EXPORT bool tqt_tryModalHelper( TQWidget *widget, TQWidget **rettop );
 
-TQApplication *tqApp = 0;			// global application object
+TQApplication *tqApp = nullptr;			// global application object
 
-TQStyle   *TQApplication::app_style      = 0;	// default application style
+TQStyle   *TQApplication::app_style      = nullptr;	// default application style
 bool      tqt_explicit_app_style	       = false; // style explicitly set by programmer
 
 int	  TQApplication::app_cspec      = TQApplication::NormalColor;
 #ifndef TQT_NO_PALETTE
-TQPalette *TQApplication::app_pal	       = 0;	// default application palette
+TQPalette *TQApplication::app_pal	       = nullptr;	// default application palette
 #endif
-TQFont	 *TQApplication::app_font       = 0;	// default application font
+TQFont	 *TQApplication::app_font       = nullptr;	// default application font
 bool	  tqt_app_has_font	       = false;
 #ifndef TQT_NO_CURSOR
-TQCursor	 *TQApplication::app_cursor     = 0;	// default application cursor
+TQCursor	 *TQApplication::app_cursor     = nullptr;	// default application cursor
 #endif
 int	  TQApplication::app_tracking   = 0;	// global mouse tracking
 bool	  TQApplication::is_app_running = false;	// app starting up if false
 bool	  TQApplication::is_app_closing = false;	// app closing down if true
 int	  TQApplication::loop_level     = 0;	// event loop level
-TQWidget	 *TQApplication::main_widget    = 0;	// main application widget
-TQWidget	 *TQApplication::focus_widget   = 0;	// has keyboard input focus
-TQWidget	 *TQApplication::active_window  = 0;	// toplevel with keyboard focus
+TQWidget	 *TQApplication::main_widget    = nullptr;	// main application widget
+TQWidget	 *TQApplication::focus_widget   = nullptr;	// has keyboard input focus
+TQWidget	 *TQApplication::active_window  = nullptr;	// toplevel with keyboard focus
 bool	  TQApplication::obey_desktop_settings = true;	// use winsys resources
 int	  TQApplication::cursor_flash_time = 1000;	// text caret flash time
 int	  TQApplication::mouse_double_click_time = 400;	// mouse dbl click limit
@@ -368,18 +368,18 @@ bool	  TQApplication::animate_toolbox	= false;
 bool	  TQApplication::widgetCount	= false;
 TQApplication::Type tqt_appType=TQApplication::Tty;
 #ifndef TQT_NO_COMPONENT
-TQStringList *TQApplication::app_libpaths = 0;
+TQStringList *TQApplication::app_libpaths = nullptr;
 #endif
 bool	  TQApplication::metaComposeUnicode = false;
 int	  TQApplication::composedUnicode   = 0;
 
 #ifdef TQT_THREAD_SUPPORT
-TQMutex *TQApplication::tqt_mutex		= 0;
-TQMutex *tqt_sharedStringMutex			= 0;
-TQ_EXPORT TQMutex * tqt_sharedMetaObjectMutex	= 0;
+TQMutex *TQApplication::tqt_mutex		= nullptr;
+TQMutex *tqt_sharedStringMutex			= nullptr;
+TQ_EXPORT TQMutex * tqt_sharedMetaObjectMutex	= nullptr;
 
 #ifdef QT_USE_GLIBMAINLOOP
-TQMutex *tqt_timerListMutex			= 0;
+TQMutex *tqt_timerListMutex			= nullptr;
 #endif // QT_USE_GLIBMAINLOOP
 
 static TQt::HANDLE tqt_application_thread_id	= 0;
@@ -437,7 +437,7 @@ void tqt_setMaxWindowRect(const TQRect& r)
 
 typedef void (*VFPTR)();
 typedef TQValueList<VFPTR> TQVFuncList;
-static TQVFuncList *postRList = 0;		// list of post routines
+static TQVFuncList *postRList = nullptr;		// list of post routines
 
 /*!
   \relates TQApplication
@@ -524,19 +524,19 @@ TQ_EXPORT void tqRemovePostRoutine( TQtCleanUpFunction p )
 }
 
 // Default application palettes and fonts (per widget type)
-TQAsciiDict<TQPalette> *TQApplication::app_palettes = 0;
-TQAsciiDict<TQFont>    *TQApplication::app_fonts = 0;
+TQAsciiDict<TQPalette> *TQApplication::app_palettes = nullptr;
+TQAsciiDict<TQFont>    *TQApplication::app_fonts = nullptr;
 
 #ifndef TQT_NO_SESSIONMANAGER
-TQString *TQApplication::session_key = 0;		// ## session key. Should be a member in 4.0
+TQString *TQApplication::session_key = nullptr;		// ## session key. Should be a member in 4.0
 #endif
-TQWidgetList *TQApplication::popupWidgets = 0;	// has keyboard input focus
+TQWidgetList *TQApplication::popupWidgets = nullptr;	// has keyboard input focus
 
-TQDesktopWidget *tqt_desktopWidget = 0;		// root window widgets
+TQDesktopWidget *tqt_desktopWidget = nullptr;		// root window widgets
 #ifndef TQT_NO_CLIPBOARD
-TQClipboard	      *tqt_clipboard = 0;	// global clipboard object
+TQClipboard	      *tqt_clipboard = nullptr;	// global clipboard object
 #endif
-TQWidgetList * tqt_modal_stack=0;		// stack of modal widgets
+TQWidgetList * tqt_modal_stack=nullptr;		// stack of modal widgets
 
 #ifdef TQT_THREAD_SUPPORT
 
@@ -665,7 +665,7 @@ uint qGlobalPostedEventsCount()
 }
 
 #ifndef TQT_NO_PALETTE
-TQPalette *tqt_std_pal = 0;
+TQPalette *tqt_std_pal = nullptr;
 
 void tqt_create_std_palette()
 {
@@ -756,7 +756,7 @@ void TQApplication::process_cmdline( int* argcptr, char ** argv )
 	static char* empty = "\0";
 	argv[j] = empty;
 #else
-	argv[j] = 0;
+	argv[j] = nullptr;
 #endif
 	*argcptr = j;
     }
@@ -961,7 +961,7 @@ void TQApplication::construct( int &argc, char **argv, Type type, bool enable_sm
     tqt_is_gui_used = (type != Tty);
     init_precmdline();
     static const char *empty = "";
-    if ( argc == 0 || argv == 0 ) {
+    if ( argc == 0 || !argv ) {
 	argc = 0;
 	argv = (char **)&empty; // ouch! careful with TQApplication::argv()!
     }
@@ -1004,7 +1004,7 @@ TQApplication::TQApplication( Display* dpy, HANDLE visual, HANDLE colormap )
     // ### a string literal is a cont char*
     // ### using it as a char* is wrong and could lead to segfaults
     // ### if aargv is modified someday
-    static char *aargv[] = { (char*)"unknown", 0 };
+    static char *aargv[] = { (char*)"unknown", nullptr };
 
     app_argc = aargc;
     app_argv = aargv;
@@ -1094,7 +1094,7 @@ bool TQApplication::isCoreThread() {
 
 void TQApplication::init_precmdline()
 {
-    translators = 0;
+    translators = nullptr;
     is_app_closing = false;
 #ifndef TQT_NO_SESSIONMANAGER
     is_session_restored = false;
@@ -1140,7 +1140,7 @@ void TQApplication::initialize( int argc, char **argv, bool enable_sm )
 	session_manager = new TQSessionManager( tqApp, session_id, *session_key );
     }
     else {
-        session_manager = 0;
+        session_manager = nullptr;
     }
 #endif
 
@@ -1169,7 +1169,7 @@ void TQApplication::initialize( int argc, char **argv, bool enable_sm )
 
 TQWidget *TQApplication::activePopupWidget()
 {
-    return popupWidgets ? popupWidgets->getLast() : 0;
+    return popupWidgets ? popupWidgets->getLast() : nullptr;
 }
 
 
@@ -1189,7 +1189,7 @@ TQWidget *TQApplication::activePopupWidget()
 
 TQWidget *TQApplication::activeModalWidget()
 {
-    return tqt_modal_stack ? tqt_modal_stack->getFirst() : 0;
+    return tqt_modal_stack ? tqt_modal_stack->getFirst() : nullptr;
 }
 
 /*!
@@ -1217,14 +1217,14 @@ TQApplication::~TQApplication()
 	    it = postRList->begin();
 	}
 	delete postRList;
-	postRList = 0;
+	postRList = nullptr;
     }
 
     TQObject *tipmanager = child( "toolTipManager", "TQTipManager", false );
     delete tipmanager;
 
     delete tqt_desktopWidget;
-    tqt_desktopWidget = 0;
+    tqt_desktopWidget = nullptr;
     is_app_closing = true;
 
     // Due to hacks to speed up TQStyle engine (see git hash 523c1fd99) TQObjects now contain a
@@ -1235,28 +1235,28 @@ TQApplication::~TQApplication()
 
 #ifndef TQT_NO_CLIPBOARD
     delete tqt_clipboard;
-    tqt_clipboard = 0;
+    tqt_clipboard = nullptr;
 #endif
     TQWidget::destroyMapper();
 #ifndef TQT_NO_PALETTE
     delete tqt_std_pal;
-    tqt_std_pal = 0;
+    tqt_std_pal = nullptr;
     delete app_pal;
-    app_pal = 0;
+    app_pal = nullptr;
     delete app_palettes;
-    app_palettes = 0;
+    app_palettes = nullptr;
 #endif
     delete app_font;
-    app_font = 0;
+    app_font = nullptr;
     delete app_fonts;
-    app_fonts = 0;
+    app_fonts = nullptr;
 #ifndef TQT_NO_STYLE
     delete app_style;
-    app_style = 0;
+    app_style = nullptr;
 #endif
 #ifndef TQT_NO_CURSOR
     delete app_cursor;
-    app_cursor = 0;
+    app_cursor = nullptr;
 #endif
 #ifndef TQT_NO_TRANSLATION
     delete translators;
@@ -1271,18 +1271,18 @@ TQApplication::~TQApplication()
 
 #ifndef TQT_NO_COMPONENT
     delete app_libpaths;
-    app_libpaths = 0;
+    app_libpaths = nullptr;
 #endif
 
 #ifdef TQT_THREAD_SUPPORT
     delete tqt_mutex;
-    tqt_mutex = 0;
+    tqt_mutex = nullptr;
 #endif // TQT_THREAD_SUPPORT
 
     if( tqApp == this ) {
 	if ( postedEvents )
 	    removePostedEvents( this );
-	tqApp = 0;
+	tqApp = nullptr;
     }
     is_app_running = false;
 
@@ -1293,18 +1293,18 @@ TQApplication::~TQApplication()
     if ( session_manager ) {
 	delete session_manager;
     }
-    session_manager = 0;
+    session_manager = nullptr;
     if ( session_key ) {
 	delete session_key;
     }
-    session_key = 0;
+    session_key = nullptr;
 #endif //TQT_NO_SESSIONMANAGER
 
 #ifdef TQT_THREAD_SUPPORT
     delete tqt_sharedMetaObjectMutex;
-    tqt_sharedMetaObjectMutex = 0;
+    tqt_sharedMetaObjectMutex = nullptr;
     delete tqt_sharedStringMutex;
-    tqt_sharedStringMutex = 0;
+    tqt_sharedStringMutex = nullptr;
 #ifdef QT_USE_GLIBMAINLOOP
     delete tqt_timerListMutex;
     tqt_timerListMutex = 0;
@@ -1397,7 +1397,7 @@ TQApplication::~TQApplication()
 
 #ifndef TQT_NO_STYLE
 
-static TQString *tqt_style_override = 0;
+static TQString *tqt_style_override = nullptr;
 
 /*!
   Returns the application's style object.
@@ -1423,7 +1423,7 @@ TQStyle& TQApplication::style()
 	if ( tqt_style_override ) {
 	    style = *tqt_style_override;
 	    delete tqt_style_override;
-	    tqt_style_override = 0;
+	    tqt_style_override = nullptr;
 	} else {
 #  if defined(TQ_WS_WIN) && defined(Q_OS_TEMP)
 	    style = "PocketPC";
@@ -1581,11 +1581,11 @@ TQStyle* TQApplication::setStyle( const TQString& style )
 	    *tqt_style_override = style;
 	else
 	    tqt_style_override = new TQString(style);
-	return 0;
+	return nullptr;
     }
     TQStyle *s = TQStyleFactory::create( style );
     if ( !s )
-	return 0;
+	return nullptr;
 
     setStyle( s );
     return s;
@@ -2030,7 +2030,7 @@ TQPalette TQApplication::palette(const TQWidget* w)
 	    return *wp;
 	TQAsciiDictIterator<TQPalette> it( *app_palettes );
 	const char* name;
-	while ( (name=it.currentKey()) != 0 ) {
+	while ( (name=it.currentKey()) ) {
 	    if ( w->inherits( name ) )
 		return *it.current();
 	    ++it;
@@ -2060,7 +2060,7 @@ TQPalette TQApplication::palette(TQStringList objectTypeList)
 		}
 		TQAsciiDictIterator<TQPalette> it( *app_palettes );
 		const char* name;
-		while ( (name=it.currentKey()) != 0 ) {
+		while ( (name=it.currentKey()) ) {
 			if ( objectTypeList.contains(name) ) {
 				return *it.current();
 			}
@@ -2092,7 +2092,7 @@ void TQApplication::setPalette( const TQPalette &palette, bool informWidgets,
 			       const char* className )
 {
     TQPalette pal = palette;
-    TQPalette *oldpal = 0;
+    TQPalette *oldpal = nullptr;
 #ifndef TQT_NO_STYLE
     if ( !startingUp() ) // on startup this has been done already
 	tqApp->style().polish( pal );	// NB: non-const reference
@@ -2105,9 +2105,9 @@ void TQApplication::setPalette( const TQPalette &palette, bool informWidgets,
 	} else {
 	    *app_pal = pal;
 	}
-	all = app_palettes != 0;
+	all = app_palettes;
 	delete app_palettes;
-	app_palettes = 0;
+	app_palettes = nullptr;
 	tqt_fix_tooltips();
     } else {
 	if ( !app_palettes ) {
@@ -2149,7 +2149,7 @@ TQFont TQApplication::font( const TQWidget *w )
 	    return *wf;
 	TQAsciiDictIterator<TQFont> it( *app_fonts );
 	const char* name;
-	while ( (name=it.currentKey()) != 0 ) {
+	while ( (name=it.currentKey()) ) {
 	    if ( w->inherits( name ) )
 		return *it.current();
 	    ++it;
@@ -2196,9 +2196,9 @@ void TQApplication::setFont( const TQFont &font, bool informWidgets,
 	app_font->detach();
 	app_font->d->mask = TQFontPrivate::Complete;
 
-	all = app_fonts != 0;
+	all = app_fonts;
 	delete app_fonts;
-	app_fonts = 0;
+	app_fonts = nullptr;
     } else {
 	if (!app_fonts){
 	    app_fonts = new TQAsciiDict<TQFont>;
@@ -2551,7 +2551,7 @@ bool TQApplication::notify( TQObject *receiver, TQEvent *e )
 	return false;
     }
 
-    if ( receiver == 0 ) {			// serious error
+    if ( !receiver ) {			// serious error
 #if defined(QT_CHECK_NULL)
 	tqWarning( "TQApplication::notify: Unexpected null receiver" );
 #endif
@@ -2578,13 +2578,13 @@ bool TQApplication::notify( TQObject *receiver, TQEvent *e )
 		TQObject * c = ((TQChildEvent*)e)->child();
 		TQPostEvent * pe;
 		l->first();
-		while( ( pe = l->current()) != 0 ) {
+		while( ( pe = l->current()) ) {
 			if ( pe->event && pe->receiver == receiver &&
 				pe->event->type() == TQEvent::ChildInserted &&
 				((TQChildEvent*)pe->event)->child() == c ) {
 				pe->event->posted = false;
 				delete pe->event;
-				pe->event = 0;
+				pe->event = nullptr;
 				l->remove();
 				continue;
 			}
@@ -2821,7 +2821,7 @@ bool TQApplication::internalNotify( TQObject *receiver, TQEvent * e)
     if ( eventFilters ) {
 	TQObjectListIt it( *eventFilters );
 	TQObject *obj;
-	while ( (obj=it.current()) != 0 ) {	// send to all filters
+	while ( (obj=it.current()) ) {	// send to all filters
 	    ++it;				//   until one returns true
 	    if ( obj->eventFilter(receiver,e) )
 		return true;
@@ -3258,7 +3258,7 @@ void TQApplication::installTranslator( TQTranslator * mf )
     TQWidgetList *list = topLevelWidgets();
     TQWidgetListIt it( *list );
     TQWidget *w;
-    while ( ( w=it.current() ) != 0 ) {
+    while ( ( w=it.current() ) ) {
 	++it;
 	if (!w->isDesktop())
 	    postEvent( w, new TQEvent( TQEvent::LanguageChange ) );
@@ -3285,7 +3285,7 @@ void TQApplication::removeTranslator( TQTranslator * mf )
 	TQWidgetList *list = topLevelWidgets();
 	TQWidgetListIt it( *list );
 	TQWidget *w;
-	while ( ( w=it.current() ) != 0 ) {
+	while ( ( w=it.current() ) ) {
 	    ++it;
 	    postEvent( w, new TQEvent( TQEvent::LanguageChange ) );
 	}
@@ -3380,7 +3380,7 @@ TQString TQApplication::translate( const char * context, const char * sourceText
 #ifndef TQT_NO_TEXTCODEC
     if ( encoding == UnicodeUTF8 )
 	return TQString::fromUtf8( sourceText );
-    else if ( TQTextCodec::codecForTr() != 0 )
+    else if ( TQTextCodec::codecForTr() )
 	return TQTextCodec::codecForTr()->toUnicode( sourceText );
     else
 #endif
@@ -3412,7 +3412,7 @@ TQString TQApplication::translate( const char * context, const char * sourceText
 
 void TQApplication::postEvent( TQObject *receiver, TQEvent *event )
 {
-    if ( receiver == 0 ) {
+    if ( !receiver ) {
 #if defined(QT_CHECK_NULL)
 	tqWarning( "TQApplication::postEvent: Unexpected null receiver" );
 #endif
@@ -3436,14 +3436,14 @@ void TQApplication::postEvent( TQObject *receiver, TQEvent *event )
 	 event->type() == TQEvent::Move ||
 	 event->type() == TQEvent::LanguageChange ) {
 	l->first();
-	TQPostEvent * cur = 0;
+	TQPostEvent * cur = nullptr;
 	for ( ;; ) {
-	    while ( (cur=l->current()) != 0 &&
+	    while ( (cur=l->current()) &&
 		    ( cur->receiver != receiver ||
-		      cur->event == 0 ||
+		      !cur->event ||
 		      cur->event->type() != event->type() ) )
 		l->next();
-	    if ( l->current() != 0 ) {
+	    if ( l->current() ) {
 		if ( cur->event->type() == TQEvent::Paint ) {
 		    TQPaintEvent * p = (TQPaintEvent*)(cur->event);
 		    if ( p->erase != ((TQPaintEvent*)event)->erase ) {
@@ -3478,15 +3478,15 @@ void TQApplication::postEvent( TQObject *receiver, TQEvent *event )
     // if this is one of the compressible IM events, do compression
     else if ( event->type() == TQEvent::IMCompose ) {
 	l->last();
-	TQPostEvent * cur = 0;
+	TQPostEvent * cur = nullptr;
 	for ( ;; ) {
-	    while ( (cur=l->current()) != 0 &&
+	    while ( (cur=l->current()) &&
 		    ( cur->receiver != receiver ||
-		      cur->event == 0 ||
+		      !cur->event ||
 		      cur->event->type() != event->type() || 
 		      cur->event->type() != TQEvent::IMStart ) )
 		l->prev();
-	    if ( l->current() != 0 ) {
+	    if ( l->current() ) {
 		// IMCompose must not be compressed with another one
 		// beyond its IMStart boundary
 		if ( cur->event->type() == TQEvent::IMStart ) {
@@ -3537,7 +3537,7 @@ void TQApplication::postEvent( TQObject *receiver, TQEvent *event )
 */
 void TQApplication::sendPostedEvents()
 {
-    sendPostedEvents( 0, 0 );
+    sendPostedEvents( nullptr, 0 );
 }
 
 
@@ -3558,8 +3558,8 @@ void TQApplication::sendPostedEvents( TQObject *receiver, int event_type )
 {
     // Make sure the object hierarchy is stable before processing events
     // to avoid endless loops
-    if ( receiver == 0 && event_type == 0 ) {
-	sendPostedEvents( 0, TQEvent::ChildInserted );
+    if ( !receiver && event_type == 0 ) {
+	sendPostedEvents( nullptr, TQEvent::ChildInserted );
     }
 
 #ifdef TQT_THREAD_SUPPORT
@@ -3582,11 +3582,11 @@ void TQApplication::sendPostedEvents( TQObject *receiver, int event_type )
 	// this, it looks the way it does for good reasons.
 	TQPostEventListIt it( *l );
 	TQPostEvent *pe;
-	while ( (pe=it.current()) != 0 ) {
+	while ( (pe=it.current()) ) {
 	    ++it;
 	    Q_ASSERT(pe->receiver);
 	    if ( pe->event // hasn't been sent yet
-		 && ( receiver == 0 // we send to all receivers
+		 && ( !receiver // we send to all receivers
 		      || receiver == pe->receiver ) // we send to THAT receiver
 		 && ( event_type == 0 // we send all types
 		      || event_type == pe->event->type() ) // we send THAT type
@@ -3601,7 +3601,7 @@ void TQApplication::sendPostedEvents( TQObject *receiver, int event_type )
 		pe->event->posted = false;
 		TQEvent * e = pe->event;
 		TQObject * r = pe->receiver;
-		pe->event = 0;
+		pe->event = nullptr;
 
 		// next, update the data structure so that we're ready
 		// for the next event.
@@ -3617,7 +3617,7 @@ void TQApplication::sendPostedEvents( TQObject *receiver, int event_type )
 		    // somewhere else if it isn't being used.
 		    if ( r->postedEvents->isEmpty() ) {
 			delete r->postedEvents;
-			r->postedEvents = 0;
+			r->postedEvents = nullptr;
 		    }
 		}
 
@@ -3650,7 +3650,7 @@ void TQApplication::sendPostedEvents( TQObject *receiver, int event_type )
 	// delivered.
 	if ( l == GlobalPostedEvents() ) {
 	    GlobalPostedEvents()->first();
-	    while( (pe=GlobalPostedEvents()->current()) != 0 ) {
+	    while( (pe=GlobalPostedEvents()->current()) ) {
 		if ( pe->event ) {
 		    GlobalPostedEvents()->next();
 		}
@@ -3714,12 +3714,12 @@ void TQApplication::removePostedEvents( TQObject *receiver, int event_type )
     TQPostEventList * l = receiver->postedEvents;
     l->first();
     TQPostEvent * pe;
-    while( (pe=l->current()) != 0 ) {
+    while( (pe=l->current()) ) {
 	if ( !event_type || pe->event->type() == event_type ) {
 	    if ( pe->event ) {
 		pe->event->posted = false;
 		delete pe->event;
-		pe->event = 0;
+		pe->event = nullptr;
 	    }
 	    l->remove();
 	} else {
@@ -3727,7 +3727,7 @@ void TQApplication::removePostedEvents( TQObject *receiver, int event_type )
 	}
     }
     if ( !event_type || !l->count() ) {
-	receiver->postedEvents = 0;
+	receiver->postedEvents = nullptr;
 	delete l;
     }
 }
@@ -3755,7 +3755,7 @@ void TQApplication::removePostedEvent( TQEvent *  event )
 
     TQPostEventListIt it( *GlobalPostedEvents() );
     TQPostEvent * pe;
-    while( (pe = it.current()) != 0 ) {
+    while( (pe = it.current()) ) {
 	++it;
 	if ( pe->event == event ) {
 #if defined(QT_DEBUG)
@@ -3832,7 +3832,7 @@ void TQApplication::removePostedEvent( TQEvent *  event )
 #endif
 	    event->posted = false;
 	    delete pe->event;
-	    pe->event = 0;
+	    pe->event = nullptr;
 	    return;
 	}
     }
@@ -3894,7 +3894,7 @@ void TQApplication::threadTerminationHandler( TQThread *originThread ) {
  */
 void TQApplication::setActiveWindow( TQWidget* act )
 {
-    TQWidget* window = act?act->topLevelWidget():0;
+    TQWidget* window = act?act->topLevelWidget():nullptr;
 
     if ( active_window == window )
 	return;
@@ -3915,7 +3915,7 @@ void TQApplication::setActiveWindow( TQWidget* act )
 	} else
 #endif
 	    deacts.append(active_window);
-	active_window = 0;
+	active_window = nullptr;
 	TQEvent e( TQEvent::WindowDeactivate );
 	for(TQWidget *w = deacts.first(); w; w = deacts.next())
 	    TQApplication::sendSpontaneousEvent( w, &e );
@@ -3947,7 +3947,7 @@ void TQApplication::setActiveWindow( TQWidget* act )
     if ( !active_window && focus_widget ) {
 	TQFocusEvent out( TQEvent::FocusOut );
 	TQWidget *tmp = focus_widget;
-	focus_widget = 0;
+	focus_widget = nullptr;
 #ifdef TQ_WS_WIN
 	TQInputContext::accept( tmp );
 #elif defined(TQ_WS_X11)
@@ -4040,12 +4040,12 @@ TQ_EXPORT void tqt_dispatchEnterLeave( TQWidget* enter, TQWidget* leave ) {
 
     TQEvent leaveEvent( TQEvent::Leave );
     for ( w = leaveList.first(); w; w = leaveList.next() ) {
-	if ( !tqApp->activeModalWidget() || tqt_tryModalHelper( w, 0 ))
+	if ( !tqApp->activeModalWidget() || tqt_tryModalHelper( w, nullptr ))
 	    TQApplication::sendEvent( w, &leaveEvent );
     }
     TQEvent enterEvent( TQEvent::Enter );
     for ( w = enterList.first(); w; w = enterList.next() ) {
-	if ( !tqApp->activeModalWidget() || tqt_tryModalHelper( w, 0 ))
+	if ( !tqApp->activeModalWidget() || tqt_tryModalHelper( w, nullptr ))
 	    TQApplication::sendEvent( w, &enterEvent );
     }
 }
@@ -4062,7 +4062,7 @@ extern TQWidget *tqt_tryModalHelperMac( TQWidget * top ); //tqapplication_mac.cp
   if the widget should accept the event.
  */
 TQ_EXPORT bool tqt_tryModalHelper( TQWidget *widget, TQWidget **rettop ) {
-    TQWidget *modal=0, *top=TQApplication::activeModalWidget();
+    TQWidget *modal=nullptr, *top=TQApplication::activeModalWidget();
     if ( rettop ) *rettop = top;
 
     if ( tqApp->activePopupWidget() )
@@ -4142,7 +4142,7 @@ TQDesktopWidget *TQApplication::desktop()
 */
 TQClipboard *TQApplication::clipboard()
 {
-    if ( tqt_clipboard == 0 ) {
+    if ( !tqt_clipboard ) {
 	tqt_clipboard = new TQClipboard;
 	TQ_CHECK_PTR( tqt_clipboard );
     }
@@ -4475,7 +4475,7 @@ void TQApplication::setReverseLayout( bool b )
     TQWidgetList *list = topLevelWidgets();
     TQWidgetListIt it( *list );
     TQWidget *w;
-    while ( ( w=it.current() ) != 0 ) {
+    while ( ( w=it.current() ) ) {
 	++it;
 	postEvent( w, new TQEvent( TQEvent::LayoutDirectionChange ) );
     }
@@ -4860,7 +4860,7 @@ public:
     TQSessionManager::RestartHint restartHint;
 };
 
-TQSessionManager* tqt_session_manager_self = 0;
+TQSessionManager* tqt_session_manager_self = nullptr;
 TQSessionManager::TQSessionManager( TQApplication * app, TQString &id, TQString &key )
     : TQObject( app, "tqt_sessionmanager" )
 {

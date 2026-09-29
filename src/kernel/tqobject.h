@@ -77,7 +77,7 @@ class TQ_EXPORT TQObject: public TQt
     TQ_PROPERTY( TQCString name READ name WRITE setName )
 
 public:
-    TQObject( TQObject *parent=0, const char *name=0 );
+    TQObject( TQObject *parent=nullptr, const char *name=nullptr );
     virtual ~TQObject();
 
 #ifdef Q_QDOC
@@ -107,7 +107,7 @@ public:
     void	 killTimer( int id );
     void	 killTimers();
 
-    TQObject           *child( const char *objName, const char *inheritsClass = 0, bool recursiveSearch = true ); //### const in 4.0
+    TQObject           *child( const char *objName, const char *inheritsClass = nullptr, bool recursiveSearch = true ); //### const in 4.0
     const TQObjectList *children() const { return childObjects; }
     TQObjectList childrenListObject();
     const TQObjectList childrenListObject() const;
@@ -115,8 +115,8 @@ public:
     static const TQObjectList *objectTrees();
     static const TQObjectList objectTreesListObject();
 
-    TQObjectList	      *queryList( const char *inheritsClass = 0,
-				  const char *objName = 0,
+    TQObjectList	      *queryList( const char *inheritsClass = nullptr,
+				  const char *objName = nullptr,
 				  bool regexpMatch = true,
 				  bool recursiveSearch = true ) const;
 
@@ -132,9 +132,9 @@ public:
 			  const char *member ) const;
     static bool  disconnect( const TQObject *sender, const char *signal,
 			     const TQObject *receiver, const char *member );
-    bool	 disconnect( const char *signal=0,
-			     const TQObject *receiver=0, const char *member=0 );
-    bool	 disconnect( const TQObject *receiver, const char *member=0 );
+    bool	 disconnect( const char *signal=nullptr,
+			     const TQObject *receiver=nullptr, const char *member=nullptr );
+    bool	 disconnect( const TQObject *receiver, const char *member=nullptr );
     static void 	 connectInternal( const TQObject *sender, int signal_index,
 			  const TQObject *receiver, int membcode, int member_index );
     static bool 	 disconnectInternal( const TQObject *sender, int signal_index,
@@ -269,7 +269,7 @@ inline bool TQObject::disconnect( const char *signal,
 
 inline bool TQObject::disconnect( const TQObject *receiver, const char *member )
 {
-    return disconnect( this, 0, receiver, member );
+    return disconnect( this, nullptr, receiver, member );
 }
 
 

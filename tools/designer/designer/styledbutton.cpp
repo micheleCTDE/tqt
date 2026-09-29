@@ -46,7 +46,7 @@
 #include <tqstyle.h>
 
 StyledButton::StyledButton(TQWidget* parent, const char* name)
-    : TQButton( parent, name ), pix( 0 ), spix( 0 ), s( 0 ), formWindow( 0 ), mousePressed( false )
+    : TQButton( parent, name ), pix( nullptr ), spix( nullptr ), s( 0 ), formWindow( nullptr ), mousePressed( false )
 {
     setMinimumSize( minimumSizeHint() );
     setAcceptDrops( true );
@@ -57,7 +57,7 @@ StyledButton::StyledButton(TQWidget* parent, const char* name)
 }
 
 StyledButton::StyledButton( const TQBrush& b, TQWidget* parent, const char* name, WFlags f )
-    : TQButton( parent, name, f ), spix( 0 ), s( 0 ), formWindow( 0 )
+    : TQButton( parent, name, f ), spix( nullptr ), s( 0 ), formWindow( nullptr )
 {
     col = b.color();
     pix = b.pixmap();
@@ -95,7 +95,7 @@ void StyledButton::setPixmap( const TQPixmap & pm )
 	pix = new TQPixmap( pm );
     } else {
 	delete pix;
-	pix = 0;
+	pix = nullptr;
     }
     scalePixmap();
 }
@@ -144,7 +144,7 @@ void StyledButton::scalePixmap()
 
 	spix->convertFromImage( s? img.smoothScale( 6*width()/8, 6*height()/8 ) : img );
     } else {
-	spix = 0;
+	spix = nullptr;
     }
 
     update();

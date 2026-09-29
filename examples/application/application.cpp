@@ -34,7 +34,7 @@
 #include "fileprint.xpm"
 
 ApplicationWindow::ApplicationWindow()
-    : TQMainWindow( 0, "example application main window", WDestructiveClose | WGroupLeader )
+    : TQMainWindow( nullptr, "example application main window", WDestructiveClose | WGroupLeader )
 {
     printer = new TQPrinter( TQPrinter::HighResolution );
     TQPixmap openIcon, saveIcon, printIcon;

@@ -70,7 +70,7 @@ TQPtrDict<TQSqlOpenExtension> *tqSqlOpenExtDict();
 class TQPSQLPrivate
 {
 public:
-  TQPSQLPrivate():connection(0), result(0), isUtf8(false) {}
+  TQPSQLPrivate():connection(nullptr), result(nullptr), isUtf8(false) {}
     PGconn	*connection;
     PGresult	*result;
     bool        isUtf8;
@@ -228,7 +228,7 @@ void TQPSQLResult::cleanup()
 {
     if ( d->result )
 	PQclear( d->result );
-    d->result = 0;
+    d->result = nullptr;
     setAt( -1 );
     currentSize = 0;
     setActive( false );
@@ -377,7 +377,7 @@ TQVariant TQPSQLResult::data( int i )
 	    while ( i < len ) {
 		if ( val.at( i ) == backslash ) {
 		    if ( val.at( i + 1 ).isDigit() ) {
-			ba[ index++ ] = (char)(val.mid( i + 1, 3 ).toInt( 0, 8 ));
+			ba[ index++ ] = (char)(val.mid( i + 1, 3 ).toInt( nullptr, 8 ));
 			i += 4;
 		    } else {
 			ba[ index++ ] = val.at( i + 1 );
@@ -675,7 +675,7 @@ void TQPSQLDriver::close()
     if ( isOpen() ) {
         if (d->connection)
 	    PQfinish( d->connection );
-	d->connection = 0;
+	d->connection = nullptr;
 	setOpen( false );
 	setOpenError( false );
     }

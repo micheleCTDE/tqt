@@ -220,7 +220,7 @@ protected:
 
     virtual bool cmd( int, TQPainter *, TQPDevCmdParam * );
     virtual int	 metric( int ) const;
-    virtual int	 fontMet( TQFont *, int, const char * = 0, int = 0 ) const;
+    virtual int	 fontMet( TQFont *, int, const char * = nullptr, int = 0 ) const;
     virtual int	 fontInf( TQFont *, int ) const;
 
     ushort	devFlags;			// device flags

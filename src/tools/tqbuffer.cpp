@@ -332,7 +332,7 @@ TQ_LONG TQBuffer::writeBlock( const char *p, TQ_ULONG len )
         return 0;
 
 #if defined(QT_CHECK_NULL)
-    if ( p == 0 ) {
+    if ( !p ) {
         tqWarning( "TQBuffer::writeBlock: Null pointer error" );
         return -1;
     }
@@ -375,7 +375,7 @@ TQ_LONG TQBuffer::writeBlock( const char *p, TQ_ULONG len )
 TQ_LONG TQBuffer::readLine( char *p, TQ_ULONG maxlen )
 {
 #if defined(QT_CHECK_NULL)
-    if ( p == 0 ) {
+    if ( !p ) {
         tqWarning( "TQBuffer::readLine: Null pointer error" );
         return -1;
     }

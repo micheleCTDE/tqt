@@ -102,7 +102,7 @@ public:
     virtual int	 accept();
 
     TQ_LONG	 bytesAvailable() const;
-    TQ_LONG	 waitForMore( int msecs, bool *timeout=0 ) const;
+    TQ_LONG	 waitForMore( int msecs, bool *timeout=nullptr ) const;
     TQ_LONG	 readBlock( char *data, TQ_ULONG maxlen );
     TQ_LONG	 writeBlock( const char *data, TQ_ULONG len );
     virtual TQ_LONG  writeBlock( const char *data, TQ_ULONG len,

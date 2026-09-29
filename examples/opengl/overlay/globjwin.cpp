@@ -39,7 +39,7 @@ GLObjectWindow::GLObjectWindow( TQWidget* parent, const char* name )
 
     // Check if we obtained an overlay
     if ( !c->format().hasOverlay() ) {
-	TQMessageBox::warning( 0, tqApp->argv()[0], 
+	TQMessageBox::warning( nullptr, tqApp->argv()[0], 
 			      "Failed to get an OpenGL overlay",
 			      "OK" );
     }

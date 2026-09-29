@@ -45,8 +45,8 @@
 #include "tqcleanuphandler.h"
 #include "tqptrdict.h"
 
-static TQGLFormat* qgl_default_format = 0;
-static TQGLFormat* qgl_default_overlay_format = 0;
+static TQGLFormat* qgl_default_format = nullptr;
+static TQGLFormat* qgl_default_overlay_format = nullptr;
 
 #if defined(TQ_WS_X11)
 #include "private/tqt_x11_p.h"
@@ -731,7 +731,7 @@ bool operator!=( const TQGLFormat& a, const TQGLFormat& b )
   TQGLContext implementation
  *****************************************************************************/
 
-TQGLContext* TQGLContext::currentCtx = 0;
+TQGLContext* TQGLContext::currentCtx = nullptr;
 
 /*!
     \class TQGLContext tqgl.h
@@ -1267,7 +1267,7 @@ public:
     TQMap<TQString, int> displayListCache;
 };
 
-static TQPtrDict<TQGLWidgetPrivate> * qgl_d_ptr = 0;
+static TQPtrDict<TQGLWidgetPrivate> * qgl_d_ptr = nullptr;
 static TQSingleCleanupHandler< TQPtrDict<TQGLWidgetPrivate> > qgl_cleanup_d_ptr;
 
 static TQGLWidgetPrivate * qgl_d( const TQGLWidget * w )

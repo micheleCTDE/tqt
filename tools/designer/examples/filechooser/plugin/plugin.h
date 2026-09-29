@@ -6,7 +6,7 @@ public:
     CustomWidgetPlugin();
 
     TQStringList keys() const;
-    TQWidget* create( const TQString &classname, TQWidget* parent = 0, const char* name = 0 );
+    TQWidget* create( const TQString &classname, TQWidget* parent = nullptr, const char* name = nullptr );
     TQString group( const TQString& ) const;
     TQIconSet iconSet( const TQString& ) const;
     TQString includeFile( const TQString& ) const;

@@ -64,12 +64,12 @@ const int XKeyRelease = KeyRelease;
 // #define QT_XIM_DEBUG
 
 // from tqapplication_x11.cpp
-static XIM	tqt_xim = 0;
+static XIM	tqt_xim = nullptr;
 extern XIMStyle	tqt_xim_style;
 extern XIMStyle	tqt_xim_preferred_style;
 extern char    *tqt_ximServer;
 static bool isInitXIM = false;
-static TQPtrList<TQXIMInputContext> *ximContextList = 0;
+static TQPtrList<TQXIMInputContext> *ximContextList = nullptr;
 #endif
 extern int tqt_ximComposingKeycode;
 extern TQTextCodec * tqt_input_mapper;
@@ -97,8 +97,8 @@ extern "C" {
 	// tqDebug("xim_destroy_callback");
 	TQXIMInputContext::close_xim();
 	Display *dpy = TQPaintDevice::x11AppDisplay();
-	XRegisterIMInstantiateCallback(dpy, 0, 0, 0,
-				       (XIMProc) xim_create_callback, 0);
+	XRegisterIMInstantiateCallback(dpy, nullptr, nullptr, nullptr,
+				       (XIMProc) xim_create_callback, nullptr);
     }
 
 #endif // USE_X11R6_XIM
@@ -115,7 +115,7 @@ extern "C" {
    XFreeFontSet call, so we avoid creating and deletion of fontsets as
    much as possible
 */
-static XFontSet fontsetCache[8] = { 0, 0, 0, 0, 0, 0, 0, 0 };
+static XFontSet fontsetCache[8] = { nullptr, nullptr, nullptr, nullptr, nullptr, nullptr, nullptr, nullptr };
 static int fontsetCacheRefCount = 0;
 
 static const char * const fontsetnames[] = {
@@ -144,18 +144,18 @@ static XFontSet getFontSet( const TQFont &f )
 	Display* dpy = TQPaintDevice::x11AppDisplay();
 	int missCount;
 	char** missList;
-	fontsetCache[i] = XCreateFontSet(dpy, fontsetnames[i], &missList, &missCount, 0);
+	fontsetCache[i] = XCreateFontSet(dpy, fontsetnames[i], &missList, &missCount, nullptr);
 	if(missCount > 0)
 	    XFreeStringList(missList);
 	if ( !fontsetCache[i] ) {
-	    fontsetCache[i] = XCreateFontSet(dpy,  "-*-fixed-*-*-*-*-16-*", &missList, &missCount, 0);
+	    fontsetCache[i] = XCreateFontSet(dpy,  "-*-fixed-*-*-*-*-16-*", &missList, &missCount, nullptr);
 	    if(missCount > 0)
 		XFreeStringList(missList);
 	    if ( !fontsetCache[i] )
 		fontsetCache[i] = (XFontSet)-1;
 	}
     }
-    return (fontsetCache[i] == (XFontSet)-1) ? 0 : fontsetCache[i];
+    return (fontsetCache[i] == (XFontSet)-1) ? nullptr : fontsetCache[i];
 }
 
 
@@ -234,7 +234,7 @@ extern "C" {
 	}
 
 	if (text) {
-	    char *str = 0;
+	    char *str = nullptr;
 	    if (text->encoding_is_wchar) {
 		int l = wcstombs(nullptr, text->string.wide_char, text->length);
 		if (l != -1) {
@@ -339,7 +339,7 @@ extern "C" {
 
 
 TQXIMInputContext::TQXIMInputContext()
-    : TQInputContext(), ic(0), fontset(0)
+    : TQInputContext(), ic(nullptr), fontset(nullptr)
 {
     if(!isInitXIM)
 	TQXIMInputContext::init_xim();
@@ -374,7 +374,7 @@ void TQXIMInputContext::setHolderWidget( TQWidget *widget )
 
     XPoint spot;
     XRectangle rect;
-    XVaNestedList preedit_attr = 0;
+    XVaNestedList preedit_attr = nullptr;
     XIMCallback startcallback, drawcallback, donecallback;
 
     font = widget->font();
@@ -447,7 +447,7 @@ TQXIMInputContext::~TQXIMInputContext()
 	for ( int i = 0; i < 8; i++ ) {
 	    if ( fontsetCache[i] && fontsetCache[i] != (XFontSet)-1 ) {
 		XFreeFontSet(dpy, fontsetCache[i]);
-		fontsetCache[i] = 0;
+		fontsetCache[i] = nullptr;
 	    }
 	}
     }
@@ -459,17 +459,17 @@ TQXIMInputContext::~TQXIMInputContext()
 	    // XCloseIM( tqt_xim );
 	    // We prefer a less serious memory leak
 	    if( tqt_xim ) {
-		tqt_xim = 0;
+		tqt_xim = nullptr;
 		isInitXIM = false;
 	    }
 
 	    delete ximContextList;
-	    ximContextList = 0;
+	    ximContextList = nullptr;
 	}
     }
 #endif // !TQT_NO_XIM
 
-    ic = 0;
+    ic = nullptr;
 }
 
 void TQXIMInputContext::init_xim()
@@ -478,7 +478,7 @@ void TQXIMInputContext::init_xim()
     if(!isInitXIM)
 	isInitXIM = true;
 
-    tqt_xim = 0;
+    tqt_xim = nullptr;
     TQString ximServerName(tqt_ximServer);
     if (tqt_ximServer)
 	ximServerName.prepend("@im=");
@@ -489,15 +489,15 @@ void TQXIMInputContext::init_xim()
 	tqWarning("TQt: Locales not supported on X server");
 
 #ifdef USE_X11R6_XIM
-    else if ( XSetLocaleModifiers (ximServerName.ascii()) == 0 )
+    else if ( !XSetLocaleModifiers (ximServerName.ascii()) )
 	tqWarning( "TQt: Cannot set locale modifiers: %s",
 		  ximServerName.ascii());
     else {
 	Display *dpy = TQPaintDevice::x11AppDisplay();
 	XWindowAttributes attr; // XIM unselects all events on the root window
 	XGetWindowAttributes( dpy, TQPaintDevice::x11AppRootWindow(),&attr );
-	XRegisterIMInstantiateCallback(dpy, 0, 0, 0,
-				       (XIMProc) xim_create_callback, 0);
+	XRegisterIMInstantiateCallback(dpy, nullptr, nullptr, nullptr,
+				       (XIMProc) xim_create_callback, nullptr);
 	XSelectInput( dpy, TQPaintDevice::x11AppRootWindow(), attr.your_event_mask );
     }
 #else // !USE_X11R6_XIM
@@ -517,18 +517,18 @@ void TQXIMInputContext::create_xim()
 {
 #ifndef TQT_NO_XIM
     Display *appDpy = TQPaintDevice::x11AppDisplay();
-    tqt_xim = XOpenIM( appDpy, 0, 0, 0 );
+    tqt_xim = XOpenIM( appDpy, nullptr, nullptr, nullptr );
     if ( tqt_xim ) {
 
 #ifdef USE_X11R6_XIM
 	XIMCallback destroy;
 	destroy.callback = (XIMProc) xim_destroy_callback;
-	destroy.client_data = 0;
-	if ( XSetIMValues( tqt_xim, XNDestroyCallback, &destroy, (char *) 0 ) != 0 )
+	destroy.client_data = nullptr;
+	if ( XSetIMValues( tqt_xim, XNDestroyCallback, &destroy, (char *) 0 ) )
 	    tqWarning( "Xlib doesn't support destroy callback");
 #endif // USE_X11R6_XIM
 
-	XIMStyles *styles = 0;
+	XIMStyles *styles = nullptr;
 	XGetIMValues(tqt_xim, XNQueryInputStyle, &styles, (char *) 0, (char *) 0);
 	if ( styles ) {
 	    int i;
@@ -563,8 +563,8 @@ void TQXIMInputContext::create_xim()
 	if ( tqt_xim_style ) {
 
 #ifdef USE_X11R6_XIM
-	    XUnregisterIMInstantiateCallback(appDpy, 0, 0, 0,
-					     (XIMProc) xim_create_callback, 0);
+	    XUnregisterIMInstantiateCallback(appDpy, nullptr, nullptr, nullptr,
+					     (XIMProc) xim_create_callback, nullptr);
 #endif // USE_X11R6_XIM
 
 	} else {
@@ -590,7 +590,7 @@ void TQXIMInputContext::close_xim()
     // XCloseIM( tqt_xim );
     // We prefer a less serious memory leak
 
-    tqt_xim = 0;
+    tqt_xim = nullptr;
     if( ximContextList ) {
 	TQPtrList<TQXIMInputContext> contexts( *ximContextList );
 	TQPtrList<TQXIMInputContext>::Iterator it = contexts.begin();
@@ -752,7 +752,7 @@ void TQXIMInputContext::close( const TQString &errMsg )
 
 bool TQXIMInputContext::hasFocus() const
 {
-    return ( focusWidget() != 0 );
+    return ( focusWidget() );
 }
 
 

@@ -36,7 +36,7 @@ SimpleServer::SimpleServer( TQ_UINT16 port, TQObject* parent, const char *name )
     TQServerSocket( port, 1, parent, name )
 {
     if ( !ok() ) {
-	TQMessageBox::critical( 0, tr( "Error" ), tr( "Failed to bind to port %1" ).arg( port ) );
+	TQMessageBox::critical( nullptr, tr( "Error" ), tr( "Failed to bind to port %1" ).arg( port ) );
 	exit(1);
     }
 }

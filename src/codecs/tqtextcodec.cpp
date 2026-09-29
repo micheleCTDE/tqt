@@ -88,9 +88,9 @@
 #include <langinfo.h>
 #endif
 
-static TQValueList<TQTextCodec*> *all = 0;
+static TQValueList<TQTextCodec*> *all = nullptr;
 static bool codecs_destroyed = false;
-static TQTextCodec * localeMapper = 0;
+static TQTextCodec * localeMapper = nullptr;
 
 class TQTextCodecCleanup {
 public:
@@ -129,16 +129,16 @@ void TQTextCodec::deleteAllCodecs()
 #endif // TQT_THREAD_SUPPORT
 
     TQValueList<TQTextCodec*> *ball = all;
-    all = 0;
+    all = nullptr;
     TQValueList<TQTextCodec*>::Iterator it;
     for ( it = ball->begin(); it != ball->end(); ++it ) {
 	delete *it;
-	*it = 0;
+	*it = nullptr;
     }
     ball->clear();
     delete ball;
 
-    localeMapper = 0;
+    localeMapper = nullptr;
 }
 
 static void setup();
@@ -530,7 +530,7 @@ TQTextCodec* TQTextCodec::codecForIndex(int i)
     }
 
     setup();
-    return (uint)i >= all->count() ? 0 : *all->at(i);
+    return (uint)i >= all->count() ? nullptr : *all->at(i);
 }
 
 
@@ -547,7 +547,7 @@ TQTextCodec* TQTextCodec::codecForMib(int mib)
 
     setup();
     TQValueList<TQTextCodec*>::ConstIterator i;
-    TQTextCodec* result=0;
+    TQTextCodec* result=nullptr;
     for ( i = all->begin(); i != all->end(); ++i ) {
 	result = *i;
 	if ( result->mibEnum()==mib )
@@ -710,37 +710,37 @@ static const char * const iso8859_2locales[] = {
     "croatian", "cs", "cs_CS", "cs_CZ","cz", "cz_CZ", "czech", "hr",
     "hr_HR", "hu", "hu_HU", "hungarian", "pl", "pl_PL", "polish", "ro",
     "ro_RO", "rumanian", "serbocroatian", "sh", "sh_SP", "sh_YU", "sk",
-    "sk_SK", "sl", "sl_CS", "sl_SI", "slovak", "slovene", "sr_SP", 0 };
+    "sk_SK", "sl", "sl_CS", "sl_SI", "slovak", "slovene", "sr_SP", nullptr };
 
 static const char * const iso8859_3locales[] = {
-    "eo", 0 };
+    "eo", nullptr };
 
 static const char * const iso8859_4locales[] = {
-    "ee", "ee_EE", 0 };
+    "ee", "ee_EE", nullptr };
 
 static const char * const iso8859_5locales[] = {
-    "mk", "mk_MK", "sp", "sp_YU", 0 };
+    "mk", "mk_MK", "sp", "sp_YU", nullptr };
 
 static const char * const cp_1251locales[] = {
-    "be", "be_BY", "bg", "bg_BG", "bulgarian", 0 };
+    "be", "be_BY", "bg", "bg_BG", "bulgarian", nullptr };
 
 static const char * const pt_154locales[] = {
-    "ba_RU", "ky", "ky_KG", "kk", "kk_KZ", 0 };
+    "ba_RU", "ky", "ky_KG", "kk", "kk_KZ", nullptr };
 
 static const char * const iso8859_6locales[] = {
-    "ar_AA", "ar_SA", "arabic", 0 };
+    "ar_AA", "ar_SA", "arabic", nullptr };
 
 static const char * const iso8859_7locales[] = {
-    "el", "el_GR", "greek", 0 };
+    "el", "el_GR", "greek", nullptr };
 
 static const char * const iso8859_8locales[] = {
-    "hebrew", "he", "he_IL", "iw", "iw_IL", 0 };
+    "hebrew", "he", "he_IL", "iw", "iw_IL", nullptr };
 
 static const char * const iso8859_9locales[] = {
-    "tr", "tr_TR", "turkish", 0 };
+    "tr", "tr_TR", "turkish", nullptr };
 
 static const char * const iso8859_13locales[] = {
-    "lt", "lt_LT", "lv", "lv_LV", 0 };
+    "lt", "lt_LT", "lv", "lv_LV", nullptr };
 
 static const char * const iso8859_15locales[] = {
     "et", "et_EE",
@@ -749,23 +749,23 @@ static const char * const iso8859_15locales[] = {
     "es", "es_ES", "eu_ES", "fi", "fi_FI", "finnish", "fr", "fr_FR",
     "fr_BE", "fr_LU", "french", "ga_IE", "gl_ES", "it", "it_IT", "oc_FR",
     "nl", "nl_BE", "nl_NL", "pt", "pt_PT", "sv_FI", "wa_BE",
-    0 };
+    nullptr };
 
 static const char * const koi8_ulocales[] = {
-    "uk", "uk_UA", "ru_UA", "ukrainian", 0 };
+    "uk", "uk_UA", "ru_UA", "ukrainian", nullptr };
 
 static const char * const tis_620locales[] = {
-    "th", "th_TH", "thai", 0 };
+    "th", "th_TH", "thai", nullptr };
 
 static const char * const tcvnlocales[] = {
-    "vi", "vi_VN", 0 };
+    "vi", "vi_VN", nullptr };
 
 static bool try_locale_list( const char * const locale[], const char * lang )
 {
     int i;
     for( i=0; locale[i] && *locale[i] && strcmp(locale[i], lang); i++ )
 	;
-    return locale[i] != 0;
+    return locale[i];
 }
 
 // For the probably_koi8_locales we have to look. the standard says
@@ -780,10 +780,10 @@ static bool try_locale_list( const char * const locale[], const char * lang )
 // ru_RU.KOI8-R.
 
 static const char * const probably_koi8_rlocales[] = {
-    "ru", "ru_SU", "ru_RU", "russian", 0 };
+    "ru", "ru_SU", "ru_RU", "russian", nullptr };
 
 static TQTextCodec * ru_RU_hack( const char * i ) {
-    TQTextCodec * ru_RU_codec = 0;
+    TQTextCodec * ru_RU_codec = nullptr;
 
     TQCString origlocale = setlocale( LC_CTYPE, i );
     // unicode   koi8r   latin5   name
@@ -854,11 +854,11 @@ TQTextCodec* TQTextCodec::codecForName( const char* name, int accuracy )
     }
 
     if ( !name || !*name )
-	return 0;
+	return nullptr;
 
     setup();
     TQValueList<TQTextCodec*>::ConstIterator i;
-    TQTextCodec* result = 0;
+    TQTextCodec* result = nullptr;
     int best = accuracy;
     TQTextCodec* cursor;
     for ( i = all->begin(); i != all->end(); ++i ) {
@@ -901,7 +901,7 @@ TQTextCodec* TQTextCodec::codecForContent(const char* chars, int len)
 
     setup();
     TQValueList<TQTextCodec*>::ConstIterator i;
-    TQTextCodec* result = 0;
+    TQTextCodec* result = nullptr;
     int best=0;
     TQTextCodec* cursor;
     for ( i = all->begin(); i != all->end(); ++i ) {
@@ -1020,7 +1020,7 @@ TQTextEncoder* TQTextCodec::makeEncoder() const
 */
 TQString TQTextCodec::toUnicode(const char* chars, int len) const
 {
-    if ( chars == 0 )
+    if ( !chars )
 	return TQString::null;
     TQTextDecoder* i = makeDecoder();
     TQString result = i->toUnicode(chars,len);
@@ -1247,7 +1247,7 @@ TQTextDecoder::~TQTextDecoder()
 struct TQMultiByteUnicodeTable {
     // If multiByte, ignore unicode and index into multiByte
     //  with the next character.
-    TQMultiByteUnicodeTable() : unicode(0xfffd), multiByte(0) { }
+    TQMultiByteUnicodeTable() : unicode(0xfffd), multiByte(nullptr) { }
 
     ~TQMultiByteUnicodeTable()
     {
@@ -1305,10 +1305,10 @@ class TQTextCodecFromIOD : public TQTextCodec {
 public:
     TQTextCodecFromIOD(TQIODevice* iod)
     {
-	from_unicode_page = 0;
-	to_unicode_multiByte = 0;
-	to_unicode = 0;
-	from_unicode_page_multiByte = 0;
+	from_unicode_page = nullptr;
+	to_unicode_multiByte = nullptr;
+	to_unicode = nullptr;
+	from_unicode_page_multiByte = nullptr;
 	max_bytes_per_char = 1;
 
 	const int maxlen=100;
@@ -1329,7 +1329,7 @@ public:
 		if (!from_unicode_page) {
 		    from_unicode_page = new char*[256];
 		    for (int i=0; i<256; i++)
-			from_unicode_page[i]=0;
+			from_unicode_page[i]=nullptr;
 		}
 		if (!to_unicode) {
 		    to_unicode = new ushort[256];
@@ -1340,7 +1340,7 @@ public:
 	    else if (incmap) {
 		char* cursor = line;
 		int byte=-1,unicode=-1;
-		ushort* mb_unicode=0;
+		ushort* mb_unicode=nullptr;
 		const int maxmb=8; // more -> we'll need to improve datastructures
 		char mb[maxmb+1];
 		int nmb=0;
@@ -1363,10 +1363,10 @@ public:
 				for (int i=0; i<256; i++) {
 				    to_unicode_multiByte[i].unicode =
 					to_unicode[i];
-				    to_unicode_multiByte[i].multiByte = 0;
+				    to_unicode_multiByte[i].multiByte = nullptr;
 				}
 				delete [] to_unicode;
-				to_unicode = 0;
+				to_unicode = nullptr;
 			    }
 			    TQMultiByteUnicodeTable* mbut =
 				to_unicode_multiByte+byte;
@@ -1406,12 +1406,12 @@ public:
 			if (!from_unicode_page_multiByte) {
 			    from_unicode_page_multiByte = new char**[256];
 			    for (int i=0; i<256; i++)
-				from_unicode_page_multiByte[i]=0;
+				from_unicode_page_multiByte[i]=nullptr;
 			}
 			if (!from_unicode_page_multiByte[ch.row()]) {
 			    from_unicode_page_multiByte[ch.row()] = new char*[256];
 			    for (int i=0; i<256; i++)
-				from_unicode_page_multiByte[ch.row()][i] = 0;
+				from_unicode_page_multiByte[ch.row()][i] = nullptr;
 			}
 			mb[nmb++] = 0;
 			from_unicode_page_multiByte[ch.row()][ch.cell()]
@@ -1529,7 +1529,7 @@ public:
 	int rlen = lenInOut*max_bytes_per_char;
 	TQCString rstr(rlen+1);
 	char* cursor = rstr.data();
-	char* s=0;
+	char* s=nullptr;
 	int l = lenInOut;
 	int lout = 0;
 	for (int i=0; i<l; i++) {
@@ -2474,7 +2474,7 @@ private:
 
 TQString TQLatin1Codec::toUnicode(const char* chars, int len) const
 {
-    if ( chars == 0 )
+    if ( !chars )
 	return TQString::null;
 
     return TQString::fromLatin1(chars, len);
@@ -2575,7 +2575,7 @@ private:
 
 TQString TQLatin15Codec::toUnicode(const char* chars, int len) const
 {
-    if ( chars == 0 )
+    if ( !chars )
 	return TQString::null;
 
     TQString str = TQString::fromLatin1(chars, len);
@@ -2761,7 +2761,7 @@ static void setupLocaleMapper()
 	// First part is getting that locale name.  First try setlocale() which
 	// definitely knows it, but since we cannot fully trust it, get ready
 	// to fall back to environment variables.
-	char * ctype = tqstrdup( setlocale( LC_CTYPE, 0 ) );
+	char * ctype = tqstrdup( setlocale( LC_CTYPE, nullptr ) );
 
 	// Get the first nonempty value from $LC_ALL, $LC_CTYPE, and $LANG
 	// environment variables.
@@ -2785,12 +2785,12 @@ static void setupLocaleMapper()
 	// 7. guess locale from lang
 
 	// 1. CODESET from ctype if it contains a .CODESET part (e.g. en_US.ISO8859-15)
-	char * codeset = ctype ? strchr( ctype, '.' ) : 0;
+	char * codeset = ctype ? strchr( ctype, '.' ) : nullptr;
 	if ( codeset && *codeset == '.' )
 	    localeMapper = checkForCodec( codeset + 1 );
 
 	// 2. CODESET from lang if it contains a .CODESET part
-	codeset = lang ? strchr( lang, '.' ) : 0;
+	codeset = lang ? strchr( lang, '.' ) : nullptr;
 	if ( !localeMapper && codeset && *codeset == '.' ) 
 	    localeMapper = checkForCodec( codeset + 1 );
 
@@ -3093,8 +3093,8 @@ void TQTextCodec::fromUnicodeInternal( const TQChar *in, unsigned short *out, in
 */
 
 
-TQTextCodec *TQTextCodec::cftr = 0;
-TQTextCodec *TQTextCodec::cfcs = 0;
+TQTextCodec *TQTextCodec::cftr = nullptr;
+TQTextCodec *TQTextCodec::cfcs = nullptr;
 
 
 #endif // TQT_NO_TEXTCODEC

@@ -19,7 +19,7 @@ class Biff : public TQWidget
 {
     TQ_OBJECT
 public:
-    Biff( TQWidget *parent=0, const char *name=0 );
+    Biff( TQWidget *parent=nullptr, const char *name=nullptr );
 
 protected:
     void	timerEvent( TQTimerEvent * );

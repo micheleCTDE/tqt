@@ -114,19 +114,19 @@ public:
 };
 
 static TQPtrList<TQWidgetFactory> widgetFactories;
-static TQPluginManager<LanguageInterface> *languageInterfaceManager = 0;
-static TQPluginManager<WidgetInterface> *widgetInterfaceManager = 0;
+static TQPluginManager<LanguageInterface> *languageInterfaceManager = nullptr;
+static TQPluginManager<WidgetInterface> *widgetInterfaceManager = nullptr;
 
-static TQMap<TQString, bool> *availableWidgetMap = 0;
-static TQStringList *availableWidgetList = 0;
+static TQMap<TQString, bool> *availableWidgetMap = nullptr;
+static TQStringList *availableWidgetList = nullptr;
 
-TQ_EXPORT TQMap<TQWidget*, TQString> *qwf_forms = 0;
-TQString *qwf_language = 0;
+TQ_EXPORT TQMap<TQWidget*, TQString> *qwf_forms = nullptr;
+TQString *qwf_language = nullptr;
 TQ_EXPORT bool qwf_execute_code = true;
 bool qwf_stays_on_top = false;
 TQString qwf_currFileName = "";
-TQObject *qwf_form_object = 0;
-TQ_EXPORT TQString *qwf_plugin_dir = 0;
+TQObject *qwf_form_object = nullptr;
+TQ_EXPORT TQString *qwf_plugin_dir = nullptr;
 
 static void setupPluginDir()
 {
@@ -253,7 +253,7 @@ static TQSizePolicy::SizeType stringToSizeType( const TQString& str )
 /*! Constructs a TQWidgetFactory. */
 
 TQWidgetFactory::TQWidgetFactory()
-    : d( new TQWidgetFactoryPrivate() ), dbControls( 0 ),
+    : d( new TQWidgetFactoryPrivate() ), dbControls( nullptr ),
       usePixmapCollection( false ), defMargin( 11 ), defSpacing( 6 )
 {
     widgetFactories.setAutoDelete( true );
@@ -303,7 +303,7 @@ TQWidget *TQWidgetFactory::create( const TQString &uiFile, TQObject *connector,
 	failed = !f.open( IO_ReadOnly );
     }
     if ( failed )
-	return 0;
+	return nullptr;
 
     qwf_currFileName = uiFile;
     TQWidget *w = TQWidgetFactory::create( &f, connector, parent, name );
@@ -322,13 +322,13 @@ TQWidget *TQWidgetFactory::create( const TQString &uiFile, TQObject *connector,
 TQWidget *TQWidgetFactory::create( TQIODevice *dev, TQObject *connector, TQWidget *parent, const char *name )
 {
     setupPluginDir();
-    TQWidget *w = 0;
+    TQWidget *w = nullptr;
     TQDomDocument doc;
     TQString errMsg;
     int errLine;
 
     TQWidgetFactory *widgetFactory = new TQWidgetFactory;
-    widgetFactory->toplevel = 0;
+    widgetFactory->toplevel = nullptr;
 
     // If we have no GUI, we only want to load the code
     if ( tqApp->type() != TQApplication::Tty ) {
@@ -349,7 +349,7 @@ TQWidget *TQWidgetFactory::create( TQIODevice *dev, TQObject *connector, TQWidge
 	}
 	if ( !w ) {
 	    delete widgetFactory;
-	    return 0;
+	    return nullptr;
 	}
     }
 
@@ -383,8 +383,8 @@ TQWidget *TQWidgetFactory::create( TQIODevice *dev, TQObject *connector, TQWidge
 		continue;
 	    TQValueList<Field> fieldMap = *widgetFactory->fieldMaps.find( table );
 	    TQString conn = (*it)[ 0 ];
-	    TQSqlCursor* c = 0;
-	    TQSqlDatabase *db = 0;
+	    TQSqlCursor* c = nullptr;
+	    TQSqlDatabase *db = nullptr;
 	    if ( conn.isEmpty() || conn == "(default)" ) {
 		db = TQSqlDatabase::database();
 		c = new TQSqlCursor( (*it)[ 1 ] );
@@ -477,10 +477,10 @@ TQWidget *TQWidgetFactory::createFromUiFile( TQDomDocument doc, TQObject *connec
     if ( !imageCollection.isNull() )
 	loadImageCollection( imageCollection );
 
-    createWidgetInternal( widget, parent, 0, widget.attribute("class", "TQWidget") );
+    createWidgetInternal( widget, parent, nullptr, widget.attribute("class", "TQWidget") );
     TQWidget *w = toplevel;
     if ( !w )
-	return 0;
+	return nullptr;
 
     if ( !actions.isNull() )
 	loadActions( actions );
@@ -706,7 +706,7 @@ void TQWidgetFactory::inputSpacer( const UibStrTable& strings, TQDataStream& in,
 	in >> objectTag;
     }
 
-    if ( parent != 0 ) {
+    if ( parent ) {
 	TQSpacerItem *spacer;
 	if ( vertical ) {
 	    spacer = new TQSpacerItem( w, h, TQSizePolicy::Minimum, sizeType );
@@ -773,7 +773,7 @@ void TQWidgetFactory::inputColumnOrRow( const UibStrTable& strings,
 	in >> objectTag;
     }
 
-    if ( parent != 0 ) {
+    if ( parent ) {
 	if ( parent->inherits("TQListView") ) {
 	    createListViewColumn( (TQListView *) parent, text, pixmap, clickable,
 				  resizable );
@@ -796,12 +796,12 @@ void TQWidgetFactory::inputItem( const UibStrTable& strings, TQDataStream& in,
     TQCString comment;
     TQ_UINT8 objectTag;
 
-    TQListView *listView = 0;
-    if ( parent != 0 && parent->inherits("TQListView") )
+    TQListView *listView = nullptr;
+    if ( parent && parent->inherits("TQListView") )
 	parent = (TQListView *) parent;
-    TQListViewItem *item = 0;
-    if ( listView != 0 ) {
-	if ( parentItem == 0 ) {
+    TQListViewItem *item = nullptr;
+    if ( listView ) {
+	if ( !parentItem ) {
 	    item = new TQListViewItem( listView, d->lastItem );
 	} else {
 	    item = new TQListViewItem( parentItem, d->lastItem );
@@ -813,7 +813,7 @@ void TQWidgetFactory::inputItem( const UibStrTable& strings, TQDataStream& in,
     while ( !in.atEnd() && objectTag != Object_End ) {
 	switch ( objectTag ) {
 	case Object_Item:
-	    if ( listView != 0 )
+	    if ( listView )
 		d->lastItem->setOpen( true );
 	    inputItem( strings, in, parent, item );
 	    break;
@@ -838,7 +838,7 @@ void TQWidgetFactory::inputItem( const UibStrTable& strings, TQDataStream& in,
 	in >> objectTag;
     }
 
-    if ( listView != 0 ) {
+    if ( listView ) {
 	int i = 0;
 	TQStringList::ConstIterator t = texts.begin();
 	while ( t != texts.end() ) {
@@ -858,11 +858,11 @@ void TQWidgetFactory::inputItem( const UibStrTable& strings, TQDataStream& in,
 	TQString text = texts.last();
 	TQPixmap pixmap = pixmaps.last();
 
-	if ( parent != 0 ) {
+	if ( parent ) {
 	    if ( parent->inherits("TQComboBox") ||
 		 parent->inherits("TQListBox") ) {
 		TQListBox *listBox = (TQListBox *) parent->tqt_cast( "TQListBox" );
-		if ( listBox == 0 )
+		if ( !listBox )
 		    listBox = ((TQComboBox *) parent)->listBox();
 
 		if ( pixmap.isNull() ) {
@@ -916,15 +916,15 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 				      TQDataStream& in, TQWidget *ancestorWidget,
 				      TQObject *parent, TQCString className )
 {
-    TQObject *obj = 0;
-    TQWidget *widget = 0;
-    TQLayout *layout = 0;
-    TQWidget *parentWidget = 0;
-    TQLayout *parentLayout = 0;
+    TQObject *obj = nullptr;
+    TQWidget *widget = nullptr;
+    TQLayout *layout = nullptr;
+    TQWidget *parentWidget = nullptr;
+    TQLayout *parentLayout = nullptr;
 
     bool isTQObject = !className.isEmpty();
     if ( isTQObject ) {
-	if ( parent != 0 ) {
+	if ( parent ) {
 	    if ( parent->isWidgetType() ) {
 		if ( parent->inherits("TQMainWindow") ) {
 		    parentWidget = ((TQMainWindow *) parent)->centralWidget();
@@ -952,8 +952,8 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 	    } else if ( className == "TQVBoxLayout" ) {
 		type = VBox;
 	    }
-	    if ( parentLayout != 0 && parentLayout->inherits("TQGridLayout") ) {
-		layout = createLayout( 0, 0, type );
+	    if ( parentLayout && parentLayout->inherits("TQGridLayout") ) {
+		layout = createLayout( nullptr, nullptr, type );
 	    } else {
 		layout = createLayout( parentWidget, parentLayout, type );
 	    }
@@ -971,13 +971,13 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 	    obj = widget;
 	} else if ( className == "TQWidget" ) {
 	    unpackCString( strings, in, className );
-	    widget = createWidget( className, parentWidget, 0 );
+	    widget = createWidget( className, parentWidget, nullptr );
 	    obj = widget;
 	}
 
-	if ( widget != 0 )
+	if ( widget )
 	    ancestorWidget = widget;
-	d->lastItem = 0;
+	d->lastItem = nullptr;
 	objects[numObjects++] = obj;
     }
 
@@ -1039,7 +1039,7 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 		if ( fontFlags & Font_StrikeOut )
 		    font.setStrikeOut( true );
 
-		if ( obj != 0 )
+		if ( obj )
 		    setProperty( obj, name, font );
 	    }
 	    break;
@@ -1095,7 +1095,7 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 		    }
 		    in >> paletteTag;
 		}
-		if ( obj != 0 )
+		if ( obj )
 		    setProperty( obj, name, palette );
 	    }
 	    break;
@@ -1110,7 +1110,7 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 	    break;
 	case Object_SubAction:
 	    inputObject( objects, numObjects, strings, in, parentWidget,
-			 obj != 0 ? obj : parent, "TQAction" );
+			 obj ? obj : parent, "TQAction" );
 	    break;
 	case Object_SubLayout:
 	    inputObject( objects, numObjects, strings, in, parentWidget, obj,
@@ -1128,7 +1128,7 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 
 	    if ( metAttribute > 0 ) {
 		if ( name == "title" ) {
-		    if ( parent != 0 ) {
+		    if ( parent ) {
 			if ( parent->inherits("TQTabWidget") ) {
 			    ((TQTabWidget *) parent)->insertTab( widget, str );
 			} else if ( parent->inherits("TQWizard") ) {
@@ -1137,7 +1137,7 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 		    }
 		}
 	    } else {
-		if ( obj != 0 )
+		if ( obj )
 		    setProperty( obj, name, str );
 	    }
 	    break;
@@ -1147,11 +1147,11 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 
 	    if ( metAttribute > 0 ) {
 		if ( name == "id" ) {
-		    if ( parent != 0 && parent->inherits("TQWidgetStack") )
+		    if ( parent && parent->inherits("TQWidgetStack") )
 			((TQWidgetStack *) parent)->addWidget( widget, value.toInt() );
 		}
 	    } else {
-		if ( obj != 0 )
+		if ( obj )
 		    setProperty( obj, name, value );
 	    }
 	    break;
@@ -1162,8 +1162,8 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 	metAttribute--;
     }
 
-    if ( parentLayout != 0 ) {
-	if ( widget != 0 ) {
+    if ( parentLayout ) {
+	if ( widget ) {
 	    if ( parentLayout->inherits("TQGridLayout") ) {
 		((TQGridLayout *) parentLayout)->addMultiCellWidget(
 			widget, row, row + rowspan - 1, column,
@@ -1171,7 +1171,7 @@ TQObject *TQWidgetFactory::inputObject( TQObject **objects, int& numObjects,
 	    } else {
 		((TQBoxLayout *) parentLayout)->addWidget( widget );
 	    }
-	} else if ( layout != 0 ) {
+	} else if ( layout ) {
 	    if ( parentLayout->inherits("TQGridLayout") ) {
 		((TQGridLayout *) parentLayout)->addMultiCellLayout(
 			layout, row, row + rowspan - 1, column,
@@ -1194,19 +1194,19 @@ TQWidget *TQWidgetFactory::createFromUibFile( TQDataStream& in,
     in >> cr;
     if ( lf != '\n' || cr != '\r' ) {
 	tqWarning( "File corrupted" );
-	return 0;
+	return nullptr;
     }
 
     TQ_UINT8 tqdatastreamVersion;
     in >> tqdatastreamVersion;
     if ( (int) tqdatastreamVersion > in.version() ) {
 	tqWarning( "Incompatible version of TQt" );
-	return 0;
+	return nullptr;
     }
     in.setVersion( tqdatastreamVersion );
 
     UibStrTable strings;
-    TQObject **objects = 0;
+    TQObject **objects = nullptr;
     int numObjects = 0;
 
     TQ_UINT8 blockType;
@@ -1231,7 +1231,7 @@ TQWidget *TQWidgetFactory::createFromUibFile( TQDataStream& in,
 		    unpackUInt16( in, buddyNo );
 		    TQLabel *label =
 			(TQLabel *) objects[labelNo]->tqt_cast( "TQLabel" );
-		    if ( label != 0 )
+		    if ( label )
 			label->setBuddy( (TQWidget *) objects[buddyNo] );
 		} while ( !END_OF_BLOCK() );
 	    }
@@ -1357,12 +1357,12 @@ TQWidget *TQWidgetFactory::createFromUibFile( TQDataStream& in,
 	    toplevel = (TQWidget *)
 		inputObject( objects, numObjects, strings, in, toplevel, parent,
 			     "TQWidget" );
-	    if ( toplevel != 0 )
+	    if ( toplevel )
 		toplevel->setName( name );
 	    break;
 	default:
 	    tqWarning( "Version error" );
-	    return 0;
+	    return nullptr;
 	}
 	in >> blockType;
     }
@@ -1512,7 +1512,7 @@ TQWidget *TQWidgetFactory::createWidget( const TQString &className, TQWidget *pa
     } else if ( className == "TQGrid" ) {
 	return new TQGrid( 4, parent, name );
     } else if ( className == "TQMainWindow" ) {
-	TQMainWindow *mw = 0;
+	TQMainWindow *mw = nullptr;
 	if ( !qwf_stays_on_top )
 	    mw = new TQMainWindow( parent, name );
 	else
@@ -1540,7 +1540,7 @@ TQWidget *TQWidgetFactory::createWidget( const TQString &className, TQWidget *pa
 	    new TQPluginManager<WidgetInterface>( IID_Widget, TQApplication::libraryPaths(),
 						 *qwf_plugin_dir );
 
-    TQInterfacePtr<WidgetInterface> iface = 0;
+    TQInterfacePtr<WidgetInterface> iface = nullptr;
     widgetInterfaceManager->queryInterface( className, &iface );
     if ( iface ) {
 	TQWidget *w = iface->create( className, parent, name );
@@ -1558,7 +1558,7 @@ TQWidget *TQWidgetFactory::createWidget( const TQString &className, TQWidget *pa
     }
 
     // no success
-    return 0;
+    return nullptr;
 }
 
 /*! Returns the names of the widgets this factory can create. */
@@ -1581,10 +1581,10 @@ bool TQWidgetFactory::supportsWidget( const TQString &widget )
 TQWidget *TQWidgetFactory::createWidgetInternal( const TQDomElement &e, TQWidget *parent,
 					       TQLayout* layout, const TQString &classNameArg )
 {
-    d->lastItem = 0;
+    d->lastItem = nullptr;
     TQDomElement n = e.firstChild().toElement();
-    TQWidget *w = 0; // the widget that got created
-    TQObject *obj = 0; // gets the properties
+    TQWidget *w = nullptr; // the widget that got created
+    TQObject *obj = nullptr; // gets the properties
 
     TQString className = classNameArg;
 
@@ -1608,9 +1608,9 @@ TQWidget *TQWidgetFactory::createWidgetInternal( const TQDomElement &e, TQWidget
 	    // hide layout widgets
 	    w = parent;
 	} else {
-	    obj = TQWidgetFactory::createWidget( className, parent, 0 );
+	    obj = TQWidgetFactory::createWidget( className, parent, nullptr );
 	    if ( !obj )
-		return 0;
+		return nullptr;
 	    w = (TQWidget*)obj;
 	    if ( !toplevel )
 		toplevel = w;
@@ -1633,7 +1633,7 @@ TQWidget *TQWidgetFactory::createWidgetInternal( const TQDomElement &e, TQWidget
 		}
 	    }
 
-	    layout = 0;
+	    layout = nullptr;
 	}
     }
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
@@ -1655,7 +1655,7 @@ TQWidget *TQWidgetFactory::createWidgetInternal( const TQDomElement &e, TQWidget
 	} else if ( n.tagName() == "hbox" ) {
 	    TQLayout *parentLayout = layout;
 	    if ( layout && layout->inherits( "TQGridLayout" ) )
-		layout = createLayout( 0, 0, TQWidgetFactory::HBox, isTQLayoutWidget );
+		layout = createLayout( nullptr, nullptr, TQWidgetFactory::HBox, isTQLayoutWidget );
 	    else
 		layout = createLayout( w, layout, TQWidgetFactory::HBox, isTQLayoutWidget );
 	    obj = layout;
@@ -1667,7 +1667,7 @@ TQWidget *TQWidgetFactory::createWidgetInternal( const TQDomElement &e, TQWidget
 	} else if ( n.tagName() == "grid" ) {
 	    TQLayout *parentLayout = layout;
 	    if ( layout && layout->inherits( "TQGridLayout" ) )
-		layout = createLayout( 0, 0, TQWidgetFactory::Grid, isTQLayoutWidget );
+		layout = createLayout( nullptr, nullptr, TQWidgetFactory::Grid, isTQLayoutWidget );
 	    else
 		layout = createLayout( w, layout, TQWidgetFactory::Grid, isTQLayoutWidget );
 	    obj = layout;
@@ -1679,7 +1679,7 @@ TQWidget *TQWidgetFactory::createWidgetInternal( const TQDomElement &e, TQWidget
 	} else if ( n.tagName() == "vbox" ) {
 	    TQLayout *parentLayout = layout;
 	    if ( layout && layout->inherits( "TQGridLayout" ) )
-		layout = createLayout( 0, 0, TQWidgetFactory::VBox, isTQLayoutWidget );
+		layout = createLayout( nullptr, nullptr, TQWidgetFactory::VBox, isTQLayoutWidget );
 	    else
 		layout = createLayout( w, layout, TQWidgetFactory::VBox, isTQLayoutWidget );
 	    obj = layout;
@@ -1709,10 +1709,10 @@ TQWidget *TQWidgetFactory::createWidgetInternal( const TQDomElement &e, TQWidget
 #ifdef QT_CONTAINER_CUSTOM_WIDGETS
 		} else if ( isPlugin ) {
 		    if ( attrib == "label" ) {
-			WidgetInterface *iface = 0;
+			WidgetInterface *iface = nullptr;
 			widgetInterfaceManager->queryInterface( parentClassName, &iface );
 			if ( iface ) {
-			    TQWidgetContainerInterfacePrivate *iface2 = 0;
+			    TQWidgetContainerInterfacePrivate *iface2 = nullptr;
 			    iface->queryInterface( IID_QWidgetContainer,
 						   (TQUnknownInterface**)&iface2 );
 			    if ( iface2 ) {
@@ -1760,7 +1760,7 @@ TQLayout *TQWidgetFactory::createLayout( TQWidget *widget, TQLayout* layout,
     if ( !layout && widget && widget->inherits( "TQToolBox" ) )
 	widget = ((TQToolBox*)widget)->currentItem();
 
-    TQLayout *l = 0;
+    TQLayout *l = nullptr;
     int align = 0;
     if ( !layout && widget && widget->inherits( "TQGroupBox" ) ) {
 	TQGroupBox *gb = (TQGroupBox*)widget;
@@ -1782,7 +1782,7 @@ TQLayout *TQWidgetFactory::createLayout( TQWidget *widget, TQLayout* layout,
 	    l = new TQGridLayout( layout );
 	    break;
 	default:
-	    return 0;
+	    return nullptr;
 	}
     } else {
 	switch ( type ) {
@@ -1796,7 +1796,7 @@ TQLayout *TQWidgetFactory::createLayout( TQWidget *widget, TQLayout* layout,
 	    l = new TQGridLayout( widget );
 	    break;
 	default:
-	    return 0;
+	    return nullptr;
 	}
     }
     l->setAlignment( align );
@@ -1831,7 +1831,7 @@ void TQWidgetFactory::setProperty( TQObject* obj, const TQString &prop,
 		 value.type() == TQVariant::CString ) {
 		const TQMetaProperty *metaProp =
 			obj->metaObject()->property( offset, true );
-		if ( metaProp != 0 && metaProp->isEnumType() ) {
+		if ( metaProp && metaProp->isEnumType() ) {
 		    if ( metaProp->isSetType() ) {
 			TQStrList flagsCStr;
 			TQStringList flagsStr =
@@ -1979,7 +1979,7 @@ static TQImage loadImageData( TQDomElement &n2 )
     int n = hex.length() / 2;
     TQByteArray data( n );
     for ( int i = 0; i < n; i++ )
-	data[i] = (char) hex.mid( 2 * i, 2 ).toUInt( 0, 16 );
+	data[i] = (char) hex.mid( 2 * i, 2 ).toUInt( nullptr, 16 );
     return loadImageData( format, n2.attribute("length").toULong(), data );
 }
 
@@ -2058,7 +2058,7 @@ struct Connection
 	       signal == c.signal && slot == c.slot ;
     }
 
-    Connection() : sender( 0 ), receiver( 0 ) { }
+    Connection() : sender( nullptr ), receiver( nullptr ) { }
 };
 
 class NormalizeObject : public TQObject
@@ -2084,7 +2084,7 @@ void TQWidgetFactory::loadConnections( const TQDomElement &e, TQObject *connecto
 		    } else {
 			if ( name == "this" )
 			    name = toplevel->name();
-			TQObjectList *l = toplevel->queryList( 0, name, false );
+			TQObjectList *l = toplevel->queryList( nullptr, name, false );
 			if ( l ) {
 			    if ( l->first() )
 				conn.sender = l->first();
@@ -2100,7 +2100,7 @@ void TQWidgetFactory::loadConnections( const TQDomElement &e, TQObject *connecto
 		    if ( name == "this" || qstrcmp( toplevel->name(), name ) == 0 ) {
 			conn.receiver = toplevel;
 		    } else {
-			TQObjectList *l = toplevel->queryList( 0, name, false );
+			TQObjectList *l = toplevel->queryList( nullptr, name, false );
 			if ( l ) {
 			    if ( l->first() )
 				conn.receiver = l->first();
@@ -2121,8 +2121,8 @@ void TQWidgetFactory::loadConnections( const TQDomElement &e, TQObject *connecto
 		continue;
 	    }
 
-	    TQObject *sender = 0, *receiver = 0;
-	    TQObjectList *l = toplevel->queryList( 0, conn.sender->name(), false );
+	    TQObject *sender = nullptr, *receiver = nullptr;
+	    TQObjectList *l = toplevel->queryList( nullptr, conn.sender->name(), false );
 	    if ( qstrcmp( conn.sender->name(), toplevel->name() ) == 0 ) {
 		sender = toplevel;
 	    } else {
@@ -2140,7 +2140,7 @@ void TQWidgetFactory::loadConnections( const TQDomElement &e, TQObject *connecto
 	    if ( qstrcmp( conn.receiver->name(), toplevel->name() ) == 0 ) {
 		receiver = toplevel;
 	    } else {
-		l = toplevel->queryList( 0, conn.receiver->name(), false );
+		l = toplevel->queryList( nullptr, conn.receiver->name(), false );
 		if ( !l || !l->first() ) {
 		    delete l;
 		    n = n.nextSibling().toElement();
@@ -2178,12 +2178,12 @@ void TQWidgetFactory::loadConnections( const TQDomElement &e, TQObject *connecto
 
 void TQWidgetFactory::loadTabOrder( const TQDomElement &e )
 {
-    TQWidget *last = 0;
+    TQWidget *last = nullptr;
     TQDomElement n = e.firstChild().toElement();
     while ( !n.isNull() ) {
 	if ( n.tagName() == "tabstop" ) {
 	    TQString name = n.firstChild().toText().data();
-	    TQObjectList *l = toplevel->queryList( 0, name, false );
+	    TQObjectList *l = toplevel->queryList( nullptr, name, false );
 	    if ( l ) {
 		if ( l->first() ) {
 		    TQWidget *w = (TQWidget*)l->first();
@@ -2345,7 +2345,7 @@ void TQWidgetFactory::createItem( const TQDomElement &e, TQWidget *widget, TQLis
 	bool hasPixmap = false;
 	TQString txt;
 	loadItem( n, pix, txt, hasPixmap );
-	TQListBox *lb = 0;
+	TQListBox *lb = nullptr;
 	if ( widget->inherits( "TQListBox" ) ) {
 	    lb = (TQListBox*)widget;
 	} else {
@@ -2377,7 +2377,7 @@ void TQWidgetFactory::createItem( const TQDomElement &e, TQWidget *widget, TQLis
 	TQPixmap pix;
 	TQValueList<TQPixmap> pixmaps;
 	TQStringList textes;
-	TQListViewItem *item = 0;
+	TQListViewItem *item = nullptr;
 	TQListView *lv = (TQListView*)widget;
 	if ( i )
 	    item = new TQListViewItem( i, d->lastItem );
@@ -2419,7 +2419,7 @@ void TQWidgetFactory::createItem( const TQDomElement &e, TQWidget *widget, TQLis
 void TQWidgetFactory::loadChildAction( TQObject *parent, const TQDomElement &e )
 {
     TQDomElement n = e;
-    TQAction *a = 0;
+    TQAction *a = nullptr;
     bool hasMenuText = false;
     if ( n.tagName() == "action" ) {
 	a = new TQAction( parent );
@@ -2477,7 +2477,7 @@ void TQWidgetFactory::loadToolBars( const TQDomElement &e )
 {
     TQDomElement n = e.firstChild().toElement();
     TQMainWindow *mw = ( (TQMainWindow*)toplevel );
-    TQToolBar *tb = 0;
+    TQToolBar *tb = nullptr;
     while ( !n.isNull() ) {
 	if ( n.tagName() == "toolbar" ) {
 	    TQt::Dock dock = (TQt::Dock)n.attribute( "dock" ).toInt();
@@ -2493,7 +2493,7 @@ void TQWidgetFactory::loadToolBars( const TQDomElement &e )
 		} else if ( n2.tagName() == "separator" ) {
 		    tb->addSeparator();
 		} else if ( n2.tagName() == "widget" ) {
-		    (void)createWidgetInternal( n2, tb, 0, n2.attribute( "class", "TQWidget" ) );
+		    (void)createWidgetInternal( n2, tb, nullptr, n2.attribute( "class", "TQWidget" ) );
 		} else if ( n2.tagName() == "property" ) {
 		    setProperty( tb, n2.attribute( "name" ), n2.firstChild().toElement() );
 		}
@@ -2549,7 +2549,7 @@ void TQWidgetFactory::loadPopupMenu( TQPopupMenu *p, const TQDomElement &e )
 		    a->addTo( p );
 		}
 	    }
-	    a = 0;
+	    a = nullptr;
 	} else if ( n.tagName() == "separator" ) {
 	    p->insertSeparator();
 	}
@@ -2572,7 +2572,7 @@ TQAction *TQWidgetFactory::findAction( const TQString &name )
 	if ( ac )
 	    return ac;
     }
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -2599,7 +2599,7 @@ void TQWidgetFactory::loadExtraSource()
     if ( !qwf_language || !languageInterfaceManager )
 	return;
     TQString lang = *qwf_language;
-    LanguageInterface *iface = 0;
+    LanguageInterface *iface = nullptr;
     languageInterfaceManager->queryInterface( lang, &iface );
     if ( !iface )
 	return;

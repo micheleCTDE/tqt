@@ -81,7 +81,7 @@ class TQODBCPrivate
 {
 public:
     TQODBCPrivate()
-    : hEnv(0), hDbc(0), hStmt(0), useSchema(false)
+    : hEnv(nullptr), hDbc(nullptr), hStmt(nullptr), useSchema(false)
     {
 	sql_char_type = sql_varchar_type = sql_longvarchar_type = TQVariant::CString;
 	unicode = false;
@@ -849,7 +849,7 @@ bool TQODBCResult::fetchLast()
 			SQL_ROW_NUMBER,
 			&currRow,
 			SQL_IS_INTEGER,
-			0 );
+			nullptr );
     if ( r != SQL_SUCCESS )
 	return false;
     setAt( currRow-1 );
@@ -1518,7 +1518,7 @@ void TQODBCDriver::cleanup()
 	if ( r != SQL_SUCCESS )
 	    qSqlWarning( "TQODBCDriver::cleanup: Unable to free connection handle", d );
 #endif
-	d->hDbc = 0;
+	d->hDbc = nullptr;
     }
 
     if ( d->hEnv ) {
@@ -1527,7 +1527,7 @@ void TQODBCDriver::cleanup()
 	if ( r != SQL_SUCCESS )
 	    qSqlWarning( "TQODBCDriver::cleanup: Unable to free environment handle", d );
 #endif
-	d->hEnv = 0;
+	d->hEnv = nullptr;
     }
 }
 

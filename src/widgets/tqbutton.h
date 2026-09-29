@@ -69,7 +69,7 @@ class TQ_EXPORT TQButton : public TQWidget
     TQ_PROPERTY( bool exclusiveToggle READ isExclusiveToggle )
 
 public:
-    TQButton( TQWidget* parent=0, const char* name=0, WFlags f=0 );
+    TQButton( TQWidget* parent=nullptr, const char* name=nullptr, WFlags f=0 );
     ~TQButton();
 
     TQString text() const;

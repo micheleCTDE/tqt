@@ -746,7 +746,7 @@ TQ_EXPORT void tqSystemWarning( const char *, int code = -1 );
 TQ_EXPORT bool tqt_check_pointer( bool c, const char *, int );
 
 #if defined(QT_CHECK_NULL)
-#  define TQ_CHECK_PTR(p) (tqt_check_pointer((p)==0,__FILE__,__LINE__))
+#  define TQ_CHECK_PTR(p) (tqt_check_pointer(!(p),__FILE__,__LINE__))
 #else
 #  define TQ_CHECK_PTR(p)
 #endif

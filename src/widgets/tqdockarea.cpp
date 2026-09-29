@@ -54,7 +54,7 @@
 
 struct TQ_EXPORT DockData
 {
-    DockData() : w( 0 ), rect() {}
+    DockData() : w( nullptr ), rect() {}
     DockData( TQDockWindow *dw, const TQRect &r ) : w( dw ), rect( r ) {}
     TQDockWindow *w;
     TQRect rect;
@@ -95,7 +95,7 @@ void TQDockAreaLayout::setGeometry( const TQRect &r )
 
 TQLayoutIterator TQDockAreaLayout::iterator()
 {
-    return 0;
+    return nullptr;
 }
 
 TQSize TQDockAreaLayout::sizeHint() const
@@ -111,13 +111,13 @@ TQSize TQDockAreaLayout::sizeHint() const
     int w = 0;
     int h = 0;
     TQPtrListIterator<TQDockWindow> it( *dockWindows );
-    TQDockWindow *dw = 0;
+    TQDockWindow *dw = nullptr;
     it.toFirst();
     int y = -1;
     int x = -1;
     int ph = 0;
     int pw = 0;
-    while ( ( dw = it.current() ) != 0 ) {
+    while ( ( dw = it.current() ) ) {
 	int plush = 0, plusw = 0;
 	++it;
 	if ( dw->isHidden() )
@@ -255,7 +255,7 @@ static void shrink_extend( TQDockWindow *dw, int &dockExtend, int /*spaceLeft*/,
 
 static void place_line( TQValueList<DockData> &lastLine, TQt::Orientation o, int linestrut, int fullextent, int tbstrut, int maxsize, TQDockAreaLayout * )
 {
-    TQDockWindow *last = 0;
+    TQDockWindow *last = nullptr;
     TQRect lastRect;
     for ( TQValueList<DockData>::Iterator it = lastLine.begin(); it != lastLine.end(); ++it ) {
 	if ( tbstrut != -1 && ::tqt_cast<TQToolBar*>((*it).w) )
@@ -302,8 +302,8 @@ TQSize TQDockAreaLayout::minimumSize() const
     int s = 0;
 
     TQPtrListIterator<TQDockWindow> it( *dockWindows );
-    TQDockWindow *dw = 0;
-    while ( ( dw = it.current() ) != 0 ) {
+    TQDockWindow *dw = nullptr;
+    while ( ( dw = it.current() ) ) {
 	++it;
 	if ( dw->isHidden() )
 	    continue;
@@ -331,7 +331,7 @@ int TQDockAreaLayout::layoutItems( const TQRect &rect, bool testonly )
     lines.clear();
     ls.clear();
     TQPtrListIterator<TQDockWindow> it( *dockWindows );
-    TQDockWindow *dw = 0;
+    TQDockWindow *dw = nullptr;
     int start = start_pos( r, orientation() );
     int pos = start;
     int sectionpos = 0;
@@ -342,7 +342,7 @@ int TQDockAreaLayout::layoutItems( const TQRect &rect, bool testonly )
     int visibleWindows = 0;
 
     // go through all widgets in the dock
-    while ( ( dw = it.current() ) != 0 ) {
+    while ( ( dw = it.current() ) ) {
 	++it;
 	if ( dw->isHidden() )
 	    continue;
@@ -409,7 +409,7 @@ int TQDockAreaLayout::layoutItems( const TQRect &rect, bool testonly )
 
     it.toFirst();
     bool hadResizable = false;
-    while ( ( dw = it.current() ) != 0 ) {
+    while ( ( dw = it.current() ) ) {
 	++it;
 	if ( !dw->isVisibleTo( parentWidget ) )
 	    continue;
@@ -557,7 +557,7 @@ int TQDockAreaLayout::widthForHeight( int h ) const
 */
 
 TQDockArea::TQDockArea( Orientation o, HandlePosition h, TQWidget *parent, const char *name )
-    : TQWidget( parent, name ), orient( o ), layout( 0 ), hPos( h )
+    : TQWidget( parent, name ), orient( o ), layout( nullptr ), hPos( h )
 {
     dockWindows = new TQPtrList<TQDockWindow>;
     layout = new TQDockAreaLayout( this, o, dockWindows, 0, 0, "toollayout" );
@@ -580,7 +580,7 @@ TQDockArea::~TQDockArea()
 {
     dockWindows->setAutoDelete( true );
     delete dockWindows;
-    dockWindows = 0;
+    dockWindows = nullptr;
 }
 
 /*!
@@ -593,7 +593,7 @@ TQDockArea::~TQDockArea()
 void TQDockArea::moveDockWindow( TQDockWindow *w, int index )
 {
     invalidateFixedSizes();
-    TQDockWindow *dockWindow = 0;
+    TQDockWindow *dockWindow = nullptr;
     int dockWindowIndex = findDockWindow( w );
     if ( dockWindowIndex == -1 ) {
 	dockWindow = w;
@@ -682,7 +682,7 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, const TQPoint &p, const TQRect
 	    mse = TQMAX( w->fixedExtent().height(), mse );
     }
 
-    TQDockWindow *dockWindow = 0;
+    TQDockWindow *dockWindow = nullptr;
     int dockWindowIndex = findDockWindow( w );
     TQPtrList<TQDockWindow> lineStarts = layout->lineStarts();
     TQValueList<TQRect> lines = layout->lineList();
@@ -769,7 +769,7 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, const TQPoint &p, const TQRect
 	tqDebug( "insert in line %d, and insert that line: %d", dockLine, insertLine );
 	tqDebug( "     (btw, we have %d lines)", lines.count() );
 #endif
-	TQDockWindow *dw = 0;
+	TQDockWindow *dw = nullptr;
 	if ( dockLine >= (int)lines.count() ) { // insert after last line
 	    dockWindows->append( dockWindow );
 	    dockWindow->setNewLine( true );
@@ -889,7 +889,7 @@ void TQDockArea::moveDockWindow( TQDockWindow *w, const TQPoint &p, const TQRect
 void TQDockArea::removeDockWindow( TQDockWindow *w, bool makeFloating, bool swap, bool fixNewLines )
 {
     w->removeEventFilter( this );
-    TQDockWindow *dockWindow = 0;
+    TQDockWindow *dockWindow = nullptr;
     int i = findDockWindow( w );
     if ( i == -1 )
 	return;
@@ -1003,7 +1003,7 @@ TQDockArea::DockWindowData *TQDockArea::dockWindowData( TQDockWindow *w )
     data->index = findDockWindow( w );
     if ( data->index == -1 ) {
 	delete data;
-	return 0;
+	return nullptr;
     }
     TQPtrList<TQDockWindow> lineStarts = layout->lineStarts();
     int i = -1;
@@ -1134,7 +1134,7 @@ int TQDockArea::maxSpace( int hint, TQDockWindow *dw )
 	return dw->height();
     }
 
-    TQDockWindow *w = 0;
+    TQDockWindow *w = nullptr;
     int i = 0;
     do {
 	w = dockWindows->at( index + (++i) );
@@ -1207,7 +1207,7 @@ bool TQDockArea::isLastDockWindow( TQDockWindow *dw )
     int i = dockWindows->find( dw );
     if ( i == -1 || i >= (int)dockWindows->count() - 1 )
 	return true;
-    TQDockWindow *w = 0;
+    TQDockWindow *w = nullptr;
     if ( ( w = dockWindows->at( ++i ) ) ) {
 	if ( orientation() == Horizontal && dw->y() < w->y() )
 	    return true;

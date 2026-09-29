@@ -253,19 +253,19 @@ public:
     void     drawText( const TQPoint &p, const TQString &, int pos, int len, TextDirection dir = Auto );
 
     void	drawText( int x, int y, int w, int h, int flags,
-			  const TQString&, int len = -1, TQRect *br=0,
-			  TQTextParag **intern=0 );
+			  const TQString&, int len = -1, TQRect *br=nullptr,
+			  TQTextParag **intern=nullptr );
     void	drawText( const TQRect &, int flags,
-			  const TQString&, int len = -1, TQRect *br=0,
-			  TQTextParag **intern=0 );
+			  const TQString&, int len = -1, TQRect *br=nullptr,
+			  TQTextParag **intern=nullptr );
 
     void drawTextItem( int x, int y, const TQTextItem &ti, int textflags = 0 );
     void drawTextItem( const TQPoint& p, const TQTextItem &ti, int textflags = 0 );
 
     TQRect	boundingRect( int x, int y, int w, int h, int flags,
-			      const TQString&, int len = -1, TQTextParag **intern=0 );
+			      const TQString&, int len = -1, TQTextParag **intern=nullptr );
     TQRect	boundingRect( const TQRect &, int flags,
-			      const TQString&, int len = -1, TQTextParag **intern=0 );
+			      const TQString&, int len = -1, TQTextParag **intern=nullptr );
 
     int		tabStops() const;
     void	setTabStops( int );

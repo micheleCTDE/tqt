@@ -57,7 +57,7 @@ class TQSqlCursorManagerPrivate
 {
 public:
     TQSqlCursorManagerPrivate()
-	: cur( 0 ), autoDelete( false )
+	: cur( nullptr ), autoDelete( false )
     {}
 
     TQString ftr;
@@ -475,7 +475,7 @@ bool TQSqlCursorManager::findBuffer( const TQSqlIndex& idx, int atHint )
 class TQSqlFormManagerPrivate
 {
 public:
-    TQSqlFormManagerPrivate() : frm(0), rcd(0) {}
+    TQSqlFormManagerPrivate() : frm(nullptr), rcd(nullptr) {}
     TQSqlForm* frm;
     TQSqlRecord* rcd;
 };

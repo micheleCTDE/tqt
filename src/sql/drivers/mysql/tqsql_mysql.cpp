@@ -89,14 +89,14 @@ bool TQMYSQLOpenExtension::open( const TQString& db,
 class TQMYSQLDriverPrivate
 {
 public:
-    TQMYSQLDriverPrivate() : mysql(0) {}
+    TQMYSQLDriverPrivate() : mysql(nullptr) {}
     MYSQL*     mysql;
 };
 
 class TQMYSQLResultPrivate : public TQMYSQLDriverPrivate
 {
 public:
-    TQMYSQLResultPrivate() : TQMYSQLDriverPrivate(), result(0) {}
+    TQMYSQLResultPrivate() : TQMYSQLDriverPrivate(), result(nullptr) {}
     MYSQL_RES* result;
     MYSQL_ROW  row;
     TQValueVector<TQVariant::Type> fieldTypes;
@@ -371,7 +371,7 @@ static void qServerInit()
 
     if (
 # if (MYSQL_VERSION_ID >= 40110 && MYSQL_VERSION_ID < 50000) || MYSQL_VERSION_ID >= 50003
-        mysql_library_init(0, 0, 0)
+        mysql_library_init(0, nullptr, nullptr)
 # else
         mysql_server_init(0, 0, 0)
 # endif
@@ -416,7 +416,7 @@ void TQMYSQLDriver::init()
 {
     tqSqlOpenExtDict()->insert( this, new TQMYSQLOpenExtension(this) );
     d = new TQMYSQLDriverPrivate();
-    d->mysql = 0;
+    d->mysql = nullptr;
     qMySqlConnectionCount++;
 }
 
@@ -653,7 +653,7 @@ TQSqlRecord TQMYSQLDriver::record( const TQString& tablename ) const
     TQSqlRecord fil;
     if ( !isOpen() )
 	return fil;
-    MYSQL_RES* r = mysql_list_fields( d->mysql, tablename.local8Bit().data(), 0);
+    MYSQL_RES* r = mysql_list_fields( d->mysql, tablename.local8Bit().data(), nullptr);
     if ( !r ) {
 	return fil;
     }
@@ -694,7 +694,7 @@ TQSqlRecordInfo TQMYSQLDriver::recordInfo( const TQString& tablename ) const
     TQSqlRecordInfo info;
     if ( !isOpen() )
 	return info;
-    MYSQL_RES* r = mysql_list_fields( d->mysql, tablename.local8Bit().data(), 0);
+    MYSQL_RES* r = mysql_list_fields( d->mysql, tablename.local8Bit().data(), nullptr);
     if ( !r ) {
 	return info;
     }

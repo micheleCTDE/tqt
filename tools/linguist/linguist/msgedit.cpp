@@ -69,7 +69,7 @@ static const int MaxCandidates = 5;
 class MED : public TQTextEdit
 {
 public:
-    MED( TQWidget *parent, const char *name = 0 )
+    MED( TQWidget *parent, const char *name = nullptr )
 	: TQTextEdit( parent, name ) {}
 
     int cursorX() const { return textCursor()->x(); }
@@ -102,7 +102,7 @@ TQString richText( const TQString& text )
 
 	if ( ch < 0x20 ) {
 	    const char *p = strchr( backTab, ch );
-	    if ( p == 0 )
+	    if ( !p )
 		rich += richMeta( TQString::number(ch, 16) );
 	    else
 		rich += richMeta( MessageEditor::tr(friendlyBackTab[p - backTab]) );
@@ -133,13 +133,13 @@ TQString richText( const TQString& text )
    Used to create a shadow like effect for a widget
 */
 ShadowWidget::ShadowWidget( TQWidget * parent, const char * name )
-    : TQWidget( parent, name ), sWidth( 10 ), wMargin( 3 ), childWgt( 0 )
+    : TQWidget( parent, name ), sWidth( 10 ), wMargin( 3 ), childWgt( nullptr )
 {
 }
 
 ShadowWidget::ShadowWidget( TQWidget * child, TQWidget * parent,
 			    const char * name )
-    : TQWidget( parent, name ), sWidth( 10 ), wMargin( 3 ), childWgt( 0 )
+    : TQWidget( parent, name ), sWidth( 10 ), wMargin( 3 ), childWgt( nullptr )
 {
     setWidget( child );
 }
@@ -766,9 +766,9 @@ void MessageEditor::emitTranslationChanged()
 void MessageEditor::guessActivated( int accelKey )
 {
     TQListViewItem *item = phraseLv->firstChild();
-    while ( item != 0 && ((PhraseLVI *) item)->accelKey() != accelKey )
+    while ( item && ((PhraseLVI *) item)->accelKey() != accelKey )
 	item = item->nextSibling();
-    if ( item != 0 )
+    if ( item )
 	insertPhraseInTranslation( item );
 }
 

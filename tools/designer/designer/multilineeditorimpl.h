@@ -48,7 +48,7 @@ class TextEdit : public TQTextEdit
     TQ_OBJECT
 
 public:
-    TextEdit( TQWidget *parent = 0, const char *name = 0 );
+    TextEdit( TQWidget *parent = nullptr, const char *name = nullptr );
     TQTextDocument *document() const { return TQTextEdit::document(); }
     TQTextParagraph *paragraph();
 

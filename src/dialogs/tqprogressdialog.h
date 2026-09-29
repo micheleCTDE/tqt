@@ -66,10 +66,10 @@ class TQ_EXPORT TQProgressDialog : public TQDialog
     TQ_PROPERTY( TQString labelText READ labelText WRITE setLabelText )
 
 public:
-    TQProgressDialog( TQWidget* parent=0, const char* name=0, bool modal=false,
+    TQProgressDialog( TQWidget* parent=nullptr, const char* name=nullptr, bool modal=false,
 		     WFlags f=0 );
     TQProgressDialog( const TQString& labelText, const TQString &cancelButtonText,
-		     int totalSteps, TQWidget* parent=0, const char* name=0,
+		     int totalSteps, TQWidget* parent=nullptr, const char* name=nullptr,
 		     bool modal=false, WFlags f=0 );
     ~TQProgressDialog();
 

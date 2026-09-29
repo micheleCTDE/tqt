@@ -24,7 +24,7 @@ class MagWidget : public TQWidget
 {
     TQ_OBJECT
 public:
-    MagWidget( TQWidget *parent=0, const char *name=0 );
+    MagWidget( TQWidget *parent=nullptr, const char *name=nullptr );
 
 public slots:
     void	setZoom( int );
@@ -133,8 +133,8 @@ MagWidget::MagWidget( TQWidget *parent, const char *name )
     quitButton->setGeometry( multiSaveButton->geometry().right() + 2, 2,
 			     10+quitButton->fontMetrics().width("Quit"), 20 );
 #else
-    zoom = 0;
-    multiSaveButton = 0;
+    zoom = nullptr;
+    multiSaveButton = nullptr;
 #endif
 
     setRefresh(1);

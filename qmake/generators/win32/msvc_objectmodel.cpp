@@ -370,7 +370,7 @@ VCCLCompilerTool::VCCLCompilerTool()
 	WarnAsError( unset ),
 	WarningLevel( warningLevel_0 ),
 	WholeProgramOptimization( unset ),
-	config( 0 )
+	config( nullptr )
 {
 }
 

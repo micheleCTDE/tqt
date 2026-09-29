@@ -21,7 +21,7 @@ class ImageIconProvider : public TQFileIconProvider
     TQPixmap imagepm;
 
 public:
-    ImageIconProvider( TQWidget *parent=0, const char *name=0 );
+    ImageIconProvider( TQWidget *parent=nullptr, const char *name=nullptr );
     ~ImageIconProvider();
 
     const TQPixmap * pixmap( const TQFileInfo &fi );

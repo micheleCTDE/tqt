@@ -105,7 +105,7 @@ class TQPMCache: public TQObject, public TQCache<TQPixmap>
 {
 public:
     TQPMCache():
-	TQObject( 0, "global pixmap cache" ),
+	TQObject( nullptr, "global pixmap cache" ),
 	TQCache<TQPixmap>( cache_limit * 1024, cache_size ),
 	id( 0 ), ps( 0 ), t( false )
 	{
@@ -160,7 +160,7 @@ bool TQPMCache::insert( const TQString& k, const TQPixmap *d, int c, int p )
     return r;
 }
 
-static TQPMCache *pm_cache = 0;			// global pixmap cache
+static TQPMCache *pm_cache = nullptr;			// global pixmap cache
 
 static TQSingleCleanupHandler<TQPMCache> qpm_cleanup_cache;
 
@@ -189,7 +189,7 @@ static TQSingleCleanupHandler<TQPMCache> qpm_cleanup_cache;
 
 TQPixmap *TQPixmapCache::find( const TQString &key )
 {
-    return pm_cache ? pm_cache->find(key) : 0;
+    return pm_cache ? pm_cache->find(key) : nullptr;
 }
 
 
@@ -213,7 +213,7 @@ TQPixmap *TQPixmapCache::find( const TQString &key )
 
 bool TQPixmapCache::find( const TQString &key, TQPixmap& pm )
 {
-    TQPixmap* p = pm_cache ? pm_cache->find(key) : 0;
+    TQPixmap* p = pm_cache ? pm_cache->find(key) : nullptr;
     if ( p ) pm = *p;
     return !!p;
 }

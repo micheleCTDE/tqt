@@ -61,7 +61,7 @@ TQ_EXPORT inline uint tqstrlen( const char *str )
 { return str ? (uint)strlen(str) : 0u; }
 
 TQ_EXPORT inline char *qstrcpy( char *dst, const char *src )
-{ return src ? strcpy(dst, src) : 0; }
+{ return src ? strcpy(dst, src) : nullptr; }
 
 TQ_EXPORT char *tqstrncpy( char *dst, const char *src, uint len );
 
@@ -197,14 +197,14 @@ public:
     TQCString    &replace( const char *, const char * );
     TQCString    &replace( char, char );
 
-    short	toShort( bool *ok=0 )	const;
-    ushort	toUShort( bool *ok=0 )	const;
-    int		toInt( bool *ok=0 )	const;
-    uint	toUInt( bool *ok=0 )	const;
-    long	toLong( bool *ok=0 )	const;
-    ulong	toULong( bool *ok=0 )	const;
-    float	toFloat( bool *ok=0 )	const;
-    double	toDouble( bool *ok=0 )	const;
+    short	toShort( bool *ok=nullptr )	const;
+    ushort	toUShort( bool *ok=nullptr )	const;
+    int		toInt( bool *ok=nullptr )	const;
+    uint	toUInt( bool *ok=nullptr )	const;
+    long	toLong( bool *ok=nullptr )	const;
+    ulong	toULong( bool *ok=nullptr )	const;
+    float	toFloat( bool *ok=nullptr )	const;
+    double	toDouble( bool *ok=nullptr )	const;
 
     TQCString    &setStr( const char *s );
     TQCString    &setNum( short );
@@ -245,10 +245,10 @@ inline TQCString &TQCString::operator=( const char *str )
 { return (TQCString&)duplicate( str, tqstrlen(str)+1 ); }
 
 inline bool TQCString::isNull() const
-{ return data() == 0; }
+{ return !data(); }
 
 inline bool TQCString::isEmpty() const
-{ return data() == 0 || *data() == '\0'; }
+{ return !data() || *data() == '\0'; }
 
 inline uint TQCString::length() const
 { return tqstrlen( data() ); }

@@ -77,24 +77,24 @@ private:
     bool sep	 :1;
 };
 
-static TQString	*lDateSep = 0;
-static TQString	*lTimeSep = 0;
+static TQString	*lDateSep = nullptr;
+static TQString	*lTimeSep = nullptr;
 static bool	lAMPM	  = false;
-static TQString	*lAM	  = 0;
-static TQString	*lPM	  = 0;
+static TQString	*lAM	  = nullptr;
+static TQString	*lPM	  = nullptr;
 static TQDateEdit::Order	lOrder = TQDateEdit::YMD;
 static int refcount = 0;
 
 static void cleanup()
 {
     delete lDateSep;
-    lDateSep = 0;
+    lDateSep = nullptr;
     delete lTimeSep;
-    lTimeSep = 0;
+    lTimeSep = nullptr;
     delete lAM;
-    lAM = 0;
+    lAM = nullptr;
     delete lPM;
-    lPM = 0;
+    lPM = nullptr;
 }
 
 /*!
@@ -217,11 +217,11 @@ class TQDateTimeEditorPrivate
 public:
     TQDateTimeEditorPrivate()
 	: frm( true ),
-	  parag( new TQTextParagraph( 0, 0, 0, false ) ),
+	  parag( new TQTextParagraph( nullptr, nullptr, nullptr, false ) ),
 	  focusSec(0)
     {
 	parag->formatter()->setWrapEnabled( false );
-	cursor = new TQTextCursor( 0 );
+	cursor = new TQTextCursor( nullptr );
 	cursor->setParagraph( parag );
 	offset = 0;
 	sep = localDateSep();
@@ -339,7 +339,7 @@ public:
 	    yoff = 0;
 
 	p.translate( xoff, yoff );
-	parag->paint( p, cg, 0, true );
+	parag->paint( p, cg, nullptr, true );
 	if ( frm )
 	    p.translate( -xoff, -yoff );
     }
@@ -381,7 +381,7 @@ class TQDateTimeEditor : public TQWidget
     TQ_OBJECT
 public:
     TQDateTimeEditor( TQDateTimeEditBase * widget, TQWidget *parent,
-		       const char * name=0 );
+		       const char * name=nullptr );
     ~TQDateTimeEditor();
 
     void setControlWidget( TQDateTimeEditBase * widget );

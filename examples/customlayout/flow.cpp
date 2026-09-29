@@ -33,7 +33,7 @@ uint SimpleFlowIterator::count() const
 
 TQLayoutItem *SimpleFlowIterator::current()
 {
-    return idx < int(count()) ? list->at(idx) : 0;
+    return idx < int(count()) ? list->at(idx) : nullptr;
 }
 
 TQLayoutItem *SimpleFlowIterator::next()
@@ -43,7 +43,7 @@ TQLayoutItem *SimpleFlowIterator::next()
 
 TQLayoutItem *SimpleFlowIterator::takeCurrent()
 {
-    return idx < int(count()) ? list->take( idx ) : 0;
+    return idx < int(count()) ? list->take( idx ) : nullptr;
 }
 
 SimpleFlow::~SimpleFlow()
@@ -103,7 +103,7 @@ int SimpleFlow::doLayout( const TQRect &r, bool testonly )
     int h = 0;		//height of this line so far.
     TQPtrListIterator<TQLayoutItem> it(list);
     TQLayoutItem *o;
-    while ( (o=it.current()) != 0 ) {
+    while ( (o=it.current()) ) {
 	++it;
 	int nextX = x + o->sizeHint().width() + spacing();
 	if ( nextX - spacing() > r.right() && h > 0 ) {
@@ -125,7 +125,7 @@ TQSize SimpleFlow::minimumSize() const
     TQSize s(0,0);
     TQPtrListIterator<TQLayoutItem> it(list);
     TQLayoutItem *o;
-    while ( (o=it.current()) != 0 ) {
+    while ( (o=it.current()) ) {
 	++it;
 	s = s.expandedTo( o->minimumSize() );
     }

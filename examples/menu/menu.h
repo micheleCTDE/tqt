@@ -19,7 +19,7 @@ class MenuExample : public TQWidget
 {
     TQ_OBJECT
 public:
-    MenuExample( TQWidget *parent=0, const char *name=0 );
+    MenuExample( TQWidget *parent=nullptr, const char *name=nullptr );
 
 public slots:
     void open();

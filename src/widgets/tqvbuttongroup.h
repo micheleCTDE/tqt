@@ -51,8 +51,8 @@ class TQ_EXPORT TQVButtonGroup : public TQButtonGroup
 {
     TQ_OBJECT
 public:
-    TQVButtonGroup( TQWidget* parent=0, const char* name=0 );
-    TQVButtonGroup( const TQString &title, TQWidget* parent=0, const char* name=0 );
+    TQVButtonGroup( TQWidget* parent=nullptr, const char* name=nullptr );
+    TQVButtonGroup( const TQString &title, TQWidget* parent=nullptr, const char* name=nullptr );
 
     ~TQVButtonGroup();
 

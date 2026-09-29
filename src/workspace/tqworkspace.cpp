@@ -145,7 +145,7 @@ class TQWorkspaceChild : public TQFrame
 
 public:
     TQWorkspaceChild( TQWidget* window,
-		     TQWorkspace* parent=0, const char* name=0 );
+		     TQWorkspace* parent=nullptr, const char* name=nullptr );
     ~TQWorkspaceChild();
 
     void setActive( bool );
@@ -255,7 +255,7 @@ static bool isChildOf( TQWidget * child, TQWidget * parent )
     TQWidget * w = child;
     while( w && w != parent )
 	w = w->parentWidget();
-    return w != 0;
+    return w;
 }
 
 /*!
@@ -290,19 +290,19 @@ void
 TQWorkspace::init()
 {
     d = new TQWorkspacePrivate;
-    d->maxcontrols = 0;
-    d->active = 0;
-    d->maxWindow = 0;
-    d->maxtools = 0;
+    d->maxcontrols = nullptr;
+    d->active = nullptr;
+    d->maxWindow = nullptr;
+    d->maxtools = nullptr;
     d->px = 0;
     d->py = 0;
-    d->becomeActive = 0;
+    d->becomeActive = nullptr;
 #if defined( QT_WORKSPACE_WINDOWMODE ) && defined( TQ_WS_MAC )
     d->wmode = AutoDetect;
 #else
     d->wmode = MDI;
 #endif
-    d->mainwindow = 0;
+    d->mainwindow = nullptr;
 #if defined(TQ_WS_WIN)
     d->popup = new TQPopupMenu( this, "qt_internal_mdi_popup" );
     d->toolPopup = new TQPopupMenu( this, "qt_internal_mdi_popup" );
@@ -374,8 +374,8 @@ TQWorkspace::init()
     d->topCaption = topLevelWidget()->caption();
 #endif
 
-    d->hbar = d->vbar = 0;
-    d->corner = 0;
+    d->hbar = d->vbar = nullptr;
+    d->corner = nullptr;
     d->xoffset = d->yoffset = 0;
 
     updateWorkspace();
@@ -388,7 +388,7 @@ TQWorkspace::init()
 TQWorkspace::~TQWorkspace()
 {
     delete d;
-    d = 0;
+    d = nullptr;
 }
 
 /*!\reimp */
@@ -470,7 +470,7 @@ void TQWorkspace::childEvent( TQChildEvent * e)
 	    d->windows.removeRef( (TQWorkspaceChild*)e->child() );
 	    d->focus.removeRef( (TQWorkspaceChild*)e->child() );
 	    if (d->maxWindow == e->child())
-		d->maxWindow = 0;
+		d->maxWindow = nullptr;
 	    updateWorkspace();
 	}
     }
@@ -493,11 +493,11 @@ void TQWorkspace::wheelEvent( TQWheelEvent *e )
 void TQWorkspace::activateWindow( TQWidget* w, bool change_focus )
 {
     if ( !w ) {
-	d->active = 0;
-	emit windowActivated( 0 );
+	d->active = nullptr;
+	emit windowActivated( nullptr );
 	return;
     }
-    if ( d->wmode == MDI && !isVisibleTo( 0 ) ) {
+    if ( d->wmode == MDI && !isVisibleTo( nullptr ) ) {
 	d->becomeActive = w;
 	return;
     }
@@ -508,7 +508,7 @@ void TQWorkspace::activateWindow( TQWidget* w, bool change_focus )
 	return;
     }
 
-    d->active = 0;
+    d->active = nullptr;
     // First deactivate all other workspace clients
     TQPtrListIterator<TQWorkspaceChild> it( d->windows );
     while ( it.current () ) {
@@ -577,7 +577,7 @@ void TQWorkspace::activateWindow( TQWidget* w, bool change_focus )
 */
 TQWidget* TQWorkspace::activeWindow() const
 {
-    return d->active?d->active->windowWidget():0;
+    return d->active?d->active->windowWidget():nullptr;
 }
 
 
@@ -1032,7 +1032,7 @@ void TQWorkspace::showEvent( TQShowEvent *e )
 	w->setGeometry(dw->availableGeometry(dw->screenNumber(o)));
 	o->reparent(w, TQPoint(0, 0), true);
 	{
-	    TQMenuBar *mb = 0;
+	    TQMenuBar *mb = nullptr;
 	    if(::tqt_cast<TQMainWindow*>(o))
 		mb = ((TQMainWindow *)o)->menuBar();
 	    if(!mb)
@@ -1060,7 +1060,7 @@ void TQWorkspace::showEvent( TQShowEvent *e )
     TQWidget::showEvent( e );
     if ( d->becomeActive ) {
 	activateWindow( d->becomeActive );
-	d->becomeActive = 0;
+	d->becomeActive = nullptr;
     } else if ( d->windows.count() > 0 && !d->active ) {
 	activateWindow( d->windows.first()->windowWidget() );
     }
@@ -1079,7 +1079,7 @@ void TQWorkspace::showEvent( TQShowEvent *e )
 /*! \reimp */
 void TQWorkspace::hideEvent( TQHideEvent * )
 {
-    if ( !isVisibleTo(0) && !style().styleHint(TQStyle::SH_Workspace_FillSpaceOnMaximize, this))
+    if ( !isVisibleTo(nullptr) && !style().styleHint(TQStyle::SH_Workspace_FillSpaceOnMaximize, this))
 	hideMaximizeControls();
 }
 
@@ -1097,7 +1097,7 @@ void TQWorkspace::minimizeWindow( TQWidget* w)
 	bool wasMax = false;
 	if ( c == d->maxWindow ) {
 	    wasMax = true;
-	    d->maxWindow = 0;
+	    d->maxWindow = nullptr;
 	    inCaptionChange = true;
 #ifndef TQT_NO_WIDGET_TOPEXTRA
 	    if ( !!d->topCaption )
@@ -1153,7 +1153,7 @@ void TQWorkspace::normalizeWindow( TQWidget* w)
 
 	if ( c == d->maxWindow ) {
 	    c->setGeometry( d->maxRestore );
-	    d->maxWindow = 0;
+	    d->maxWindow = nullptr;
 #ifndef TQT_NO_WIDGET_TOPEXTRA
 	    inCaptionChange = true;
 	    if ( !!d->topCaption )
@@ -1258,7 +1258,7 @@ TQWorkspaceChild* TQWorkspace::findChild( TQWidget* w)
 	if (c->windowWidget() == w)
 	    return c;
     }
-    return 0;
+    return nullptr;
 }
 
 /*!
@@ -1334,8 +1334,8 @@ bool TQWorkspace::eventFilter( TQObject *o, TQEvent * e)
 	return TQWidget::eventFilter(o, e);
     }
 
-    static TQTime* t = 0;
-    static TQWorkspace* tc = 0;
+    static TQTime* t = nullptr;
+    static TQWorkspace* tc = nullptr;
 #ifndef TQT_NO_MENUBAR
     if ( o == d->maxtools && d->menuId != -1 ) {
 	switch ( e->type() ) {
@@ -1355,7 +1355,7 @@ bool TQWorkspace::eventFilter( TQObject *o, TQEvent * e)
 		    t->start();
 		    tc = this;
 		} else {
-		    tc = 0;
+		    tc = nullptr;
 		    closeActiveWindow();
 		}
 		return true;
@@ -1380,7 +1380,7 @@ bool TQWorkspace::eventFilter( TQObject *o, TQEvent * e)
 		if ( !c || c == o ) {
 		    if ( c && c->iconw && d->icons.contains( c->iconw->parentWidget() ) )
 			break;
-		    activateWindow( 0 );
+		    activateWindow( nullptr );
 		    break;
 		}
 		if ( c->isShown() ) {
@@ -1392,7 +1392,7 @@ bool TQWorkspace::eventFilter( TQObject *o, TQEvent * e)
 	d->focus.removeRef( (TQWorkspaceChild*)o );
 	if ( d->maxWindow == o && d->maxWindow->isHidden() ) {
 	    d->maxWindow->setGeometry( d->maxRestore );
-	    d->maxWindow = 0;
+	    d->maxWindow = nullptr;
 	    if ( d->active )
 		maximizeWindow( d->active );
 
@@ -1466,17 +1466,17 @@ void TQWorkspace::showMaximizeControls()
 {
 #ifndef TQT_NO_MENUBAR
     Q_ASSERT(d->maxWindow);
-    TQMenuBar* b = 0;
+    TQMenuBar* b = nullptr;
 
     // Do a breadth-first search first on every parent,
     TQWidget* w = parentWidget();
-    TQObjectList * l = 0;
+    TQObjectList * l = nullptr;
     while ( !l && w ) {
-	l = w->queryList( "TQMenuBar", 0, false, false );
+	l = w->queryList( "TQMenuBar", nullptr, false, false );
 	w = w->parentWidget();
 	if ( l && !l->count() ) {
 	    delete l;
-	    l = 0;
+	    l = nullptr;
 	}
     }
 
@@ -1484,7 +1484,7 @@ void TQWorkspace::showMaximizeControls()
     if ( !l || !l->count() ) {
 	if ( l )
 	    delete l;
-	l = topLevelWidget()->queryList( "TQMenuBar", 0, 0, true );
+	l = topLevelWidget()->queryList( "TQMenuBar", nullptr, 0, true );
     }
     if ( l && l->count() )
 	b = (TQMenuBar *)l->first();
@@ -1545,7 +1545,7 @@ void TQWorkspace::showMaximizeControls()
     if ( !d->active && d->becomeActive ) {
 	d->active = (TQWorkspaceChild*)d->becomeActive->parentWidget();
 	d->active->setActive( true );
-	d->becomeActive = 0;
+	d->becomeActive = nullptr;
 	emit windowActivated( d->active->windowWidget() );
     }
     if ( d->active && ( d->menuId == -1 || b->indexOf( d->menuId ) == -1 ) ) {
@@ -1585,13 +1585,13 @@ void TQWorkspace::hideMaximizeControls()
 	if ( mi != -1 ) {
 	    if ( d->maxmenubar->indexOf( mi ) != -1 )
 		d->maxmenubar->removeItem( mi );
-	    d->maxtools = 0;
+	    d->maxtools = nullptr;
 	}
 	int ci = d->controlId;
 	if ( ci != -1 && d->maxmenubar->indexOf( ci ) != -1 )
 	    d->maxmenubar->removeItem( ci );
     }
-    d->maxcontrols = 0;
+    d->maxcontrols = nullptr;
     d->menuId = -1;
     d->controlId = -1;
 #endif
@@ -1625,7 +1625,7 @@ void TQWorkspace::closeAllWindows()
 {
     bool did_close = true;
     TQPtrListIterator<TQWorkspaceChild> it( d->windows );
-    TQWorkspaceChild *c = 0;
+    TQWorkspaceChild *c = nullptr;
     while ( ( c = it.current() ) && did_close ) {
 	++it;
 	if ( c->windowWidget() )
@@ -1682,7 +1682,7 @@ void TQWorkspace::popupOperationMenu( const TQPoint&  p)
 void TQWorkspace::operationMenuAboutToShow()
 {
     for ( int i = 1; i < 6; i++ ) {
-	bool enable = d->active != 0;
+	bool enable = d->active;
 	d->popup->setItemEnabled( i, enable );
     }
 
@@ -1791,7 +1791,7 @@ void TQWorkspace::activateNextWindow()
     if ( d->focus.at( a ) )
 	activateWindow( d->focus.at( a )->windowWidget(), false );
     else
-	activateWindow(0);
+	activateWindow(nullptr);
 }
 
 void TQWorkspace::activatePreviousWindow()
@@ -1812,7 +1812,7 @@ void TQWorkspace::activatePrevWindow()
 	if ( d->focus.last() )
 	    activateWindow( d->focus.first()->windowWidget(), false );
 	else
-	    activateWindow( 0 );
+	    activateWindow( nullptr );
 
 	return;
     }
@@ -1824,7 +1824,7 @@ void TQWorkspace::activatePrevWindow()
     if ( d->focus.at( a ) )
 	activateWindow( d->focus.at( a )->windowWidget(), false );
     else
-	activateWindow( 0 );
+	activateWindow( nullptr );
 }
 
 
@@ -1866,7 +1866,7 @@ void TQWorkspace::cascade()
 
     // make a list of all relevant mdi clients
     TQPtrList<TQWorkspaceChild> widgets;
-    TQWorkspaceChild* wc = 0;
+    TQWorkspaceChild* wc = nullptr;
     for ( wc = d->focus.first(); wc; wc = d->focus.next() )
 	if ( wc->windowWidget()->isVisibleTo( this ) && !wc->windowWidget()->testWFlags( WStyle_Tool ) && !wc->iconw )
 	    widgets.append( wc );
@@ -1892,7 +1892,7 @@ void TQWorkspace::cascade()
 	int h = prefSize.height();
 
 	child->showNormal();
-	tqApp->sendPostedEvents( 0, TQEvent::ShowNormal );
+	tqApp->sendPostedEvents( nullptr, TQEvent::ShowNormal );
 	if ( y + h > height() )
 	    y = 0;
 	if ( x + w > width() )
@@ -1916,7 +1916,7 @@ void TQWorkspace::cascade()
 void TQWorkspace::tile()
 {
     blockSignals(true);
-    TQWidget *oldActive = d->active ? d->active->windowWidget() : 0;
+    TQWidget *oldActive = d->active ? d->active->windowWidget() : nullptr;
     if  ( d->maxWindow )
 	d->maxWindow->showNormal();
 
@@ -1987,7 +1987,7 @@ void TQWorkspace::tile()
 		c->TQFrame::move( p );
 	} else {
 	    c->showNormal();
-	    tqApp->sendPostedEvents( 0, TQEvent::ShowNormal );
+	    tqApp->sendPostedEvents( nullptr, TQEvent::ShowNormal );
 	    used[row*cols+col] = true;
             TQSize sz(w, h);
             TQSize bsize(c->baseSize());
@@ -2025,13 +2025,13 @@ TQWorkspaceChild::TQWorkspaceChild( TQWidget* window, TQWorkspace *parent,
 	      (parent->windowMode() == TQWorkspace::TopLevel ? (WStyle_MinMax | WStyle_SysMenu | WType_TopLevel) :
 	       WStyle_NoBorder ) | WStyle_Customize | WDestructiveClose | WNoMousePropagation | WSubWindow )
 {
-    statusbar = 0;
+    statusbar = nullptr;
     setMouseTracking( true );
     act = false;
-    iconw = 0;
-    lastfocusw = 0;
+    iconw = nullptr;
+    lastfocusw = nullptr;
     shademode = false;
-    titlebar = 0;
+    titlebar = nullptr;
     snappedRight = false;
     snappedDown = false;
 
@@ -2154,12 +2154,12 @@ TQWorkspaceChild::~TQWorkspaceChild()
 	if ( workspace->d->active == this ) {
 	    workspace->activatePrevWindow();
             if (workspace->d->active == this) {
-                workspace->activateWindow(0);
+                workspace->activateWindow(nullptr);
             }
         }
 	if ( workspace->d->maxWindow == this ) {
 	    workspace->hideMaximizeControls();
-	    workspace->d->maxWindow = 0;
+	    workspace->d->maxWindow = nullptr;
 	}
     }
 }
@@ -2308,7 +2308,7 @@ bool TQWorkspaceChild::eventFilter( TQObject * o, TQEvent * e)
 	    if ( iconw ) {
 		((TQWorkspace*)parentWidget())->removeIcon( iconw->parentWidget() );
 		delete iconw->parentWidget();
-		iconw = 0;
+		iconw = nullptr;
 	    }
 	}
 	activate();
@@ -2316,7 +2316,7 @@ bool TQWorkspaceChild::eventFilter( TQObject * o, TQEvent * e)
 
     // for all widgets except the window, that's the only thing we
     // process, and if we have no childWidget we skip totally
-    if ( o != childWidget || childWidget == 0 )
+    if ( o != childWidget || !childWidget )
 	return false;
 
     switch ( e->type() ) {
@@ -2444,7 +2444,7 @@ bool TQWorkspaceChild::focusNextPrevChild( bool next )
     TQFocusData *f = focusData();
 
     TQWidget *startingPoint = f->home();
-    TQWidget *candidate = 0;
+    TQWidget *candidate = nullptr;
     TQWidget *w = next ? f->next() : f->prev();
     while( !candidate && w != startingPoint ) {
 	if ( w != startingPoint &&
@@ -2462,7 +2462,7 @@ bool TQWorkspaceChild::focusNextPrevChild( bool next )
 	    startingPoint = f->home();
 	    TQWidget *nw = next ? f->prev() : f->next();
 	    TQObjectList *ol2 = queryList();
-	    TQWidget *lastValid = 0;
+	    TQWidget *lastValid = nullptr;
 	    candidate = startingPoint;
 	    while ( nw != startingPoint ) {
 		if ( ( candidate->focusPolicy() & TabFocus ) == TabFocus
@@ -2489,7 +2489,7 @@ bool TQWorkspaceChild::focusNextPrevChild( bool next )
 void TQWorkspaceChild::childEvent( TQChildEvent*  e)
 {
     if ( e->type() == TQEvent::ChildRemoved && e->child() == childWidget ) {
-	childWidget = 0;
+	childWidget = nullptr;
 	if ( iconw ) {
 	    ((TQWorkspace*)parentWidget())->removeIcon( iconw->parentWidget() );
 	    delete iconw->parentWidget();
@@ -2534,7 +2534,7 @@ void TQWorkspaceChild::drawFrame( TQPainter *p )
 
 void TQWorkspaceChild::styleChange( TQStyle & )
 {
-    resizeEvent( 0 );
+    resizeEvent( nullptr );
     if ( iconw ) {
 	TQVBox *vbox = (TQVBox*)iconw->parentWidget()->tqt_cast( "TQVBox" );
 	Q_ASSERT(vbox);
@@ -2810,7 +2810,7 @@ void TQWorkspaceChild::move( int x, int y )
 
 bool TQWorkspace::scrollBarsEnabled() const
 {
-    return d->vbar != 0;
+    return d->vbar;
 }
 
 /*!
@@ -2826,7 +2826,7 @@ bool TQWorkspace::scrollBarsEnabled() const
 */
 void TQWorkspace::setScrollBarsEnabled( bool enable )
 {
-    if ( (d->vbar != 0) == enable )
+    if ( (!!d->vbar) == enable )
 	return;
 
     d->xoffset = d->yoffset = 0;
@@ -2841,8 +2841,8 @@ void TQWorkspace::setScrollBarsEnabled( bool enable )
 	delete d->vbar;
 	delete d->hbar;
 	delete d->corner;
-	d->vbar = d->hbar = 0;
-	d->corner = 0;
+	d->vbar = d->hbar = nullptr;
+	d->corner = nullptr;
     }
 
     TQPtrListIterator<TQWorkspaceChild> it( d->windows );
@@ -3008,7 +3008,7 @@ TQWorkspace::WindowMode TQWorkspace::windowMode() const
 void TQWorkspace::styleChange( TQStyle &olds )
 {
     int fs = style().styleHint(TQStyle::SH_Workspace_FillSpaceOnMaximize, this);
-    if ( isVisibleTo(0) && d->maxWindow &&
+    if ( isVisibleTo(nullptr) && d->maxWindow &&
 	 fs != olds.styleHint(TQStyle::SH_Workspace_FillSpaceOnMaximize, this)) {
 	if( fs )
 	    hideMaximizeControls();

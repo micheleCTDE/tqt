@@ -21,7 +21,7 @@ class IconView : public TQIconView
     TQ_OBJECT
 
 public:
-    IconView( TQWidget* parent = 0, const char* name = 0 );
+    IconView( TQWidget* parent = nullptr, const char* name = nullptr );
     ~IconView();
 
     TQDragObject *dragObject();

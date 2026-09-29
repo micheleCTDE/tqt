@@ -52,7 +52,7 @@ typedef pthread_mutex_t Q_MUTEX_T;
 #include <errno.h>
 #include <sched.h>
 
-static TQMutexPool *tqt_thread_mutexpool = 0;
+static TQMutexPool *tqt_thread_mutexpool = nullptr;
 
 #if defined(Q_C_CALLBACKS)
 extern "C" {
@@ -96,8 +96,8 @@ TQThreadInstance *TQThreadInstance::current()
 void TQThreadInstance::init(unsigned int stackSize)
 {
     stacksize = stackSize;
-    args[0] = args[1] = 0;
-    thread_storage = 0;
+    args[0] = args[1] = nullptr;
+    thread_storage = nullptr;
     finished = false;
     running = false;
     orphan = false;
@@ -106,7 +106,7 @@ void TQThreadInstance::init(unsigned int stackSize)
     pthread_cond_init(&thread_done, nullptr);
     thread_id = 0;
 
-    eventLoop = 0;
+    eventLoop = nullptr;
     cleanupType = TQThread::CleanupMergeObjects;
 
     // threads have not been initialized yet, do it now
@@ -133,7 +133,7 @@ void *TQThreadInstance::start( void *_arg )
     ( (TQThread *) arg[0] )->run();
 
     pthread_cleanup_pop( true );
-    return 0;
+    return nullptr;
 }
 
 void TQThreadInstance::finish( void * )
@@ -156,11 +156,11 @@ void TQThreadInstance::finish( void * )
     TQMutexLocker locker( d->mutex() );
     d->running = false;
     d->finished = true;
-    d->args[0] = d->args[1] = 0;
+    d->args[0] = d->args[1] = nullptr;
 
 
     TQThreadStorageData::finish( d->thread_storage );
-    d->thread_storage = 0;
+    d->thread_storage = nullptr;
 
     d->thread_id = 0;
     pthread_cond_broadcast(&d->thread_done);
@@ -173,12 +173,12 @@ void TQThreadInstance::finish( void * )
 
 void TQThreadInstance::finishCoreThread(TQThreadInstance *d) {
     TQThreadStorageData::finish( d->thread_storage );
-    d->thread_storage = 0;
+    d->thread_storage = nullptr;
 }
 
 TQMutex *TQThreadInstance::mutex() const
 {
-    return tqt_thread_mutexpool ? tqt_thread_mutexpool->get( (void *) this ) : 0;
+    return tqt_thread_mutexpool ? tqt_thread_mutexpool->get( (void *) this ) : nullptr;
 }
 
 void TQThreadInstance::terminate()
@@ -222,8 +222,8 @@ void TQThread::cleanup()
 {
     delete tqt_global_mutexpool;
     delete tqt_thread_mutexpool;
-    tqt_global_mutexpool = 0;
-    tqt_thread_mutexpool = 0;
+    tqt_global_mutexpool = nullptr;
+    tqt_thread_mutexpool = nullptr;
 }
 
 /*!
@@ -232,7 +232,7 @@ void TQThread::cleanup()
 */
 void TQThread::exit()
 {
-    pthread_exit( 0 );
+    pthread_exit( nullptr );
 }
 
 /*  \internal
@@ -244,8 +244,8 @@ static void thread_sleep( struct timespec *ti )
     pthread_mutex_t mtx;
     pthread_cond_t cnd;
 
-    pthread_mutex_init(&mtx, 0);
-    pthread_cond_init(&cnd, 0);
+    pthread_mutex_init(&mtx, nullptr);
+    pthread_cond_init(&cnd, nullptr);
 
     pthread_mutex_lock( &mtx );
     (void) pthread_cond_timedwait( &cnd, &mtx, ti );
@@ -262,7 +262,7 @@ static void thread_sleep( struct timespec *ti )
 void TQThread::sleep( unsigned long secs )
 {
     struct timeval tv;
-    gettimeofday( &tv, 0 );
+    gettimeofday( &tv, nullptr );
     struct timespec ti;
     ti.tv_sec = tv.tv_sec + secs;
     ti.tv_nsec = ( tv.tv_usec * 1000 );
@@ -276,7 +276,7 @@ void TQThread::sleep( unsigned long secs )
 void TQThread::msleep( unsigned long msecs )
 {
     struct timeval tv;
-    gettimeofday( &tv, 0 );
+    gettimeofday( &tv, nullptr );
     struct timespec ti;
 
     ti.tv_nsec = ( tv.tv_usec + ( msecs % 1000 ) * 1000 ) * 1000;
@@ -292,7 +292,7 @@ void TQThread::msleep( unsigned long msecs )
 void TQThread::usleep( unsigned long usecs )
 {
     struct timeval tv;
-    gettimeofday( &tv, 0 );
+    gettimeofday( &tv, nullptr );
     struct timespec ti;
 
     ti.tv_nsec = ( tv.tv_usec + ( usecs % 1000000 ) ) * 1000;
@@ -419,7 +419,7 @@ void TQThread::start(Priority priority)
 
 	d->running = false;
 	d->finished = false;
-	d->args[0] = d->args[1] = 0;
+	d->args[0] = d->args[1] = nullptr;
     }
 }
 
@@ -464,7 +464,7 @@ bool TQThread::wait( unsigned long time )
     int ret;
     if (time != ULONG_MAX) {
 	struct timeval tv;
-	gettimeofday(&tv, 0);
+	gettimeofday(&tv, nullptr);
 
 	timespec ti;
 	ti.tv_nsec = (tv.tv_usec + (time % 1000) * 1000) * 1000;

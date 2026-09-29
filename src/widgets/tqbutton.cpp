@@ -64,10 +64,10 @@ class TQButtonData
 public:
     TQButtonData() {
 #ifndef TQT_NO_BUTTONGROUP
-	group = 0;
+	group = nullptr;
 #endif
 #ifndef TQT_NO_ACCEL
-	a = 0;
+	a = nullptr;
 #endif
     }
 #ifndef TQT_NO_BUTTONGROUP
@@ -102,7 +102,7 @@ void TQButton::ensureData()
 TQButtonGroup *TQButton::group() const
 {
 #ifndef TQT_NO_BUTTONGROUP
-    return d ? d->group : 0;
+    return d ? d->group : nullptr;
 #else
     return 0;
 #endif
@@ -372,7 +372,7 @@ TQTimer *TQButton::timer()
 TQButton::TQButton( TQWidget *parent, const char *name, WFlags f )
     : TQWidget( parent, name, f )
 {
-    bpixmap    = 0;
+    bpixmap    = nullptr;
     toggleTyp  = SingleShot;			// button is simple
     buttonDown = false;				// button is up
     stat       = Off;				// button is off
@@ -380,7 +380,7 @@ TQButton::TQButton( TQWidget *parent, const char *name, WFlags f )
     autoresize = false;				// not auto resizing
     animation  = false;				// no pending animateClick
     repeat     = false;				// not in autorepeat mode
-    d	       = 0;
+    d	       = nullptr;
 #ifndef TQT_NO_BUTTONGROUP
     if ( ::tqt_cast<TQButtonGroup*>(parent) ) {
 	setGroup((TQButtonGroup*)parent);
@@ -474,7 +474,7 @@ void TQButton::setText( const TQString &text )
 
     if ( bpixmap ) {
 	delete bpixmap;
-	bpixmap = 0;
+	bpixmap = nullptr;
     }
 
     if ( autoresize )

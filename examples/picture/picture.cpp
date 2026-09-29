@@ -66,7 +66,7 @@ PictureDisplay::PictureDisplay( const char *fileName )
     name = fileName;
     if ( !pict->load(fileName) ) {		// cannot load picture
 	delete pict;
-	pict = 0;
+	pict = nullptr;
 	name.sprintf( "Not able to load picture: %s", fileName );
     }
 }
@@ -117,7 +117,7 @@ int main( int argc, char **argv )
 	paint.end();				// painting done
 
 	pict.save( fileName );			// save picture
-	TQMessageBox::information(0, "TQt Example - Picture", "Saved.  Run me again!");
+	TQMessageBox::information(nullptr, "TQt Example - Picture", "Saved.  Run me again!");
 	return 0;
     } else {
 	PictureDisplay test( fileName );	// create picture display

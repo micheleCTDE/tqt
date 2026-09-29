@@ -51,8 +51,8 @@ class TQ_EXPORT TQVGroupBox : public TQGroupBox
 {
     TQ_OBJECT
 public:
-    TQVGroupBox( TQWidget* parent=0, const char* name=0 );
-    TQVGroupBox( const TQString &title, TQWidget* parent=0, const char* name=0 );
+    TQVGroupBox( TQWidget* parent=nullptr, const char* name=nullptr );
+    TQVGroupBox( const TQString &title, TQWidget* parent=nullptr, const char* name=nullptr );
 
     ~TQVGroupBox();
 

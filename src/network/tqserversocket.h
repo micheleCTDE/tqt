@@ -62,10 +62,10 @@ class TQM_EXPORT_NETWORK TQServerSocket : public TQObject
     TQ_OBJECT
 public:
     TQServerSocket( TQ_UINT16 port, int backlog = 1,
-		   TQObject *parent=0, const char *name=0 );
+		   TQObject *parent=nullptr, const char *name=nullptr );
     TQServerSocket( const TQHostAddress & address, TQ_UINT16 port, int backlog = 1,
-		   TQObject *parent=0, const char *name=0 );
-    TQServerSocket( TQObject *parent=0, const char *name=0 );
+		   TQObject *parent=nullptr, const char *name=nullptr );
+    TQServerSocket( TQObject *parent=nullptr, const char *name=nullptr );
     virtual ~TQServerSocket();
 
     bool ok() const;

@@ -83,7 +83,7 @@ static Atom atom_motif_window, atom_target_list ;
 
 static bool in_drop_site = false;
 static Window cur_window = 0;
-static TQWidget *drop_widget = 0L;
+static TQWidget *drop_widget = nullptr;
 
 static Atom Dnd_transfer_success, Dnd_transfer_failure;
 
@@ -356,7 +356,7 @@ static void DndReadSourceProperty(Display * dpy,
 				  Window window, Atom dnd_selection,
 				  Atom ** targets, unsigned short * num_targets)
 {
-    DndSrcProp * src_prop = 0;
+    DndSrcProp * src_prop = nullptr;
     Atom type ;
     int format ;
     unsigned long bytesafter, lengthRtn;
@@ -536,7 +536,7 @@ static Window MotifWindow(Display *display )
     int             format;
     unsigned long   size;
     unsigned long   bytes_after;
-    Window         *property = 0;
+    Window         *property = nullptr;
     Window	    motif_window ;
 
     /* this version does no caching, so it's slow: round trip each time */
@@ -598,7 +598,7 @@ static DndTargetsTable TargetsTable(Display *display)
 			     (unsigned char **) &target_prop) != Success) ||
 	type == None) {
 	tqWarning("TQMotifDND: cannot get property on motif window");
-	return 0;
+	return nullptr;
     }
 
     if (target_prop->protocol_version != DND_PROTOCOL_VERSION) {
@@ -691,7 +691,7 @@ static int _DndIndexToTargets(Display * display,
 const char *tqt_motifdnd_format( int n )
 {
     if ( ! tqt_motifdnd_active )
-	return 0; // should not happen
+	return nullptr; // should not happen
 
     if ( n == 0 )
 	return "text/plain";
@@ -700,7 +700,7 @@ const char *tqt_motifdnd_format( int n )
     n -= 2;
 
     if ( n >= num_src_targets )
-	return 0;
+	return nullptr;
 
     Atom target = src_targets[n];
 
@@ -776,7 +776,7 @@ TQByteArray tqt_motifdnd_obtain_data( const char *mimeType )
 	if ( tqt_xclb_read_property( tqt_xdisplay(),
 				    tw->winId(),
 				    Dnd_selection, true,
-				    &result, 0, &type, 0, true ) ) {
+				    &result, nullptr, &type, nullptr, true ) ) {
 	}
     }
 
@@ -839,9 +839,9 @@ void tqt_motifdnd_handle_msg( TQWidget * /* w */ , const XEvent * xe, bool /* pa
 	    TQDropEvent::Action accepted_action = TQDropEvent::Copy;
 	    me.setAction(accepted_action);
 
-	    if ( c != 0L && c->acceptDrops() ) {
+	    if ( c && c->acceptDrops() ) {
 
-		if ( drop_widget != 0L && drop_widget->acceptDrops() &&
+		if ( drop_widget && drop_widget->acceptDrops() &&
 		     drop_widget != c ) {
 		    TQDragLeaveEvent e;
 		    TQApplication::sendEvent( drop_widget, &e );
@@ -942,7 +942,7 @@ void tqt_motifdnd_handle_msg( TQWidget * /* w */ , const XEvent * xe, bool /* pa
 			       dnd_data.property, cur_window, dnd_data.time);
 	    TQDragLeaveEvent e;
 	    TQApplication::sendEvent( drop_widget, &e );
-	    drop_widget = 0;
+	    drop_widget = nullptr;
 	    return;
 	}
 
@@ -969,7 +969,7 @@ void tqt_motifdnd_handle_msg( TQWidget * /* w */ , const XEvent * xe, bool /* pa
 	if (in_drop_site)
 	    in_drop_site = False ;
 
-	drop_widget = 0;
+	drop_widget = nullptr;
 	cur_window = 0;
 	break;
     }   //  end of switch ( dnd_data.reason )

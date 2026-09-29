@@ -23,7 +23,7 @@ class GLTexobj : public GLControlWidget
     TQ_OBJECT
 
 public:
-    GLTexobj( TQWidget* parent, const char* name = 0, WFlags f = 0 );
+    GLTexobj( TQWidget* parent, const char* name = nullptr, WFlags f = 0 );
     ~GLTexobj();
 
 protected:

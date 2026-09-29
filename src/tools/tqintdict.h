@@ -69,9 +69,9 @@ public:
     bool  remove( long k )		{ return TQGDict::remove_int(k); }
     type *take( long k )		{ return (type*)TQGDict::take_int(k); }
     type *find( long k ) const
-		{ return (type *)((TQGDict*)this)->TQGDict::look_int(k,0,0); }
+		{ return (type *)((TQGDict*)this)->TQGDict::look_int(k,nullptr,0); }
     type *operator[]( long k ) const
-		{ return (type *)((TQGDict*)this)->TQGDict::look_int(k,0,0); }
+		{ return (type *)((TQGDict*)this)->TQGDict::look_int(k,nullptr,0); }
     void  clear()			{ TQGDict::clear(); }
     void  resize( uint n )		{ TQGDict::resize(n); }
     void  statistics() const		{ TQGDict::statistics(); }

@@ -98,7 +98,7 @@ static const struct {
     { "GtkVScrollbar", "TQScrollBar" },
     { "GtkVSeparator", "Line" },
     { "Placeholder", "TQLabel" },
-    { 0, 0 }
+    { nullptr, nullptr }
 };
 
 static const struct {
@@ -137,7 +137,7 @@ static const struct {
     { "SELECT_ALL", "&Select All" },
     { "UNDO", "&Undo" },
     { "UNDO_MOVE", "&Undo Move" },
-    { 0, 0 }
+    { nullptr, nullptr }
 };
 
 static const struct {
@@ -172,7 +172,7 @@ static const struct {
     { "Tab", TQt::Key_Tab },
     { "Up", TQt::Key_Up },
     { "space", TQt::Key_Space },
-    { 0, 0 }
+    { nullptr, 0 }
 };
 
 static TQString nonMenuText( const TQString& menuText )
@@ -197,7 +197,7 @@ static TQString fixedName( const TQString& name )
     TQString fixed;
 
     int i = 0;
-    while ( latin1 != 0 && latin1[i] != '\0' ) {
+    while ( latin1 && latin1[i] != '\0' ) {
 	if ( isalnum(latin1[i]) )
 	    fixed += name[i];
 	else
@@ -247,21 +247,21 @@ static TQString entitize( const TQString& str )
 Glade2Ui::Glade2Ui()
 {
     int i = 0;
-    while ( classNames[i].gtkName != 0 ) {
+    while ( classNames[i].gtkName ) {
 	yyClassNameMap.insert( TQString(classNames[i].gtkName),
 			       TQString(classNames[i].qtName) );
 	i++;
     }
 
     i = 0;
-    while ( stockMenuItems[i].name != 0 ) {
+    while ( stockMenuItems[i].name ) {
 	yyStockMap.insert( TQString(stockMenuItems[i].name),
 			   TQString(stockMenuItems[i].menuText) );
 	i++;
     }
 
     i = 0;
-    while ( keys[i].gtkName != 0 ) {
+    while ( keys[i].gtkName ) {
 	yyKeyMap.insert( TQString(keys[i].gtkName), keys[i].qtValue );
 	i++;
     }
@@ -301,7 +301,7 @@ TQString Glade2Ui::atom( const TQString& tag, const AttributeMap& attr )
 void Glade2Ui::error( const TQString& message )
 {
     if ( numErrors++ == 0 )
-	TQMessageBox::warning( 0, yyFileName, message );
+	TQMessageBox::warning( nullptr, yyFileName, message );
 }
 
 void Glade2Ui::syntaxError()
@@ -2023,7 +2023,7 @@ TQStringList Glade2Ui::convertGladeFile( const TQString& fileName )
     }
 
     TQProgressDialog fremskritt( TQString("Converting Glade files..."),
-				TQString("Abort Conversion"), numWidgets, 0,
+				TQString("Abort Conversion"), numWidgets, nullptr,
 				"fremskritt", true );
 
     n = root.firstChild();
@@ -2114,7 +2114,7 @@ TQStringList Glade2Ui::convertGladeFile( const TQString& fileName )
 		TQMap<TQString, TQString>::ConstIterator im = yyImages.begin();
 		while ( im != yyImages.end() ) {
 		    uint length = 0;
-		    const char *format = 0;
+		    const char *format = nullptr;
 
 		    TQString fn = dir + TQChar( '/' ) + im.key();
 		    TQFile f( fn );
@@ -2127,7 +2127,7 @@ TQStringList Glade2Ui::convertGladeFile( const TQString& fileName )
 			format = TQImageIO::imageFormat( &f );
 			f.close();
 		    }
-		    if ( format == 0 )
+		    if ( !format )
 			format = "XPM";
 
 		    AttributeMap attr;
@@ -2180,7 +2180,7 @@ TQStringList Glade2Ui::convertGladeFile( const TQString& fileName )
 		outFileName += TQString::number( widgetNo + 1 );
 	    outFileName += TQString( ".ui" );
 	    FILE *out = fopen( outFileName.latin1(), "w" );
-	    if ( out == 0 ) {
+	    if ( !out ) {
 		tqWarning( "glade2ui: Could not open file '%s'",
 			 outFileName.latin1() );
 	    } else {

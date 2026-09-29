@@ -229,7 +229,7 @@ TQSocketDevice::~TQSocketDevice()
 {
     close();
     delete d;
-    d = 0;
+    d = nullptr;
 #if defined(TQSOCKETDEVICE_DEBUG)
     tqDebug( "TQSocketDevice: Destroyed TQSocketDevice %p", this );
 #endif

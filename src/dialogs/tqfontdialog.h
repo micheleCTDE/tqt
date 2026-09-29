@@ -68,14 +68,14 @@ class TQ_EXPORT TQFontDialog: public TQDialog
 
 public:
     static TQFont getFont( bool *ok, const TQFont &def,
-			  TQWidget* parent=0, const char* name=0);
-    static TQFont getFont( bool *ok, TQWidget* parent=0, const char* name=0);
+			  TQWidget* parent=nullptr, const char* name=nullptr);
+    static TQFont getFont( bool *ok, TQWidget* parent=nullptr, const char* name=nullptr);
 
 private:
     static TQFont getFont( bool *ok, const TQFont *def,
-			  TQWidget* parent=0, const char* name=0);
+			  TQWidget* parent=nullptr, const char* name=nullptr);
 
-    TQFontDialog( TQWidget* parent=0, const char* name=0, bool modal=false,
+    TQFontDialog( TQWidget* parent=nullptr, const char* name=nullptr, bool modal=false,
 		 WFlags f=0 );
     ~TQFontDialog();
 

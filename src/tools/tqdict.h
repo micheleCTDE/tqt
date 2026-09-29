@@ -71,9 +71,9 @@ public:
     bool  remove( const TQString &k )	{ return TQGDict::remove_string(k); }
     type *take( const TQString &k )	{ return (type *)TQGDict::take_string(k); }
     type *find( const TQString &k ) const
-		{ return (type *)((TQGDict*)this)->TQGDict::look_string(k,0,0); }
+		{ return (type *)((TQGDict*)this)->TQGDict::look_string(k,nullptr,0); }
     type *operator[]( const TQString &k ) const
-		{ return (type *)((TQGDict*)this)->TQGDict::look_string(k,0,0); }
+		{ return (type *)((TQGDict*)this)->TQGDict::look_string(k,nullptr,0); }
 
     void  clear()			{ TQGDict::clear(); }
     void  resize( uint n )		{ TQGDict::resize(n); }

@@ -64,7 +64,7 @@ DesignerInterfaceImpl::~DesignerInterfaceImpl()
 
 TQRESULT DesignerInterfaceImpl::queryInterface( const TQUuid &uuid, TQUnknownInterface** iface )
 {
-    *iface = 0;
+    *iface = nullptr;
 
     if ( uuid == IID_QUnknown )
 	*iface = (TQUnknownInterface*)this;
@@ -89,14 +89,14 @@ DesignerFormWindow *DesignerInterfaceImpl::currentForm() const
 {
     if ( mainWindow->formWindow() )
 	return mainWindow->formWindow()->iFace();
-    return 0;
+    return nullptr;
 }
 
 DesignerSourceFile *DesignerInterfaceImpl::currentSourceFile() const
 {
     if ( mainWindow->sourceFile() )
 	return mainWindow->sourceFile()->iFace();
-    return 0;
+    return nullptr;
 }
 
 TQPtrList<DesignerProject> DesignerInterfaceImpl::projectList() const
@@ -118,12 +118,12 @@ void DesignerInterfaceImpl::showStatusMessage( const TQString &text, int ms ) co
 
 DesignerDock *DesignerInterfaceImpl::createDock() const
 {
-    return 0;
+    return nullptr;
 }
 
 DesignerOutputDock *DesignerInterfaceImpl::outputDock() const
 {
-    return mainWindow->outputWindow() ? mainWindow->outputWindow()->iFace() : 0;
+    return mainWindow->outputWindow() ? mainWindow->outputWindow()->iFace() : nullptr;
 }
 
 void DesignerInterfaceImpl::setModified( bool b, TQWidget *window )
@@ -976,7 +976,7 @@ void DesignerFormWindowImpl::addMenu( const TQString &text, const TQString &name
     TQString n = name;
     formWindow->unify( popup, n, true );
     popup->setName( n );
-    MenuBarEditor *mb = (MenuBarEditor *)mw->child( 0, "MenuBarEditor" );
+    MenuBarEditor *mb = (MenuBarEditor *)mw->child( nullptr, "MenuBarEditor" );
     if ( !mb ) {
 	mb = new MenuBarEditor( formWindow, mw );
 	mb->setName( "MenuBar" );
@@ -991,7 +991,7 @@ void DesignerFormWindowImpl::addMenuAction( const TQString &menu, TQAction *a )
     if ( !::tqt_cast<TQMainWindow*>(formWindow->mainContainer()) )
 	return;
     TQMainWindow *mw = (TQMainWindow*)formWindow->mainContainer();
-    if ( !mw->child( 0, "MenuBarEditor" ) )
+    if ( !mw->child( nullptr, "MenuBarEditor" ) )
 	return;
     PopupMenuEditor *popup = (PopupMenuEditor*)mw->child( menu, "PopupMenuEditor" );
     if ( !popup )
@@ -1004,12 +1004,12 @@ void DesignerFormWindowImpl::addMenuSeparator( const TQString &menu )
     if ( !::tqt_cast<TQMainWindow*>(formWindow->mainContainer()) )
 	return;
     TQMainWindow *mw = (TQMainWindow*)formWindow->mainContainer();
-    if ( !mw->child( 0, "MenuBarEditor" ) )
+    if ( !mw->child( nullptr, "MenuBarEditor" ) )
 	return;
     PopupMenuEditor *popup = (PopupMenuEditor*)mw->child( menu, "PopupMenuEditor" );
     if ( !popup )
 	return;
-    TQAction *a = new TQSeparatorAction( 0 );
+    TQAction *a = new TQSeparatorAction( nullptr );
     popup->insert( a );
 }
 
@@ -1045,7 +1045,7 @@ void DesignerFormWindowImpl::addToolBarSeparator( const TQString &tbn )
     TQDesignerToolBar *tb = (TQDesignerToolBar*)mw->child( tbn, "TQDesignerToolBar" );
     if ( !tb )
 	return;
-    TQAction *a = new TQSeparatorAction( 0 );
+    TQAction *a = new TQSeparatorAction( nullptr );
     a->addTo( tb );
     tb->addAction( a );
 }
@@ -1056,7 +1056,7 @@ DesignerDockImpl::DesignerDockImpl()
 
 TQDockWindow *DesignerDockImpl::dockWindow() const
 {
-    return 0;
+    return nullptr;
 }
 
 DesignerOutputDockImpl::DesignerOutputDockImpl( OutputWindow *ow )

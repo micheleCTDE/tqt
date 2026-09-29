@@ -79,7 +79,7 @@ public:
 
     /*! In the implementation create and return the widget \a widget
       here, use \a parent and \a name when creating the widget */
-    virtual TQWidget* create( const TQString &widget, TQWidget* parent = 0, const char* name = 0 ) = 0;
+    virtual TQWidget* create( const TQString &widget, TQWidget* parent = nullptr, const char* name = nullptr ) = 0;
 
     /*! In the implementation return the name of the group of the
       widget \a widget */

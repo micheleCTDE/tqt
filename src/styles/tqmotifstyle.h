@@ -90,7 +90,7 @@ public:
 		      const TQColorGroup &cg,
 		      SFlags how = Style_Default,
 		      const TQStyleOption& = TQStyleOption::Default,
-		      const TQWidget *widget = 0 ) const;
+		      const TQWidget *widget = nullptr ) const;
 
     void drawComplexControl( ComplexControl control,
 			     TQPainter *p,
@@ -106,30 +106,30 @@ public:
 #endif
 			     SCFlags subActive = SC_None,
 			     const TQStyleOption& = TQStyleOption::Default,
-			     const TQWidget* widget = 0 ) const;
+			     const TQWidget* widget = nullptr ) const;
 
     TQRect querySubControlMetrics( ComplexControl control,
 				  const TQStyleControlElementData &ceData,
 				  ControlElementFlags elementFlags,
 				  SubControl sc,
 				  const TQStyleOption& = TQStyleOption::Default,
-				  const TQWidget *widget = 0 ) const;
+				  const TQWidget *widget = nullptr ) const;
 
-    int pixelMetric( PixelMetric metric, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget *widget = 0 ) const;
+    int pixelMetric( PixelMetric metric, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget *widget = nullptr ) const;
 
     TQSize sizeFromContents( ContentsType contents,
 			    const TQStyleControlElementData &ceData,
 			    ControlElementFlags elementFlags,
 			    const TQSize &contentsSize,
 			    const TQStyleOption& = TQStyleOption::Default,
-			    const TQWidget *widget = 0 ) const;
+			    const TQWidget *widget = nullptr ) const;
 
     TQRect subRect( SubRect r, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQWidget *widget ) const;
 
-    TQPixmap stylePixmap(StylePixmap, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQStyleOption& = TQStyleOption::Default, const TQWidget * = 0) const;
+    TQPixmap stylePixmap(StylePixmap, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQStyleOption& = TQStyleOption::Default, const TQWidget * = nullptr) const;
 
     int styleHint(StyleHint sh, const TQStyleControlElementData &ceData, ControlElementFlags elementFlags, const TQStyleOption & = TQStyleOption::Default,
-		  TQStyleHintReturn* = 0, const TQWidget * = 0) const;
+		  TQStyleHintReturn* = nullptr, const TQWidget * = nullptr) const;
 
 private:
     bool highlightCols;

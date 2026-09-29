@@ -79,9 +79,9 @@ static int ucstricmp( const TQString &as, const TQString &bs )
     const TQChar *b = bs.unicode();
     if ( a == b )
 	return 0;
-    if ( a == 0 )
+    if ( !a )
 	return 1;
-    if ( b == 0 )
+    if ( !b )
 	return -1;
     int l=TQMIN(as.length(),bs.length());
     while ( l-- && ::lower( *a ) == ::lower( *b ) )
@@ -159,7 +159,7 @@ TQtFontEncoding *TQtFontSize::encodingID( int id, uint xpoint, uint xres,
 	    return encodings + i;
     }
 
-    if ( !add ) return 0;
+    if ( !add ) return nullptr;
 
     if ( !(count % 4) )
 	encodings = ( TQtFontEncoding * )
@@ -206,10 +206,10 @@ struct TQtFontStyle
 
     TQtFontStyle( const Key &k )
 	: key( k ), bitmapScalable( false ), smoothScalable( false ),
-	  fakeOblique( false ), count( 0 ), pixelSizes( 0 )
+	  fakeOblique( false ), count( 0 ), pixelSizes( nullptr )
     {
 #if defined(TQ_WS_X11)
-	weightName = setwidthName = 0;
+	weightName = setwidthName = nullptr;
 #endif // TQ_WS_X11
     }
 
@@ -256,7 +256,7 @@ TQtFontSize *TQtFontStyle::pixelSize( unsigned short size, bool add )
 	    return pixelSizes + i;
     }
     if ( !add )
-	return 0;
+	return nullptr;
 
     if ( !(count % 8) )
 	pixelSizes = (TQtFontSize *)
@@ -265,14 +265,14 @@ TQtFontSize *TQtFontStyle::pixelSize( unsigned short size, bool add )
     pixelSizes[count].pixelSize = size;
 #ifdef TQ_WS_X11
     pixelSizes[count].count = 0;
-    pixelSizes[count].encodings = 0;
+    pixelSizes[count].encodings = nullptr;
 #endif
     return pixelSizes + (count++);
 }
 
 struct TQtFontFoundry
 {
-    TQtFontFoundry( const TQString &n ) : name( n ), count( 0 ), styles( 0 ) {}
+    TQtFontFoundry( const TQString &n ) : name( n ), count( 0 ), styles( nullptr ) {}
     ~TQtFontFoundry() {
 	while ( count-- )
 	    delete styles[count];
@@ -305,7 +305,7 @@ TQtFontStyle *TQtFontFoundry::style( const TQtFontStyle::Key &key, bool create )
 	pos = low;
     }
     if ( !create )
-	return 0;
+	return nullptr;
 
 //     tqDebug("adding key (weight=%d, italic=%d, oblique=%d stretch=%d) at %d",  key.weight, key.italic, key.oblique, key.stretch, pos );
     if ( !(count % 8) )
@@ -338,7 +338,7 @@ struct TQtFontFamily
 	fixedPitchComputed(false),
 #endif
 	fullyLoaded( false ),
-	  name( n ), count( 0 ), foundries( 0 ) {
+	  name( n ), count( 0 ), foundries( nullptr ) {
 	memset( scripts, 0, sizeof( scripts ) );
     }
     ~TQtFontFamily() {
@@ -391,7 +391,7 @@ TQtFontFoundry *TQtFontFamily::foundry( const TQString &f, bool create )
 	    return foundries[i];
     }
     if ( !create )
-	return 0;
+	return nullptr;
 
     if ( !(count % 8) )
 	foundries = (TQtFontFoundry **)
@@ -404,7 +404,7 @@ TQtFontFoundry *TQtFontFamily::foundry( const TQString &f, bool create )
 
 class TQFontDatabasePrivate {
 public:
-    TQFontDatabasePrivate() : count( 0 ), families( 0 ) { }
+    TQFontDatabasePrivate() : count( 0 ), families( nullptr ) { }
     ~TQFontDatabasePrivate() {
 	while ( count-- )
 	    delete families[count];
@@ -434,7 +434,7 @@ TQtFontFamily *TQFontDatabasePrivate::family( const TQString &f, bool create )
 	    return families[pos];
     }
     if ( !create )
-	return 0;
+	return nullptr;
 
     if ( res < 0 )
 	pos++;
@@ -645,7 +645,7 @@ static inline bool canRender( TQFontEngine *fe, TQFont::Script script )
 
 
 static TQSingleCleanupHandler<TQFontDatabasePrivate> tqfontdatabase_cleanup;
-static TQFontDatabasePrivate *db=0;
+static TQFontDatabasePrivate *db=nullptr;
 #define SMOOTH_SCALABLE 0xffff
 
 #if defined( TQ_WS_X11 )
@@ -698,7 +698,7 @@ static TQtFontStyle *bestStyle(TQtFontFoundry *foundry, const TQtFontStyle::Key 
 static TQtFontEncoding *findEncoding(TQFont::Script script, int styleStrategy,
                                     TQtFontSize *size, int force_encoding_id)
 {
-    TQtFontEncoding *encoding = 0;
+    TQtFontEncoding *encoding = nullptr;
 
     if (force_encoding_id >= 0) {
         encoding = size->encodingID(force_encoding_id);
@@ -719,7 +719,7 @@ static TQtFontEncoding *findEncoding(TQFont::Script script, int styleStrategy,
 
     if (!encoding || !scripts_for_xlfd_encoding[encoding->encoding][script]) {
         // find the first encoding that supports the requested script
-        encoding = 0;
+        encoding = nullptr;
         for (int x = 0; !encoding && x < size->count; ++x) {
             const int enc = size->encodings[x].encoding;
             if (scripts_for_xlfd_encoding[enc][script]) {
@@ -768,7 +768,7 @@ unsigned int bestFoundry( TQFont::Script script, unsigned int score, int styleSt
 	}
 
 	int px = -1;
-	TQtFontSize *size = 0;
+	TQtFontSize *size = nullptr;
 
 	// 1. see if we have an exact matching size
 	if (! (styleStrategy & TQFont::ForceOutline)) {
@@ -798,7 +798,7 @@ unsigned int bestFoundry( TQFont::Script script, unsigned int score, int styleSt
 	}
 
 #ifdef TQ_WS_X11
-        TQtFontEncoding *encoding = 0;
+        TQtFontEncoding *encoding = nullptr;
 #endif
 
 	// 4. find closest size match
@@ -842,7 +842,7 @@ unsigned int bestFoundry( TQFont::Script script, unsigned int score, int styleSt
 #ifdef TQ_WS_X11
         if (size) {
             encoding = findEncoding(script, styleStrategy, size, force_encoding_id);
-            if (!encoding) size = 0;
+            if (!encoding) size = nullptr;
         }
 	if ( ! encoding ) {
 	    FM_DEBUG( "          foundry doesn't support the script we want" );
@@ -919,12 +919,12 @@ TQFontDatabase::findFont( TQFont::Script script, const TQFontPrivate *fp,
     if ( !db )
 	initializeDb();
 
-    TQFontEngine *fe = 0;
+    TQFontEngine *fe = nullptr;
     if ( fp ) {
 	if ( fp->rawMode ) {
-	    fe = loadEngine( script, fp, request, 0, 0, 0
+	    fe = loadEngine( script, fp, request, nullptr, nullptr, nullptr
 #ifdef TQ_WS_X11
-			     , 0, 0, false
+			     , nullptr, nullptr, false
 #endif
 		);
 
@@ -1001,16 +1001,16 @@ TQFontDatabase::findFont( TQFont::Script script, const TQFontPrivate *fp,
 	|| family_name == "Serif"
 	|| family_name == "Monospace") {
 	fe = loadFontConfigFont(fp, request, script);
-        usesFontConfig = (fe != 0);
+        usesFontConfig = (fe);
     }
     if (!fe)
     {
-	TQtFontFamily *best_family = 0;
-	TQtFontFoundry *best_foundry = 0;
-	TQtFontStyle *best_style = 0;
-	TQtFontSize *best_size = 0;
+	TQtFontFamily *best_family = nullptr;
+	TQtFontFoundry *best_foundry = nullptr;
+	TQtFontStyle *best_style = nullptr;
+	TQtFontSize *best_size = nullptr;
 #ifdef TQ_WS_X11
-	TQtFontEncoding *best_encoding = 0;
+	TQtFontEncoding *best_encoding = nullptr;
 #endif // TQ_WS_X11
 
 	unsigned int score = ~0;
@@ -1072,11 +1072,11 @@ TQFontDatabase::findFont( TQFont::Script script, const TQFontPrivate *fp,
                     }
 	    }
 
-	    TQtFontFoundry *try_foundry = 0;
-	    TQtFontStyle *try_style = 0;
-	    TQtFontSize *try_size = 0;
+	    TQtFontFoundry *try_foundry = nullptr;
+	    TQtFontStyle *try_style = nullptr;
+	    TQtFontSize *try_size = nullptr;
 #ifdef TQ_WS_X11
-	    TQtFontEncoding *try_encoding = 0;
+	    TQtFontEncoding *try_encoding = nullptr;
 #endif // TQ_WS_X11
 
 	    // as we know the script is supported, we can be sure
@@ -1089,7 +1089,7 @@ TQFontDatabase::findFont( TQFont::Script script, const TQFontPrivate *fp,
 			     , &try_encoding, force_encoding_id
 #endif
 		    );
-	    if ( try_foundry == 0 ) {
+	    if ( !try_foundry ) {
 		// the specific foundry was not found, so look for
 		// any foundry matching our requirements
 		newscore = bestFoundry( override_script, score, request.styleStrategy, try_family,
@@ -1116,9 +1116,9 @@ TQFontDatabase::findFont( TQFont::Script script, const TQFontPrivate *fp,
 		break;
 	}
 
-	if ( best_family != 0 && best_foundry != 0 && best_style != 0
+	if ( best_family && best_foundry && best_style
 #ifdef TQ_WS_X11
-	     && best_size != 0 && best_encoding != 0
+	     && best_size && best_encoding
 #endif
 	    ) {
 	    FM_DEBUG( "  BEST:\n"
@@ -1177,7 +1177,7 @@ TQFontDatabase::findFont( TQFont::Script script, const TQFontPrivate *fp,
 	    FM_DEBUG( "  WARN: font loaded cannot render a sample char" );
 
 	    delete fe;
-            fe = 0;
+            fe = nullptr;
 	} else if ( fp ) {
             TQFontDef def = request;
             if (def.family.isEmpty()) {
@@ -1209,7 +1209,7 @@ TQFontDatabase::findFont( TQFont::Script script, const TQFontPrivate *fp,
 
     if (!fe) {
 	if ( !request.family.isEmpty() )
-            return 0;
+            return nullptr;
 
         FM_DEBUG( "returning box engine" );
 
@@ -1720,7 +1720,7 @@ TQValueList<int> TQFontDatabase::pointSizes( const TQString &family,
 
 		if (size->pixelSize != 0 && size->pixelSize != USHRT_MAX) {
 #ifdef TQ_WS_X11
-		    const uint pointSize = tqRound(tqt_pointSize(size->pixelSize, 0, -1));
+		    const uint pointSize = tqRound(tqt_pointSize(size->pixelSize, nullptr, -1));
 #else
 		    const uint pointSize = size->pixelSize; // embedded uses 72dpi
 #endif
@@ -1821,7 +1821,7 @@ TQValueList<int> TQFontDatabase::smoothSizes( const TQString &family,
 
 		if ( size->pixelSize != 0 && size->pixelSize != USHRT_MAX ) {
 #ifdef TQ_WS_X11
-		    const uint pointSize = tqRound(tqt_pointSize(size->pixelSize, 0, -1));
+		    const uint pointSize = tqRound(tqt_pointSize(size->pixelSize, nullptr, -1));
 #else
 		    const uint pointSize = size->pixelSize; // embedded uses 72dpi
 #endif
@@ -1965,7 +1965,7 @@ int TQFontDatabase::weight( const TQString &family,
 */
 TQString TQFontDatabase::scriptName(TQFont::Script script)
 {
-    const char *name = 0;
+    const char *name = nullptr;
 
     switch (script) {
     case TQFont::Latin:

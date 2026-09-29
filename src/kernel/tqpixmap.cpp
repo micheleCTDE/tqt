@@ -361,7 +361,7 @@ TQPixmap::TQPixmap( const TQPixmap &pixmap )
     : TQPaintDevice( TQInternal::Pixmap )
 {
     if ( pixmap.paintingActive() ) {		// make a deep copy
-	data = 0;
+	data = nullptr;
 	operator=( pixmap.copy() );
     } else {
 	data = pixmap.data;
@@ -736,7 +736,7 @@ void TQPixmap::setMask( const TQBitmap &newmask )
 	    data->selfmask = false;
 
 	    delete data->mask;
-	    data->mask = 0;
+	    data->mask = nullptr;
 	}
 	return;
     }
@@ -754,7 +754,7 @@ void TQPixmap::setMask( const TQBitmap &newmask )
 #if defined(TQ_WS_MAC) || (defined(TQ_WS_X11) && !defined(TQT_NO_XFTFREETYPE))
     // when setting the mask, we get rid of the alpha channel completely
     delete data->alphapm;
-    data->alphapm = 0;
+    data->alphapm = nullptr;
 #endif // TQ_WS_X11 && !TQT_NO_XFTFREETYPE
 
     delete data->mask;
@@ -1127,7 +1127,7 @@ static TQPixmap grabChildWidgets( TQWidget * w )
 	TQPainter p( &res );
 	TQObjectListIt it( *children );
 	TQObject * child;
-	while( (child=it.current()) != 0 ) {
+	while( (child=it.current()) ) {
 	    ++it;
 	    if ( child->isWidgetType() &&
 		 !((TQWidget *)child)->isHidden() &&

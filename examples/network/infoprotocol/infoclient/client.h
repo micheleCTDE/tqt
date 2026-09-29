@@ -24,7 +24,7 @@ class ClientInfo : public ClientInfoBase
 {
     TQ_OBJECT
 public:
-    ClientInfo( TQWidget *parent = 0, const char *name = 0 );
+    ClientInfo( TQWidget *parent = nullptr, const char *name = nullptr );
 
 private:
     enum Operation { List, Get };

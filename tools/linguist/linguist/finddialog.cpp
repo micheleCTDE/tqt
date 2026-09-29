@@ -50,11 +50,11 @@ FindDialog::FindDialog( bool replace, TQWidget *parent, const char *name,
 			bool modal )
     : TQDialog( parent, name, modal )
 {
-    sourceText = 0;
+    sourceText = nullptr;
     
     led = new TQLineEdit( this, "find line edit" );
     TQLabel *findWhat = new TQLabel( led, tr("Fi&nd what:"), this, "find what" );
-    TQLabel *replaceWith = 0;
+    TQLabel *replaceWith = nullptr;
     TQPushButton *findNxt = new TQPushButton( tr("&Find Next"), this,
 					    "find next" );
     findNxt->setDefault( true );
@@ -163,7 +163,7 @@ FindDialog::FindDialog( bool replace, TQWidget *parent, const char *name,
 void FindDialog::emitFindNext()
 {
     int where;
-    if ( sourceText != 0 )
+    if ( sourceText )
 	where = ( sourceText->isChecked() ? SourceText : 0 ) |
 		( translations->isChecked() ? Translations : 0 ) |
 		( comments->isChecked() ? Comments : 0 );

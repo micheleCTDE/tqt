@@ -19,7 +19,7 @@
 #include <tqfiledialog.h>
 
 ABMainWindow::ABMainWindow()
-    : TQMainWindow( 0, "example addressbook application" ),
+    : TQMainWindow( nullptr, "example addressbook application" ),
       filename( TQString::null )
 {
     setupMenuBar();

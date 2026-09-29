@@ -18,8 +18,8 @@ TQTetrixBoard::TQTetrixBoard( TQWidget *p, const char *name )
     : TQFrame( p, name )
 {
     setFrameStyle( TQFrame::Panel | TQFrame::Sunken );
-    paint = 0;
-    paint_widget = 0;
+    paint = nullptr;
+    paint_widget = nullptr;
     timer = new TQTimer(this);
     connect( timer, TQ_SIGNAL(timeout()), TQ_SLOT(timeout()) );
 
@@ -74,7 +74,7 @@ void TQTetrixBoard::drawSquare(int x,int y,int value)
     const int X = xOffset  + x*blockWidth;
     const int Y = yOffset  + (y - 1)*blockHeight;
 
-    bool localPainter = paint == 0;
+    bool localPainter = !paint;
     TQPainter *p;
     TQWidget *w;
     if ( localPainter ) {
@@ -85,7 +85,7 @@ void TQTetrixBoard::drawSquare(int x,int y,int value)
 	w = paint_widget;
     }
     drawTetrixButton( p, X, Y, blockWidth, blockHeight,
-		      value == 0 ? 0 : &colors[value-1], w);
+		      value == 0 ? nullptr : &colors[value-1], w);
     /*
     if ( value != 0 ) {
 	TQColor tc, bc;
@@ -104,7 +104,7 @@ void TQTetrixBoard::drawSquare(int x,int y,int value)
 void TQTetrixBoard::drawNextSquare( int x, int y, int value )
 {
     if ( value == 0 )
-        emit drawNextSquareSignal (x, y, 0 );
+        emit drawNextSquareSignal (x, y, nullptr );
     else
         emit drawNextSquareSignal( x, y, &colors[value-1] );
 }
@@ -193,7 +193,7 @@ void TQTetrixBoard::drawContents( TQPainter *p )
         y2 = boardHeight() - 1;
 
     updateBoard( x1, y1, x2, y2, true );
-    paint = 0;				// reset widget painter
+    paint = nullptr;				// reset widget painter
     return;
 }
 
