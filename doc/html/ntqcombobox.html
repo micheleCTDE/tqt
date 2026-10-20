@@ -52,6 +52,7 @@ body { background: #ffffff; color: black; }
 <li class=fn>void <a href="#removeItem"><b>removeItem</b></a> ( int&nbsp;index )</li>
 <li class=fn>int <a href="#currentItem"><b>currentItem</b></a> () const</li>
 <li class=fn>virtual void <a href="#setCurrentItem"><b>setCurrentItem</b></a> ( int&nbsp;index )</li>
+<li class=fn>void <a href="#clearCurrentItem"><b>clearCurrentItem</b></a> ()</li>
 <li class=fn>TQString <a href="#currentText"><b>currentText</b></a> () const</li>
 <li class=fn>virtual void <a href="#setCurrentText"><b>setCurrentText</b></a> ( const TQString &amp; )</li>
 <li class=fn>TQString <a href="#text"><b>text</b></a> ( int&nbsp;index ) const</li>
@@ -430,6 +431,8 @@ See the <a href="ntqcombobox.html#autoResize-prop">"autoResize"</a> property for
 <h3 class=fn>void <a name="setCurrentItem"></a>TQComboBox::setCurrentItem ( int&nbsp;index )<tt> [virtual]</tt>
 </h3><p>Sets the index of the current item in the combobox to <em>index</em>.
 See the <a href="ntqcombobox.html#currentItem-prop">"currentItem"</a> property for details.
+<h3 class=fn>void <a name="clearCurrentItem"></a>TQComboBox::clearCurrentItem ()
+</h3><p>Clears the current item selection without removing any item. The current item index becomes -1 and the line edit text is left unchanged; use <a href="#clearEdit">clearEdit</a>() to clear that text.
 <h3 class=fn>void <a name="setCurrentText"></a>TQComboBox::setCurrentText ( const&nbsp;<a href="ntqstring.html">TQString</a>&nbsp;&amp; )<tt> [virtual]</tt>
 </h3><p>Sets the text of the combobox's current item.
 See the <a href="ntqcombobox.html#currentText-prop">"currentText"</a> property for details.

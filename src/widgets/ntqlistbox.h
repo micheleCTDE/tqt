@@ -115,6 +115,7 @@ public:
     TQString currentText() const { return text(currentItem()); }
     virtual void setCurrentItem( int index );
     virtual void setCurrentItem( TQListBoxItem * );
+    void clearCurrentItem();
     void centerCurrentItem() { ensureCurrentVisible(); }
     int topItem() const;
     virtual void setTopItem( int index );

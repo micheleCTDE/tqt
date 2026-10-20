@@ -1075,6 +1075,36 @@ void TQComboBox::setCurrentItem( int index )
     currentChanged();
 }
 
+/*!
+    Clears the current item selection without removing any item. The current
+    item index becomes -1 and the line edit text is left unchanged; use
+    clearEdit() to clear that text.
+*/
+
+void TQComboBox::clearCurrentItem()
+{
+    bool hadCurrent = d->current >= 0;
+    if ( hadCurrent ) {
+	if ( d->popup() ) {
+	    if ( style().styleHint(TQStyle::SH_ComboBox_Popup, this) )
+		d->popup()->setItemChecked(d->current, false);
+	    if ( d->poppedUp )
+		d->popup()->setActiveItem(-1);
+	}
+
+	d->current = -1;
+	d->completeAt = 0;
+    }
+
+    // Reset the list box in sync with the combo's current index; list box
+    // observers may query the combo synchronously from the notification.
+    if ( d->usingListBox() && d->listBox() )
+	d->listBox()->clearCurrentItem();
+
+    if ( hadCurrent )
+	currentChanged();
+}
+
 bool TQComboBox::autoResize() const
 {
     return d->autoresize;
@@ -1437,7 +1467,9 @@ void TQComboBox::keyPressEvent( TQKeyEvent *e )
 	}
 	return;
     } else if ( d->usingListBox() && e->key() == Key_Up ) {
-	if ( c > 0 )
+	if ( c < 0 && count() && !d->ed )
+	    setCurrentItem( count()-1 );
+	else if ( c > 0 )
 	    setCurrentItem( c-1 );
     } else if ( d->usingListBox() && e->key() == Key_Down ) {
 	if ( ++c < count() )
@@ -1475,9 +1507,12 @@ void TQComboBox::keyPressEvent( TQKeyEvent *e )
     }
 
     c = currentItem();
-    if ( count() && !text( c ).isNull() )
-	emit activated( text( c ) );
-    emit activated( c );
+
+    if ( !d->usingListBox() || d->ed || ( c >= 0 && c < count() ) ) {
+	if ( !text( c ).isNull() )
+	    emit activated( text( c ) );
+	emit activated( c );
+    }
 }
 
 
@@ -1513,6 +1548,8 @@ void TQComboBox::wheelEvent( TQWheelEvent *e )
     } else {
 	if ( e->delta() > 0 ) {
 	    int c = currentItem();
+	    if ( c < 0 && !d->ed )
+		c = count();
 	    if ( c > 0 ) {
 		setCurrentItem( c-1 );
 		emit activated( currentItem() );
@@ -1631,13 +1668,22 @@ void TQComboBox::popup()
 
 	currentLBItem = currentLBItem ? currentLBItem : lb->item( d->current );
 
-	lb->setCurrentItem( currentLBItem );
-	lb->setContentsPos( lb->contentsX(),
-			    lb->viewportToContents( lb->itemRect( currentLBItem ).topLeft() ).y() );
+	if ( !currentLBItem && d->current == -1 && !d->ed ) {
+	    // Cleared state: open with no current item so no phantom selection
+	    // is shown; the first arrow key establishes it naturally.
+	    lb->clearCurrentItem();
+	    if ( lb->count() )
+		lb->setContentsPos( lb->contentsX(),
+				    lb->viewportToContents( lb->itemRect( lb->item( 0 ) ).topLeft() ).y() );
+	} else {
+	    lb->setCurrentItem( currentLBItem );
+	    lb->setContentsPos( lb->contentsX(),
+				lb->viewportToContents( lb->itemRect( currentLBItem ).topLeft() ).y() );
 
-	// set the current item to also be the selected item if it isn't already
-	if ( currentLBItem && currentLBItem->isSelectable() && !currentLBItem->isSelected() )
-	    lb->setSelected( currentLBItem, true );
+	    // set the current item to also be the selected item if it isn't already
+	    if ( currentLBItem && currentLBItem->isSelectable() && !currentLBItem->isSelected() )
+		lb->setSelected( currentLBItem, true );
+	}
 	lb->blockSignals( block );
 	lb->setVScrollBarMode(TQScrollView::Auto);
 
@@ -1681,7 +1727,10 @@ void TQComboBox::popDownListBox()
     d->listBox()->removeEventFilter( this );
     d->listBox()->viewport()->removeEventFilter( this );
     d->listBox()->hide();
-    d->listBox()->setCurrentItem( d->current );
+    if ( d->current == -1 && !d->ed )
+	d->listBox()->clearCurrentItem();
+    else
+	d->listBox()->setCurrentItem( d->current );
     if ( d->arrowDown ) {
 	d->arrowDown = false;
 	repaint( false );

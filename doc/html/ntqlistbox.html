@@ -63,6 +63,7 @@ body { background: #ffffff; color: black; }
 <li class=fn>TQString <a href="#currentText"><b>currentText</b></a> () const</li>
 <li class=fn>virtual void <a href="#setCurrentItem"><b>setCurrentItem</b></a> ( int&nbsp;index )</li>
 <li class=fn>virtual void <a href="#setCurrentItem-2"><b>setCurrentItem</b></a> ( TQListBoxItem&nbsp;*&nbsp;i )</li>
+<li class=fn>void <a href="#clearCurrentItem"><b>clearCurrentItem</b></a> ()</li>
 <li class=fn>void centerCurrentItem () &nbsp;<em>(obsolete)</em></li>
 <li class=fn>int <a href="#topItem"><b>topItem</b></a> () const</li>
 <li class=fn>virtual void <a href="#setTopItem"><b>setTopItem</b></a> ( int&nbsp;index )</li>
@@ -945,6 +946,9 @@ See the <a href="ntqlistbox.html#currentItem-prop">"currentItem"</a> property fo
 </h3>
 This is an overloaded member function, provided for convenience. It behaves essentially like the above function.
 <p> Sets the current item to the <a href="qlistboxitem.html">TQListBoxItem</a> <em>i</em>.
+
+<h3 class=fn>void <a name="clearCurrentItem"></a>TQListBox::clearCurrentItem ()
+</h3><p>Clears the current item, if any. After this call currentItem() is -1: the list box has no current item at all, and any selection on the former current item is cleared. The items themselves are left in place. The next keyboard navigation action establishes a new current item; for example, pressing Down from this state selects the first item.
 
 <h3 class=fn>void <a name="setMultiSelection"></a>TQListBox::setMultiSelection ( bool&nbsp;multi )
 </h3><p>Sets whether or not the list box is in Multi selection mode to <em>multi</em>.

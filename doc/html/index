@@ -1090,6 +1090,7 @@
 "QComboBox::autoMask" ntqcombobox.html#autoMask-prop
 "QComboBox::changeItem" ntqcombobox.html#changeItem
 "QComboBox::clear" ntqcombobox.html#clear
+"QComboBox::clearCurrentItem" ntqcombobox.html#clearCurrentItem
 "QComboBox::clearEdit" ntqcombobox.html#clearEdit
 "QComboBox::clearValidator" ntqcombobox.html#clearValidator
 "QComboBox::completionIndex" ntqcombobox.html#completionIndex
@@ -3595,6 +3596,7 @@
 "QListBox::SelectionMode" ntqlistbox.html#SelectionMode
 "QListBox::changeItem" ntqlistbox.html#changeItem
 "QListBox::clear" ntqlistbox.html#clear
+"QListBox::clearCurrentItem" ntqlistbox.html#clearCurrentItem
 "QListBox::clearSelection" ntqlistbox.html#clearSelection
 "QListBox::clicked" ntqlistbox.html#clicked
 "QListBox::columnAt" ntqlistbox.html#columnAt

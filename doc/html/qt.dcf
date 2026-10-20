@@ -1203,6 +1203,7 @@
     <keyword ref="ntqcombobox.html#autoMask-prop">autoMask</keyword>
     <keyword ref="ntqcombobox.html#changeItem">changeItem</keyword>
     <keyword ref="ntqcombobox.html#clear">clear</keyword>
+    <keyword ref="ntqcombobox.html#clearCurrentItem">clearCurrentItem</keyword>
     <keyword ref="ntqcombobox.html#clearEdit">clearEdit</keyword>
     <keyword ref="ntqcombobox.html#clearValidator">clearValidator</keyword>
     <keyword ref="ntqcombobox.html#completionIndex">completionIndex</keyword>
@@ -4199,6 +4200,7 @@
     <keyword ref="ntqlistbox.html#SelectionMode">SelectionMode</keyword>
     <keyword ref="ntqlistbox.html#changeItem">changeItem</keyword>
     <keyword ref="ntqlistbox.html#clear">clear</keyword>
+    <keyword ref="ntqlistbox.html#clearCurrentItem">clearCurrentItem</keyword>
     <keyword ref="ntqlistbox.html#clearSelection">clearSelection</keyword>
     <keyword ref="ntqlistbox.html#clicked">clicked</keyword>
     <keyword ref="ntqlistbox.html#columnAt">columnAt</keyword>

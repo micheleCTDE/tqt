@@ -82,7 +82,8 @@ public:
 	dirtyDrag ( false ),
 	variableHeight( true /* !!! ### false */ ),
 	variableWidth( false ),
-	inMenuMode( false )
+	inMenuMode( false ),
+	currentItemCleared( false )
     {}
     int findItemByName( int item, const TQString &text );
     ~TQListBoxPrivate();
@@ -139,6 +140,7 @@ public:
     uint variableHeight :1;
     uint variableWidth :1;
     uint inMenuMode :1;
+    uint currentItemCleared :1;
 
     TQRect *rubber;
     TQPtrDict<bool> selectable;
@@ -1474,7 +1476,7 @@ void TQListBox::insertItem( const TQListBoxItem *lbi, int index )
 	}
     }
 
-    if ( hasFocus() && !d->current ) {
+    if ( hasFocus() && !d->current && !d->currentItemCleared ) {
 	d->current = d->head;
 	updateItem( d->current );
 	emit highlighted( d->current );
@@ -1530,7 +1532,7 @@ void TQListBox::insertItem( const TQListBoxItem *lbi, const TQListBoxItem *after
     if ( after == d->last )
 	d->last = (TQListBoxItem*) lbi;
 
-    if ( hasFocus() && !d->current ) {
+    if ( hasFocus() && !d->current && !d->currentItemCleared ) {
 	d->current = d->head;
 	updateItem( d->current );
 	emit highlighted( d->current );
@@ -1642,6 +1644,8 @@ void TQListBox::clear()
     d->mouseMoveRow = -1;
     d->mouseMoveColumn = -1;
     d->selectable.clear();
+    d->selectAnchor = nullptr;
+    d->currentItemCleared = false;
     clearSelection();
     blockSignals( blocked );
     triggerUpdate( true );
@@ -1843,6 +1847,8 @@ void TQListBox::setCurrentItem( TQListBoxItem * i )
     if ( !i || d->current == i || numRows() == 0 )
 	return;
 
+    d->currentItemCleared = false;
+
     TQRect mfrect = itemRect( i );
     if ( mfrect.isValid() )
 	setMicroFocusHint( mfrect.x(), mfrect.y(), mfrect.width(), mfrect.height(), false );
@@ -1894,6 +1900,58 @@ void TQListBox::setCurrentItem( TQListBoxItem * i )
 #if defined(QT_ACCESSIBILITY_SUPPORT)
     TQAccessible::updateAccessibility( viewport(), ind+1, TQAccessible::Focus );
 #endif
+}
+
+
+/*!
+    Clears the current item, if any. After this call currentItem() is -1:
+    the list box has no current item at all, and any selection on the
+    former current item is cleared. The items themselves are left in place.
+    The cleared state is retained when the list box receives focus; the
+    next keyboard navigation or pointer selection establishes a current item.
+    If the former current item was selected, selectionChanged() is emitted
+    before currentChanged(0). currentChanged(0) is emitted whenever a current
+    item is cleared.
+
+    The next keyboard navigation action establishes a new current item;
+    for example, pressing Down from this state selects the first item.
+
+    \sa setCurrentItem(), currentItem(), clearSelection()
+*/
+
+void TQListBox::clearCurrentItem()
+{
+    TQListBoxItem *o = d->current;
+
+    d->currentItemCleared = true;
+    d->selectAnchor = nullptr;
+
+    if ( !o )
+	return;
+
+    bool wasSelected = o->s;
+#if defined(QT_ACCESSIBILITY_SUPPORT)
+    int oldIndex = index( o );
+#endif
+
+    d->current = nullptr;
+    d->currentRow = d->currentColumn = -1;
+    d->tmpCurrent = nullptr;
+
+    if ( wasSelected ) {
+	o->s = false;
+	emit selectionChanged();
+    }
+#if defined(QT_ACCESSIBILITY_SUPPORT)
+    TQAccessible::updateAccessibility( viewport(), oldIndex + 1, TQAccessible::StateChanged );
+    if ( wasSelected ) {
+	TQAccessible::updateAccessibility( viewport(), 0, TQAccessible::Selection );
+	if ( selectionMode() != Single )
+	    TQAccessible::updateAccessibility( viewport(), oldIndex + 1, TQAccessible::SelectionRemove );
+    }
+#endif
+    updateItem( o );
+    emit currentChanged( (TQListBoxItem *)0 );
 }
 
 
@@ -2025,6 +2083,7 @@ void TQListBox::mousePressEventEx( TQMouseEvent *e )
     TQListBoxItem * i = itemAt( e->pos() );
 
     if ( !i && !d->current && d->head ) {
+	d->currentItemCleared = false;
 	d->current = d->head;
 	updateItem( d->head );
     }
@@ -2452,9 +2511,9 @@ void TQListBox::keyPressEvent( TQKeyEvent *e )
 
     TQListBoxItem *old = d->current;
     if ( !old ) {
-	setCurrentItem( d->head );
-	if ( d->selectionMode == Single )
-	    setSelected( d->head, true );
+	setCurrentItem( e->key() == Key_Up ? d->last : d->head );
+	if ( d->selectionMode == Single && d->current )
+	    setSelected( d->current, true );
 	e->ignore();
 	return;
     }
@@ -2698,7 +2757,8 @@ void TQListBox::focusInEvent( TQFocusEvent* )
     d->mousePressRow = -1;
     d->mousePressColumn = -1;
     d->inMenuMode = false;
-    if ( TQFocusEvent::reason() != TQFocusEvent::Mouse && !d->current && d->head ) {
+    if ( TQFocusEvent::reason() != TQFocusEvent::Mouse && !d->current && d->head &&
+	 !d->currentItemCleared ) {
 	d->current = d->head;
 	TQListBoxItem *i = d->current;
 	TQString tmp;
@@ -2904,6 +2964,7 @@ void TQListBox::setSelected( TQListBoxItem * item, bool select )
 	    if ( d->current && d->current->s )
 		d->current->s = false;
 	    d->current = item;
+	    d->currentItemCleared = false;
 #if defined(QT_ACCESSIBILITY_SUPPORT)
 	    TQAccessible::updateAccessibility( viewport(), ind+1, TQAccessible::Focus );
 #endif
