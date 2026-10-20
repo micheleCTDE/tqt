@@ -92,6 +92,7 @@ public:
 
     int		currentItem() const;
     virtual void setCurrentItem( int index );
+    void	clearCurrentItem();
 
     TQString 	currentText() const;
     virtual void setCurrentText( const TQString& );

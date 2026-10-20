@@ -959,6 +959,7 @@
 "TQComboBox::autoMask" tqcombobox.html#autoMask-prop
 "TQComboBox::changeItem" tqcombobox.html#changeItem
 "TQComboBox::clear" tqcombobox.html#clear
+"TQComboBox::clearCurrentItem" tqcombobox.html#clearCurrentItem
 "TQComboBox::clearEdit" tqcombobox.html#clearEdit
 "TQComboBox::clearValidator" tqcombobox.html#clearValidator
 "TQComboBox::completionIndex" tqcombobox.html#completionIndex
@@ -3418,6 +3419,7 @@
 "TQListBox::SelectionMode" tqlistbox.html#SelectionMode
 "TQListBox::changeItem" tqlistbox.html#changeItem
 "TQListBox::clear" tqlistbox.html#clear
+"TQListBox::clearCurrentItem" tqlistbox.html#clearCurrentItem
 "TQListBox::clearSelection" tqlistbox.html#clearSelection
 "TQListBox::clicked" tqlistbox.html#clicked
 "TQListBox::columnAt" tqlistbox.html#columnAt

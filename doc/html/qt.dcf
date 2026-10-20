@@ -1061,6 +1061,7 @@
     <keyword ref="tqcombobox.html#autoMask-prop">autoMask</keyword>
     <keyword ref="tqcombobox.html#changeItem">changeItem</keyword>
     <keyword ref="tqcombobox.html#clear">clear</keyword>
+    <keyword ref="tqcombobox.html#clearCurrentItem">clearCurrentItem</keyword>
     <keyword ref="tqcombobox.html#clearEdit">clearEdit</keyword>
     <keyword ref="tqcombobox.html#clearValidator">clearValidator</keyword>
     <keyword ref="tqcombobox.html#completionIndex">completionIndex</keyword>
@@ -3986,6 +3987,7 @@
     <keyword ref="tqlistbox.html#SelectionMode">SelectionMode</keyword>
     <keyword ref="tqlistbox.html#changeItem">changeItem</keyword>
     <keyword ref="tqlistbox.html#clear">clear</keyword>
+    <keyword ref="tqlistbox.html#clearCurrentItem">clearCurrentItem</keyword>
     <keyword ref="tqlistbox.html#clearSelection">clearSelection</keyword>
     <keyword ref="tqlistbox.html#clicked">clicked</keyword>
     <keyword ref="tqlistbox.html#columnAt">columnAt</keyword>
