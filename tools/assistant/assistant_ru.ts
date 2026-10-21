@@ -130,11 +130,11 @@
     </message>
     <message>
         <source>TQt Linguist Manual</source>
-        <translation>Руководство TQt Лингвист</translation>
+        <translation>Руководство по TQt Linguist</translation>
     </message>
     <message>
         <source>TQt Assistant Manual</source>
-        <translation>Руководство TQt Ассистент</translation>
+        <translation>Руководство по TQt Assistant</translation>
     </message>
     <message>
         <source>TQt Assistant</source>
@@ -554,7 +554,7 @@ the specified location.</source>
     </message>
     <message>
         <source>TQt Linguist Manual</source>
-        <translation>Руководство TQt Лингвист</translation>
+        <translation>Руководство по TQt Linguist</translation>
     </message>
     <message>
         <source>&amp;Settings</source>
@@ -698,7 +698,7 @@ the specified location.</source>
     </message>
     <message>
         <source>Display the TQt Designer manual.</source>
-        <translation>Отобразить руководство TQt Дизайнер.</translation>
+        <translation>Отобразить руководство по TQt Designer.</translation>
     </message>
     <message>
         <source>Zoom in on the document, i.e. increase the font size.</source>
@@ -742,11 +742,11 @@ the specified location.</source>
     </message>
     <message>
         <source>TQt Assistant Manual</source>
-        <translation>Руководство TQt Ассистент</translation>
+        <translation>Руководство по TQt Assistant</translation>
     </message>
     <message>
         <source>Display the TQt Assistant manual.</source>
-        <translation>Отобразить руководство пользователя TQt Ассистент.</translation>
+        <translation>Отобразить руководство по Qt Assistant.</translation>
     </message>
     <message>
         <source>F1</source>
