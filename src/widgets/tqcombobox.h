@@ -187,6 +187,7 @@ protected:
 private:
     void	setUpListBox();
     void	setUpLineEdit();
+    void	setPopupItemChecked( int index, bool checked );
     void	popDownListBox();
     void	reIndex();
     void	currentChanged();
