@@ -40,6 +40,10 @@
 
 #include "tqcommonstyle.h"
 #include "../kernel/tquiscale_p.h"
+#if !defined(TQT_NO_STYLE_WINDOWS) && (defined(__GXX_RTTI) || defined(_CPPRTTI))
+#include "tqwindowsstyle.h"
+#include <typeinfo>
+#endif
 
 #ifndef TQT_NO_STYLE
 
@@ -163,6 +167,38 @@ static TQString TQListView_static_string("TQListView");
 static TQString TQDockWindow_static_string("TQDockWindow");
 static TQString TQTabWidget_static_string("TQTabWidget");
 static TQString TQFrame_static_string("TQFrame");
+
+static bool tqtUiScaleBasicScrollBarStyle(const TQStyle *style,
+						 const TQStyleControlElementData &ceData,
+						 TQStyle::ControlElementFlags elementFlags,
+						 const TQWidget *widget)
+{
+#if !defined(TQT_NO_STYLE_WINDOWS) && (defined(__GXX_RTTI) || defined(_CPPRTTI))
+	Q_UNUSED(ceData);
+	Q_UNUSED(elementFlags);
+	Q_UNUSED(widget);
+	// TQCompactStyle has no TQ_OBJECT metadata and therefore reports the
+	// Windows QObject class name, despite owning a different draw path.
+	return typeid(*style) == typeid(TQWindowsStyle);
+#else
+	Q_UNUSED(style);
+	Q_UNUSED(ceData);
+	Q_UNUSED(elementFlags);
+	Q_UNUSED(widget);
+	return false;
+#endif
+}
+
+static bool tqtUiScaleScrollBarContext(const TQStyle *style,
+					      const TQStyleControlElementData &ceData,
+					      TQStyle::ControlElementFlags elementFlags,
+					      const TQWidget *widget)
+{
+	return TQUiScale::factor() != 1.0 && widget &&
+	       !(elementFlags & TQStyle::CEF_UseGenericParameters) &&
+	       ceData.widgetObjectTypes.containsYesNo(TQScrollBar_static_string) &&
+	       tqtUiScaleBasicScrollBarStyle(style, ceData, elementFlags, widget);
+}
 static TQString TQWidget_static_string("TQWidget");
 
 static TQStyleControlElementData* TQStyleControlElementData_null = nullptr;
@@ -2660,18 +2696,88 @@ TQRect TQCommonStyle::querySubControlMetrics( ComplexControl control,
 
 #ifndef TQT_NO_SCROLLBAR
     case CC_ScrollBar: {
+	// Derived styles use this calculation as a fallback for only some
+	// subcontrols; preserve their existing geometry until their complete
+	// scrollbar paths are adapted together.
+	if (!tqtUiScaleScrollBarContext(this, ceData, elementFlags, widget)) {
+	    int legacySliderStart = ceData.startStep;
+	    int legacyExtent = pixelMetric(PM_ScrollBarExtent, ceData, elementFlags, widget);
+	    int legacyMaxLen = (ceData.orientation == TQt::Horizontal ?
+		ceData.rect.width() : ceData.rect.height()) - legacyExtent * 2;
+	    int legacySliderLen;
+	    if (ceData.maxSteps != ceData.minSteps) {
+		uint range = ceData.maxSteps - ceData.minSteps;
+		legacySliderLen = (TQ_LLONG(ceData.pageStep) * legacyMaxLen) /
+			(range + ceData.pageStep);
+		int sliderMin = pixelMetric(PM_ScrollBarSliderMin, ceData, elementFlags, widget);
+		if (legacySliderLen < sliderMin || range > INT_MAX / 2)
+		    legacySliderLen = sliderMin;
+		if (legacySliderLen > legacyMaxLen)
+		    legacySliderLen = legacyMaxLen;
+	    } else {
+		legacySliderLen = legacyMaxLen;
+	    }
+	    switch (sc) {
+	    case SC_ScrollBarSubLine:
+		if (ceData.orientation == TQt::Horizontal)
+		    return TQRect(0, 0, TQMIN(ceData.rect.width()/2, legacyExtent), legacyExtent);
+		else
+		    return TQRect(0, 0, legacyExtent, TQMIN(ceData.rect.height()/2, legacyExtent));
+	    case SC_ScrollBarAddLine:
+		if (ceData.orientation == TQt::Horizontal) {
+		    int bw = TQMIN(ceData.rect.width()/2, legacyExtent);
+		    return TQRect(ceData.rect.width()-bw, 0, bw, legacyExtent);
+		} else {
+		    int bh = TQMIN(ceData.rect.height()/2, legacyExtent);
+		    return TQRect(0, ceData.rect.height()-bh, legacyExtent, bh);
+		}
+	    case SC_ScrollBarSubPage:
+		if (ceData.orientation == TQt::Horizontal)
+		    return TQRect(legacyExtent, 0, legacySliderStart-legacyExtent, legacyExtent);
+		else
+		    return TQRect(0, legacyExtent, legacyExtent, legacySliderStart-legacyExtent);
+	    case SC_ScrollBarAddPage:
+		if (ceData.orientation == TQt::Horizontal)
+		    return TQRect(legacySliderStart+legacySliderLen, 0,
+			legacyMaxLen-legacySliderStart-legacySliderLen+legacyExtent, legacyExtent);
+		else
+		    return TQRect(0, legacySliderStart+legacySliderLen, legacyExtent,
+			legacyMaxLen-legacySliderStart-legacySliderLen+legacyExtent);
+	    case SC_ScrollBarGroove:
+		if (ceData.orientation == TQt::Horizontal)
+		    return TQRect(legacyExtent, 0, ceData.rect.width()-legacyExtent*2, ceData.rect.height());
+		else
+		    return TQRect(0, legacyExtent, ceData.rect.width(), ceData.rect.height()-legacyExtent*2);
+	    case SC_ScrollBarSlider:
+		if (ceData.orientation == TQt::Horizontal)
+		    return TQRect(legacySliderStart, 0, legacySliderLen, legacyExtent);
+		else
+		    return TQRect(0, legacySliderStart, legacyExtent, legacySliderLen);
+	    default:
+		break;
+	    }
+	    break;
+	}
 	int sliderstart = 0;
 	int sbextent = pixelMetric(PM_ScrollBarExtent, ceData, elementFlags, widget);
-	int maxlen = ((ceData.orientation == TQt::Horizontal) ?
-		      ceData.rect.width() : ceData.rect.height()) - (sbextent * 2);
+	const bool horizontal = ceData.orientation == TQt::Horizontal;
+	const int length = TQMAX(0, horizontal ? ceData.rect.width() : ceData.rect.height());
+	const int crossLength = TQMAX(0, horizontal ? ceData.rect.height() : ceData.rect.width());
+	const int buttonLength = TQMIN(sbextent, length / 2);
+	const int buttonExtent = TQMIN(sbextent, crossLength);
+	const int trackStart = buttonLength;
+	const int maxlen = TQMAX(0, length - trackStart * 2);
 	int sliderlen;
 
-	sliderstart = ceData.startStep;
+	sliderstart = TQMAX(trackStart, ceData.startStep);
 
 	// calculate slider length
 	if (ceData.maxSteps != ceData.minSteps) {
 	    uint range = ceData.maxSteps - ceData.minSteps;
-	    sliderlen = (TQ_LLONG(ceData.pageStep) * maxlen) / (range + ceData.pageStep);
+	    const TQ_LLONG pageStep = TQMAX(0, ceData.pageStep);
+	    const TQ_LLONG denominator = TQ_LLONG(range) + pageStep;
+	    sliderlen = denominator > 0
+		? (int)((pageStep * maxlen) / denominator) : maxlen;
 
 	    int slidermin = pixelMetric( PM_ScrollBarSliderMin, ceData, elementFlags, widget );
 	    if ( sliderlen < slidermin || range > INT_MAX / 2 )
@@ -2680,49 +2786,44 @@ TQRect TQCommonStyle::querySubControlMetrics( ComplexControl control,
 		sliderlen = maxlen;
 	} else
 	    sliderlen = maxlen;
+	sliderstart = TQMIN(sliderstart, trackStart + maxlen - sliderlen);
 
 	switch (sc) {
 	case SC_ScrollBarSubLine:	    // top/left button
-	    if (ceData.orientation == TQt::Horizontal) {
-		int buttonWidth = TQMIN(ceData.rect.width()/2, sbextent);
-		return TQRect( 0, 0, buttonWidth, sbextent );
+	    if (horizontal) {
+		return TQRect( 0, 0, buttonLength, buttonExtent );
 	    } else {
-		int buttonHeight = TQMIN(ceData.rect.height()/2, sbextent);
-		return TQRect( 0, 0, sbextent, buttonHeight );
+		return TQRect( 0, 0, buttonExtent, buttonLength );
 	    }
 
 	case SC_ScrollBarAddLine:	    // bottom/right button
-	    if (ceData.orientation == TQt::Horizontal) {
-		int buttonWidth = TQMIN(ceData.rect.width()/2, sbextent);
-		return TQRect( ceData.rect.width() - buttonWidth, 0, buttonWidth, sbextent );
+	    if (horizontal) {
+		return TQRect( length - buttonLength, 0, buttonLength, buttonExtent );
 	    } else {
-		int buttonHeight = TQMIN(ceData.rect.height()/2, sbextent);
-		return TQRect( 0, ceData.rect.height() - buttonHeight, sbextent, buttonHeight );
+		return TQRect( 0, length - buttonLength, buttonExtent, buttonLength );
 	    }
 
 	case SC_ScrollBarSubPage:	    // between top/left button and slider
-	    if (ceData.orientation == TQt::Horizontal)
-		return TQRect(sbextent, 0, sliderstart - sbextent, sbextent);
-	    return TQRect(0, sbextent, sbextent, sliderstart - sbextent);
+	    if (horizontal)
+		return TQRect(trackStart, 0, sliderstart - trackStart, buttonExtent);
+	    return TQRect(0, trackStart, buttonExtent, sliderstart - trackStart);
 
 	case SC_ScrollBarAddPage:	    // between bottom/right button and slider
-	    if (ceData.orientation == TQt::Horizontal)
+	    if (horizontal)
 		return TQRect(sliderstart + sliderlen, 0,
-			     maxlen - sliderstart - sliderlen + sbextent, sbextent);
+			     trackStart + maxlen - sliderstart - sliderlen, buttonExtent);
 	    return TQRect(0, sliderstart + sliderlen,
-			 sbextent, maxlen - sliderstart - sliderlen + sbextent);
+			 buttonExtent, trackStart + maxlen - sliderstart - sliderlen);
 
 	case SC_ScrollBarGroove:
-	    if (ceData.orientation == TQt::Horizontal)
-		return TQRect(sbextent, 0, ceData.rect.width() - sbextent * 2,
-			     ceData.rect.height());
-	    return TQRect(0, sbextent, ceData.rect.width(),
-			 ceData.rect.height() - sbextent * 2);
+	    if (horizontal)
+		return TQRect(trackStart, 0, maxlen, crossLength);
+	    return TQRect(0, trackStart, crossLength, maxlen);
 
 	case SC_ScrollBarSlider:
-	    if (ceData.orientation == TQt::Horizontal)
-		return TQRect(sliderstart, 0, sliderlen, sbextent);
-	    return TQRect(0, sliderstart, sbextent, sliderlen);
+	    if (horizontal)
+		return TQRect(sliderstart, 0, sliderlen, buttonExtent);
+	    return TQRect(0, sliderstart, buttonExtent, sliderlen);
 
 	default: break;
 	}
@@ -2947,7 +3048,8 @@ int TQCommonStyle::pixelMetric(PixelMetric m, const TQStyleControlElementData &c
 	}
 	break; }
     case PM_ScrollBarSliderMin:
-	ret = 9;
+	ret = tqtUiScaleScrollBarContext(this, ceData, elementFlags, widget)
+	    ? TQUiScale::scale(9) : 9;
 	break;
 
     case PM_ButtonMargin:
@@ -2992,7 +3094,10 @@ int TQCommonStyle::pixelMetric(PixelMetric m, const TQStyleControlElementData &c
 	    int s = ceData.orientation == TQt::Horizontal ?
 		    TQApplication::globalStrut().height()
 		    : TQApplication::globalStrut().width();
-	    ret = TQMAX( 16, s );
+	    const int baseExtent = tqtUiScaleScrollBarContext(this, ceData, elementFlags, widget)
+		? TQUiScale::scale(16) : 16;
+	    // globalStrut is an absolute application minimum, not a logical size.
+	    ret = TQMAX(baseExtent, s);
 	}
 	break;
 #endif

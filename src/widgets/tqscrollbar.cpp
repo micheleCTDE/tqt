@@ -39,7 +39,12 @@
 **********************************************************************/
 
 #include "tqscrollbar.h"
+#include "../kernel/tquiscale_p.h"
 #ifndef TQT_NO_SCROLLBAR
+#if !defined(TQT_NO_STYLE_WINDOWS) && (defined(__GXX_RTTI) || defined(_CPPRTTI))
+#include "tqwindowsstyle.h"
+#include <typeinfo>
+#endif
 #include "tqpainter.h"
 #include "tqbitmap.h"
 #include "tqapplication.h"
@@ -375,11 +380,16 @@ TQSize TQScrollBar::sizeHint() const
 {
     constPolish();
     int sbextent = style().pixelMetric(TQStyle::PM_ScrollBarExtent, this);
+    int minLength = 30;
+#if !defined(TQT_NO_STYLE_WINDOWS) && (defined(__GXX_RTTI) || defined(_CPPRTTI))
+    if (TQUiScale::factor() != 1.0 && typeid(style()) == typeid(TQWindowsStyle))
+	minLength = TQUiScale::scale(minLength);
+#endif
 
     if ( orient == Horizontal ) {
-	return TQSize( 30, sbextent );
+	return TQSize( minLength, sbextent );
     } else {
-	return TQSize( sbextent, 30 );
+	return TQSize( sbextent, minLength );
     }
 }
 

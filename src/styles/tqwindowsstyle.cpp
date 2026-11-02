@@ -68,6 +68,9 @@
 #include "tqmenubar.h"
 
 #include <limits.h>
+#if defined(__GXX_RTTI) || defined(_CPPRTTI)
+#include <typeinfo>
+#endif
 
 
 static const int windowsItemFrame		=  2; // menu item frame width
@@ -79,6 +82,38 @@ static const int windowsTabSpacing		= 12; // space between text and tab
 static const int windowsCheckMarkHMargin	=  2; // horiz. margins of check mark
 static const int windowsRightBorder		= 12; // right border on windows
 static const int windowsCheckMarkWidth		= 12; // checkmarks width on windows
+
+static TQString TQWindowsScrollBar_static_string("TQScrollBar");
+
+static bool tqtUiScaleWindowsScrollBar(const TQWindowsStyle *style,
+					      const TQStyleControlElementData &ceData)
+{
+#if defined(__GXX_RTTI) || defined(_CPPRTTI)
+	return TQUiScale::factor() != 1.0 && typeid(*style) == typeid(TQWindowsStyle) &&
+	       ceData.widgetObjectTypes.containsYesNo(TQWindowsScrollBar_static_string);
+#else
+	Q_UNUSED(style);
+	Q_UNUSED(ceData);
+	return false;
+#endif
+}
+
+static void drawScaledWindowsFlatScrollBarButton(TQPainter *p, const TQRect &r,
+						 const TQColorGroup &cg)
+{
+	const int border = TQUiScale::scale(1);
+	TQPen oldPen = p->pen();
+	TQBrush oldBrush = p->brush();
+	p->setBrush(TQt::NoBrush);
+	p->setPen(cg.dark());
+	for (int i = 0; i < border && r.width() > 2*i && r.height() > 2*i; ++i)
+		p->drawRect(r.x()+i, r.y()+i, r.width()-2*i, r.height()-2*i);
+	if (r.width() > 2*border && r.height() > 2*border)
+		p->fillRect(r.x()+border, r.y()+border, r.width()-2*border,
+			    r.height()-2*border, cg.brush(TQColorGroup::Button));
+	p->setBrush(oldBrush);
+	p->setPen(oldPen);
+}
 
 static void drawScaledWindowsPushButton(TQPainter *p, const TQRect &r,
 					const TQColorGroup &cg, bool sunken,
@@ -298,7 +333,8 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
 
 	if (flags & (Style_Raised | Style_Down | Style_On | Style_Sunken)) {
 	    if (pe != PE_HeaderSection && TQUiScale::factor() != 1.0 &&
-		ceData.widgetObjectTypes.contains("TQPushButton"))
+		(ceData.widgetObjectTypes.contains("TQPushButton") ||
+		 tqtUiScaleWindowsScrollBar(this, ceData)))
 		drawScaledWindowsPushButton(p, r, cg, flags & (Style_Down | Style_On), &fill);
 	    else
 		qDrawWinButton(p, r, cg, flags & (Style_Down | Style_On), &fill);
@@ -540,9 +576,13 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
     case PE_ScrollBarSubLine:
 	if (use2000style) {
 	    if (flags & Style_Down) {
-		p->setPen( cg.dark() );
-		p->setBrush( cg.brush( TQColorGroup::Button ) );
-		p->drawRect( r );
+		if (tqtUiScaleWindowsScrollBar(this, ceData))
+		    drawScaledWindowsFlatScrollBarButton(p, r, cg);
+		else {
+		    p->setPen( cg.dark() );
+		    p->setBrush( cg.brush( TQColorGroup::Button ) );
+		    p->drawRect( r );
+		}
 	    } else
 		drawPrimitive(PE_ButtonBevel, p, ceData, elementFlags, r, cg, flags | Style_Raised);
 	} else
@@ -556,9 +596,13 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
     case PE_ScrollBarAddLine:
 	if (use2000style) {
 	    if (flags & Style_Down) {
-		p->setPen( cg.dark() );
-		p->setBrush( cg.brush( TQColorGroup::Button ) );
-		p->drawRect( r );
+		if (tqtUiScaleWindowsScrollBar(this, ceData))
+		    drawScaledWindowsFlatScrollBarButton(p, r, cg);
+		else {
+		    p->setPen( cg.dark() );
+		    p->setBrush( cg.brush( TQColorGroup::Button ) );
+		    p->drawRect( r );
+		}
 	    } else
 		drawPrimitive(PE_ButtonBevel, p, ceData, elementFlags, r, cg, flags | Style_Raised);
 	} else
@@ -700,6 +744,8 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
 
 	    if (a.isNull())
 		return;
+	    if (tqtUiScaleWindowsScrollBar(this, ceData))
+		TQUiScale::scalePoints(a);
 
 	    p->save();
 	    if ( flags & Style_Down )
