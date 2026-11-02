@@ -32,7 +32,7 @@ build_test hidpi "$hidpi_root" no
 
 run_isolated()
 {
-	binary=$1 result=$2
+	binary=$1 mode=$2 scenario=$3 result=$4
 	iso=$(mktemp -d "$output_dir/isolation.XXXXXX")
 	chmod 700 "$iso"
 	mkdir -m 700 "$iso/home" "$iso/runtime" "$iso/tdehome"
@@ -40,11 +40,13 @@ run_isolated()
 		XDG_RUNTIME_DIR="$iso/runtime" LC_NUMERIC=pt_BR.UTF-8 \
 		LD_LIBRARY_PATH="$(dirname -- "$(readlink -f -- "$binary")")" \
 		dbus-run-session -- xvfb-run -a -s '-screen 0 1024x768x24' \
-		"$binary" baseline "$result"
+		"$binary" "$mode" "$scenario" "$result"
 	rm -rf "$iso"
 }
 
-run_isolated "$output_dir/master" "$output_dir/master.samples"
-run_isolated "$output_dir/hidpi" "$output_dir/hidpi.samples"
-cmp "$output_dir/master.samples" "$output_dir/hidpi.samples"
-echo "master and HiDPI match exactly at 100% for checkbox/radio/push in all compiled concrete styles"
+for scenario in normal hover pressed checked disabled rtl light dark default autodefault; do
+	baseline="$output_dir/master.$scenario.samples"
+	run_isolated "$output_dir/master" baseline "$scenario" "$baseline"
+	run_isolated "$output_dir/hidpi" verify "$scenario" "$baseline"
+done
+echo "master and HiDPI match exactly at 100% for all tested states/palettes/directions across compiled concrete styles"

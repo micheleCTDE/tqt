@@ -1013,7 +1013,7 @@ void TQSGIStyle::drawControl( ControlElement element,
 		    y2 -= 2;
 		} else {
 		    qDrawShadePanel( p, ceData.rect, cg, true,
-				     TQUiScale::scale(2) );
+				     TQUiScale::scale(1) );
 		}
 	    }
 

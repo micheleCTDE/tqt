@@ -873,8 +873,7 @@ void TQMotifStyle::drawControl( ControlElement element,
  		    x2 -= 2;
  		    y2 -= 2;
  		} else {
-		    qDrawShadePanel( p, r, newCg, true,
-				     TQUiScale::scale(pixelMetric(PM_DefaultFrameWidth, ceData, elementFlags, widget)) );
+		    qDrawShadePanel( p, r, newCg, true, TQUiScale::scale(1) );
  		}
  	    }
  	    if ( !( elementFlags & CEF_IsFlat ) || ( elementFlags & CEF_IsOn ) || ( elementFlags & CEF_IsDown ) ) {
