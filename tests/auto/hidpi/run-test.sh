@@ -30,12 +30,13 @@ run_scenario()
 }
 
 run_scenario default
+run_scenario 1.0 TQT_UI_SCALE=1.0
 run_scenario 1.25 TQT_UI_SCALE=1.25
 run_scenario 1.5 TQT_UI_SCALE=1.5
 run_scenario 1.75 TQT_UI_SCALE=1.75
 run_scenario 2.0 TQT_UI_SCALE=2.0
 run_scenario snapshot TQT_UI_SCALE=1.25
-run_scenario locale
+run_scenario locale TQT_UI_SCALE=1.25
 run_scenario 1.75 TQT_UI_SCALE=1.75 TQT_UI_SCALE_DISABLE=0
 run_scenario disabled TQT_UI_SCALE=1.75 TQT_UI_SCALE_DISABLE=1
 

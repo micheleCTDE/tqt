@@ -127,6 +127,23 @@ public:
 			      const char* className = nullptr );
     static TQFontMetrics fontMetrics();
 
+    /*
+      Returns the process-wide opt-in UI scale factor. The factor is read
+      from TQT_UI_SCALE once while TQt is initialized (unless disabled by
+      TQT_UI_SCALE_DISABLE), defaults to 1.0, and remains stable for the
+      lifetime of the process. It is independent of font DPI and is not
+      monitor-specific.
+    */
+    static double uiScaleFactor();
+
+    /*
+      Converts a logical UI dimension to an integer pixel dimension using
+      uiScaleFactor(), rounding half values away from zero and saturating at
+      the int limits. Callers must not pass font-derived or already scaled
+      dimensions.
+    */
+    static int scaleUiDimension( int logicalDimension );
+
     TQWidget	    *mainWidget()  const;
     virtual void     setMainWidget( TQWidget * );
     virtual void     polish( TQWidget * );

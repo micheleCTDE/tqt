@@ -72,6 +72,45 @@
 #endif // TQT_THREAD_SUPPORT
 
 #include <stdlib.h>
+#include <string.h>
+#include <limits.h>
+#include <math.h>
+
+namespace {
+struct TQUiScaleConfiguration
+{
+    double factor;
+};
+
+static double readTQUiScaleFactor()
+{
+    const char *disabled = getenv("TQT_UI_SCALE_DISABLE");
+    if (disabled && disabled[0] && strcmp(disabled, "0") != 0)
+        return 1.0;
+
+    const char *value = getenv("TQT_UI_SCALE");
+    if (!value || !value[0])
+        return 1.0;
+
+    // Exact ASCII tokens keep parsing independent of LC_NUMERIC.
+    if (strcmp(value, "1.0") == 0 || strcmp(value, "1") == 0)
+        return 1.0;
+    if (strcmp(value, "1.25") == 0)
+        return 1.25;
+    if (strcmp(value, "1.5") == 0 || strcmp(value, "1.50") == 0)
+        return 1.5;
+    if (strcmp(value, "1.75") == 0)
+        return 1.75;
+    if (strcmp(value, "2.0") == 0 || strcmp(value, "2") == 0)
+        return 2.0;
+    return 1.0;
+}
+
+// Capture one immutable process-wide snapshot before application construction.
+static const TQUiScaleConfiguration tqUiScaleConfiguration = {
+    readTQUiScaleFactor()
+};
+}
 
 #ifdef truncate
 # undef truncate
@@ -2345,6 +2384,35 @@ TQWidgetList *TQApplication::allWidgets()
 TQFontMetrics TQApplication::fontMetrics()
 {
     return desktop()->fontMetrics();
+}
+
+/*! \fn double TQApplication::uiScaleFactor()
+    Returns the process-wide opt-in UI scale factor. The policy is sampled
+    during TQt library initialization and does not follow runtime environment
+    changes.
+*/
+double TQApplication::uiScaleFactor()
+{
+    return tqUiScaleConfiguration.factor;
+}
+
+/*! \fn int TQApplication::scaleUiDimension(int logicalDimension)
+    Converts a logical UI dimension using uiScaleFactor(). Half values are
+    rounded away from zero and results saturate at the integer limits.
+*/
+int TQApplication::scaleUiDimension(int logicalDimension)
+{
+    const double factor = uiScaleFactor();
+    if (factor == 1.0)
+        return logicalDimension;
+
+    const long double scaled = (long double)logicalDimension * factor;
+    const long double rounded = scaled < 0.0L ? ceill(scaled - 0.5L) : floorl(scaled + 0.5L);
+    if (rounded > (long double)INT_MAX)
+        return INT_MAX;
+    if (rounded < (long double)INT_MIN)
+        return INT_MIN;
+    return (int)rounded;
 }
 
 
