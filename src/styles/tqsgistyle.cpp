@@ -39,6 +39,7 @@
 **********************************************************************/
 
 #include "tqsgistyle.h"
+#include "../kernel/tquiscale_p.h"
 
 #if !defined(TQT_NO_STYLE_SGI) || defined(QT_PLUGIN)
 
@@ -382,18 +383,18 @@ int TQSGIStyle::pixelMetric( PixelMetric metric, const TQStyleControlElementData
 	return 2;
 
     case PM_ButtonDefaultIndicator:
-	return 4;
+	return TQUiScale::scale(4);
 
     case PM_ScrollBarExtent:
 	return 21;
 
     case PM_IndicatorWidth:
     case PM_IndicatorHeight:
-	return 14;
+	return TQUiScale::scale(14);
 
     case PM_ExclusiveIndicatorWidth:
     case PM_ExclusiveIndicatorHeight:
-	return 12;
+	return TQUiScale::scale(12);
 
     case PM_SplitterWidth:
 	return TQMAX( 10, TQApplication::globalStrut().width() );
@@ -572,7 +573,14 @@ void TQSGIStyle::drawPrimitive( PrimitiveElement pe,
     const int w = r.width();
     const int h = r.height();
     const bool sunken = flags & ( Style_Sunken | Style_Down | Style_On );
-    const int defaultFrameWidth = pixelMetric( PM_DefaultFrameWidth, ceData, elementFlags );
+
+    const bool scaleCheckBox = ceData.widgetObjectTypes.contains("TQCheckBox");
+    const bool scaleFixedFrame = ceData.widgetObjectTypes.contains("TQPushButton") || scaleCheckBox;
+    const int defaultFrameWidth = scaleFixedFrame
+	? TQUiScale::scale(pixelMetric( PM_DefaultFrameWidth, ceData, elementFlags ))
+	: pixelMetric( PM_DefaultFrameWidth, ceData, elementFlags );
+    const bool scalePushButton = ceData.widgetObjectTypes.contains("TQPushButton");
+    const int bevelInset = (scalePushButton || scaleCheckBox) ? TQUiScale::scale(1) : 1;
     bool hot = ( flags & Style_MouseOver ) && ( flags & Style_Enabled );
 
     bool dis = ! (flags & Style_Enabled);
@@ -601,7 +609,9 @@ void TQSGIStyle::drawPrimitive( PrimitiveElement pe,
     case PE_ButtonBevel:
     case PE_ButtonTool:
 	{
-	    drawPrimitive( PE_ButtonCommand, p, ceData, elementFlags, TQRect( x+1, y+1, w-2, h-2 ), cg, flags, opt );
+	    drawPrimitive( PE_ButtonCommand, p, ceData, elementFlags,
+			   TQRect( x+bevelInset, y+bevelInset,
+				  w-2*bevelInset, h-2*bevelInset ), cg, flags, opt );
 
 	    TQPen oldPen = p->pen();
 	    TQPointArray a;
@@ -611,7 +621,8 @@ void TQSGIStyle::drawPrimitive( PrimitiveElement pe,
 	    a.setPoints( 3, x, y+h-1, x+w-1, y+h-1, x+w-1, y );
 	    p->drawPolyline( a );
 	    p->setPen( cg.dark() );
-	    a.setPoints( 3, x, y+h-2, x, y, x+w-2, y );
+	    const int bevelInner = (scalePushButton || scaleCheckBox) ? TQUiScale::scale(2) : 2;
+	    a.setPoints( 3, x, y+h-bevelInner, x, y, x+w-bevelInner, y );
 	    p->drawPolyline( a );
 
 	    p->setPen( oldPen );
@@ -653,12 +664,15 @@ void TQSGIStyle::drawPrimitive( PrimitiveElement pe,
     case PE_Indicator:
 	{
 	    TQRect er = r;
-	    er.addCoords( 1, 1, -1, -1 );
+	    const int indicatorInset = scaleCheckBox ? TQUiScale::scale(1) : 1;
+	    er.addCoords( indicatorInset, indicatorInset, -indicatorInset, -indicatorInset );
 	    int iflags = flags & ~Style_On;
 	    drawPrimitive( PE_ButtonBevel, p, ceData, elementFlags, er, cg, iflags, opt );
 	    if ( !(flags & TQStyle::Style_Off) ) {
 		er = r;
-		er.addCoords( 1, 2, 1, 1 );
+		const int markInset = scaleCheckBox ? TQUiScale::scale(1) : 1;
+		const int markTop = scaleCheckBox ? TQUiScale::scale(2) : 2;
+		er.addCoords( markInset, markTop, markInset, markInset );
 		drawPrimitive( PE_CheckMark, p, ceData, elementFlags, er, cg, flags, opt );
 	    }
 	}
@@ -673,12 +687,16 @@ void TQSGIStyle::drawPrimitive( PrimitiveElement pe,
 	    p->setBrush( TQt::color1 );
 	    p->fillRect( x, y, w, h, TQBrush( TQt::color0 ) );
 	    TQRect er = r;
-	    er.addCoords( 1, 1, -1, -1 );
+	    const bool scaleCheckBox = ceData.widgetObjectTypes.contains("TQCheckBox");
+	    const int indicatorInset = scaleCheckBox ? TQUiScale::scale(1) : 1;
+	    er.addCoords( indicatorInset, indicatorInset, -indicatorInset, -indicatorInset );
 	    p->fillRect(er, TQBrush(TQt::color1));
 
 	    if ( !(flags & TQStyle::Style_Off) ) {
 		er = r;
-		er.addCoords( 1, 2, 1, 1 );
+		const int markInset = scaleCheckBox ? TQUiScale::scale(1) : 1;
+		const int markTop = scaleCheckBox ? TQUiScale::scale(2) : 2;
+		er.addCoords( markInset, markTop, markInset, markInset );
 		static const TQCOORD check_mark[] = {
 			14,0,  10,0,  11,1,  8,1,  9,2,	 7,2,  8,3,  6,3,
 			7,4,  1,4,  6,5,  1,5,	6,6,  3,6,  5,7,  4,7,
@@ -686,9 +704,11 @@ void TQSGIStyle::drawPrimitive( PrimitiveElement pe,
 
 		TQPointArray amark;
 		amark = TQPointArray( sizeof(check_mark)/(sizeof(TQCOORD)*2), check_mark );
-		amark.translate( er.x()+1, er.y()+1 );
+		if ( scaleCheckBox )
+		    TQUiScale::scalePoints(amark);
+		amark.translate( er.x()+markInset, er.y()+markInset );
 		p->drawLineSegments( amark );
-		amark.translate( -1, -1 );
+		amark.translate( -markInset, -markInset );
 		p->drawLineSegments( amark );
 	    }
 
@@ -708,19 +728,23 @@ void TQSGIStyle::drawPrimitive( PrimitiveElement pe,
 
 	    TQPointArray amark;
 	    amark = TQPointArray( sizeof(check_mark)/(sizeof(TQCOORD)*2), check_mark );
-	    amark.translate( x+1, y+1 );
+	    const bool scaleCheckBox = ceData.widgetObjectTypes.contains("TQCheckBox");
+	    if ( scaleCheckBox )
+		TQUiScale::scalePoints(amark);
+	    const int markInset = scaleCheckBox ? TQUiScale::scale(1) : 1;
+	    amark.translate( x+markInset, y+markInset );
 
 	    if ( flags & Style_On ) {
 		p->setPen( flags & Style_Enabled ? cg.shadow() : cg.dark() );
 		p->drawLineSegments( amark );
-		amark.translate( -1, -1 );
+		amark.translate( -markInset, -markInset );
 		p->setPen( flags & Style_Enabled ? TQColor(255,0,0) : cg.dark() );
 		p->drawLineSegments( amark );
 		p->setPen( oldPen );
 	    } else {
 		p->setPen( flags & Style_Enabled ? cg.dark() : cg.mid() );
 		p->drawLineSegments( amark );
-		amark.translate( -1, -1 );
+		amark.translate( -markInset, -markInset );
 		p->setPen( flags & Style_Enabled ? TQColor(230,120,120) : cg.dark() );
 		p->drawLineSegments( amark );
 		p->setPen( oldPen );
@@ -733,6 +757,7 @@ void TQSGIStyle::drawPrimitive( PrimitiveElement pe,
 	    p->save();
 	    p->eraseRect( x, y, w, h );
 	    p->translate( x, y );
+	    p->scale(TQUiScale::factor(), TQUiScale::factor());
 
 	    p->setPen( cg.button() );
 	    p->setBrush( hot ? cg.midlight() : cg.button() );
@@ -987,7 +1012,8 @@ void TQSGIStyle::drawControl( ControlElement element,
 		    x2 -= 2;
 		    y2 -= 2;
 		} else {
-		    qDrawShadePanel( p, ceData.rect, cg, true );
+		    qDrawShadePanel( p, ceData.rect, cg, true,
+				     TQUiScale::scale(2) );
 		}
 	    }
 

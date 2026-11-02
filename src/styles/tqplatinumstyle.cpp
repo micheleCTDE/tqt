@@ -39,6 +39,7 @@
 **********************************************************************/
 
 #include "tqplatinumstyle.h"
+#include "../kernel/tquiscale_p.h"
 
 #if !defined(TQT_NO_STYLE_PLATINUM) || defined(QT_PLUGIN)
 
@@ -310,6 +311,11 @@ void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
     case PE_ButtonCommand:
 	{
 	    TQPen oldPen = p->pen();
+	    const bool scalePushButton = ceData.widgetObjectTypes.contains("TQPushButton");
+	    const int one = scalePushButton ? TQUiScale::scale(1) : 1;
+	    const int two = scalePushButton ? TQUiScale::scale(2) : 2;
+	    const int three = scalePushButton ? TQUiScale::scale(3) : 3;
+	    const int four = scalePushButton ? TQUiScale::scale(4) : 4;
 	    int x,
 		y,
 		w,
@@ -317,7 +323,7 @@ void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
 	    r.rect( &x, &y, &w, &h);
 
 	    if ( !(flags & (Style_Down | Style_On)) ) {
-		p->fillRect( x+3, y+3, w-6, h-6,
+		p->fillRect( x+three, y+three, w-2*three, h-2*three,
 			     cg.brush( TQColorGroup::Button ));
 		// the bright side
 		p->setPen( cg.shadow() );
@@ -325,72 +331,72 @@ void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
 		p->drawLine( x, y, x, y + h - 1 );
 
 		p->setPen( cg.button() );
-		p->drawLine( x + 1, y + 1, x + w - 2, y + 1 );
-		p->drawLine( x + 1, y + 1, x + 1, y + h - 2 );
+		p->drawLine( x + one, y + one, x + w - two, y + one );
+		p->drawLine( x + one, y + one, x + one, y + h - two );
 
 		p->setPen( cg.light() );
-		p->drawLine( x + 2, y + 2, x + 2, y + h - 2 );
-		p->drawLine( x + 2, y + 2, x + w - 2, y + 2 );
+		p->drawLine( x + two, y + two, x + two, y + h - two );
+		p->drawLine( x + two, y + two, x + w - two, y + two );
 
 
 		// the dark side!
 
 		p->setPen( cg.mid() );
-		p->drawLine( x + 3, y + h - 3 ,x + w - 3, y + h - 3 );
-		p->drawLine( x + w - 3, y + 3, x + w - 3, y + h - 3 );
+		p->drawLine( x + three, y + h - three ,x + w - three, y + h - three );
+		p->drawLine( x + w - three, y + three, x + w - three, y + h - three );
 
 		p->setPen( cg.dark() );
-		p->drawLine( x + 2, y + h - 2, x + w - 2, y + h - 2 );
-		p->drawLine( x + w - 2, y + 2, x + w - 2, y + h - 2 );
+		p->drawLine( x + two, y + h - two, x + w - two, y + h - two );
+		p->drawLine( x + w - two, y + two, x + w - two, y + h - two );
 
 		p->setPen( cg.shadow() );
-		p->drawLine( x + 1, y + h - 1, x + w - 1, y + h - 1 );
+		p->drawLine( x + one, y + h - 1, x + w - 1, y + h - 1 );
 		p->drawLine( x + w - 1, y, x + w - 1, y + h - 1 );
 
 
 		// top left corner:
 		p->setPen( cg.background() );
 		p->drawPoint( x, y );
-		p->drawPoint( x + 1, y );
-		p->drawPoint( x, y+1 );
+		p->drawPoint( x + one, y );
+		p->drawPoint( x, y + one );
 		p->setPen( cg.shadow() );
-		p->drawPoint( x + 1, y + 1 );
+		p->drawPoint( x + one, y + one );
 		p->setPen( cg.button() );
-		p->drawPoint( x + 2, y + 2 );
+		p->drawPoint( x + two, y + two );
 		p->setPen( white );
-		p->drawPoint( x + 3, y + 3 );
+		p->drawPoint( x + three, y + three );
 		// bottom left corner:
 		p->setPen( cg.background() );
 		p->drawPoint( x, y + h - 1 );
-		p->drawPoint( x + 1, y + h - 1 );
-		p->drawPoint( x, y + h - 2 );
+		p->drawPoint( x + one, y + h - 1 );
+		p->drawPoint( x, y + h - two );
 		p->setPen( cg.shadow() );
-		p->drawPoint( x + 1, y + h - 2 );
+		p->drawPoint( x + one, y + h - two );
 		p->setPen( cg.dark() );
-		p->drawPoint( x + 2, y + h - 3 );
+		p->drawPoint( x + two, y + h - three );
 		// top right corner:
 		p->setPen( cg.background() );
 		p->drawPoint( x + w -1, y );
-		p->drawPoint( x + w - 2, y );
-		p->drawPoint( x + w - 1, y + 1 );
+		p->drawPoint( x + w - two, y );
+		p->drawPoint( x + w - 1, y + one );
 		p->setPen( cg.shadow() );
-		p->drawPoint( x + w - 2, y + 1 );
+		p->drawPoint( x + w - two, y + one );
 		p->setPen( cg.dark() );
-		p->drawPoint( x + w - 3, y + 2 );
+		p->drawPoint( x + w - three, y + two );
 		// bottom right corner:
 		p->setPen( cg.background() );
 		p->drawPoint( x + w - 1, y + h - 1 );
-		p->drawPoint( x + w - 2, y + h - 1 );
-		p->drawPoint( x + w - 1, y + h - 2 );
+		p->drawPoint( x + w - two, y + h - 1 );
+		p->drawPoint( x + w - 1, y + h - two );
 		p->setPen( cg.shadow() );
-		p->drawPoint( x + w - 2, y + h - 2 );
+		p->drawPoint( x + w - two, y + h - two );
 		p->setPen( cg.dark() );
-		p->drawPoint( x + w - 3, y + h - 3 );
+		p->drawPoint( x + w - three, y + h - three );
 		p->setPen( cg.mid() );
-		p->drawPoint( x + w - 4, y + h - 4 );
+		p->drawPoint( x + w - four, y + h - four );
 
 	    } else {
-		p->fillRect( x + 2, y + 2, w - 4, h - 4,
+		p->fillRect( x + two, y + two, w - 2*two, h - 2*two,
 			     cg.brush(TQColorGroup::Dark) );
 
 		// the dark side
@@ -399,14 +405,14 @@ void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
 		p->drawLine( x, y, x, y + h - 1 );
 
 		p->setPen( cg.dark().dark() );
-		p->drawLine( x + 1, y + 1, x + w - 2, y + 1 );
-		p->drawLine( x + 1, y + 1, x + 1, y + h - 2 );
+		p->drawLine( x + one, y + one, x + w - two, y + one );
+		p->drawLine( x + one, y + one, x + one, y + h - two );
 
 		// the bright side!
 
 		p->setPen( cg.button() );
-		p->drawLine( x + 1, y + h - 2, x + w - 2, y + h - 2 );
-		p->drawLine( x + w - 2, y + 1, x + w - 2, y + h - 2 );
+		p->drawLine( x + one, y + h - two, x + w - two, y + h - two );
+		p->drawLine( x + w - two, y + one, x + w - two, y + h - two );
 
 		p->setPen( cg.dark() );
 		p->drawLine( x, y + h - 1, x + w - 1, y + h - 1 );
@@ -415,37 +421,37 @@ void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
 		// top left corner:
 		p->setPen( cg.background() );
 		p->drawPoint( x, y );
-		p->drawPoint( x + 1, y );
-		p->drawPoint( x, y + 1 );
+		p->drawPoint( x + one, y );
+		p->drawPoint( x, y + one );
 		p->setPen( cg.shadow() );
-		p->drawPoint( x + 1, y + 1 );
+		p->drawPoint( x + one, y + one );
 		p->setPen( cg.dark().dark() );
-		p->drawPoint( x + 3, y + 3 );
+		p->drawPoint( x + three, y + three );
 		// bottom left corner:
 		p->setPen( cg.background() );
 		p->drawPoint( x, y + h - 1 );
-		p->drawPoint( x + 1, y + h - 1 );
-		p->drawPoint( x, y + h - 2 );
+		p->drawPoint( x + one, y + h - 1 );
+		p->drawPoint( x, y + h - two );
 		p->setPen( cg.shadow() );
-		p->drawPoint( x + 1, y + h - 2 );
+		p->drawPoint( x + one, y + h - two );
 		// top right corner:
 		p->setPen( cg.background() );
 		p->drawPoint( x + w - 1, y );
-		p->drawPoint( x + w - 2, y );
-		p->drawPoint( x + w - 1, y + 1 );
+		p->drawPoint( x + w - two, y );
+		p->drawPoint( x + w - 1, y + one );
 		p->setPen( cg.shadow() );
-		p->drawPoint( x + w - 2, y + 1 );
+		p->drawPoint( x + w - two, y + one );
 		// bottom right corner:
 		p->setPen( cg.background() );
 		p->drawPoint( x + w - 1, y + h - 1 );
-		p->drawPoint( x + w - 2, y + h - 1 );
-		p->drawPoint( x + w - 1, y + h - 2 );
+		p->drawPoint( x + w - two, y + h - 1 );
+		p->drawPoint( x + w - 1, y + h - two );
 		p->setPen( cg.shadow() );
-		p->drawPoint( x + w - 2, y + h - 2 );
+		p->drawPoint( x + w - two, y + h - two );
 		p->setPen( cg.dark() );
-		p->drawPoint( x + w - 3, y + h - 3 );
+		p->drawPoint( x + w - three, y + h - three );
 		p->setPen( cg.mid() );
-		p->drawPoint( x + w - 4, y + h - 4 );
+		p->drawPoint( x + w - four, y + h - four );
 	    }
 	    p->setPen( oldPen );
 	    break;
@@ -478,6 +484,7 @@ void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
 		if ( flags & Style_On ) {
 		    amark = TQPointArray( sizeof(check_mark)/(sizeof(TQCOORD)*2),
 					 check_mark );
+		    TQUiScale::scalePoints(amark);
 		    // ### KLUDGE!!
 		    flags ^= Style_On;
 		    flags ^= Style_Down;
@@ -485,12 +492,13 @@ void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
 		    amark = TQPointArray( sizeof(nochange_mark)
 					 / (sizeof(TQCOORD) * 2),
 					 nochange_mark );
+		    TQUiScale::scalePoints(amark);
 		}
 
-		amark.translate( x1 + 1, y1 + 1 );
+		amark.translate( x1 + TQUiScale::scale(1), y1 + TQUiScale::scale(1) );
 		p->setPen( cg.dark() );
 		p->drawLineSegments( amark );
-		amark.translate( -1, -1 );
+		amark.translate( -TQUiScale::scale(1), -TQUiScale::scale(1) );
 		p->setPen( cg.foreground() );
 		p->drawLineSegments( amark );
 		p->setPen( oldPen );
@@ -548,9 +556,10 @@ void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
 	    p->setBrush( (down||on) ? cg.brush( TQColorGroup::Dark )
 			 : cg.brush( TQColorGroup::Button) );
 	    p->setPen( NoPen );
-	    p->drawEllipse( x, y, 13, 13 );
+	    p->drawEllipse( x, y, TQUiScale::scale(13), TQUiScale::scale(13) );
 	    p->setPen( cg.shadow() );
 	    TQPointArray a( TQCOORDARRLEN(pts1), pts1 );
+	    TQUiScale::scalePoints(a);
 	    a.translate( x, y );
 	    p->drawPolyline( a );	// draw normal circle
 	    TQColor tc, bc;
@@ -569,10 +578,12 @@ void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
 	    }
 	    p->setPen( tc );
 	    a.setPoints( TQCOORDARRLEN(pts2), pts2 );
+	    TQUiScale::scalePoints(a);
 	    a.translate( x, y );
 	    p->drawLineSegments( a );		// draw top shadow
 	    p->setPen( bc );
 	    a.setPoints( bl, bp );
+	    TQUiScale::scalePoints(a);
 	    a.translate( x, y );
 	    p->drawLineSegments( a );
 	    if ( on ) {				// draw check mark
@@ -581,11 +592,13 @@ void TQPlatinumStyle::drawPrimitive( PrimitiveElement pe,
 		p->setBrush( cg.foreground() );
 		p->setPen( cg.foreground() );
 		a.setPoints( TQCOORDARRLEN(pts5), pts5 );
+		TQUiScale::scalePoints(a);
 		a.translate( x1, y1 );
 		p->drawPolygon( a );
 		p->setBrush( NoBrush );
 		p->setPen( cg.dark() );
 		a.setPoints( TQCOORDARRLEN(pts6), pts6 );
+		TQUiScale::scalePoints(a);
 		a.translate( x1, y1 );
 		p->drawLineSegments( a );
 	    }
@@ -1438,21 +1451,21 @@ int TQPlatinumStyle::pixelMetric( PixelMetric metric, const TQStyleControlElemen
     int ret;
     switch( metric ) {
     case PM_ButtonDefaultIndicator:
-	ret = 3;
+	ret = TQUiScale::scale(3);
 	break;
     case PM_ButtonShiftHorizontal:
     case PM_ButtonShiftVertical:
 	ret = 0;
 	break;
     case PM_IndicatorWidth:
-	ret = 15;
+	ret = TQUiScale::scale(15);
 	break;
     case PM_IndicatorHeight:
-	ret = 13;
+	ret = TQUiScale::scale(13);
 	break;
     case PM_ExclusiveIndicatorHeight:
     case PM_ExclusiveIndicatorWidth:
-	ret = 15;
+	ret = TQUiScale::scale(15);
 	break;
     case PM_SliderLength:
 	ret = 17;
