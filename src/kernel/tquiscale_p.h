@@ -15,6 +15,7 @@
 #include <math.h>
 #include <stdlib.h>
 #include <string.h>
+#include <tqpointarray.h>
 
 /*
   Experimental process-wide UI scale policy.
@@ -92,6 +93,18 @@ static inline int scale(int value)
     if (rounded < (long double)INT_MIN)
         return INT_MIN;
     return (int)rounded;
+}
+
+static inline void scalePoints(TQPointArray &points)
+{
+    if (factor() == 1.0)
+        return;
+    // The points must be offsets from the drawing origin. Scale them before
+    // translating the array to absolute painter coordinates.
+    for (uint i = 0; i < points.size(); ++i) {
+        const TQPoint point = points.point(i);
+        points.setPoint(i, scale(point.x()), scale(point.y()));
+    }
 }
 }
 

@@ -39,6 +39,7 @@
 **********************************************************************/
 
 #include "tqwindowsstyle.h"
+#include "../kernel/tquiscale_p.h"
 
 #if !defined(TQT_NO_STYLE_WINDOWS) || defined(QT_PLUGIN)
 
@@ -78,6 +79,40 @@ static const int windowsTabSpacing		= 12; // space between text and tab
 static const int windowsCheckMarkHMargin	=  2; // horiz. margins of check mark
 static const int windowsRightBorder		= 12; // right border on windows
 static const int windowsCheckMarkWidth		= 12; // checkmarks width on windows
+
+static void drawScaledWindowsPushButton(TQPainter *p, const TQRect &r,
+					const TQColorGroup &cg, bool sunken,
+					const TQBrush *fill)
+{
+    const int border = TQUiScale::scale(2);
+    const TQColor outerTop = sunken ? cg.shadow() : cg.light();
+    const TQColor outerBottom = sunken ? cg.light() : cg.shadow();
+    const TQColor innerTop = sunken ? cg.dark() : cg.button();
+    const TQColor innerBottom = sunken ? cg.button() : cg.dark();
+    TQPen oldPen = p->pen();
+    TQBrush oldBrush = p->brush();
+
+    for (int i = 0; i < border && r.width() > 2*i && r.height() > 2*i; ++i) {
+	const TQColor &top = i == 0 ? outerTop : innerTop;
+	const TQColor &bottom = i == 0 ? outerBottom : innerBottom;
+	const int left = r.left() + i, right = r.right() - i;
+	const int topY = r.top() + i, bottomY = r.bottom() - i;
+	p->setPen(top);
+	p->drawLine(left, bottomY, left, topY);
+	p->drawLine(left, topY, right, topY);
+	p->setPen(bottom);
+	p->drawLine(left, bottomY, right, bottomY);
+	p->drawLine(right, bottomY, right, topY);
+    }
+    if (fill && r.width() > 2*border && r.height() > 2*border) {
+	p->setPen(TQt::NoPen);
+	p->setBrush(*fill);
+	p->drawRect(r.left()+border, r.top()+border,
+		    r.width()-2*border, r.height()-2*border);
+    }
+    p->setBrush(oldBrush);
+    p->setPen(oldPen);
+}
 
 static bool use2000style = true;
 
@@ -261,8 +296,13 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
 	    else
 		fill = cg.brush(TQColorGroup::Button);
 
-	    if (flags & (Style_Raised | Style_Down | Style_On | Style_Sunken))
+	if (flags & (Style_Raised | Style_Down | Style_On | Style_Sunken)) {
+	    if (pe != PE_HeaderSection && TQUiScale::factor() != 1.0 &&
+		ceData.widgetObjectTypes.contains("TQPushButton"))
+		drawScaledWindowsPushButton(p, r, cg, flags & (Style_Down | Style_On), &fill);
+	    else
 		qDrawWinButton(p, r, cg, flags & (Style_Down | Style_On), &fill);
+	}
 	    else
 		p->fillRect(r, fill);
 	    break;
@@ -349,20 +389,20 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
 	if (! (flags & Style_Off)) {
 	    TQPointArray a( 7*2 );
 	    int i, xx, yy;
-	    xx = rr.x() + 3;
-	    yy = rr.y() + 5;
+	    xx = rr.x() + TQUiScale::scale(3);
+	    yy = rr.y() + TQUiScale::scale(5);
 
 	    for ( i=0; i<3; i++ ) {
 		a.setPoint( 2*i,   xx, yy );
-		a.setPoint( 2*i+1, xx, yy+2 );
-		xx++; yy++;
+		a.setPoint( 2*i+1, xx, yy + TQUiScale::scale(2) );
+		xx += TQUiScale::scale(1); yy += TQUiScale::scale(1);
 	    }
 
-	    yy -= 2;
+	    yy -= TQUiScale::scale(2);
 	    for ( i=3; i<7; i++ ) {
 		a.setPoint( 2*i,   xx, yy );
-		a.setPoint( 2*i+1, xx, yy+2 );
-		xx++; yy--;
+		a.setPoint( 2*i+1, xx, yy + TQUiScale::scale(2) );
+		xx += TQUiScale::scale(1); yy -= TQUiScale::scale(1);
 	    }
 
 	    p->drawLineSegments( a );
@@ -401,22 +441,27 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
 	    bool on = flags & Style_On;
 	    TQPointArray a;
 	    a.setPoints( TQCOORDARRLEN(pts1), pts1 );
+	    TQUiScale::scalePoints(a);
 	    a.translate( ir.x(), ir.y() );
 	    p->setPen( cg.dark() );
 	    p->drawPolyline( a );
 	    a.setPoints( TQCOORDARRLEN(pts2), pts2 );
+	    TQUiScale::scalePoints(a);
 	    a.translate( ir.x(), ir.y() );
 	    p->setPen( cg.shadow() );
 	    p->drawPolyline( a );
 	    a.setPoints( TQCOORDARRLEN(pts3), pts3 );
+	    TQUiScale::scalePoints(a);
 	    a.translate( ir.x(), ir.y() );
 	    p->setPen( cg.midlight() );
 	    p->drawPolyline( a );
 	    a.setPoints( TQCOORDARRLEN(pts4), pts4 );
+	    TQUiScale::scalePoints(a);
 	    a.translate( ir.x(), ir.y() );
 	    p->setPen( cg.light() );
 	    p->drawPolyline( a );
 	    a.setPoints( TQCOORDARRLEN(pts5), pts5 );
+	    TQUiScale::scalePoints(a);
 	    a.translate( ir.x(), ir.y() );
 	    TQColor fillColor = ( down || !enabled ) ? cg.button() : cg.base();
 	    p->setPen( fillColor );
@@ -425,8 +470,8 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
 	    if ( on ) {
 		p->setPen( NoPen );
 		p->setBrush( cg.text() );
-		p->drawRect( ir.x() + 5, ir.y() + 4, 2, 4 );
-		p->drawRect( ir.x() + 4, ir.y() + 5, 4, 2 );
+		p->drawRect( ir.x() + TQUiScale::scale(5), ir.y() + TQUiScale::scale(4), TQUiScale::scale(2), TQUiScale::scale(4) );
+		p->drawRect( ir.x() + TQUiScale::scale(4), ir.y() + TQUiScale::scale(5), TQUiScale::scale(4), TQUiScale::scale(2) );
 	    }
 	    break;
 	}
@@ -1024,9 +1069,13 @@ int TQWindowsStyle::pixelMetric(PixelMetric metric, const TQStyleControlElementD
 
     switch (metric) {
     case PM_ButtonDefaultIndicator:
+	ret = TQUiScale::scale(1);
+	break;
+
     case PM_ButtonShiftHorizontal:
     case PM_ButtonShiftVertical:
-	ret = 1;
+	ret = ceData.widgetObjectTypes.contains("TQPushButton")
+	    ? TQUiScale::scale(1) : 1;
 	break;
 
     case PM_MaximumDragDistance:
@@ -1111,13 +1160,16 @@ TQSize TQWindowsStyle::sizeFromContents( ContentsType contents,
 	    int w = sz.width(), h = sz.height();
 
 	    int defwidth = 0;
-	    if ((elementFlags & CEF_IsDefault) || (elementFlags & CEF_AutoDefault))
+	    if ((elementFlags & CEF_IsDefault) || (elementFlags & CEF_AutoDefault)) {
 		defwidth = 2*pixelMetric( PM_ButtonDefaultIndicator, ceData, elementFlags, widget );
+	    }
 
-	    if (w < 80+defwidth && ceData.fgPixmap.isNull())
-		w = 80+defwidth;
-	    if (h < 23+defwidth)
-		h = 23+defwidth;
+	    if (w < TQUiScale::scale(80)+defwidth && ceData.fgPixmap.isNull()) {
+		w = TQUiScale::scale(80)+defwidth;
+	    }
+	    if (h < TQUiScale::scale(23)+defwidth) {
+		h = TQUiScale::scale(23)+defwidth;
+	    }
 
 	    sz = TQSize(w, h);
 #endif

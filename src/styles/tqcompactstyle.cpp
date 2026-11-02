@@ -39,6 +39,7 @@
 **********************************************************************/
 
 #include "tqcompactstyle.h"
+#include "../kernel/tquiscale_p.h"
 
 #if !defined(TQT_NO_STYLE_COMPACT) || defined(QT_PLUGIN)
 
@@ -60,7 +61,7 @@ int TQCompactStyle::pixelMetric( PixelMetric metric, const TQStyleControlElement
     int ret;
     switch ( metric ) {
     case PM_ButtonMargin:
-	ret = 2;
+	ret = TQUiScale::scale(2);
 	break;
 	// tws - I added this in to stop this "Windows Scroll behaivor."  Remove it
 	// if you don't want it.
