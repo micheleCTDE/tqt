@@ -39,6 +39,7 @@
 **********************************************************************/
 
 #include "tqcommonstyle.h"
+#include "../kernel/tquiscale_p.h"
 
 #ifndef TQT_NO_STYLE
 
@@ -1078,14 +1079,21 @@ void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
 	break; }
 
     case PE_Indicator: {
+	const int lineWidth = TQUiScale::scale(1);
 	if (flags & Style_NoChange) {
-	    p->setPen(cg.foreground());
+	    if (lineWidth == 1) {
+		p->setPen(cg.foreground());
+	    } else {
+		TQPen indicatorPen(cg.foreground());
+		indicatorPen.setWidth(lineWidth);
+		p->setPen(indicatorPen);
+	    }
 	    p->fillRect(r, cg.brush(TQColorGroup::Button));
 	    p->drawRect(r);
 	    p->drawLine(r.topLeft(), r.bottomRight());
 	} else
 	    qDrawShadePanel(p, r.x(), r.y(), r.width(), r.height(),
-			    cg, flags & (Style_Sunken | Style_On), 1,
+			    cg, flags & (Style_Sunken | Style_On), lineWidth,
 			    &cg.brush(TQColorGroup::Button));
 	break; }
 
@@ -1948,8 +1956,9 @@ TQRect TQCommonStyle::subRect(SubRect r, const TQStyleControlElementData &ceData
 	{
 #ifndef TQT_NO_CHECKBOX
 	    TQRect ir = subRect(SR_CheckBoxIndicator, ceData, elementFlags, widget);
-	    rect.setRect(ir.right() + 6, wrect.y(),
-			 wrect.width() - ir.width() - 6, wrect.height());
+	    const int gap = TQUiScale::scale(6);
+	    rect.setRect(ir.right() + gap, wrect.y(),
+			 wrect.width() - ir.width() - gap, wrect.height());
 #endif
 	    break;
 	}
@@ -1959,7 +1968,8 @@ TQRect TQCommonStyle::subRect(SubRect r, const TQStyleControlElementData &ceData
 #ifndef TQT_NO_CHECKBOX
 	    if ( ceData.fgPixmap.isNull() && ceData.text.isEmpty() ) {
 		rect = subRect( SR_CheckBoxIndicator, ceData, elementFlags, widget );
-		rect.addCoords( 1, 1, -1, -1 );
+		const int inset = TQUiScale::scale(1);
+		rect.addCoords( inset, inset, -inset, -inset );
 		break;
 	    }
 	    TQRect cr = subRect(SR_CheckBoxContents, ceData, elementFlags, widget);
@@ -1976,7 +1986,10 @@ TQRect TQCommonStyle::subRect(SubRect r, const TQStyleControlElementData &ceData
 
 	    delete p;
 
-	    rect.addCoords( -3, -2, 3, 2 );
+	    const int horizontalMargin = TQUiScale::scale(3);
+	    const int verticalMargin = TQUiScale::scale(2);
+	    rect.addCoords( -horizontalMargin, -verticalMargin,
+			 horizontalMargin, verticalMargin );
 	    rect = rect.intersect(wrect);
 #endif
 	    break;
@@ -3068,11 +3081,11 @@ int TQCommonStyle::pixelMetric(PixelMetric m, const TQStyleControlElementData &c
 	break;
 
     case PM_IndicatorWidth:
-	ret = 13;
+	ret = TQUiScale::scale(13);
 	break;
 
     case PM_IndicatorHeight:
-	ret = 13;
+	ret = TQUiScale::scale(13);
 	break;
 
     case PM_ExclusiveIndicatorWidth:
@@ -3187,8 +3200,8 @@ TQSize TQCommonStyle::sizeFromContents(ContentsType contents,
 #ifndef TQT_NO_CHECKBOX
 	    TQRect irect = subRect(SR_CheckBoxIndicator, ceData, elementFlags, widget);
 	    int h = pixelMetric( PM_IndicatorHeight, ceData, elementFlags, widget );
-	    int margins = (ceData.fgPixmap.isNull() && ceData.text.isEmpty()) ? 0 : 10;
-	    sz += TQSize(irect.right() + margins, 4 );
+	    int margins = (ceData.fgPixmap.isNull() && ceData.text.isEmpty()) ? 0 : TQUiScale::scale(10);
+	    sz += TQSize(irect.right() + margins, TQUiScale::scale(4) );
 	    sz.setHeight( TQMAX( sz.height(), h ) );
 #endif
 	    break;
