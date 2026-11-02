@@ -1107,7 +1107,8 @@ void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
 	p->drawArc(r, 0, 5760);
 
 	if (flags & (Style_Sunken | Style_On)) {
-	    ir.addCoords(2, 2, -2, -2);
+	    const int inset = TQUiScale::scale(2);
+	    ir.addCoords(inset, inset, -inset, -inset);
 	    p->setBrush(cg.foreground());
 	    p->drawEllipse(ir);
 	}
@@ -2006,8 +2007,9 @@ TQRect TQCommonStyle::subRect(SubRect r, const TQStyleControlElementData &ceData
     case SR_RadioButtonContents:
 	{
 	    TQRect ir = subRect(SR_RadioButtonIndicator, ceData, elementFlags, widget);
-	    rect.setRect(ir.right() + 6, wrect.y(),
-			 wrect.width() - ir.width() - 6, wrect.height());
+	    const int gap = TQUiScale::scale(6);
+	    rect.setRect(ir.right() + gap, wrect.y(),
+			 wrect.width() - ir.width() - gap, wrect.height());
 	    break;
 	}
 
@@ -2016,7 +2018,8 @@ TQRect TQCommonStyle::subRect(SubRect r, const TQStyleControlElementData &ceData
 #ifndef TQT_NO_RADIOBUTTON
 	    if ( ceData.fgPixmap.isNull() && ceData.text.isEmpty() ) {
 		rect = subRect( SR_RadioButtonIndicator, ceData, elementFlags, widget );
-		rect.addCoords( 1, 1, -1, -1 );
+		const int inset = TQUiScale::scale(1);
+		rect.addCoords( inset, inset, -inset, -inset );
 		break;
 	    }
 	    TQRect cr = subRect(SR_RadioButtonContents, ceData, elementFlags, widget);
@@ -2032,7 +2035,10 @@ TQRect TQCommonStyle::subRect(SubRect r, const TQStyleControlElementData &ceData
 			    ceData.text);
 	    delete p;
 
-	    rect.addCoords( -3, -2, 3, 2 );
+	    const int horizontalMargin = TQUiScale::scale(3);
+	    const int verticalMargin = TQUiScale::scale(2);
+	    rect.addCoords( -horizontalMargin, -verticalMargin,
+			 horizontalMargin, verticalMargin );
 	    rect = rect.intersect(wrect);
 #endif
 	    break;
@@ -3089,11 +3095,11 @@ int TQCommonStyle::pixelMetric(PixelMetric m, const TQStyleControlElementData &c
 	break;
 
     case PM_ExclusiveIndicatorWidth:
-	ret = 12;
+	ret = TQUiScale::scale(12);
 	break;
 
     case PM_ExclusiveIndicatorHeight:
-	ret = 12;
+	ret = TQUiScale::scale(12);
 	break;
 
     case PM_PopupMenuFrameHorizontalExtra:
@@ -3212,8 +3218,8 @@ TQSize TQCommonStyle::sizeFromContents(ContentsType contents,
 #ifndef TQT_NO_RADIOBUTTON
 	    TQRect irect = subRect(SR_RadioButtonIndicator, ceData, elementFlags, widget);
 	    int h = pixelMetric( PM_ExclusiveIndicatorHeight, ceData, elementFlags, widget );
-	    int margins = (ceData.fgPixmap.isNull() && ceData.text.isEmpty()) ? 0 : 10;
-	    sz += TQSize(irect.right() + margins, 4 );
+	    int margins = (ceData.fgPixmap.isNull() && ceData.text.isEmpty()) ? 0 : TQUiScale::scale(10);
+	    sz += TQSize(irect.right() + margins, TQUiScale::scale(4) );
 	    sz.setHeight( TQMAX( sz.height(), h ) );
 #endif
 	    break;

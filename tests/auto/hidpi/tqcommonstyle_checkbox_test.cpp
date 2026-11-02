@@ -12,6 +12,7 @@
 #include <tqimage.h>
 #include <tqpainter.h>
 #include <tqpixmap.h>
+#include <tqradiobutton.h>
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -21,6 +22,14 @@ class TestCheckBox : public TQCheckBox
 {
 public:
     TestCheckBox() : TQCheckBox((TQWidget *)0) {}
+    bool accepts(const TQPoint &point) const { return hitButton(point); }
+    void paintButton(TQPainter *painter) { drawButton(painter); }
+};
+
+class TestRadioButton : public TQRadioButton
+{
+public:
+    TestRadioButton() : TQRadioButton((TQWidget *)0) {}
     bool accepts(const TQPoint &point) const { return hitButton(point); }
     void paintButton(TQPainter *painter) { drawButton(painter); }
 };
@@ -149,8 +158,91 @@ int main(int argc, char **argv)
         return 1;
     }
 
-    printf("TQCommonStyle checkbox passed at %.0f%%: metric=%dx%d, sizeHint=%dx%d\n",
+    TestRadioButton radioButton;
+    radioButton.setStyle(&commonStyle);
+    const int expectedRadioWidth = expectedScaled(12, factor);
+    const int expectedRadioHeight = expectedScaled(12, factor);
+    if (style.pixelMetric(TQStyle::PM_ExclusiveIndicatorWidth, &radioButton) != expectedRadioWidth ||
+        style.pixelMetric(TQStyle::PM_ExclusiveIndicatorHeight, &radioButton) != expectedRadioHeight) {
+        fprintf(stderr, "radio indicator metrics do not match scale %.2f\n", factor);
+        return 1;
+    }
+    const TQSize radioRecommended = radioButton.sizeHint();
+    if (radioRecommended != TQSize(expectedRadioWidth, expectedRadioHeight)) {
+        fprintf(stderr, "unlabeled radio sizeHint is %dx%d, expected %dx%d\n",
+                radioRecommended.width(), radioRecommended.height(),
+                expectedRadioWidth, expectedRadioHeight);
+        return 1;
+    }
+    radioButton.resize(radioRecommended);
+    const TQRect radioIndicator = style.subRect(TQStyle::SR_RadioButtonIndicator, &radioButton);
+    const TQRect radioFocus = style.subRect(TQStyle::SR_RadioButtonFocusRect, &radioButton);
+    if (radioIndicator.size() != TQSize(expectedRadioWidth, expectedRadioHeight) ||
+        !radioFocus.contains(radioIndicator.center()) ||
+        !radioButton.accepts(radioIndicator.center())) {
+        fprintf(stderr, "radio indicator geometry and hit area disagree\n");
+        return 1;
+    }
+
+    TestRadioButton labeledRadio;
+    labeledRadio.setText("Scale");
+    labeledRadio.setStyle(&commonStyle);
+    TQPainter radioMeasurePainter(&labeledRadio);
+    const TQSize radioLabelSize = style.itemRect(&radioMeasurePainter, TQRect(0, 0, 1, 1),
+                                                TQStyle::ShowPrefix, false, 0,
+                                                labeledRadio.text()).size();
+    radioMeasurePainter.end();
+    const TQSize labeledRadioRecommended = labeledRadio.sizeHint();
+    const int expectedRadioLabelWidth = radioLabelSize.width() + expectedRadioWidth - 1 + expectedScaled(10, factor);
+    const int expectedRadioLabelHeight = radioLabelSize.height() + expectedScaled(4, factor) > expectedRadioHeight
+        ? radioLabelSize.height() + expectedScaled(4, factor) : expectedRadioHeight;
+    if (labeledRadioRecommended.width() != expectedRadioLabelWidth ||
+        labeledRadioRecommended.height() != expectedRadioLabelHeight) {
+        fprintf(stderr, "labeled radio sizeHint does not match scaled fixed spacing\n");
+        return 1;
+    }
+    labeledRadio.resize(labeledRadioRecommended);
+    const TQRect labeledRadioIndicator = style.subRect(TQStyle::SR_RadioButtonIndicator, &labeledRadio);
+    const TQRect radioContents = style.subRect(TQStyle::SR_RadioButtonContents, &labeledRadio);
+    const TQRect labeledRadioFocus = style.subRect(TQStyle::SR_RadioButtonFocusRect, &labeledRadio);
+    if (radioContents.left() != labeledRadioIndicator.right() + expectedScaled(6, factor) ||
+        abs(labeledRadioIndicator.center().y() - radioContents.center().y()) > 1 ||
+        !labeledRadioFocus.contains(radioContents.center()) ||
+        !labeledRadio.accepts(radioContents.center())) {
+        fprintf(stderr, "radio text spacing, focus geometry, and hit area disagree: contents=%d,%d %dx%d indicator=%d,%d %dx%d focus=%d,%d %dx%d hit=%d\n",
+                radioContents.x(), radioContents.y(), radioContents.width(), radioContents.height(),
+                labeledRadioIndicator.x(), labeledRadioIndicator.y(), labeledRadioIndicator.width(), labeledRadioIndicator.height(),
+                labeledRadioFocus.x(), labeledRadioFocus.y(), labeledRadioFocus.width(), labeledRadioFocus.height(),
+                labeledRadio.accepts(radioContents.center()));
+        return 1;
+    }
+
+    TQPixmap radioRendered(radioRecommended);
+    radioRendered.fill(background);
+    radioButton.setChecked(true);
+    TQPainter radioPainter(&radioRendered);
+    radioButton.paintButton(&radioPainter);
+    radioPainter.end();
+    const TQImage radioImage = radioRendered.convertToImage();
+    bool radioInkInsideIndicator = false;
+    for (int y = 0; y < radioRendered.height(); ++y) {
+        for (int x = 0; x < radioRendered.width(); ++x) {
+            if (radioImage.pixel(x, y) == background.rgb())
+                continue;
+            if (!radioIndicator.contains(x, y)) {
+                fprintf(stderr, "radio drawing escaped its indicator geometry\n");
+                return 1;
+            }
+            radioInkInsideIndicator = true;
+        }
+    }
+    if (!radioInkInsideIndicator) {
+        fprintf(stderr, "radio indicator was not drawn\n");
+        return 1;
+    }
+
+    printf("TQCommonStyle checkbox/radio passed at %.0f%%: checkbox=%dx%d radio=%dx%d\n",
            factor * 100.0, indicator.width(), indicator.height(),
-           recommended.width(), recommended.height());
+           radioIndicator.width(), radioIndicator.height());
     return 0;
 }
