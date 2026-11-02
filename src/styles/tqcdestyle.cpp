@@ -39,6 +39,7 @@
 **********************************************************************/
 
 #include "tqcdestyle.h"
+#include "../kernel/tquiscale_p.h"
 
 #if !defined(TQT_NO_STYLE_CDE) || defined(QT_PLUGIN)
 
@@ -163,18 +164,18 @@ void TQCDEStyle::drawPrimitive( PrimitiveElement pe,
 	if ( !( flags & Style_Off ) ) {
 	    TQPointArray a( 7 * 2 );
 	    int i, xx, yy;
-	    xx = r.x() + 3;
-	    yy = r.y() + 5;
+	    xx = r.x() + TQUiScale::scale(3);
+	    yy = r.y() + TQUiScale::scale(5);
 	    for ( i = 0; i < 3; i++ ) {
 		a.setPoint( 2 * i,   xx, yy );
-		a.setPoint( 2 * i + 1, xx, yy + 2 );
-		xx++; yy++;
+		a.setPoint( 2 * i + 1, xx, yy + TQUiScale::scale(2) );
+		xx += TQUiScale::scale(1); yy += TQUiScale::scale(1);
 	    }
-	    yy -= 2;
+	    yy -= TQUiScale::scale(2);
 	    for ( i = 3; i < 7; i++ ) {
 		a.setPoint( 2 * i, xx, yy );
-		a.setPoint( 2 * i + 1, xx, yy + 2 );
-		xx++; yy--;
+		a.setPoint( 2 * i + 1, xx, yy + TQUiScale::scale(2) );
+		xx += TQUiScale::scale(1); yy -= TQUiScale::scale(1);
 	    }
 	    if ( flags & Style_NoChange )
 		p->setPen( cg.dark() );
@@ -199,14 +200,17 @@ void TQCDEStyle::drawPrimitive( PrimitiveElement pe,
 	    bool on = flags & Style_On;
 	    p->eraseRect( r );
 	    TQPointArray a( TQCOORDARRLEN(pts1), pts1 );
+	    TQUiScale::scalePoints(a);
 	    a.translate( r.x(), r.y() );
 	    p->setPen( ( down || on ) ? cg.dark() : cg.light() );
 	    p->drawPolyline( a );
 	    a.setPoints( TQCOORDARRLEN(pts4), pts4 );
+	    TQUiScale::scalePoints(a);
 	    a.translate( r.x(), r.y() );
 	    p->setPen( ( down || on ) ? cg.light() : cg.dark() );
 	    p->drawPolyline( a );
 	    a.setPoints( TQCOORDARRLEN(pts5), pts5 );
+	    TQUiScale::scalePoints(a);
 	    a.translate( r.x(), r.y() );
 	    TQColor fillColor = on ? cg.dark() : cg.background();
 	    p->setPen( fillColor );

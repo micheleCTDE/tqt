@@ -39,6 +39,7 @@
 **********************************************************************/
 
 #include "tqmotifstyle.h"
+#include "../kernel/tquiscale_p.h"
 
 #if !defined(TQT_NO_STYLE_MOTIF) || defined(QT_PLUGIN)
 
@@ -256,7 +257,9 @@ void TQMotifStyle::drawPrimitive( PrimitiveElement pe,
     case PE_ButtonTool:
     case PE_HeaderSection:
 	qDrawShadePanel( p, r, cg, bool(flags & (Style_Down | Style_On )),
-			 pixelMetric(PM_DefaultFrameWidth, ceData, elementFlags),
+			 (ceData.widgetObjectTypes.contains("TQPushButton") && pe != PE_HeaderSection)
+			     ? TQUiScale::scale(pixelMetric(PM_DefaultFrameWidth, ceData, elementFlags))
+			     : pixelMetric(PM_DefaultFrameWidth, ceData, elementFlags),
 			 &cg.brush(TQColorGroup::Button) );
 	break;
 
@@ -268,12 +271,15 @@ void TQMotifStyle::drawPrimitive( PrimitiveElement pe,
 	TQBrush fill = showUp || flags & Style_NoChange ? cg.brush( TQColorGroup::Button ) : cg.brush(TQColorGroup::Mid );
 	if ( flags & Style_NoChange ) {
 	    qDrawPlainRect( p, r, cg.text(),
-			    1, &fill );
+			    ceData.widgetObjectTypes.contains("TQCheckBox")
+				? TQUiScale::scale(1) : 1, &fill );
 	    p->drawLine( r.x() + r.width() - 1, r.y(),
 			 r.x(), r.y() + r.height() - 1);
 	} else
-	    qDrawShadePanel( p, r, cg, !showUp,
-			     pixelMetric(PM_DefaultFrameWidth, ceData, elementFlags), &fill );
+		qDrawShadePanel( p, r, cg, !showUp,
+			     (ceData.widgetObjectTypes.contains("TQCheckBox"))
+				 ? TQUiScale::scale(pixelMetric(PM_DefaultFrameWidth, ceData, elementFlags))
+				 : pixelMetric(PM_DefaultFrameWidth, ceData, elementFlags), &fill );
 #endif
 	break;
     }
@@ -867,7 +873,8 @@ void TQMotifStyle::drawControl( ControlElement element,
  		    x2 -= 2;
  		    y2 -= 2;
  		} else {
- 		    qDrawShadePanel( p, r, newCg, true );
+		    qDrawShadePanel( p, r, newCg, true,
+				     TQUiScale::scale(pixelMetric(PM_DefaultFrameWidth, ceData, elementFlags, widget)) );
  		}
  	    }
  	    if ( !( elementFlags & CEF_IsFlat ) || ( elementFlags & CEF_IsOn ) || ( elementFlags & CEF_IsDown ) ) {
@@ -1574,7 +1581,7 @@ int TQMotifStyle::pixelMetric( PixelMetric metric, const TQStyleControlElementDa
 
     case PM_ExclusiveIndicatorWidth:
     case PM_ExclusiveIndicatorHeight:
-	ret = 13;
+	ret = TQUiScale::scale(13);
 	break;
 
     case PM_MenuIndicatorFrameHBorder:
@@ -1780,8 +1787,8 @@ TQSize TQMotifStyle::sizeFromContents( ContentsType contents,
 #ifndef TQT_NO_PUSHBUTTON
 	    sz = TQCommonStyle::sizeFromContents(contents, ceData, elementFlags, contentsSize, opt, widget);
 	    if (((elementFlags & CEF_IsDefault) || (elementFlags & CEF_AutoDefault)) &&
-		sz.width() < 80 && ceData.fgPixmap.isNull())
-		sz.setWidth(80);
+		sz.width() < TQUiScale::scale(80) && ceData.fgPixmap.isNull())
+		sz.setWidth(TQUiScale::scale(80));
 #endif
 	    break;
 	}
@@ -1930,8 +1937,8 @@ TQRect TQMotifStyle::subRect( SubRect r, const TQStyleControlElementData &ceData
 	{
 #ifndef TQT_NO_CHECKBOX
 	    TQRect ir = subRect(SR_CheckBoxIndicator, ceData, elementFlags, widget);
-	    rect.setRect(ir.right() + 10, wrect.y(),
-			 wrect.width() - ir.width() - 10, wrect.height());
+	    rect.setRect(ir.right() + TQUiScale::scale(10), wrect.y(),
+			 wrect.width() - ir.width() - TQUiScale::scale(10), wrect.height());
 #endif
 	    break;
 	}
@@ -1939,8 +1946,8 @@ TQRect TQMotifStyle::subRect( SubRect r, const TQStyleControlElementData &ceData
     case SR_RadioButtonContents:
 	{
 	    TQRect ir = subRect(SR_RadioButtonIndicator, ceData, elementFlags, widget);
-	    rect.setRect(ir.right() + 10, wrect.y(),
-			 wrect.width() - ir.width() - 10, wrect.height());
+	    rect.setRect(ir.right() + TQUiScale::scale(10), wrect.y(),
+			 wrect.width() - ir.width() - TQUiScale::scale(10), wrect.height());
 	    break;
 	}
 

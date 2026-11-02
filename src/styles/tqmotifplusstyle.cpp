@@ -39,6 +39,7 @@
 **********************************************************************/
 
 #include "tqmotifplusstyle.h"
+#include "../kernel/tquiscale_p.h"
 
 #if !defined(TQT_NO_STYLE_MOTIFPLUS) || defined(QT_PLUGIN)
 
@@ -76,12 +77,12 @@ struct TQMotifPlusStylePrivate
 
 static TQMotifPlusStylePrivate * singleton = nullptr;
 
-
 static void drawMotifPlusShade(TQPainter *p,
 			       const TQRect &r,
 			       const TQColorGroup &g,
 			       bool sunken, bool mouseover,
-			       const TQBrush *fill = nullptr)
+			       const TQBrush *fill = nullptr,
+			       bool scaleFixedElements = false)
 {
     TQPen oldpen = p->pen();
     TQPointArray a(4);
@@ -90,6 +91,9 @@ static void drawMotifPlusShade(TQPainter *p,
     TQBrush brush =
 	mouseover ? g.brush(TQColorGroup::Midlight) : g.brush(TQColorGroup::Button);
     int x, y, w, h;
+
+    const int one = scaleFixedElements ? TQUiScale::scale(1) : 1;
+    const int two = scaleFixedElements ? TQUiScale::scale(2) : 2;
 
     r.rect(&x, &y, &w, &h);
 
@@ -101,30 +105,30 @@ static void drawMotifPlusShade(TQPainter *p,
     p->drawLineSegments(a);
 
     if (sunken) p->setPen(TQt::black); else p->setPen(button);
-    a.setPoint(0, x + 1, y + h - 2);
-    a.setPoint(1, x + 1, y + 1);
-    a.setPoint(2, x + 1, y + 1);
-    a.setPoint(3, x + w - 2, y + 1);
+    a.setPoint(0, x + one, y + h - two);
+    a.setPoint(1, x + one, y + one);
+    a.setPoint(2, x + one, y + one);
+    a.setPoint(3, x + w - two, y + one);
     p->drawLineSegments(a);
 
     if (sunken) p->setPen(button); else p->setPen(g.dark());
-    a.setPoint(0, x + 2, y + h - 2);
-    a.setPoint(1, x + w - 2, y + h - 2);
-    a.setPoint(2, x + w - 2, y + h - 2);
-    a.setPoint(3, x + w - 2, y + 2);
+    a.setPoint(0, x + two, y + h - two);
+    a.setPoint(1, x + w - two, y + h - two);
+    a.setPoint(2, x + w - two, y + h - two);
+    a.setPoint(3, x + w - two, y + two);
     p->drawLineSegments(a);
 
     if (sunken) p->setPen(g.light()); else p->setPen(TQt::black);
-    a.setPoint(0, x + 1, y + h - 1);
+    a.setPoint(0, x + one, y + h - 1);
     a.setPoint(1, x + w - 1, y + h - 1);
     a.setPoint(2, x + w - 1, y + h - 1);
     a.setPoint(3, x + w - 1, y);
     p->drawLineSegments(a);
 
     if (fill)
-	p->fillRect(x + 2, y + 2, w - 4, h - 4, *fill);
+        p->fillRect(x + two, y + two, w - 2*two, h - 2*two, *fill);
     else
-	p->fillRect(x + 2, y + 2, w - 4, h - 4, brush);
+        p->fillRect(x + two, y + two, w - 2*two, h - 2*two, brush);
 
     p->setPen(oldpen);
 }
@@ -242,11 +246,11 @@ int TQMotifPlusStyle::pixelMetric(PixelMetric metric, const TQStyleControlElemen
 	break;
 
     case PM_ButtonDefaultIndicator:
-	ret = 5;
+	ret = TQUiScale::scale(5);
 	break;
 
     case PM_ButtonMargin:
-	ret = 4;
+	ret = TQUiScale::scale(4);
 	break;
 
     case PM_SliderThickness:
@@ -255,12 +259,12 @@ int TQMotifPlusStyle::pixelMetric(PixelMetric metric, const TQStyleControlElemen
 
     case PM_IndicatorWidth:
     case PM_IndicatorHeight:
-	ret = 10;
+	ret = TQUiScale::scale(10);
 	break;
 
     case PM_ExclusiveIndicatorWidth:
     case PM_ExclusiveIndicatorHeight:
-	ret = 11;
+	ret = TQUiScale::scale(11);
 	break;
 
     case PM_MenuIndicatorFrameHBorder:
@@ -300,7 +304,8 @@ void TQMotifPlusStyle::drawPrimitive( PrimitiveElement pe,
     case PE_ButtonTool:
 	if (flags & (Style_Down | Style_On | Style_Raised | Style_Sunken))
 	    drawMotifPlusShade( p, r, cg, bool(flags & (Style_Down | Style_On)),
-				bool(flags & Style_MouseOver));
+				bool(flags & Style_MouseOver), nullptr,
+				pe == PE_ButtonCommand && ceData.widgetObjectTypes.contains("TQPushButton"));
 	else if (flags & Style_MouseOver)
 	    p->fillRect(r, cg.brush(TQColorGroup::Midlight));
 	else
@@ -338,11 +343,11 @@ void TQMotifPlusStyle::drawPrimitive( PrimitiveElement pe,
 		fill = cg.brush(TQColorGroup::Button);
 
 	    if (flags & Style_NoChange) {
-		qDrawPlainRect(p, r, cg.text(), 1, &fill);
+		qDrawPlainRect(p, r, cg.text(), TQUiScale::scale(1), &fill);
 		p->drawLine(r.topRight(), r.bottomLeft());
 	    } else
 		drawMotifPlusShade(p, r, cg, (flags & Style_On),
-				   (flags & Style_MouseOver), &fill);
+				   (flags & Style_MouseOver), &fill, true);
 	    break;
 	}
 
@@ -364,73 +369,73 @@ void TQMotifPlusStyle::drawPrimitive( PrimitiveElement pe,
 	    if (flags & Style_On) {
 		thick.setPoint(0, x, y + (h / 2));
 		thick.setPoint(1, x + (w / 2), y);
-		thick.setPoint(2, x + 1, y + (h / 2));
-		thick.setPoint(3, x + (w / 2), y + 1);
+		thick.setPoint(2, x + TQUiScale::scale(1), y + (h / 2));
+		thick.setPoint(3, x + (w / 2), y + TQUiScale::scale(1));
 		thick.setPoint(4, x + (w / 2), y);
-		thick.setPoint(5, x + w - 1, y + (h / 2));
-		thick.setPoint(6, x + (w / 2), y + 1);
-		thick.setPoint(7, x + w - 2, y + (h / 2));
+		thick.setPoint(5, x + w - TQUiScale::scale(1), y + (h / 2));
+		thick.setPoint(6, x + (w / 2), y + TQUiScale::scale(1));
+		thick.setPoint(7, x + w - TQUiScale::scale(2), y + (h / 2));
 		p->setPen(cg.dark());
 		p->drawLineSegments(thick);
 
-		thick.setPoint(0, x + 1, y + (h / 2) + 1);
-		thick.setPoint(1, x + (w / 2), y + h - 1);
-		thick.setPoint(2, x + 2, y + (h / 2) + 1);
-		thick.setPoint(3, x + (w / 2), y + h - 2);
-		thick.setPoint(4, x + (w / 2), y + h - 1);
-		thick.setPoint(5, x + w - 2, y + (h / 2) + 1);
-		thick.setPoint(6, x + (w / 2), y + h - 2);
-		thick.setPoint(7, x + w - 3, y + (h / 2) + 1);
+		thick.setPoint(0, x + TQUiScale::scale(1), y + (h / 2) + TQUiScale::scale(1));
+		thick.setPoint(1, x + (w / 2), y + h - TQUiScale::scale(1));
+		thick.setPoint(2, x + TQUiScale::scale(2), y + (h / 2) + TQUiScale::scale(1));
+		thick.setPoint(3, x + (w / 2), y + h - TQUiScale::scale(2));
+		thick.setPoint(4, x + (w / 2), y + h - TQUiScale::scale(1));
+		thick.setPoint(5, x + w - TQUiScale::scale(2), y + (h / 2) + TQUiScale::scale(1));
+		thick.setPoint(6, x + (w / 2), y + h - TQUiScale::scale(2));
+		thick.setPoint(7, x + w - TQUiScale::scale(3), y + (h / 2) + TQUiScale::scale(1));
 		p->setPen(cg.light());
 		p->drawLineSegments(thick);
 
-		thin.setPoint(0, x + 2, y + (h / 2));
-		thin.setPoint(1, x + (w / 2), y + 2);
-		thin.setPoint(2, x + (w / 2), y + 2);
-		thin.setPoint(3, x + w - 3, y + (h / 2));
+		thin.setPoint(0, x + TQUiScale::scale(2), y + (h / 2));
+		thin.setPoint(1, x + (w / 2), y + TQUiScale::scale(2));
+		thin.setPoint(2, x + (w / 2), y + TQUiScale::scale(2));
+		thin.setPoint(3, x + w - TQUiScale::scale(3), y + (h / 2));
 		p->setPen(TQt::black);
 		p->drawLineSegments(thin);
 
-		thin.setPoint(0, x + 3, y + (h / 2) + 1);
-		thin.setPoint(1, x + (w / 2), y + h - 3);
-		thin.setPoint(2, x + (w / 2), y + h - 3);
-		thin.setPoint(3, x + w - 4, y + (h / 2) + 1);
+		thin.setPoint(0, x + TQUiScale::scale(3), y + (h / 2) + TQUiScale::scale(1));
+		thin.setPoint(1, x + (w / 2), y + h - TQUiScale::scale(3));
+		thin.setPoint(2, x + (w / 2), y + h - TQUiScale::scale(3));
+		thin.setPoint(3, x + w - TQUiScale::scale(4), y + (h / 2) + TQUiScale::scale(1));
 		p->setPen(cg.mid());
 		p->drawLineSegments(thin);
 	    } else {
 		thick.setPoint(0, x, y + (h / 2));
 		thick.setPoint(1, x + (w / 2), y);
-		thick.setPoint(2, x + 1, y + (h / 2));
-		thick.setPoint(3, x + (w / 2), y + 1);
+		thick.setPoint(2, x + TQUiScale::scale(1), y + (h / 2));
+		thick.setPoint(3, x + (w / 2), y + TQUiScale::scale(1));
 		thick.setPoint(4, x + (w / 2), y);
-		thick.setPoint(5, x + w - 1, y + (h / 2));
-		thick.setPoint(6, x + (w / 2), y + 1);
-		thick.setPoint(7, x + w - 2, y + (h / 2));
+		thick.setPoint(5, x + w - TQUiScale::scale(1), y + (h / 2));
+		thick.setPoint(6, x + (w / 2), y + TQUiScale::scale(1));
+		thick.setPoint(7, x + w - TQUiScale::scale(2), y + (h / 2));
 		p->setPen(cg.light());
 		p->drawLineSegments(thick);
 
-		thick.setPoint(0, x + 2, y + (h / 2) + 1);
-		thick.setPoint(1, x + (w / 2), y + h - 2);
-		thick.setPoint(2, x + 3, y + (h / 2) + 1);
-		thick.setPoint(3, x + (w / 2), y + h - 3);
-		thick.setPoint(4, x + (w / 2), y + h - 2);
-		thick.setPoint(5, x + w - 3, y + (h / 2) + 1);
-		thick.setPoint(6, x + (w / 2), y + h - 3);
-		thick.setPoint(7, x + w - 4, y + (h / 2) + 1);
+		thick.setPoint(0, x + TQUiScale::scale(2), y + (h / 2) + TQUiScale::scale(1));
+		thick.setPoint(1, x + (w / 2), y + h - TQUiScale::scale(2));
+		thick.setPoint(2, x + TQUiScale::scale(3), y + (h / 2) + TQUiScale::scale(1));
+		thick.setPoint(3, x + (w / 2), y + h - TQUiScale::scale(3));
+		thick.setPoint(4, x + (w / 2), y + h - TQUiScale::scale(2));
+		thick.setPoint(5, x + w - TQUiScale::scale(3), y + (h / 2) + TQUiScale::scale(1));
+		thick.setPoint(6, x + (w / 2), y + h - TQUiScale::scale(3));
+		thick.setPoint(7, x + w - TQUiScale::scale(4), y + (h / 2) + TQUiScale::scale(1));
 		p->setPen(cg.dark());
 		p->drawLineSegments(thick);
 
-		thin.setPoint(0, x + 2, y + (h / 2));
-		thin.setPoint(1, x + (w / 2), y + 2);
-		thin.setPoint(2, x + (w / 2), y + 2);
-		thin.setPoint(3, x + w - 3, y + (h / 2));
+		thin.setPoint(0, x + TQUiScale::scale(2), y + (h / 2));
+		thin.setPoint(1, x + (w / 2), y + TQUiScale::scale(2));
+		thin.setPoint(2, x + (w / 2), y + TQUiScale::scale(2));
+		thin.setPoint(3, x + w - TQUiScale::scale(3), y + (h / 2));
 		p->setPen(button);
 		p->drawLineSegments(thin);
 
-		thin.setPoint(0, x + 1, y + (h / 2) + 1);
-		thin.setPoint(1, x + (w / 2), y + h - 1);
-		thin.setPoint(2, x + (w / 2), y + h - 1);
-		thin.setPoint(3, x + w - 2, y + (h / 2) + 1);
+		thin.setPoint(0, x + TQUiScale::scale(1), y + (h / 2) + TQUiScale::scale(1));
+		thin.setPoint(1, x + (w / 2), y + h - TQUiScale::scale(1));
+		thin.setPoint(2, x + (w / 2), y + h - TQUiScale::scale(1));
+		thin.setPoint(3, x + w - TQUiScale::scale(2), y + (h / 2) + TQUiScale::scale(1));
 		p->setPen(TQt::black);
 		p->drawLineSegments(thin);
 	    }
@@ -718,7 +723,7 @@ void TQMotifPlusStyle::drawControl( ControlElement element,
 	    if ((elementFlags & CEF_IsDefault) || (elementFlags & CEF_AutoDefault)) {
 		if (elementFlags & CEF_IsDefault)
 		    drawMotifPlusShade(p, br, cg, true, false,
-				       &cg.brush(TQColorGroup::Background));
+				       &cg.brush(TQColorGroup::Background), true);
 
 		br.setCoords(br.left()   + dbi,
 			     br.top()    + dbi,
@@ -727,11 +732,18 @@ void TQMotifPlusStyle::drawControl( ControlElement element,
 	    }
 
 	    if (flags & Style_HasFocus)
-		br.addCoords(1, 1, -1, -1);
+		br.addCoords(TQUiScale::scale(1), TQUiScale::scale(1),
+			     -TQUiScale::scale(1), -TQUiScale::scale(1));
 	    p->save();
 	    p->setBrushOrigin( -ceData.bgOffset.x(),
 			       -ceData.bgOffset.y() );
-	    drawPrimitive(PE_ButtonCommand, p, ceData, elementFlags, br, cg, flags);
+	    if (flags & (Style_Down | Style_On | Style_Raised | Style_Sunken))
+		drawMotifPlusShade(p, br, cg, bool(flags & (Style_Down | Style_On)),
+				   bool(flags & Style_MouseOver), nullptr, true);
+	    else if (flags & Style_MouseOver)
+		p->fillRect(br, cg.brush(TQColorGroup::Midlight));
+	    else
+		p->fillRect(br, cg.brush(TQColorGroup::Button));
 	    p->restore();
 #endif
 	    break;
