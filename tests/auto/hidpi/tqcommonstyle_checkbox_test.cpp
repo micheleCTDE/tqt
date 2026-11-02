@@ -12,8 +12,12 @@
 #include <tqimage.h>
 #include <tqpainter.h>
 #include <tqpixmap.h>
+#include <tqpopupmenu.h>
 #include <tqpushbutton.h>
 #include <tqradiobutton.h>
+#include <tqtoolbutton.h>
+#include <tqevent.h>
+#include <tqtimer.h>
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -41,6 +45,32 @@ public:
     TestPushButton() : TQPushButton((TQWidget *)0) {}
     bool accepts(const TQPoint &point) const { return hitButton(point); }
     void paintButton(TQPainter *painter) { drawButton(painter); }
+};
+
+class TestToolButton : public TQToolButton
+{
+public:
+    TestToolButton() : TQToolButton((TQWidget *)0) {}
+    void paintButton(TQPainter *painter) { drawButton(painter); }
+    void pressAt(const TQPoint &point)
+    {
+        TQMouseEvent event(TQEvent::MouseButtonPress, point,
+                           TQt::LeftButton, TQt::LeftButton);
+        mousePressEvent(&event);
+    }
+};
+
+class PopupShowProbe : public TQObject
+{
+public:
+    PopupShowProbe() : shown(false) {}
+    bool eventFilter(TQObject *, TQEvent *event)
+    {
+        if (event->type() == TQEvent::Show)
+            shown = true;
+        return false;
+    }
+    bool shown;
 };
 
 class TestCommonStyle : public TQCommonStyle
@@ -307,9 +337,115 @@ int main(int argc, char **argv)
         return 1;
     }
 
-    printf("TQCommonStyle checkbox/radio/push passed at %.0f%%: checkbox=%dx%d radio=%dx%d push=%dx%d\n",
+    TestToolButton toolButton;
+    toolButton.setStyle(&commonStyle);
+    toolButton.setText("Tools");
+    toolButton.setAutoRaise(false);
+    const TQSize toolContents(32, 24);
+    const TQSize toolRecommended = style.sizeFromContents(TQStyle::CT_ToolButton,
+                                                          &toolButton, toolContents);
+    const TQSize expectedToolRecommended(toolContents.width() + expectedScaled(6, factor),
+                                         toolContents.height() + expectedScaled(5, factor));
+    if (toolRecommended != expectedToolRecommended) {
+        fprintf(stderr, "tool button contents size is %dx%d, expected %dx%d\n",
+                toolRecommended.width(), toolRecommended.height(),
+                expectedToolRecommended.width(), expectedToolRecommended.height());
+        return 1;
+    }
+
+    TQPopupMenu toolPopup;
+    PopupShowProbe popupProbe;
+    toolPopup.installEventFilter(&popupProbe);
+    toolButton.setPopup(&toolPopup);
+    toolButton.setPopupDelay(0);
+    toolButton.resize(64, 32);
+    const TQRect toolMain = style.querySubControlMetrics(TQStyle::CC_ToolButton,
+                                                         &toolButton, TQStyle::SC_ToolButton);
+    const TQRect toolMenu = style.querySubControlMetrics(TQStyle::CC_ToolButton,
+                                                         &toolButton, TQStyle::SC_ToolButtonMenu);
+    const int expectedMenuWidth = style.pixelMetric(TQStyle::PM_MenuButtonIndicator,
+                                                     &toolButton);
+    if (!toolMain.isValid() || !toolMenu.isValid() || toolMenu.width() != expectedMenuWidth ||
+        toolMain.left() != 0 || toolMenu.right() != toolButton.width() - 1 ||
+        toolMain.right() + 1 != toolMenu.left() ||
+        !toolMenu.contains(TQPoint(toolMenu.center()))) {
+        fprintf(stderr, "tool button main/menu geometry is inconsistent at %.0f%%\n", factor * 100.0);
+        return 1;
+    }
+
+    // TQToolButton::mousePressEvent uses the style's menu subcontrol rectangle
+    // to decide which region opens its popup. Exercise that same live path.
+    TQTimer::singleShot(100, &toolPopup, TQ_SLOT(hide()));
+    toolButton.pressAt(toolMenu.center());
+    if (!popupProbe.shown) {
+        fprintf(stderr, "tool button popup subcontrol did not activate\n");
+        return 1;
+    }
+
+    TQPixmap toolRendered(toolButton.size());
+    toolRendered.fill(background);
+    TQPainter toolPainter(&toolRendered);
+    toolButton.paintButton(&toolPainter);
+    toolPainter.end();
+    const TQImage toolImage = toolRendered.convertToImage();
+    const int expectedToolBorder = expectedScaled(1, factor);
+    const int expectedFocusInset = expectedScaled(3, factor);
+    const TQColorGroup toolColors = toolButton.colorGroup();
+    if (toolImage.pixel(0, toolButton.height() / 2) != toolColors.light().rgb() ||
+        (expectedToolBorder > 1 &&
+         toolImage.pixel(expectedToolBorder - 1, toolButton.height() / 2) != toolColors.light().rgb()) ||
+        toolImage.pixel(expectedToolBorder, toolButton.height() / 2) != toolColors.button().rgb()) {
+        fprintf(stderr, "tool button bevel pixels do not match scaled width %d\n", expectedToolBorder);
+        return 1;
+    }
+    // Supply the focus control flag directly to the style dispatch so this
+    // geometry can be tested without depending on a window manager to assign
+    // X focus. The widget identity and dimensions remain those of a real button.
+    TQStyleControlElementData focusedToolData;
+    focusedToolData.widgetObjectTypes.append("TQToolButton");
+    focusedToolData.rect = TQRect(0, 0, toolButton.width(), toolButton.height());
+    TQPixmap focusedToolRendered(toolButton.size());
+    focusedToolRendered.fill(background);
+    TQPainter focusedToolPainter(&focusedToolRendered);
+    style.drawComplexControl(TQStyle::CC_ToolButton, &focusedToolPainter,
+                             focusedToolData, TQStyle::CEF_HasFocus,
+                             focusedToolData.rect, toolColors,
+                             TQStyle::Style_Enabled | TQStyle::Style_Raised,
+                             TQStyle::SC_ToolButton, TQStyle::SC_None,
+                             TQStyleOption::Default, &toolButton);
+    focusedToolPainter.end();
+    const TQImage focusedToolImage = focusedToolRendered.convertToImage();
+    if (focusedToolImage.pixel(expectedFocusInset, expectedFocusInset) != toolColors.foreground().rgb()) {
+        fprintf(stderr, "tool button focus frame does not use scaled inset %d\n", expectedFocusInset);
+        return 1;
+    }
+    bool toolInkInside = false;
+    for (int y = 0; y < toolRendered.height(); ++y) {
+        for (int x = 0; x < toolRendered.width(); ++x) {
+            if (toolImage.pixel(x, y) != background.rgb()) {
+                toolInkInside = true;
+                break;
+            }
+        }
+        if (toolInkInside)
+            break;
+    }
+    if (!toolInkInside) {
+        fprintf(stderr, "tool button produced no visible drawing\n");
+        return 1;
+    }
+    unsigned long toolImageHash = 1469598103934665603UL;
+    for (int y = 0; y < toolImage.height(); ++y) {
+        for (int x = 0; x < toolImage.width(); ++x) {
+            toolImageHash ^= toolImage.pixel(x, y);
+            toolImageHash *= 1099511628211UL;
+        }
+    }
+
+    printf("TQCommonStyle checkbox/radio/push/toolbutton passed at %.0f%%: checkbox=%dx%d radio=%dx%d push=%dx%d toolbutton=%dx%d pixels=%016lx\n",
            factor * 100.0, indicator.width(), indicator.height(),
            radioIndicator.width(), radioIndicator.height(),
-           pushRecommended.width(), pushRecommended.height());
+           pushRecommended.width(), pushRecommended.height(),
+           toolRecommended.width(), toolRecommended.height(), toolImageHash);
     return 0;
 }

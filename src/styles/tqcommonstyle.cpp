@@ -199,6 +199,21 @@ static bool tqtUiScaleScrollBarContext(const TQStyle *style,
 	       ceData.widgetObjectTypes.containsYesNo(TQScrollBar_static_string) &&
 	       tqtUiScaleBasicScrollBarStyle(style, ceData, elementFlags, widget);
 }
+
+static bool tqtUiScaleToolButtonContext(const TQStyleControlElementData &ceData,
+						TQStyle::ControlElementFlags elementFlags)
+{
+	return TQUiScale::factor() != 1.0 &&
+		!(elementFlags & TQStyle::CEF_UseGenericParameters) &&
+		ceData.widgetObjectTypes.containsYesNo(TQToolButton_static_string);
+}
+
+static bool tqtUiScaleToolButtonContext(const TQStyleControlElementData &ceData,
+						TQStyle::ControlElementFlags elementFlags,
+						const TQWidget *widget)
+{
+	return widget && tqtUiScaleToolButtonContext(ceData, elementFlags);
+}
 static TQString TQWidget_static_string("TQWidget");
 
 static TQStyleControlElementData* TQStyleControlElementData_null = nullptr;
@@ -1011,7 +1026,10 @@ void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
     case PE_HeaderSectionMenu:
 	{
 	    const int borderWidth = (pe == PE_ButtonCommand || pe == PE_ButtonBevel ||
-				     pe == PE_ButtonDropDown) ? TQUiScale::scale(1) : 1;
+				     pe == PE_ButtonDropDown) ? TQUiScale::scale(1) :
+				    (pe == PE_ButtonTool &&
+				     tqtUiScaleToolButtonContext(ceData, elementFlags))
+				    ? TQUiScale::scale(1) : 1;
 	    qDrawShadePanel(p, r, cg, flags & (Style_Sunken | Style_Down | Style_On), borderWidth,
 			&cg.brush(TQColorGroup::Button));
 	}
@@ -2348,7 +2366,9 @@ void TQCommonStyle::drawComplexControl( ComplexControl control,
 
 	    if ((elementFlags & CEF_HasFocus) && !(elementFlags & CEF_HasFocusProxy)) {
 		TQRect fr = ceData.rect;
-		fr.addCoords(3, 3, -3, -3);
+		const int focusMargin = tqtUiScaleToolButtonContext(ceData, elementFlags, widget)
+		    ? TQUiScale::scale(3) : 3;
+		fr.addCoords(focusMargin, focusMargin, -focusMargin, -focusMargin);
 		drawPrimitive(PE_FocusRect, p, ceData, elementFlags, fr, c);
 	    }
 
@@ -3343,7 +3363,10 @@ TQSize TQCommonStyle::sizeFromContents(ContentsType contents,
 
     case CT_ToolButton:
 	{
-	    sz = TQSize(sz.width() + 6, sz.height() + 5);
+	    const bool scaleToolButton = tqtUiScaleToolButtonContext(ceData, elementFlags, widget);
+	    const int horizontalPadding = scaleToolButton ? TQUiScale::scale(6) : 6;
+	    const int verticalPadding = scaleToolButton ? TQUiScale::scale(5) : 5;
+	    sz = TQSize(sz.width() + horizontalPadding, sz.height() + verticalPadding);
 	    break;
 	}
 
