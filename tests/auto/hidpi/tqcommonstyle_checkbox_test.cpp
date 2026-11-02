@@ -18,6 +18,7 @@
 #include <tqtoolbutton.h>
 #include <tqevent.h>
 #include <tqtimer.h>
+#include <tqwindowsstyle.h>
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -442,10 +443,80 @@ int main(int argc, char **argv)
         }
     }
 
-    printf("TQCommonStyle checkbox/radio/push/toolbutton passed at %.0f%%: checkbox=%dx%d radio=%dx%d push=%dx%d toolbutton=%dx%d pixels=%016lx\n",
+    TQWindowsStyle windowsStyle;
+    TQStyle &windowsTqtStyle = windowsStyle;
+    TestToolButton windowsToolButton;
+    windowsToolButton.setStyle(&windowsStyle);
+    windowsToolButton.setText("Tools");
+    windowsToolButton.setAutoRaise(false);
+    const TQSize windowsToolRecommended = windowsTqtStyle.sizeFromContents(
+        TQStyle::CT_ToolButton, &windowsToolButton, toolContents);
+    if (windowsToolRecommended != expectedToolRecommended) {
+        fprintf(stderr, "Windows tool button size does not match the common geometry\n");
+        return 1;
+    }
+    TQPopupMenu windowsToolPopup;
+    PopupShowProbe windowsPopupProbe;
+    windowsToolPopup.installEventFilter(&windowsPopupProbe);
+    windowsToolButton.setPopup(&windowsToolPopup);
+    windowsToolButton.setPopupDelay(0);
+    windowsToolButton.resize(64, 32);
+    const TQRect windowsToolMain = windowsTqtStyle.querySubControlMetrics(
+        TQStyle::CC_ToolButton, &windowsToolButton, TQStyle::SC_ToolButton);
+    const TQRect windowsToolMenu = windowsTqtStyle.querySubControlMetrics(
+        TQStyle::CC_ToolButton, &windowsToolButton, TQStyle::SC_ToolButtonMenu);
+    if (!windowsToolMain.isValid() || !windowsToolMenu.isValid() ||
+        windowsToolMain.right() + 1 != windowsToolMenu.left() ||
+        windowsToolMenu.right() != windowsToolButton.width() - 1) {
+        fprintf(stderr, "Windows tool button popup geometry is inconsistent\n");
+        return 1;
+    }
+    TQTimer::singleShot(100, &windowsToolPopup, TQ_SLOT(hide()));
+    windowsToolButton.pressAt(windowsToolMenu.center());
+    if (!windowsPopupProbe.shown) {
+        fprintf(stderr, "Windows tool button popup area did not activate\n");
+        return 1;
+    }
+    TQPixmap windowsToolRendered(windowsToolButton.size());
+    windowsToolRendered.fill(background);
+    TQPainter windowsToolPainter(&windowsToolRendered);
+    windowsToolButton.paintButton(&windowsToolPainter);
+    windowsToolPainter.end();
+    const TQImage windowsToolImage = windowsToolRendered.convertToImage();
+    const int expectedWindowsToolBorder = expectedScaled(2, factor);
+    const TQColorGroup windowsToolColors = windowsToolButton.colorGroup();
+    const int windowsToolSampleX = 20;
+    if (windowsToolImage.pixel(windowsToolSampleX, windowsToolButton.height() - 1) !=
+            windowsToolColors.shadow().rgb() ||
+        windowsToolImage.pixel(windowsToolSampleX, windowsToolButton.height() - expectedWindowsToolBorder) !=
+            windowsToolColors.dark().rgb() ||
+        windowsToolImage.pixel(windowsToolSampleX, windowsToolButton.height() - expectedWindowsToolBorder - 1) !=
+            windowsToolColors.button().rgb()) {
+        fprintf(stderr, "Windows tool button bevel does not match scaled width %d\n",
+                expectedWindowsToolBorder);
+        return 1;
+    }
+    unsigned long windowsToolImageHash = 1469598103934665603UL;
+    bool windowsToolInk = false;
+    for (int y = 0; y < windowsToolImage.height(); ++y) {
+        for (int x = 0; x < windowsToolImage.width(); ++x) {
+            const TQRgb pixel = windowsToolImage.pixel(x, y);
+            if (pixel != background.rgb())
+                windowsToolInk = true;
+            windowsToolImageHash ^= pixel;
+            windowsToolImageHash *= 1099511628211UL;
+        }
+    }
+    if (!windowsToolInk) {
+        fprintf(stderr, "Windows tool button produced no visible drawing\n");
+        return 1;
+    }
+
+    printf("TQCommonStyle checkbox/radio/push/toolbutton passed at %.0f%%: checkbox=%dx%d radio=%dx%d push=%dx%d toolbutton=%dx%d pixels=%016lx; TQWindowsStyle toolbutton pixels=%016lx\n",
            factor * 100.0, indicator.width(), indicator.height(),
            radioIndicator.width(), radioIndicator.height(),
            pushRecommended.width(), pushRecommended.height(),
-           toolRecommended.width(), toolRecommended.height(), toolImageHash);
+           toolRecommended.width(), toolRecommended.height(), toolImageHash,
+           windowsToolImageHash);
     return 0;
 }

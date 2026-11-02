@@ -353,6 +353,9 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
 	{
 	    TQBrush fill;
 	    bool stippled = false;
+	    const bool scaleToolButton = TQUiScale::factor() != 1.0 &&
+		!(elementFlags & CEF_UseGenericParameters) &&
+		ceData.widgetObjectTypes.contains("TQToolButton");
 
 	    if (! (flags & (Style_Down | Style_MouseOver)) &&
 		(flags & Style_On) &&
@@ -365,15 +368,19 @@ void TQWindowsStyle::drawPrimitive( PrimitiveElement pe,
 	    if (flags & (Style_Raised | Style_Down | Style_On)) {
 		if (flags & Style_AutoRaise) {
 		    qDrawShadePanel(p, r, cg, flags & (Style_Down | Style_On),
-				    1, &fill);
+				    scaleToolButton ? TQUiScale::scale(1) : 1, &fill);
 
 		    if (stippled) {
 			p->setPen(cg.button());
-			p->drawRect(r.x() + 1, r.y() + 1, r.width() - 2, r.height() - 2);
+			const int inset = scaleToolButton ? TQUiScale::scale(1) : 1;
+			p->drawRect(r.x() + inset, r.y() + inset,
+				    r.width() - 2*inset, r.height() - 2*inset);
 		    }
-		} else
-		    qDrawWinButton(p, r, cg, flags & (Style_Down | Style_On),
-				   &fill);
+		} else if (scaleToolButton) {
+		    drawScaledWindowsPushButton(p, r, cg, flags & (Style_Down | Style_On), &fill);
+		} else {
+		    qDrawWinButton(p, r, cg, flags & (Style_Down | Style_On), &fill);
+		}
 	    } else
 		p->fillRect(r, fill);
 
