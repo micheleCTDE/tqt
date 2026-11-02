@@ -12,6 +12,7 @@
 #include <tqimage.h>
 #include <tqpainter.h>
 #include <tqpixmap.h>
+#include <tqpushbutton.h>
 #include <tqradiobutton.h>
 
 #include <stdio.h>
@@ -30,6 +31,14 @@ class TestRadioButton : public TQRadioButton
 {
 public:
     TestRadioButton() : TQRadioButton((TQWidget *)0) {}
+    bool accepts(const TQPoint &point) const { return hitButton(point); }
+    void paintButton(TQPainter *painter) { drawButton(painter); }
+};
+
+class TestPushButton : public TQPushButton
+{
+public:
+    TestPushButton() : TQPushButton((TQWidget *)0) {}
     bool accepts(const TQPoint &point) const { return hitButton(point); }
     void paintButton(TQPainter *painter) { drawButton(painter); }
 };
@@ -241,8 +250,66 @@ int main(int argc, char **argv)
         return 1;
     }
 
-    printf("TQCommonStyle checkbox/radio passed at %.0f%%: checkbox=%dx%d radio=%dx%d\n",
+    TestPushButton pushButton;
+    pushButton.setText("Scale");
+    pushButton.setStyle(&commonStyle);
+    const TQSize pushLabelSize = pushButton.fontMetrics().size(TQStyle::ShowPrefix,
+                                                              pushButton.text());
+    const int expectedPushFrame = 2;
+    const int expectedPushMargin = expectedScaled(6, factor);
+    const TQSize expectedPushSize(pushLabelSize.width() + expectedPushMargin + 2 * expectedPushFrame,
+                                  pushLabelSize.height() + expectedPushMargin + 2 * expectedPushFrame);
+    const TQSize pushRecommended = pushButton.sizeHint();
+    if (pushRecommended != expectedPushSize) {
+        fprintf(stderr, "push button sizeHint is %dx%d, expected %dx%d\n",
+                pushRecommended.width(), pushRecommended.height(),
+                expectedPushSize.width(), expectedPushSize.height());
+        return 1;
+    }
+    pushButton.resize(pushRecommended);
+    const TQRect pushContents = style.subRect(TQStyle::SR_PushButtonContents, &pushButton);
+    if (pushContents.left() != expectedPushFrame || pushContents.top() != expectedPushFrame ||
+        !pushButton.accepts(TQPoint(0, 0)) ||
+        !pushButton.accepts(TQPoint(pushRecommended.width() - 1, pushRecommended.height() - 1)) ||
+        pushButton.accepts(TQPoint(pushRecommended.width(), pushRecommended.height()))) {
+        fprintf(stderr, "push button content geometry or hit area is inconsistent\n");
+        return 1;
+    }
+
+    TQPixmap pushRendered(pushRecommended);
+    pushRendered.fill(background);
+    TQPainter pushPainter(&pushRendered);
+    pushButton.paintButton(&pushPainter);
+    pushPainter.end();
+    const TQImage pushImage = pushRendered.convertToImage();
+    const int expectedPushBorder = expectedScaled(1, factor);
+    const TQColorGroup pushColors = pushButton.colorGroup();
+    if (pushImage.pixel(5, 0) != pushColors.light().rgb() ||
+        pushImage.pixel(5, expectedPushBorder - 1) != pushColors.light().rgb() ||
+        (expectedPushBorder == 1 && pushImage.pixel(5, 1) != pushColors.button().rgb())) {
+        fprintf(stderr, "push button border drawing does not match scaled fixed line width %d\n",
+                expectedPushBorder);
+        return 1;
+    }
+    bool pushInkInside = false;
+    for (int y = 0; y < pushRendered.height(); ++y) {
+        for (int x = 0; x < pushRendered.width(); ++x) {
+            if (pushImage.pixel(x, y) != background.rgb()) {
+                pushInkInside = true;
+                break;
+            }
+        }
+        if (pushInkInside)
+            break;
+    }
+    if (!pushInkInside) {
+        fprintf(stderr, "push button produced no visible drawing\n");
+        return 1;
+    }
+
+    printf("TQCommonStyle checkbox/radio/push passed at %.0f%%: checkbox=%dx%d radio=%dx%d push=%dx%d\n",
            factor * 100.0, indicator.width(), indicator.height(),
-           radioIndicator.width(), radioIndicator.height());
+           radioIndicator.width(), radioIndicator.height(),
+           pushRecommended.width(), pushRecommended.height());
     return 0;
 }

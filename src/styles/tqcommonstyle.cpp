@@ -973,8 +973,12 @@ void TQCommonStyle::drawPrimitive( PrimitiveElement pe,
     case PE_ButtonDropDown:
     case PE_HeaderSection:
     case PE_HeaderSectionMenu:
-	qDrawShadePanel(p, r, cg, flags & (Style_Sunken | Style_Down | Style_On) , 1,
+	{
+	    const int borderWidth = (pe == PE_ButtonCommand || pe == PE_ButtonBevel ||
+				     pe == PE_ButtonDropDown) ? TQUiScale::scale(1) : 1;
+	    qDrawShadePanel(p, r, cg, flags & (Style_Sunken | Style_Down | Style_On), borderWidth,
 			&cg.brush(TQColorGroup::Button));
+	}
 	break;
 
     case PE_Separator:
@@ -1377,7 +1381,11 @@ void TQCommonStyle::drawControl( ControlElement element,
 
 	    if (elementFlags & CEF_IsMenuWidget) {
 		int mbi = pixelMetric(PM_MenuButtonIndicator, ceData, elementFlags, widget);
-		TQRect ar(ir.right() - mbi, ir.y() + 2, mbi - 4, ir.height() - 4);
+		const int arrowVerticalMargin = TQUiScale::scale(2);
+		const int arrowHorizontalMargin = TQUiScale::scale(4);
+		TQRect ar(ir.right() - mbi, ir.y() + arrowVerticalMargin,
+			  mbi - arrowHorizontalMargin,
+			  ir.height() - 2 * arrowVerticalMargin);
 		drawPrimitive(PE_ArrowDown, p, ceData, elementFlags, ar, cg, flags, opt);
 		ir.setWidth(ir.width() - mbi);
 	    }
@@ -1405,10 +1413,12 @@ void TQCommonStyle::drawControl( ControlElement element,
 		if ( ceData.text.isEmpty() && ceData.fgPixmap.isNull() )
 		    p->drawPixmap( ir.x() + ir.width() / 2 - pixw / 2, ir.y() + ir.height() / 2 - pixh / 2, pixmap );
 		else
-		    p->drawPixmap( ir.x() + 2, ir.y() + ir.height() / 2 - pixh / 2, pixmap );
+		    p->drawPixmap( ir.x() + TQUiScale::scale(2),
+				   ir.y() + ir.height() / 2 - pixh / 2, pixmap );
 
-		ir.moveBy(pixw + 4, 0);
-		ir.setWidth(ir.width() - (pixw + 4));
+		const int iconGap = TQUiScale::scale(4);
+		ir.moveBy(pixw + iconGap, 0);
+		ir.setWidth(ir.width() - (pixw + iconGap));
 		// left-align text if there is
 		if (!ceData.text.isEmpty())
 		    tf |= AlignLeft;
@@ -2941,7 +2951,7 @@ int TQCommonStyle::pixelMetric(PixelMetric m, const TQStyleControlElementData &c
 	break;
 
     case PM_ButtonMargin:
-	ret = 6;
+	ret = TQUiScale::scale(6);
 	break;
 
     case PM_ButtonDefaultIndicator:
@@ -2950,9 +2960,10 @@ int TQCommonStyle::pixelMetric(PixelMetric m, const TQStyleControlElementData &c
 
     case PM_MenuButtonIndicator:
 	if ( elementFlags & CEF_UseGenericParameters )
-	    ret = 12;
+	    ret = TQUiScale::scale(12);
 	else
-	    ret = TQMAX(12, (ceData.rect.height() - 4) / 3);
+	    ret = TQMAX(TQUiScale::scale(12),
+			(ceData.rect.height() - TQUiScale::scale(4)) / 3);
 	break;
 
     case PM_ButtonShiftHorizontal:
