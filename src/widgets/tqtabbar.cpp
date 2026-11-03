@@ -608,16 +608,16 @@ void TQTabBar::paint( TQPainter * p, TQTab * t, bool selected ) const
 	int iw = 0;
 	int ih = 0;
 	if ( t->iconset ) {
-		iw = t->iconset->pixmap( TQIconSet::Small, TQIconSet::Normal ).width() + 4;
+		iw = t->iconset->pixmap( TQIconSet::Small, TQIconSet::Normal ).width() + TQApplication::scaleUiDimension(4);
 		ih = t->iconset->pixmap( TQIconSet::Small, TQIconSet::Normal ).height();
 	}
 	TQFontMetrics fm = p->fontMetrics();
 	int fw = fm.width( t->label );
 	fw -= t->label.contains('&') * fm.width('&');
 	fw += t->label.contains("&&") * fm.width('&');
-	int w = iw + fw + 4;
-	int h = TQMAX(fm.height() + 4, ih );
-	int offset = 3;
+	int w = iw + fw + TQApplication::scaleUiDimension(4);
+	int h = TQMAX(fm.height() + TQApplication::scaleUiDimension(4), ih );
+	int offset = TQApplication::scaleUiDimension(3);
 #ifdef TQ_WS_MAC
 	if (::tqt_cast<TQMacStyle *>(&style())) {
 		offset = 0;
@@ -645,15 +645,16 @@ void TQTabBar::paintLabel( TQPainter* p, const TQRect& br,
 		TQPixmap pixmap = t->iconset->pixmap( TQIconSet::Small, mode );
 		int pixw = pixmap.width();
 		int pixh = pixmap.height();
-		r.setLeft( r.left() + pixw + 4 );
-		r.setRight( r.right() + 2 );
+		r.setLeft( r.left() + pixw + TQApplication::scaleUiDimension(4) );
+		r.setRight( r.right() + TQApplication::scaleUiDimension(2) );
 	
 		int xoff = 0, yoff = 0;
 		if(!selected) {
 			xoff = style().pixelMetric(TQStyle::PM_TabBarTabShiftHorizontal, this);
 			yoff = style().pixelMetric(TQStyle::PM_TabBarTabShiftVertical, this);
 		}
-		p->drawPixmap( br.left() + 2 + xoff, br.center().y()-pixh/2 + yoff, pixmap );
+		p->drawPixmap( br.left() + TQApplication::scaleUiDimension(2) + xoff,
+		               br.center().y()-pixh/2 + yoff, pixmap );
 	}
 
 	TQStyle::SFlags flags = TQStyle::Style_Default;
@@ -1151,7 +1152,7 @@ void TQTabBar::layoutTabs()
 	int iw = 0;
 	int ih = 0;
 	if ( t->iconset ) {
-	    iw = t->iconset->pixmap( TQIconSet::Small, TQIconSet::Normal ).width() + 4;
+	    iw = t->iconset->pixmap( TQIconSet::Small, TQIconSet::Normal ).width() + TQApplication::scaleUiDimension(4);
 	    ih = t->iconset->pixmap( TQIconSet::Small, TQIconSet::Normal ).height();
 	}
 	int h = TQMAX( fm.height(), ih );
