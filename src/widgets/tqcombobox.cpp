@@ -39,6 +39,7 @@
 **********************************************************************/
 
 #include "tqcombobox.h"
+#include "../kernel/tquiscale_p.h"
 #ifndef TQT_NO_COMBOBOX
 #include "tqpopupmenu.h"
 #include "tqlistbox.h"
@@ -367,7 +368,7 @@ public:
     TQComboBoxPopupItem(TQListBoxItem *i) : TQCustomMenuItem(), li(i), sc(0, 0) {  }
     virtual bool fullSpan() const { return true; }
     virtual void paint( TQPainter*, const TQColorGroup&, bool, bool, int, int, int, int);
-    virtual TQSize sizeHint() { if (sc.isNull()) sc = TQSize(li->width(li->listBox()), TQMAX(25, li->height(li->listBox()))); return sc; }
+    virtual TQSize sizeHint() { if (sc.isNull()) sc = TQSize(li->width(li->listBox()), TQMAX(TQUiScale::scale(25), li->height(li->listBox()))); return sc; }
 };
 void TQComboBoxPopupItem::paint( TQPainter* p, const TQColorGroup&, bool,
 				bool, int x, int y, int, int)
