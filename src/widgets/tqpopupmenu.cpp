@@ -2343,8 +2343,8 @@ void TQPopupMenu::subMenuTimer() {
         arrowHMargin = gtkArrowHMargin;
         arrowVMargin = gtkArrowVMargin;
     } else {
-        arrowHMargin = motifArrowHMargin;
-        arrowVMargin = motifArrowVMargin;
+        arrowHMargin = TQUiScale::scale(motifArrowHMargin);
+        arrowVMargin = TQUiScale::scale(motifArrowVMargin);
     }
     if( TQApplication::reverseLayout() ) {
 	p = TQPoint( r.left() + arrowHMargin - ps.width(), r.top() + arrowVMargin );
