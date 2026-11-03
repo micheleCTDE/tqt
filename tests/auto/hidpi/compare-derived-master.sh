@@ -15,8 +15,8 @@ build_test()
 	name=$1 root=$2 baseline_only=$3
 	flags=
 	if [ "$baseline_only" = yes ]; then flags=-DTQT_HIDPI_BASELINE_ONLY; fi
-	${CXX:-c++} -Wall -Wextra $flags -I"$root/include" -I"$root/src/kernel" \
-		"$test_dir/tqderivedstyle_widgets_test.cpp" \
+	env -i PATH=/usr/bin:/bin ${CXX:-c++} -Wall -Wextra $flags -I"$root/include" -I"$root/src/kernel" -I"$root/src/styles" \
+		"$test_dir/tqderivedstyle_widgets_test.cpp" "$root/src/styles/tqcompactstyle.cpp" \
 		-L"$root/lib" -Wl,-rpath,"$root/lib" -ltqt-mt \
 		-o "$output_dir/$name"
 	resolved=$(LD_LIBRARY_PATH="$root/lib" ldd "$output_dir/$name" |
@@ -33,15 +33,17 @@ build_test hidpi "$hidpi_root" no
 run_isolated()
 {
 	binary=$1 mode=$2 scenario=$3 result=$4
-	iso=$(mktemp -d "$output_dir/isolation.XXXXXX")
-	chmod 700 "$iso"
-	mkdir -m 700 "$iso/home" "$iso/runtime" "$iso/tdehome"
-	env -i PATH="$PATH" HOME="$iso/home" TMPDIR="$iso" TDEHOME="$iso/tdehome" \
-		XDG_RUNTIME_DIR="$iso/runtime" LC_NUMERIC=pt_BR.UTF-8 \
-		LD_LIBRARY_PATH="$(dirname -- "$(readlink -f -- "$binary")")" \
-		dbus-run-session -- xvfb-run -a -s '-screen 0 1024x768x24' \
-		"$binary" "$mode" "$scenario" "$result"
-	rm -rf "$iso"
+	case "$binary" in
+		"$output_dir/master") library_root=$master_root ;;
+		"$output_dir/hidpi") library_root=$hidpi_root ;;
+		*) echo "Unknown test binary: $binary" >&2; exit 1 ;;
+	esac
+	/home/sguerra/tmp/tde-hidpi-r1418/tools/run-private-desktop \
+		--run-dir "$output_dir" --screen 1024x768x24 \
+		--env LC_NUMERIC=pt_BR.UTF-8 \
+		--env "LD_LIBRARY_PATH=$library_root/lib" \
+		-- "$binary" "$mode" "$scenario" "$result"
+
 }
 
 for scenario in normal hover pressed checked disabled rtl light dark default autodefault; do

@@ -42,6 +42,7 @@ namespace TQUiScale { static inline double factor() { return 1.0; } static inlin
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include "hidpi_private_runner_guard.h"
 
 class TestCommonStyle : public TQCommonStyle
 {
@@ -309,9 +310,9 @@ static bool verifyGlobalStrut(const StyleEntry &entry)
 
 int main(int argc, char **argv)
 {
-    if (!getenv("DISPLAY") || !getenv("DBUS_SESSION_BUS_ADDRESS") || getenv("SESSION_MANAGER") ||
-        getenv("DCOPSERVER") || getenv("ICEAUTHORITY") || !getenv("TDEHOME") || !getenv("XDG_RUNTIME_DIR")) {
-        fprintf(stderr,"scrollbar test requires isolated X11/session variables\n"); return 2;
+    if (!tdeHidpiPrivateRunnerIsActive()) {
+        fprintf(stderr, "fixture must be launched by run-private-desktop\n");
+        return 86;
     }
     TQApplication app(argc,argv);
     TestCommonStyle common;

@@ -49,6 +49,7 @@ namespace TQUiScale { static inline double factor() { return 1.0; } static inlin
 #include <map>
 #include <string>
 #include <unistd.h>
+#include "hidpi_private_runner_guard.h"
 
 class TestCommonStyle : public TQCommonStyle
 {
@@ -236,8 +237,9 @@ int main(int argc,char **argv)
 #ifdef TQT_HIDPI_BASELINE_ONLY
     if(argc!=4 || strcmp(argv[1],"baseline")) { fprintf(stderr,"baseline-only binary accepts baseline mode, scenario and file\n"); return 2; }
 #endif
-    if (!getenv("DISPLAY") || !getenv("DBUS_SESSION_BUS_ADDRESS") || getenv("SESSION_MANAGER") || getenv("DCOPSERVER") || getenv("ICEAUTHORITY") || !getenv("TDEHOME") || !getenv("XDG_RUNTIME_DIR")) {
-        fprintf(stderr,"derived style test requires isolated X11/session variables\n"); return 2;
+    if (!tdeHidpiPrivateRunnerIsActive()) {
+        fprintf(stderr, "fixture must be launched by run-private-desktop\n");
+        return 86;
     }
     if(argc!=4 || (strcmp(argv[1],"baseline") && strcmp(argv[1],"verify"))) { fprintf(stderr,"usage: test baseline|verify scenario file\n"); return 2; }
     const bool baseline=!strcmp(argv[1],"baseline"); const char *scenario=argv[2];

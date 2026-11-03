@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 set -eu
 
 test_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
@@ -7,7 +7,7 @@ build_root=${TQT_BUILD_ROOT:?Set TQT_BUILD_ROOT to the freshly built TQt tree}
 mkdir -p "$build_dir"
 binary="$build_dir/tqpopupmenu_submenu_scaling_test"
 
-${CXX:-c++} -Wall -Wextra -I"$build_root/include" \
+env -i PATH=/usr/bin:/bin ${CXX:-c++} -Wall -Wextra -I"$build_root/include" \
     "$test_dir/tqpopupmenu_submenu_scaling_test.cpp" \
     -L"$build_root/lib" -Wl,-rpath,"$build_root/lib" -ltqt-mt -o "$binary"
 
@@ -23,18 +23,11 @@ run_case()
     scale=$1
     rtl=$2
     disabled=$3
-    isolation=$(mktemp -d "$build_dir/submenu-private.XXXXXX")
-    chmod 700 "$isolation"
-    mkdir -m 700 "$isolation/home" "$isolation/runtime" "$isolation/tmp" "$isolation/tdehome"
-    set -- env -i PATH=/usr/bin:/bin HOME="$isolation/home" TMPDIR="$isolation/tmp" \
-        TDEHOME="$isolation/tdehome" TDETMP="$isolation/tmp" \
-        TDEVARTMP="$isolation/tmp" XDG_RUNTIME_DIR="$isolation/runtime" \
-        ICEAUTHORITY="$isolation/iceauthority" LD_LIBRARY_PATH="$build_root/lib"
-    if [ -n "$scale" ]; then set -- "$@" "TQT_UI_SCALE=$scale"; fi
-    if [ -n "$disabled" ]; then set -- "$@" TQT_UI_SCALE_DISABLE=1; fi
-    "$@" dbus-run-session -- xvfb-run -a -s '-screen 0 800x600x24' \
-        "$binary" "$rtl" | tee "$isolation/result.log"
-    rm -rf "$isolation"
+    pd=(/home/sguerra/tmp/tde-hidpi-r1418/tools/run-private-desktop
+        --run-dir "$build_dir" --screen 800x600x24 --env "LD_LIBRARY_PATH=$build_root/lib")
+    if [ -n "$scale" ]; then pd+=(--env "TQT_UI_SCALE=$scale"); fi
+    if [ -n "$disabled" ]; then pd+=(--env TQT_UI_SCALE_DISABLE=1); fi
+    "${pd[@]}" -- "$binary" "$rtl"
 }
 
 for rtl in 0 1; do

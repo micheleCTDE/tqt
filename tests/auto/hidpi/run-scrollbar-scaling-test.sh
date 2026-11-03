@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 # Copyright (C) 2026 Trinity Desktop Project
 # This file is part of the TQt GUI Toolkit.
 
@@ -15,8 +15,8 @@ compile_test()
     root=$1 binary=$2 baseline=$3
     flags=
     if [ "$baseline" = yes ]; then flags=-DTQT_HIDPI_BASELINE_ONLY; fi
-    ${CXX:-c++} -Wall -Wextra $flags -I"$root/include" -I"$root/src/kernel" \
-        "$test_dir/tqscrollbar_scaling_test.cpp" -L"$root/lib" \
+    env -i PATH=/usr/bin:/bin ${CXX:-c++} -Wall -Wextra $flags -I"$root/include" -I"$root/src/kernel" -I"$root/src/styles" \
+        "$test_dir/tqscrollbar_scaling_test.cpp" "$root/src/styles/tqcompactstyle.cpp" -L"$root/lib" \
         -Wl,-rpath,"$root/lib" -ltqt-mt -o "$binary"
     resolved=$(LD_LIBRARY_PATH="$root/lib" ldd "$binary" |
         sed -n 's/.*libtqt-mt\.so[^ ]* => \([^ ]*\).*/\1/p')
@@ -32,23 +32,16 @@ compile_test "$hidpi_root" "$hidpi_bin" no
 run_isolated()
 {
     binary=$1 out=$2 scale=$3 disable=$4
-    isolation=$(mktemp -d "$result_dir/scrollbar-x11.XXXXXX")
-    chmod 700 "$isolation"
-    mkdir -m 700 "$isolation/home" "$isolation/runtime" "$isolation/tdehome"
-    trap 'rm -rf "$isolation"' EXIT HUP INT TERM
-    set -- env -i PATH="$PATH" HOME="$isolation/home" TMPDIR="$isolation" \
-        TDEHOME="$isolation/tdehome" XDG_RUNTIME_DIR="$isolation/runtime" \
-        LC_NUMERIC=pt_BR.UTF-8
+    pd=(/home/sguerra/tmp/tde-hidpi-r1418/tools/run-private-desktop
+        --run-dir "$result_dir" --screen 1024x768x24 --env LC_NUMERIC=pt_BR.UTF-8)
     if [ "$binary" = "$master_bin" ]; then
-        set -- "$@" LD_LIBRARY_PATH="$master_root/lib"
+        pd+=(--env "LD_LIBRARY_PATH=$master_root/lib")
     else
-        set -- "$@" LD_LIBRARY_PATH="$hidpi_root/lib"
+        pd+=(--env "LD_LIBRARY_PATH=$hidpi_root/lib")
     fi
-    if [ -n "$scale" ]; then set -- "$@" "TQT_UI_SCALE=$scale"; fi
-    if [ -n "$disable" ]; then set -- "$@" TQT_UI_SCALE_DISABLE=1; fi
-    "$@" dbus-run-session -- xvfb-run -a -s '-screen 0 1024x768x24' "$binary" > "$out"
-    rm -rf "$isolation"
-    trap - EXIT HUP INT TERM
+    if [ -n "$scale" ]; then pd+=(--env "TQT_UI_SCALE=$scale"); fi
+    if [ -n "$disable" ]; then pd+=(--env TQT_UI_SCALE_DISABLE=1); fi
+    "${pd[@]}" -- "$binary" > "$out"
 }
 
 run_isolated "$master_bin" "$result_dir/master-100.txt" '' ''

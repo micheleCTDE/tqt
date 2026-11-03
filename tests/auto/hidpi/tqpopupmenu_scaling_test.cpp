@@ -17,6 +17,7 @@
 
 #ifndef TQT_HIDPI_BASELINE_ONLY
 #include "../../../src/kernel/tquiscale_p.h"
+#include "hidpi_private_runner_guard.h"
 #else
 namespace TQUiScale { static inline int scale(int value) { return value; } }
 #endif
@@ -35,6 +36,10 @@ public:
 
 int main(int argc, char **argv)
 {
+    if (!tdeHidpiPrivateRunnerIsActive()) {
+        fprintf(stderr, "fixture must be launched by run-private-desktop\n");
+        return 86;
+    }
     TQApplication app(argc, argv);
     PopupStyle style;
     TestPopupMenu menu;

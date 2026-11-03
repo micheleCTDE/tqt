@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 # Copyright (C) 2026 Trinity Desktop Project
 # This file is part of the TQt GUI Toolkit.
 
@@ -7,9 +7,10 @@ set -eu
 test_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 build_dir=${1:?Pass the isolated TQt build directory}
 build_root=${TQT_BUILD_ROOT:?Set TQT_BUILD_ROOT to the freshly built TQt source tree}
+mkdir -p "$build_dir"
 test_binary="$build_dir/tqcommonstyle_checkbox_test"
 
-${CXX:-c++} -Wall -Wextra -I"$build_root/include" \
+env -i PATH=/usr/bin:/bin ${CXX:-c++} -Wall -Wextra -I"$build_root/include" \
     "$test_dir/tqcommonstyle_checkbox_test.cpp" \
     -L"$build_root/lib" -Wl,-rpath,"$build_root/lib" -ltqt-mt \
     -o "$test_binary"
@@ -25,19 +26,12 @@ run_case()
 {
     scale=$1
     disabled=$2
-    isolation=$(mktemp -d "$build_dir/tqt-hidpi-x11.XXXXXX")
-    chmod 700 "$isolation"
-    mkdir -m 700 "$isolation/home" "$isolation/runtime" "$isolation/tdehome"
-    trap 'rm -rf "$isolation"' EXIT HUP INT TERM
-
-    set -- env -i PATH="$PATH" HOME="$isolation/home" TMPDIR="$isolation" \
-        TDEHOME="$isolation/tdehome" XDG_RUNTIME_DIR="$isolation/runtime" \
-        LC_NUMERIC=pt_BR.UTF-8 LD_LIBRARY_PATH="$build_root/lib"
-    if [ -n "$scale" ]; then set -- "$@" "TQT_UI_SCALE=$scale"; fi
-    if [ -n "$disabled" ]; then set -- "$@" TQT_UI_SCALE_DISABLE=1; fi
-    "$@" dbus-run-session -- xvfb-run -a -s '-screen 0 800x600x24' "$test_binary"
-    rm -rf "$isolation"
-    trap - EXIT HUP INT TERM
+    pd=(/home/sguerra/tmp/tde-hidpi-r1418/tools/run-private-desktop
+        --run-dir "$build_dir" --screen 800x600x24
+        --env "LD_LIBRARY_PATH=$build_root/lib" --env LC_NUMERIC=pt_BR.UTF-8)
+    if [ -n "$scale" ]; then pd+=(--env "TQT_UI_SCALE=$scale"); fi
+    if [ -n "$disabled" ]; then pd+=(--env TQT_UI_SCALE_DISABLE=1); fi
+    "${pd[@]}" -- "$test_binary"
 }
 
 run_case '' ''
