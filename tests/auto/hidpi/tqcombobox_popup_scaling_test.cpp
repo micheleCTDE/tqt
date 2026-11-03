@@ -13,6 +13,9 @@
 #include <tqobjectlist.h>
 #include <tqcommonstyle.h>
 #include <tqpainter.h>
+#include <tqevent.h>
+#include <tqimage.h>
+#include <tqpixmap.h>
 #include <stdio.h>
 
 #ifndef TQT_HIDPI_BASELINE_ONLY
@@ -76,7 +79,44 @@ int main(int argc, char **argv)
         delete popups;
         return 2;
     }
-    popup->activateItemAt(1);
+    if (row.bottom() + 1 != tallRow.top()) {
+        fprintf(stderr, "custom popup rows overlap or leave a gap: %d..%d then %d..%d\n",
+                row.top(), row.bottom(), tallRow.top(), tallRow.bottom());
+        delete popups;
+        return 4;
+    }
+
+    const TQImage popupImage = TQPixmap::grabWidget(popup).convertToImage();
+    int firstRowPixels = 0;
+    int tallRowPixels = 0;
+    for (int y = 0; y < popupImage.height(); ++y) {
+        for (int x = 0; x < popupImage.width(); ++x) {
+            if ((popupImage.pixel(x, y) & 0x00ffffff) != 0x00ff0000)
+                continue;
+            if (row.contains(TQPoint(x, y)))
+                ++firstRowPixels;
+            else if (tallRow.contains(TQPoint(x, y)))
+                ++tallRowPixels;
+            else {
+                fprintf(stderr, "custom row paint escaped its item geometry at %d,%d\n", x, y);
+                delete popups;
+                return 5;
+            }
+        }
+    }
+    if (firstRowPixels == 0 || tallRowPixels == 0) {
+        fprintf(stderr, "custom row paint missing: red pixels %d/%d\n",
+                firstRowPixels, tallRowPixels);
+        delete popups;
+        return 6;
+    }
+    const TQPoint clickPoint = tallRow.center();
+    TQMouseEvent pressEvent(TQEvent::MouseButtonPress, clickPoint,
+                            TQt::LeftButton, TQt::LeftButton);
+    TQApplication::sendEvent(popup, &pressEvent);
+    TQMouseEvent releaseEvent(TQEvent::MouseButtonRelease, clickPoint,
+                              TQt::LeftButton, TQt::NoButton);
+    TQApplication::sendEvent(popup, &releaseEvent);
     app.processEvents();
     if (combo.currentItem() != 1) {
         fprintf(stderr, "activating the second popup row selected index %d, expected 1\n",

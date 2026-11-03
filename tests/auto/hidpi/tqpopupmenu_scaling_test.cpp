@@ -62,14 +62,27 @@ int main(int argc, char **argv)
                 after.top(), after.bottom());
         return 2;
     }
-    if (menu.idAt(after.center()) != afterId) {
+    const int hit = menu.idAt(after.center());
+    if (hit != afterId) {
         fprintf(stderr, "hit test at the visible third row returned item %d, expected %d\n",
-                menu.idAt(after.center()), afterId);
+                hit, afterId);
         return 3;
     }
 
-    menu.hide();
+    const TQPoint clickPoint = after.center();
+    TQMouseEvent pressEvent(TQEvent::MouseButtonPress, clickPoint,
+                            TQt::LeftButton, TQt::LeftButton);
+    TQApplication::sendEvent(&menu, &pressEvent);
+    TQMouseEvent releaseEvent(TQEvent::MouseButtonRelease, clickPoint,
+                              TQt::LeftButton, TQt::NoButton);
+    TQApplication::sendEvent(&menu, &releaseEvent);
+    app.processEvents();
+    if (menu.isVisible()) {
+        fprintf(stderr, "popup did not dismiss after clicking the measured item\n");
+        menu.hide();
+        return 4;
+    }
     printf("separator=%d geometry=%d..%d hit=%d\n", menu.itemHeight(1),
-           separator.top(), separator.bottom(), menu.idAt(after.center()));
+           separator.top(), separator.bottom(), hit);
     return 0;
 }
