@@ -3396,7 +3396,7 @@ TQSize TQCommonStyle::sizeFromContents(ContentsType contents,
 	    } else if ( mi->widget() ) {
 	    } else if (mi->isSeparator()) {
 		w = 10;
-		h = 2;
+		h = TQUiScale::scale(2);
 	    } else {
 		if (mi->pixmap())
 		    h = TQMAX(h, mi->pixmap()->height() + 4);

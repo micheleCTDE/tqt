@@ -39,6 +39,7 @@
 **********************************************************************/
 
 #include "tqpopupmenu.h"
+#include "../kernel/tquiscale_p.h"
 #ifndef TQT_NO_POPUPMENU
 #include "tqmenubar.h"
 #include "tqaccel.h"
@@ -1133,7 +1134,7 @@ TQSize TQPopupMenu::updateSize(bool force_update, bool do_resize)
 			TQSize s ( mi->custom()->sizeHint() );
 			w += s.width();
 		    } else {
-			w = itemHeight = 2;
+			w = itemHeight = TQUiScale::scale(2);
 		    }
 		}
 
@@ -1442,7 +1443,7 @@ int TQPopupMenu::itemHeight( TQMenuItem *mi ) const
     TQFontMetrics fm(fontMetrics());
     int h = 0;
     if ( mi->isSeparator() ) // separator height
-        h = 2;
+        h = TQUiScale::scale(2);
     else if ( mi->pixmap() ) // pixmap height
         h = mi->pixmap()->height();
     else                     // text height
