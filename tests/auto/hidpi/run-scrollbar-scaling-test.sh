@@ -10,6 +10,14 @@ master_root=${TQT_MASTER_BUILD_ROOT:?Set TQT_MASTER_BUILD_ROOT to the equivalent
 hidpi_root=${TQT_BUILD_ROOT:?Set TQT_BUILD_ROOT to the freshly built HiDPI source tree}
 mkdir -p "$result_dir"
 
+tqt_source=${TQT_SOURCE_ROOT:-${TQT_BUILD_ROOT:-${build_root}}}
+private_desktop=${TDE_HIDPI_PRIVATE_DESKTOP:-}
+if [ -z "$private_desktop" ]; then
+    [ -n "$tqt_source" ] || { echo "Set TQT_SOURCE_ROOT or TQT_BUILD_ROOT" >&2; exit 2; }
+    private_desktop=$("$tqt_source/tests/auto/hidpi/resolve-private-desktop.sh" "$tqt_source")
+fi
+[ -x "$private_desktop" ] || { echo "private desktop runner is not executable: $private_desktop" >&2; exit 2; }
+
 compile_test()
 {
     root=$1 binary=$2 baseline=$3
@@ -32,7 +40,7 @@ compile_test "$hidpi_root" "$hidpi_bin" no
 run_isolated()
 {
     binary=$1 out=$2 scale=$3 disable=$4
-    pd=(/home/sguerra/tmp/tde-hidpi-r1418/tools/run-private-desktop
+    pd=("$private_desktop"
         --run-dir "$result_dir" --screen 1024x768x24 --env LC_NUMERIC=pt_BR.UTF-8)
     if [ "$binary" = "$master_bin" ]; then
         pd+=(--env "LD_LIBRARY_PATH=$master_root/lib")

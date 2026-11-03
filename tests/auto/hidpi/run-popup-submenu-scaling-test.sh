@@ -18,12 +18,20 @@ case "$resolved" in
     *) echo "Test did not resolve freshly built TQt: $resolved" >&2; exit 1 ;;
 esac
 
+tqt_source=${TQT_SOURCE_ROOT:-${TQT_BUILD_ROOT:-${build_root}}}
+private_desktop=${TDE_HIDPI_PRIVATE_DESKTOP:-}
+if [ -z "$private_desktop" ]; then
+    [ -n "$tqt_source" ] || { echo "Set TQT_SOURCE_ROOT or TQT_BUILD_ROOT" >&2; exit 2; }
+    private_desktop=$("$tqt_source/tests/auto/hidpi/resolve-private-desktop.sh" "$tqt_source")
+fi
+[ -x "$private_desktop" ] || { echo "private desktop runner is not executable: $private_desktop" >&2; exit 2; }
+
 run_case()
 {
     scale=$1
     rtl=$2
     disabled=$3
-    pd=(/home/sguerra/tmp/tde-hidpi-r1418/tools/run-private-desktop
+    pd=("$private_desktop"
         --run-dir "$build_dir" --screen 800x600x24 --env "LD_LIBRARY_PATH=$build_root/lib")
     if [ -n "$scale" ]; then pd+=(--env "TQT_UI_SCALE=$scale"); fi
     if [ -n "$disabled" ]; then pd+=(--env TQT_UI_SCALE_DISABLE=1); fi

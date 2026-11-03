@@ -1,0 +1,9 @@
+#!/bin/sh
+# Copyright (C) 2026 Trinity Desktop Project
+# Mandatory entry point for graphical fixtures and tools. Discard the caller's
+# environment before Python starts so even interpreter hooks cannot inherit the
+# real graphical/session variables.
+set -eu
+script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec /usr/bin/env -i PATH=/usr/bin:/bin LC_ALL=C.UTF-8 \
+  /usr/bin/python3 "$script_dir/private-desktop.py" "$@"

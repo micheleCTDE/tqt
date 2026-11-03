@@ -1,0 +1,33 @@
+Copyright (C) 2026 Trinity Desktop Project
+
+HiDPI graphical test support
+============================
+
+`run-private-desktop` and `private-desktop.py` provide the shared fail-closed
+X11/D-Bus test launcher. The Python implementation is resolved relative to the
+launcher, so the support works from any checkout path. It requires Xvfb,
+xdpyinfo, and dbus-run-session from PATH, plus procfs access for proving the
+Xvfb socket ownership. Xvfb uses MIT-MAGIC-COOKIE-1 authentication and the
+launcher verifies both allowed and denied connections before starting a test.
+
+TQt tests should set TQT_BUILD_ROOT to their built source tree. Tests in other
+TDE repositories should set TQT_SOURCE_ROOT (or TQT_BUILD_ROOT) to the TQt
+source tree that contains `tests/auto/hidpi/run-private-desktop`. A caller may
+instead set TDE_HIDPI_PRIVATE_DESKTOP to an absolute executable path. Use the
+resolver script in this directory rather than embedding a machine-specific path.
+The downstream repositories already depend on TQt; this shares one audited
+implementation instead of carrying copies of the isolation logic.
+
+Each runner must pass a dedicated writable test-output directory as --run-dir.
+If --session-root is used, it must be a child of that run directory. The wrapper
+creates a private per-run subdirectory for its X authority file and proof, sets
+HOME/TDEHOME/TDETMP/TDEVARTMP/XDG_RUNTIME_DIR and ICEAUTHORITY there, starts a
+private D-Bus session and Xvfb with a verified DISPLAY/socket inode, and removes
+only the private runtime and processes it created. The wrapper never installs
+software or edits shared TDE caches.
+
+Do not launch graphical fixtures or X11 tools directly. Fixtures include a
+fail-closed guard and require the wrapper's per-run proof token. To verify the
+launcher itself, run:
+
+    tests/auto/hidpi/run-private-desktop --self-test
