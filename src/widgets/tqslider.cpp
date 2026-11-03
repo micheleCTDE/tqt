@@ -735,7 +735,10 @@ int TQSlider::goodPart( const TQPoint &p ) const
 TQSize TQSlider::sizeHint() const
 {
     constPolish();
-    const int length = 84, tickSpace = 5;
+    // These are intrinsic slider dimensions.  Keep explicit widget geometry
+    // untouched, but let layouts request a correspondingly sized slider.
+    const int length = TQApplication::scaleUiDimension(84);
+    const int tickSpace = TQApplication::scaleUiDimension(5);
     int thick = style().pixelMetric( TQStyle::PM_SliderThickness, this );
     if ( ticks & Above )
 	thick += tickSpace;

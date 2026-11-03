@@ -15,6 +15,7 @@
 #include <tqpopupmenu.h>
 #include <tqpushbutton.h>
 #include <tqradiobutton.h>
+#include <tqslider.h>
 #include <tqtoolbutton.h>
 #include <tqevent.h>
 #include <tqtimer.h>
@@ -117,6 +118,31 @@ int main(int argc, char **argv)
     if (style.pixelMetric(TQStyle::PM_IndicatorWidth, &checkBox) != expectedWidth ||
         style.pixelMetric(TQStyle::PM_IndicatorHeight, &checkBox) != expectedHeight) {
         fprintf(stderr, "indicator metrics do not match scale %.2f\n", factor);
+        return 1;
+    }
+
+    // Slider layout dimensions are intrinsic TQt geometry, while the style
+    // retains control of its own cross-axis thickness metric.
+    TQSlider horizontalSlider(TQSlider::Horizontal, (TQWidget *)0);
+    TQSlider verticalSlider(TQSlider::Vertical, (TQWidget *)0);
+    horizontalSlider.setStyle(&commonStyle);
+    verticalSlider.setStyle(&commonStyle);
+    horizontalSlider.setTickmarks(TQSlider::Both);
+    verticalSlider.setTickmarks(TQSlider::Both);
+    const int expectedSliderLength = expectedScaled(84, factor);
+    const int sliderThickness = style.pixelMetric(TQStyle::PM_SliderThickness, &horizontalSlider);
+    const int expectedTickSpace = expectedScaled(5, factor);
+    const TQSize expectedHorizontalSlider(expectedSliderLength,
+        sliderThickness + 2 * expectedTickSpace);
+    const TQSize expectedVerticalSlider(expectedHorizontalSlider.height(),
+                                        expectedHorizontalSlider.width());
+    if (horizontalSlider.sizeHint() != expectedHorizontalSlider ||
+        verticalSlider.sizeHint() != expectedVerticalSlider) {
+        fprintf(stderr, "slider layout size does not scale intrinsic length/tick spacing: H=%dx%d V=%dx%d expected H=%dx%d V=%dx%d\n",
+                horizontalSlider.sizeHint().width(), horizontalSlider.sizeHint().height(),
+                verticalSlider.sizeHint().width(), verticalSlider.sizeHint().height(),
+                expectedHorizontalSlider.width(), expectedHorizontalSlider.height(),
+                expectedVerticalSlider.width(), expectedVerticalSlider.height());
         return 1;
     }
 

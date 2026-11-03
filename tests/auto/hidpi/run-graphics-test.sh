@@ -43,9 +43,11 @@ run_case()
 }
 
 run_case '' ''
+run_case 1.0 ''
 run_case 1.25 ''
 run_case 1.5 ''
 run_case 1.75 ''
 run_case 2.0 ''
-run_case 1.75 1
+run_case 2.0 1
+run_case 2.0 optout
 echo "Loaded TQt library: $resolved_library"
