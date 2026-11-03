@@ -76,8 +76,17 @@ int main(int argc, char **argv)
         delete popups;
         return 2;
     }
+    popup->activateItemAt(1);
+    app.processEvents();
+    if (combo.currentItem() != 1) {
+        fprintf(stderr, "activating the second popup row selected index %d, expected 1\n",
+                combo.currentItem());
+        delete popups;
+        return 3;
+    }
     printf("custom rows=%d/%d geometry=%d..%d,%d..%d\n", row.height(),
            tallRow.height(), row.top(), row.bottom(), tallRow.top(), tallRow.bottom());
+    printf("selected=%d\n", combo.currentItem());
     popup->hide();
     combo.hide();
     delete popups;
