@@ -8,11 +8,11 @@ before starting the requested program.
 """
 
 import argparse
+import hashlib
 import json
 import os
 import secrets
 import signal
-import shutil
 import socket
 import stat
 import struct
@@ -23,10 +23,10 @@ import time
 from pathlib import Path
 
 
-SYSTEM_PATH = "/usr/bin:/bin"
-X_SERVER = shutil.which("Xvfb", path=SYSTEM_PATH)
-XDPYINFO = shutil.which("xdpyinfo", path=SYSTEM_PATH)
-DBUS_RUN = shutil.which("dbus-run-session", path=SYSTEM_PATH)
+X_SERVER = Path("/usr/bin/Xvfb")
+XDPYINFO = Path("/usr/bin/xdpyinfo")
+XAUTH = Path("/usr/bin/xauth")
+DBUS_RUN = Path("/usr/bin/dbus-run-session")
 UID = os.getuid()
 SAFE_ENV_KEYS = {
     "PATH", "LD_LIBRARY_PATH", "LC_ALL", "LC_NUMERIC", "LANG", "LANGUAGE",
@@ -36,11 +36,20 @@ SAFE_ENV_KEYS = {
     "TDE_HIDPI_STYLE_PLUGIN_PATH", "TDE_HIDPI_DEMO_STYLE",
     "TDE_HIDPI_STYLE_NAME", "TDE_HIDPI_STYLE_MODULE",
     "TDE_HIDPI_RESULT_DIR", "TDE_HIDPI_EXPECT_STYLE", "TDE_HIDPI_CAPTURE",
+    "TDE_HIDPI_HIGHCONTRAST_WIDE_LINES",
+    "TDE_HIDPI_EXPECT_STYLE_PLUGIN",
     "XDG_CONFIG_DIRS", "XDG_DATA_DIRS",
 }
 DISPLAY_LOW = 120
 DISPLAY_HIGH = 899
 XAUTH_NAME = b"MIT-MAGIC-COOKIE-1"
+RUNTIME_LIBRARIES = {
+    "libtqt-mt.so.3": "tqt",
+    "libtdecore.so.14": "tdecore",
+    "libtdeui.so.14": "tdeui",
+}
+STYLE_MODULES = {"plastik.so", "keramik.so", "highcolor.so", "highcontrast.so",
+                 "dotnet.so", "phase.so", "phasestyle.so"}
 
 
 class IsolationError(RuntimeError):
@@ -55,11 +64,12 @@ def safe_run_dir(raw):
         raise IsolationError("--run-dir must not be a symlink")
     resolved = path.resolve(strict=False)
     if resolved == Path("/") or resolved == Path.home():
-        raise IsolationError("--run-dir must be a dedicated test output directory")
+        raise IsolationError("--run-dir must be a dedicated child directory")
     resolved.mkdir(mode=0o700, parents=True, exist_ok=True)
     info = resolved.stat()
     if not stat.S_ISDIR(info.st_mode) or info.st_uid != UID:
         raise IsolationError("run directory is not an owned directory")
+    os.chmod(resolved, 0o700)
     return resolved
 
 
@@ -148,6 +158,164 @@ def unix_socket_inode(pathname):
     return None
 
 
+def selected_runtime_libraries(env, require_runtime=True):
+    raw = env.get("LD_LIBRARY_PATH", "")
+    directories = []
+    if raw:
+        for item in raw.split(":"):
+            if not item or not Path(item).is_absolute():
+                raise IsolationError("LD_LIBRARY_PATH must contain only absolute, nonempty directories")
+            path = Path(item)
+            try:
+                resolved = path.resolve(strict=True)
+            except OSError as exc:
+                raise IsolationError("LD_LIBRARY_PATH directory is missing: " + item) from exc
+            if not resolved.is_dir():
+                raise IsolationError("LD_LIBRARY_PATH entry is not a directory: " + item)
+            directories.append(resolved)
+    expected = {}
+    for soname, key in RUNTIME_LIBRARIES.items():
+        expected[key] = None
+        for directory in directories:
+            candidate = directory / soname
+            if candidate.is_file():
+                expected[key] = candidate.resolve(strict=True)
+                break
+    if require_runtime and expected["tqt"] is None:
+        raise IsolationError("LD_LIBRARY_PATH does not select an explicit libtqt-mt.so.3")
+    plugin_root = env.get("TDE_HIDPI_STYLE_PLUGIN_PATH")
+    if plugin_root:
+        path = Path(plugin_root)
+        try:
+            plugin_root = path.resolve(strict=True)
+        except OSError as exc:
+            raise IsolationError("requested style plugin path does not exist: " + str(path)) from exc
+        if not plugin_root.is_dir():
+            raise IsolationError("requested style plugin path is not a directory: " + str(path))
+    expected_style = env.get("TDE_HIDPI_EXPECT_STYLE_PLUGIN")
+    if plugin_root and not expected_style:
+        raise IsolationError("TDE_HIDPI_STYLE_PLUGIN_PATH requires an exact expected style module")
+    if require_runtime and plugin_root and (expected["tdecore"] is None or expected["tdeui"] is None):
+        raise IsolationError("style tests require explicit TDECore and TDEUI candidates in LD_LIBRARY_PATH")
+    if expected_style:
+        style_path = Path(expected_style)
+        try:
+            expected_style = style_path.resolve(strict=True)
+        except OSError as exc:
+            raise IsolationError("requested style module does not exist: " + str(style_path)) from exc
+        if not expected_style.is_file():
+            raise IsolationError("requested style module is not a file: " + str(style_path))
+        if plugin_root:
+            try:
+                expected_style.relative_to(plugin_root)
+            except ValueError as exc:
+                raise IsolationError("requested style module is outside requested plugin tree") from exc
+    return expected, plugin_root, expected_style
+
+
+def process_descendants(root_pid):
+    parents = {}
+    try:
+        proc_entries = list(Path("/proc").iterdir())
+    except OSError as exc:
+        raise IsolationError("cannot enumerate process table for runtime provenance") from exc
+    for entry in proc_entries:
+        if not entry.name.isdigit():
+            continue
+        try:
+            stat_line = (entry / "stat").read_text()
+            rest = stat_line[stat_line.rfind(")") + 2:].split()
+            parents[int(entry.name)] = int(rest[1])
+        except (OSError, ValueError, IndexError):
+            continue
+    result = {root_pid}
+    changed = True
+    while changed:
+        changed = False
+        for pid, parent in parents.items():
+            if parent in result and pid not in result:
+                result.add(pid)
+                changed = True
+    return result
+
+
+def mapped_paths(pid):
+    try:
+        lines = (Path("/proc") / str(pid) / "maps").read_text().splitlines()
+    except OSError:
+        return []
+    paths = {}
+    for line in lines:
+        fields = line.split(None, 5)
+        if len(fields) == 6 and fields[5].startswith("/") and "x" in fields[1]:
+            raw = fields[5].removesuffix(" (deleted)")
+            try:
+                paths[Path(raw).resolve(strict=True)] = fields[1]
+            except OSError:
+                continue
+    return paths
+
+
+def sha256_file(path):
+    digest = hashlib.sha256()
+    with path.open("rb") as source:
+        for block in iter(lambda: source.read(1024 * 1024), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def audit_process_tree(root_pid, expected, plugin_root, expected_style, provenance):
+    for pid in process_descendants(root_pid):
+        try:
+            executable = (Path("/proc") / str(pid) / "exe").resolve(strict=True)
+        except OSError:
+            executable = None
+        paths = mapped_paths(pid)
+        mapped = {key: [] for key in expected}
+        style_paths = []
+        for path in paths:
+            name = path.name
+            for soname, key in RUNTIME_LIBRARIES.items():
+                if name == soname or name.startswith(soname + "."):
+                    mapped[key].append(path)
+            if name in STYLE_MODULES:
+                style_paths.append(path)
+        for key, files in mapped.items():
+            for actual in files:
+                wanted = expected[key]
+                if wanted is None:
+                    raise IsolationError(f"process {pid} loaded {actual} without an explicit LD_LIBRARY_PATH candidate")
+                if actual != wanted:
+                    try:
+                        executable = os.readlink(Path("/proc") / str(pid) / "exe")
+                        command = (Path("/proc") / str(pid) / "cmdline").read_bytes().replace(b"\0", b" ").decode(errors="replace")
+                    except OSError:
+                        executable, command = "(exited)", ""
+                    raise IsolationError(f"process {pid} ({executable}; {command}) loaded unexpected {key}: {actual}; expected {wanted}")
+        if plugin_root:
+            for actual in style_paths:
+                try:
+                    actual.relative_to(plugin_root)
+                except ValueError as exc:
+                    raise IsolationError(f"process {pid} loaded style module outside requested plugin tree: {actual}") from exc
+        if expected_style:
+            for actual in style_paths:
+                if actual != expected_style:
+                    raise IsolationError(f"process {pid} loaded unexpected style module: {actual}; expected {expected_style}")
+        if any(mapped.values()) or style_paths:
+            record = provenance.setdefault(pid, {"pid": pid, "executable": None,
+                                                   "runtime": {}, "styles": []})
+            if executable:
+                record["executable"] = {"path": str(executable), "sha256": sha256_file(executable)}
+            for key, files in mapped.items():
+                for path in files:
+                    record["runtime"][key] = {"path": str(path), "sha256": sha256_file(path)}
+            for path in style_paths:
+                item = {"path": str(path), "sha256": sha256_file(path)}
+                if item not in record["styles"]:
+                    record["styles"].append(item)
+
+
 def verify_server(display_number, pid, auth_path, expected_inode=None):
     display = f":{display_number}.0"
     proc = Path("/proc") / str(pid)
@@ -230,8 +398,8 @@ def launch(args, explicit, command, quiet=False):
         if raw_session_root.is_symlink():
             raise IsolationError("--session-root must not be a symlink")
         session_root = raw_session_root.resolve(strict=True)
-        if session_root == run_dir or run_dir not in session_root.parents:
-            raise IsolationError("--session-root must be below --run-dir")
+        if session_root == Path("/") or session_root == Path.home():
+            raise IsolationError("--session-root must be a dedicated child directory")
         info = session_root.stat()
         if not stat.S_ISDIR(info.st_mode) or info.st_uid != UID:
             raise IsolationError("session root must be an owned directory")
@@ -294,6 +462,17 @@ def launch(args, explicit, command, quiet=False):
             if "\x00" in value or "\n" in value or "\r" in value:
                 raise IsolationError("invalid value for environment key: " + name)
             base[name] = value
+        expected_libraries, expected_plugin_root, expected_style = selected_runtime_libraries(
+            base, require_runtime=getattr(args, "require_runtime", True))
+        if not quiet:
+            selection = {
+                "runtime": {key: {"path": str(path), "sha256": sha256_file(path)}
+                            for key, path in expected_libraries.items() if path},
+                "style": ({"path": str(expected_style), "sha256": sha256_file(expected_style)}
+                          if expected_style else None),
+            }
+            print("PRIVATE_DESKTOP_SELECTION=" + json.dumps(selection, sort_keys=True),
+                  flush=True)
         # The wrapper's PATH is always augmented with system utilities.
         base["PATH"] = base.get("PATH", "/usr/bin:/bin")
         if "/usr/bin" not in base["PATH"].split(":"):
@@ -302,9 +481,7 @@ def launch(args, explicit, command, quiet=False):
             screen = args.screen
         else:
             screen = "1600x1200x24"
-        if not all((X_SERVER, XDPYINFO, DBUS_RUN)):
-            raise IsolationError("required test tools are missing (Xvfb, xdpyinfo, dbus-run-session)")
-        xvfb_cmd = [X_SERVER, f":{display_number}", "-auth", str(auth_path),
+        xvfb_cmd = [str(X_SERVER), f":{display_number}", "-auth", str(auth_path),
                     "-nolisten", "tcp", "-screen", "0", screen, "-noreset"]
         xvfb = subprocess.Popen(xvfb_cmd, env=base, stdin=subprocess.DEVNULL,
                                 stdout=xvfb_log, stderr=subprocess.STDOUT,
@@ -342,7 +519,7 @@ def launch(args, explicit, command, quiet=False):
         base["TDE_HIDPI_ISOLATION_SOCKET_INODE"] = inode
 
         # Make dbus-run-session replace any bus address with its private bus.
-        dbus_cmd = [DBUS_RUN, "--", "/bin/sh", "-c",
+        dbus_cmd = [str(DBUS_RUN), "--", "/bin/sh", "-c",
                     'export DBUS_SYSTEM_BUS_ADDRESS="$DBUS_SYSTEM_BUS_ADDRESS"; exec "$@"',
                     "private-desktop", *command]
         client = subprocess.Popen(dbus_cmd, env=base, stdin=None, start_new_session=True,
@@ -351,16 +528,27 @@ def launch(args, explicit, command, quiet=False):
             print(f"PRIVATE_DESKTOP DISPLAY={display} Xvfb_PID={xvfb.pid} "
                   f"socket_inode={inode} D-Bus=private HOME={base['HOME']}",
                   file=sys.stderr, flush=True)
-        try:
-            return_code = client.wait(timeout=args.timeout if args.timeout > 0 else None)
-        except subprocess.TimeoutExpired:
-            stop_group(client, signal.SIGTERM)
-            try:
-                client.wait(timeout=4)
-            except subprocess.TimeoutExpired:
-                stop_group(client, signal.SIGKILL)
-                client.wait()
-            return_code = 124
+        provenance = {}
+        deadline = time.monotonic() + args.timeout if args.timeout > 0 else None
+        while True:
+            audit_process_tree(client.pid, expected_libraries, expected_plugin_root,
+                               expected_style, provenance)
+            return_code = client.poll()
+            if return_code is not None:
+                break
+            if deadline is not None and time.monotonic() >= deadline:
+                stop_group(client, signal.SIGTERM)
+                try:
+                    client.wait(timeout=4)
+                except subprocess.TimeoutExpired:
+                    stop_group(client, signal.SIGKILL)
+                    client.wait()
+                return_code = 124
+                break
+            time.sleep(0.001)
+        if not quiet and provenance:
+            print("PRIVATE_DESKTOP_PROVENANCE=" + json.dumps(
+                {"processes": list(provenance.values())}, sort_keys=True), flush=True)
         return return_code
     finally:
         stop_group(client, signal.SIGTERM)
@@ -434,6 +622,21 @@ def self_test():
         pass
     else:
         raise IsolationError("negative association test unexpectedly passed")
+    for invalid_env in (
+            {"LD_LIBRARY_PATH": "relative/library/path"},
+            {"LD_LIBRARY_PATH": "/tde-hidpi-path-that-must-not-exist"},
+            {"TDE_HIDPI_STYLE_PLUGIN_PATH": "/tde-hidpi-style-path-that-must-not-exist"}):
+        try:
+            selected_runtime_libraries(invalid_env)
+        except IsolationError:
+            continue
+        raise IsolationError("invalid library/plugin selection unexpectedly passed")
+    try:
+        selected_runtime_libraries({"LD_LIBRARY_PATH": "/usr/lib"})
+    except IsolationError:
+        pass
+    else:
+        raise IsolationError("missing explicit TQt library unexpectedly passed")
     poison = {
         "DISPLAY": ":0", "XAUTHORITY": "/tmp/real-session-authority",
         "SESSION_MANAGER": "local/real-session", "ICEAUTHORITY": "/tmp/real-ice",
@@ -444,7 +647,7 @@ def self_test():
     for key in poison:
         if key in SAFE_ENV_KEYS:
             raise IsolationError("session variable accidentally allowlisted: " + key)
-    run_dir = Path(tempfile.mkdtemp(prefix="tde-hidpi-private-desktop-selftest-"))
+    run_dir = Path(tempfile.mkdtemp(prefix="tde-hidpi-private-selftest-", dir="/tmp"))
     os.environ.update(poison)
     child = [sys.executable, "-c", "\n".join((
         "import os, sys",
@@ -455,15 +658,16 @@ def self_test():
         "bad += ['DCOPSERVER'] if os.environ.get('DCOPSERVER', '') else []",
         "sys.exit(0 if not bad else (print('bad environment:', bad), 1)[1])",
     ))]
-    args = argparse.Namespace(run_dir=str(run_dir), session_root=None, timeout=30, screen="800x600x24")
+    args = argparse.Namespace(run_dir=str(run_dir), session_root=None, timeout=30,
+                              screen="800x600x24", require_runtime=False)
     try:
         rc = launch(args, {}, child, quiet=True)
         if rc != 0:
             raise IsolationError("poisoned-environment/private-Xvfb end-to-end self-test failed")
     finally:
-        import shutil as _shutil
-        _shutil.rmtree(run_dir, ignore_errors=True)
-    print("PRIVATE_DESKTOP_SELF_TEST static-negative-paths=passed poisoned-vars=cleared "
+        import shutil
+        shutil.rmtree(run_dir, ignore_errors=True)
+    print("PRIVATE_DESKTOP_SELF_TEST static-negative-paths=passed invalid-library-plugin-paths=refused poisoned-vars=cleared "
           "xvfb-association=passed xauth-positive-negative=passed dbus=private", flush=True)
 
 
