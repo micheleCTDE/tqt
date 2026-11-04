@@ -631,12 +631,13 @@ def self_test():
         except IsolationError:
             continue
         raise IsolationError("invalid library/plugin selection unexpectedly passed")
-    try:
-        selected_runtime_libraries({"LD_LIBRARY_PATH": "/usr/lib"})
-    except IsolationError:
-        pass
-    else:
-        raise IsolationError("missing explicit TQt library unexpectedly passed")
+    with tempfile.TemporaryDirectory(prefix="tde-hidpi-empty-library-path-") as empty_library_path:
+        try:
+            selected_runtime_libraries({"LD_LIBRARY_PATH": empty_library_path})
+        except IsolationError:
+            pass
+        else:
+            raise IsolationError("missing explicit TQt library unexpectedly passed")
     poison = {
         "DISPLAY": ":0", "XAUTHORITY": "/tmp/real-session-authority",
         "SESSION_MANAGER": "local/real-session", "ICEAUTHORITY": "/tmp/real-ice",
