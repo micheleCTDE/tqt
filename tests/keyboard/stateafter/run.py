@@ -173,30 +173,42 @@ def main():
         time.sleep(.2)
     check("modifier-remap-running", 2, [ALT, 0], sequence="A+ A-", setup=map_alt)
 
-    # Hold the app's event loop, queue press/release, then queue MappingNotify.
-    # This deliberately reveals whether an old event is reinterpreted by a new map.
-    label = "modifier-remap-with-queued-events"
-    ready, blocked = out / f"{label}.ready", out / f"{label}.blocking"
-    app_log, driver_log = out / f"{label}.log", out / f"{label}.driver.log"
-    ready.unlink(missing_ok=True); blocked.unlink(missing_ok=True); driver_log.write_text("")
-    xvfb, display, xvfb_log = start_xvfb(out / f"{label}.xvfb.log")
-    env = environment(display, LD_LIBRARY_PATH=f"{BUILD}/lib:/usr/lib/x86_64-linux-gnu",
-                      TQT_TEST_READY_FILE=str(ready), TQT_TEST_BLOCK_FILE=str(blocked))
-    with app_log.open("w") as log:
-        proc = subprocess.Popen([str(app), "2", "-style", "windows"], env=env,
-                                stdout=log, stderr=subprocess.STDOUT)
-        try:
-            wait_file(ready, proc); wait_file(blocked, proc, 6)
-            run_driver(display, driver, driver_log, "sequence", "0", "L+ L-")
-            run_driver(display, driver, driver_log, "unmap-control")
-            proc.wait(timeout=8)
-        finally:
-            if proc.poll() is None:
-                proc.terminate(); proc.wait(timeout=3)
-            xvfb.terminate(); xvfb.wait(timeout=3); xvfb_log.close()
-    observed = parse_events(app_log)
-    if not compare(label, observed, [CONTROL, 0]):
-        failures.append(label)
+    # Hold the app's event loop, queue key events, then queue MappingNotify.
+    # This reveals whether old events are reinterpreted by a newer mapping.
+    def queued_mapping_case(label, sequence, mapping_command, expected):
+        ready, blocked = out / f"{label}.ready", out / f"{label}.blocking"
+        app_log, driver_log = out / f"{label}.log", out / f"{label}.driver.log"
+        ready.unlink(missing_ok=True); blocked.unlink(missing_ok=True); driver_log.write_text("")
+        xvfb, display, xvfb_log = start_xvfb(out / f"{label}.xvfb.log")
+        env = environment(display, LD_LIBRARY_PATH=f"{BUILD}/lib:/usr/lib/x86_64-linux-gnu",
+                          TQT_TEST_READY_FILE=str(ready), TQT_TEST_BLOCK_FILE=str(blocked))
+        with app_log.open("w") as log:
+            proc = subprocess.Popen([str(app), "2", "-style", "windows"], env=env,
+                                    stdout=log, stderr=subprocess.STDOUT)
+            try:
+                wait_file(ready, proc); wait_file(blocked, proc, 6)
+                run_driver(display, driver, driver_log, "sequence", "0", sequence)
+                run_driver(display, driver, driver_log, mapping_command)
+                proc.wait(timeout=8)
+            finally:
+                if proc.poll() is None:
+                    proc.terminate()
+                    try:
+                        proc.wait(timeout=3)
+                    except subprocess.TimeoutExpired:
+                        proc.kill(); proc.wait()
+                xvfb.terminate()
+                try:
+                    xvfb.wait(timeout=3)
+                except subprocess.TimeoutExpired:
+                    xvfb.kill(); xvfb.wait()
+                xvfb_log.close()
+        observed = parse_events(app_log)
+        if not compare(label, observed, expected):
+            failures.append(label)
+
+    queued_mapping_case("queued-control-unmap", "L+ L-", "unmap-control", [CONTROL, 0])
+    queued_mapping_case("queued-alt-remap", "A+ A-", "map-alt", [ALT, 0])
 
     check("synthetic-xsend-event-pair", 2, [CONTROL, 0], pre=("send-pair",))
     held = start_case(app, driver, out, "synthetic-release-physical-key-held", 2,
