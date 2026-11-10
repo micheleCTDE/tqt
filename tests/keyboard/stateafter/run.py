@@ -23,7 +23,9 @@ def execute(argv, *, env=None, cwd=None, output=None, timeout=60):
 
 
 def environment(display=None, **extra):
-    env = {k: v for k, v in os.environ.items() if k not in ("DISPLAY", "XAUTHORITY")}
+    env = {k: v for k, v in os.environ.items()
+           if k not in ("DISPLAY", "XAUTHORITY", "TQT_KEYEVENT_DIAG")
+           and not k.startswith("TQT_TEST_")}
     if display:
         env["DISPLAY"] = display
     env.update(extra)
