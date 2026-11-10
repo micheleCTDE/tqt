@@ -1,0 +1,9 @@
+# Copyright (C) 2026 Trinity Desktop Project
+# Distributed under the terms of the GNU General Public License version 2 or later.
+TEMPLATE = app
+TARGET = keyevent_app
+CONFIG += qt thread
+SOURCES += keyevent_app.cpp
+INCLUDEPATH += @@SOURCE@@/include @@BUILD@@/include
+LIBS += -L@@BUILD@@/lib -ltqt-mt -lX11 -lXext -lXrender -lXft -lfontconfig -lfreetype
+QMAKE_LFLAGS += -Wl,-rpath,@@BUILD@@/lib
