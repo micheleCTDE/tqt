@@ -344,6 +344,9 @@ static long tqt_meta_mask = 0;
 // this problem manifests itself on some systems, and without it
 // modifiers do not work at all...
 static long tqt_mode_switch_remove_mask = 0;
+#ifndef TQT_NO_XKB
+static int tqt_xkb_event_base = -1;
+#endif
 
 // flags for extensions for special Languages, currently only for RTL languages
 static bool 	tqt_use_rtl_extensions = false;
@@ -1637,6 +1640,65 @@ static KeySym tqt_x11_keycode_to_keysym(Display *dpy, KeyCode kc) {
 #endif // TQT_NO_XKB
 }
 
+// Scan the X modifier map and compute the modifier masks used for key event translation.
+static void tqt_x11_update_modifier_masks()
+{
+    XModifierKeymap *map = XGetModifierMapping(appDpy);
+    if (map) {
+	tqt_alt_mask = 0;
+	tqt_meta_mask = 0;
+	int mapIndex = 0;
+	for (int maskIndex = 0; maskIndex < 8; maskIndex++) {
+	    for (int i = 0; i < map->max_keypermod; i++) {
+		if (map->modifiermap[mapIndex]) {
+		    KeySym sym = tqt_x11_keycode_to_keysym(appDpy, map->modifiermap[mapIndex]);
+		    if ( tqt_alt_mask == 0 &&
+			 ( sym == XK_Alt_L || sym == XK_Alt_R ) ) {
+			tqt_alt_mask = 1 << maskIndex;
+		    }
+		    if ( tqt_meta_mask == 0 &&
+			 (sym == XK_Meta_L || sym == XK_Meta_R ) ) {
+			tqt_meta_mask = 1 << maskIndex;
+		    }
+		}
+		mapIndex++;
+	    }
+	}
+
+	// Look for mode_switch in tqt_alt_mask and tqt_meta_mask. If it is
+	// present in one of them, set tqt_mode_switch_remove_mask.
+	// see TQETWidget::translateKeyEventInternal for an explanation
+	// of why this is needed
+	tqt_mode_switch_remove_mask = 0;
+	mapIndex = 0;
+	for ( int maskIndex = 0; maskIndex < 8; maskIndex++ ) {
+	    if ( tqt_alt_mask  != ( 1 << maskIndex ) &&
+		 tqt_meta_mask != ( 1 << maskIndex ) ) {
+		for ( int i = 0; i < map->max_keypermod; i++ )
+		    mapIndex++;
+		continue;
+	    }
+
+	    for ( int i = 0; i < map->max_keypermod; i++ ) {
+		if ( map->modifiermap[mapIndex] ) {
+		    KeySym sym = tqt_x11_keycode_to_keysym(appDpy, map->modifiermap[mapIndex]);
+		    if ( sym == XK_Mode_switch ) {
+			tqt_mode_switch_remove_mask |= 1 << maskIndex;
+		    }
+		}
+		mapIndex++;
+	    }
+	}
+
+	XFreeModifiermap(map);
+    } else {
+	// assume defaults
+	tqt_alt_mask = Mod1Mask;
+	tqt_meta_mask = Mod4Mask;
+	tqt_mode_switch_remove_mask = 0;
+    }
+}
+
 /*****************************************************************************
   tqt_init() - initializes TQt for X11
  *****************************************************************************/
@@ -2128,61 +2190,20 @@ void tqt_init_internal( int *argcptr, char **argv,
 #endif // TQT_NO_XFTFREETYPE
 
 	// look at the modifier mapping, and get the correct masks for alt/meta
-	// find the alt/meta masks
-	XModifierKeymap *map = XGetModifierMapping(appDpy);
-	if (map) {
-	    int i, maskIndex = 0, mapIndex = 0;
-	    for (maskIndex = 0; maskIndex < 8; maskIndex++) {
-		for (i = 0; i < map->max_keypermod; i++) {
-		    if (map->modifiermap[mapIndex]) {
-			KeySym sym = tqt_x11_keycode_to_keysym(appDpy, map->modifiermap[ mapIndex ]);
-			if ( tqt_alt_mask == 0 &&
-			     ( sym == XK_Alt_L || sym == XK_Alt_R ) ) {
-			    tqt_alt_mask = 1 << maskIndex;
-			}
-			if ( tqt_meta_mask == 0 &&
-			     (sym == XK_Meta_L || sym == XK_Meta_R ) ) {
-			    tqt_meta_mask = 1 << maskIndex;
-			}
-		    }
-		    mapIndex++;
-		}
-	    }
+	tqt_x11_update_modifier_masks();
 
-	    // not look for mode_switch in tqt_alt_mask and tqt_meta_mask - if it is
-	    // present in one or both, then we set tqt_mode_switch_remove_mask.
-	    // see TQETWidget::translateKeyEventInternal for an explanation
-	    // of why this is needed
-	    mapIndex = 0;
-	    for ( maskIndex = 0; maskIndex < 8; maskIndex++ ) {
-		if ( tqt_alt_mask  != ( 1 << maskIndex ) &&
-		     tqt_meta_mask != ( 1 << maskIndex ) ) {
-		    for ( i = 0; i < map->max_keypermod; i++ )
-			mapIndex++;
-		    continue;
-		}
-
-		for ( i = 0; i < map->max_keypermod; i++ ) {
-		    if ( map->modifiermap[ mapIndex ] ) {
-			KeySym sym = tqt_x11_keycode_to_keysym(appDpy, map->modifiermap[ mapIndex ]);
-			if ( sym == XK_Mode_switch ) {
-			    tqt_mode_switch_remove_mask |= 1 << maskIndex;
-			}
-		    }
-		    mapIndex++;
-		}
-	    }
-
-	    XFreeModifiermap(map);
-	} else {
-	    // assume defaults
-	    tqt_alt_mask = Mod1Mask;
-	    tqt_meta_mask = Mod4Mask;
-	    tqt_mode_switch_remove_mask = 0;
+#ifndef TQT_NO_XKB
+	// Query the XKB extension event base
+	int xkb_opcode, xkb_error_base;
+	int xkb_major = XkbMajorVersion;
+	int xkb_minor = XkbMinorVersion;
+	if ( !XkbQueryExtension( appDpy, &xkb_opcode, &tqt_xkb_event_base,
+				 &xkb_error_base, &xkb_major, &xkb_minor ) ) {
+	    tqt_xkb_event_base = -1;
 	}
+#endif
 
 	// Misc. initialization
-
 	TQColor::initialize();
 	TQFont::initialize();
 	TQCursor::initialize();
@@ -3391,11 +3412,34 @@ int TQApplication::x11ProcessEvent( XEvent* event )
 	    return true;
     }
 
+#ifndef TQT_NO_XKB
+    // If an application selects XKB map notifications, MappingNotify events
+    // will no longer be sent as per XKB specifications.
+    // Handle this before app event filters and do not consume the event, so
+    // it will still be delivered to its intended receiver.
+    if ( tqt_xkb_event_base != -1 && event->type == tqt_xkb_event_base + XkbEventCode ) {
+	XkbEvent *xkbEvent = (XkbEvent *) event;
+	if ( xkbEvent->any.xkb_type == XkbMapNotify ) {
+	    if ( xkbEvent->map.changed & ( XkbModifierMapMask | XkbKeySymsMask ) ) {
+		// Keep Xlib's keyboard mapping cache consistent before rescanning.
+		XkbRefreshKeyboardMapping( &xkbEvent->map );
+		tqt_x11_update_modifier_masks();
+	    }
+	} else if ( xkbEvent->any.xkb_type == XkbNewKeyboardNotify ) {
+	    XkbRefreshKeyboardMapping( (XkbMapNotifyEvent *) xkbEvent );
+	    tqt_x11_update_modifier_masks();
+	}
+    }
+#endif
+
     if ( tqt_x11EventFilter(event) )		// send through app filter
 	return 1;
 
     if ( event->type == MappingNotify ) {	// keyboard mapping changed
 	XRefreshKeyboardMapping( &event->xmapping );
+	// The keyboard modifier mapping was changed: recompute the alt/meta
+	// masks, otherwise the old values would still be used.
+	tqt_x11_update_modifier_masks();
 	return 0;
     }
 
