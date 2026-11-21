@@ -902,17 +902,21 @@ void tqt_handle_xdnd_finished( TQWidget *, const XEvent * xe, bool passive )
     }
 }
 
+static TQt::ButtonState tqt_xdnd_current_modifiers()
+{
+    Window root, child;
+    int root_x, root_y, win_x, win_y;
+    unsigned int mask;
+    XQueryPointer( tqt_xdisplay(), tqt_xrootwin( tqt_xdnd_current_screen ),
+                   &root, &child, &root_x, &root_y, &win_x, &win_y, &mask );
+    return (TQt::ButtonState)tqt_x11_translateButtonState( mask );
+}
 
 void TQDragManager::timerEvent( TQTimerEvent* e )
 {
     if ( e->timerId() == heartbeat ) {
         if( need_modifiers_check ) {
-            Window root, child;
-            int root_x, root_y, win_x, win_y;
-            unsigned int mask;
-            XQueryPointer( tqt_xdisplay(), tqt_xrootwin( tqt_xdnd_current_screen ),
-                &root, &child, &root_x, &root_y, &win_x, &win_y, &mask );
-            if( updateMode( (ButtonState)tqt_x11_translateButtonState( mask )))
+            if( updateMode( tqt_xdnd_current_modifiers() ))
                 tqt_xdnd_source_sameanswer = TQRect(); // force move
         }
         need_modifiers_check = true;
@@ -1025,7 +1029,7 @@ bool TQDragManager::eventFilter( TQObject * o, TQEvent * e)
 	    beingCancelled = false;
 	    tqApp->exit_loop();
 	} else {
-	    if( updateMode(ke->stateAfter())) {
+	    if( updateMode( tqt_xdnd_current_modifiers() )) {
 	        tqt_xdnd_source_sameanswer = TQRect(); // force move
 	        move( TQCursor::pos() );
             }

@@ -578,7 +578,7 @@ bool TQMenuBar::eventFilter( TQObject *object, TQEvent *event )
 		ke->accept();
 		return true;
 	    // Start waiting for Alt release on focus widget
-	    } else if ( ke->stateAfter() == AltButton ) {
+	    } else if ( ke->key() == Key_Alt && ke->state() == NoButton ) {
 		waitforalt = 1;
 #if defined(TQ_WS_X11)
 		TQMenuData::d->aInt = tqt_xfocusout_grab_counter;
