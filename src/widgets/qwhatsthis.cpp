@@ -579,8 +579,9 @@ bool TQWhatsThisPrivate::eventFilter( TQObject * o, TQEvent * e )
 			  kev->state() == ShiftButton ) ) {
 		// we don't react to these keys, they are used for context menus
 		return false;
-	    } else if ( kev->state() == kev->stateAfter() &&
-			kev->key() != Key_Meta ) {  // not a modifier key
+	    } else if ( kev->key() != Key_Shift && kev->key() != Key_Control &&
+			kev->key() != Key_Alt && kev->key() != Key_Meta ) {
+		// not a modifier key
 		leaveWhatsThisMode();
 	    }
 	} else if ( e->type() == TQEvent::MouseButtonDblClick ) {
