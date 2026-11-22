@@ -71,6 +71,7 @@ protected:
     int	    maxCost()	const	{ return mCost; }
     int	    totalCost() const	{ return tCost; }
     void    setMaxCost( int maxCost );
+    void    beginDestruction();
     void    clear();
 
     bool    insert_string( const TQString &key, TQPtrCollection::Item,

@@ -202,6 +202,12 @@
     TQAsciiCache will remove old, least recently used items until there
     is room for this new item.
 
+    When destruction callbacks reenter the cache, one eviction attempt
+    considers only entries present when it began. Entries inserted by
+    those callbacks remain cached. If they prevent enough room from
+    being reclaimed, insert() returns false after any completed
+    evictions; the caller still owns \a d.
+
     Items with duplicate keys can be inserted.
 
     The parameter \a p is internal and should be left at the default
@@ -256,6 +262,12 @@
     Removes all items from the cache, and deletes them if \link
     TQPtrCollection::setAutoDelete() auto-deletion\endlink has been
     enabled.
+
+    Each clear() invocation removes the entries present when it begins.
+    If deleting an item causes a callback to insert new entries, those
+    entries remain in the cache. A recursive clear() call made while a
+    clear is active returns immediately; the outer invocation continues
+    removing its original entries.
 
     All cache iterators that operate on this cache are reset.
 

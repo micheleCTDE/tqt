@@ -65,13 +65,15 @@
 struct TQCacheItem
 {
     TQCacheItem( void *k, TQPtrCollection::Item d, int c, short p )
-	: priority(p), skipPriority(p), cost(c), key(k), data(d), node(nullptr) {}
+	: priority(p), skipPriority(p), cost(c), key(k), data(d), node(nullptr), clearMarked(false), serial(0) {}
     short	priority;
     short	skipPriority;
     int		cost;
     void       *key;
     TQPtrCollection::Item data;
     TQLNode     *node;
+    bool         clearMarked;
+    unsigned long long serial;
 };
 
 
@@ -84,7 +86,7 @@ class TQCList : private TQPtrList<TQCacheItem>
 friend class TQGCacheIterator;
 friend class TQCListIt;
 public:
-    TQCList()	{}
+    TQCList()	: clearing(false), destroying(false), nextSerial(0) {}
    ~TQCList();
 
     void	insert( TQCacheItem * );		// insert according to priority
@@ -93,6 +95,11 @@ public:
     void	reference( TQCacheItem * );
 
     void	setAutoDelete( bool del ) { TQPtrCollection::setAutoDelete(del); }
+    bool	clearInProgress() const { return clearing; }
+    void	setClearInProgress( bool value ) { clearing = value; }
+    bool	isDestroying() const { return destroying; }
+    void	setDestroying( bool value ) { destroying = value; }
+    unsigned long long serialLimit() const { return nextSerial; }
 
     bool	removeFirst()	{ return TQPtrList<TQCacheItem>::removeFirst(); }
     bool	removeLast()	{ return TQPtrList<TQCacheItem>::removeLast(); }
@@ -112,6 +119,10 @@ public:
     int		dumps;
     int		dumpCosts;
 #endif
+private:
+    bool clearing;
+    bool destroying;
+    unsigned long long nextSerial;
 };
 
 
@@ -138,6 +149,7 @@ void TQCList::insert( TQCacheItem *ci )
     Q_ASSERT( !ci->node );
 #endif
     ci->node = currentNode();
+    ci->serial = ++nextSerial;
 }
 
 inline void TQCList::insert( int i, TQCacheItem *ci )
@@ -147,6 +159,7 @@ inline void TQCList::insert( int i, TQCacheItem *ci )
     Q_ASSERT( !ci->node );
 #endif
     ci->node = currentNode();
+    ci->serial = ++nextSerial;
 }
 
 
@@ -293,9 +306,15 @@ TQGCache::TQGCache( const TQGCache & )
 
 TQGCache::~TQGCache()
 {
+    beginDestruction();
     clear();
     delete dict;
     delete lruList;
+}
+
+void TQGCache::beginDestruction()
+{
+    lruList->setDestroying( true );
 }
 
 /*!
@@ -347,7 +366,7 @@ uint TQGCache::size() const
 
 void TQGCache::setMaxCost( int maxCost )
 {
-    if ( maxCost < tCost ) {
+    while ( maxCost < tCost ) {
 	if ( !makeRoomFor(tCost - maxCost) )	// remove excess cost
 	    return;
     }
@@ -370,7 +389,9 @@ void TQGCache::setMaxCost( int maxCost )
 bool TQGCache::insert_string( const TQString &key, TQPtrCollection::Item data,
 			     int cost, int priority)
 {
-    if ( tCost + cost > mCost ) {
+    if ( lruList->isDestroying() )
+	return false;
+    while ( tCost + cost > mCost ) {
 	if ( !makeRoomFor(tCost + cost - mCost, priority) ) {
 #if defined(QT_DEBUG)
 	    lruList->insertMisses++;
@@ -399,7 +420,9 @@ bool TQGCache::insert_string( const TQString &key, TQPtrCollection::Item data,
 bool TQGCache::insert_other( const char *key, TQPtrCollection::Item data,
 			    int cost, int priority)
 {
-    if ( tCost + cost > mCost ) {
+    if ( lruList->isDestroying() )
+	return false;
+    while ( tCost + cost > mCost ) {
 	if ( !makeRoomFor(tCost + cost - mCost, priority) ) {
 #if defined(QT_DEBUG)
 	    lruList->insertMisses++;
@@ -507,28 +530,57 @@ TQPtrCollection::Item TQGCache::take_other( const char *key )
 
 void TQGCache::clear()
 {
-    TQCacheItem *ci;
-    while ( (ci = lruList->first()) ) {
-	switch ( keytype ) {
-	    case StringKey:
-		dict->remove_string( ci );
-		delete (TQString*)ci->key;
-		break;
-	    case AsciiKey:
-		dict->remove_ascii( ci );
-		if ( copyk )
-		    delete [] (char*)ci->key;
-		break;
-	    case IntKey:
-		dict->remove_int( ci );
-		break;
-	    case PtrKey:			// unused
-		break;
+	// Recursive clear calls are covered by the outer invocation. Entries
+	// inserted by a destructor during that invocation remain in the cache.
+	if ( lruList->clearInProgress() )
+	    return;
+	lruList->setClearInProgress( true );
+
+	TQCacheItem *ci = lruList->first();
+	while ( ci ) {
+	    ci->clearMarked = true;
+	    ci = lruList->next();
 	}
-	deleteItem( ci->data );			// delete data
-	lruList->removeFirst();			// remove from list
-    }
-    tCost = 0;
+
+	for ( ;; ) {
+	    ci = lruList->first();
+	    while ( ci && !ci->clearMarked )
+		ci = lruList->next();
+	    if ( !ci )
+		break;
+	    void *key = ci->key;
+	    TQPtrCollection::Item data = ci->data;
+	    tCost -= ci->cost;
+	    lruList->take( ci );
+	    switch ( keytype ) {
+		case StringKey: {
+		    const bool removed = dict->remove_string( ci );
+		    Q_ASSERT( removed );
+		    delete ci;
+		    delete (TQString*)key;
+		    break;
+		}
+		case AsciiKey: {
+		    const bool removed = dict->remove_ascii( ci );
+		    Q_ASSERT( removed );
+		    delete ci;
+		    if ( copyk )
+			delete [] (char*)key;
+		    break;
+		}
+		case IntKey: {
+		    const bool removed = dict->remove_int( ci );
+		    Q_ASSERT( removed );
+		    delete ci;
+		    break;
+		}
+		case PtrKey:			// unused
+		    delete ci;
+		    break;
+	    }
+	    deleteItem( data );			// callbacks see matching dictionary and LRU
+	}
+	lruList->setClearInProgress( false );
 }
 
 
@@ -587,6 +639,11 @@ bool TQGCache::makeRoomFor( int cost, int priority )
 {
     if ( cost > mCost )				// cannot make room for more
 	return false;				//   than maximum cost
+
+    const unsigned long long serialLimit = lruList->serialLimit();
+    // Preserve the requested total-cost target even if a data destructor
+    // reenters the cache and changes its current cost while items are evicted.
+    const int targetCost = tCost - cost;
     if ( priority == -1 )
 	priority = 32767;
     TQCacheItem *ci = lruList->last();
@@ -602,32 +659,51 @@ bool TQGCache::makeRoomFor( int cost, int priority )
 #if defined(QT_DEBUG)
     Q_ASSERT( dumps > 0 );
 #endif
-    while ( dumps-- ) {
-	ci = lruList->last();
+    // Detach each selected item from both indexes before its data destructor
+    // runs. The destructor may reenter this cache and mutate the remaining LRU.
+    while ( tCost > targetCost ) {
+        ci = lruList->last();
+        while ( ci && (ci->serial > serialLimit || ci->skipPriority > priority) )
+            ci = lruList->prev();
+        if ( !ci )
+            return false;
 #if defined(QT_DEBUG)
-	lruList->dumps++;
-	lruList->dumpCosts += ci->cost;
+        lruList->dumps++;
+        lruList->dumpCosts += ci->cost;
 #endif
-	switch ( keytype ) {
-	    case StringKey:
-		dict->remove_string( ci );
-		delete (TQString*)ci->key;
-		break;
-	    case AsciiKey:
-		dict->remove_ascii( ci );
-		if ( copyk )
-		    delete [] (char *)ci->key;
-		break;
-	    case IntKey:
-		dict->remove_int( ci );
-		break;
-	    case PtrKey:			// unused
-		break;
-	}
-	deleteItem( ci->data );			// delete data
-	lruList->removeLast();			// remove from list
+        void *key = ci->key;
+        TQPtrCollection::Item data = ci->data;
+        const int itemCost = ci->cost;
+        tCost -= itemCost;
+        lruList->take( ci );
+        switch ( keytype ) {
+            case StringKey: {
+                const bool removed = dict->remove_string( ci );
+                Q_ASSERT( removed );
+                delete ci;
+                delete (TQString*)key;
+                break;
+            }
+            case AsciiKey: {
+                const bool removed = dict->remove_ascii( ci );
+                Q_ASSERT( removed );
+                delete ci;
+                if ( copyk )
+                    delete [] (char *)key;
+                break;
+            }
+            case IntKey: {
+                const bool removed = dict->remove_int( ci );
+                Q_ASSERT( removed );
+                delete ci;
+                break;
+            }
+            case PtrKey:                    // unused
+                delete ci;
+                break;
+        }
+        deleteItem( data );                // callbacks see a consistent cache
     }
-    tCost -= cntCost;
     return true;
 }
 

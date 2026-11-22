@@ -20,6 +20,9 @@ all: symlinks src-qmake src-tqmoc sub-src sub-tools sub-tutorial sub-examples
 	@echo "Enjoy!   - the Trolltech team"
 	@echo
 
+check: FORCE
+	$(MAKE) -C tests/tqgcache_reentrancy -f GNUmakefile check TQT_ROOT=$(CURDIR)
+
 qt.install: qmake-install tqmoc-install src-install tools-install plugins-install
 qt.uninstall: qmake-uninstall tqmoc-uninstall src-uninstall tools-uninstall plugins-uninstall
 

@@ -58,7 +58,7 @@ public:
     TQIntCache( const TQIntCache<type> &c ) : TQGCache(c) {}
     TQIntCache( int maxCost=100, int size=17 )
 	: TQGCache( maxCost, size, IntKey, false, false ) {}
-   ~TQIntCache()		{ clear(); }
+   ~TQIntCache()		{ beginDestruction(); clear(); }
     TQIntCache<type> &operator=( const TQIntCache<type> &c )
 			{ return (TQIntCache<type>&)TQGCache::operator=(c); }
     int	  maxCost()   const	{ return TQGCache::maxCost(); }

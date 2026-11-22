@@ -57,7 +57,7 @@ public:
     TQCache( const TQCache<type> &c ) : TQGCache(c) {}
     TQCache( int maxCost=100, int size=17, bool caseSensitive=true )
 	: TQGCache( maxCost, size, StringKey, caseSensitive, false ) {}
-   ~TQCache()				{ clear(); }
+   ~TQCache()				{ beginDestruction(); clear(); }
     TQCache<type> &operator=( const TQCache<type> &c )
 			{ return (TQCache<type>&)TQGCache::operator=(c); }
     int	  maxCost()   const		{ return TQGCache::maxCost(); }

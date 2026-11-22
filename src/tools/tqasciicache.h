@@ -59,7 +59,7 @@ public:
     TQAsciiCache( int maxCost=100, int size=17, bool caseSensitive=true,
 		 bool copyKeys=true )
 	: TQGCache( maxCost, size, AsciiKey, caseSensitive, copyKeys ) {}
-   ~TQAsciiCache()			{ clear(); }
+   ~TQAsciiCache()			{ beginDestruction(); clear(); }
     TQAsciiCache<type> &operator=( const TQAsciiCache<type> &c )
 			{ return (TQAsciiCache<type>&)TQGCache::operator=(c); }
     int	  maxCost()   const		{ return TQGCache::maxCost(); }

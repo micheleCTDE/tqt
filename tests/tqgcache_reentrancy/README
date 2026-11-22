@@ -1,0 +1,16 @@
+TQGCache reentrancy regression tests
+
+Run `make check` from the TQt source root, or run `make -f GNUmakefile check`
+from this directory. The runner compiles the real `src/tools/tqgcache.cpp`
+into the test executable, instrumented with AddressSanitizer and
+UndefinedBehaviorSanitizer by default. It links the same build's `libtqt-mt`
+for the supporting collection classes. Set `TQT_ROOT` when running the local
+GNUmakefile against a different TQt build, or set `SANITIZERS=` for a normal
+build.
+
+Tests cover normal cache operations, insertion rejection, callback reentry
+during eviction and clear, callback lookup/removal/take/insertion, duplicate
+keys, LRU promotion, string and ASCII key ownership, and cache destruction.
+`clear()` processes the entries present at call entry; insertions made by
+deletion callbacks remain cached. A recursive clear during an active clear is
+coalesced with the outer operation.
