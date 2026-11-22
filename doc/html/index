@@ -3179,7 +3179,6 @@
 "TQKeyEvent::isAutoRepeat" tqkeyevent.html#isAutoRepeat
 "TQKeyEvent::key" tqkeyevent.html#key
 "TQKeyEvent::state" tqkeyevent.html#state
-"TQKeyEvent::stateAfter" tqkeyevent.html#stateAfter
 "TQKeyEvent::text" tqkeyevent.html#text
 "TQKeySequence" tqkeysequence.html
 "TQKeySequence::assign" tqkeysequence.html#assign

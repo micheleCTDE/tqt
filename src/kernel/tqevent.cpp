@@ -773,33 +773,7 @@ TQWheelEvent::TQWheelEvent( const TQPoint &pos, int delta, int state, Orientatio
 
     The returned value is \c ShiftButton, \c ControlButton, \c AltButton
     and \c MetaButton OR'ed together.
-
-    \sa stateAfter()
 */
-
-/*!
-    \fn ButtonState TQKeyEvent::stateAfter() const
-
-    Returns the keyboard modifier flags that existed immediately after
-    the event occurred.
-
-    \warning This function cannot be trusted.
-
-    \sa state()
-*/
-//###### We must check with XGetModifierMapping
-TQt::ButtonState TQKeyEvent::stateAfter() const
-{
-    if ( key() == Key_Shift )
-	return TQt::ButtonState(state()^ShiftButton);
-    if ( key() == Key_Control )
-	return TQt::ButtonState(state()^ControlButton);
-    if ( key() == Key_Alt )
-	return TQt::ButtonState(state()^AltButton);
-    if ( key() == Key_Meta )
-	return TQt::ButtonState(state()^MetaButton);
-    return state();
-}
 
 /*!
     \fn bool TQKeyEvent::isAccepted() const

@@ -41,7 +41,6 @@ body { background: #ffffff; color: black; }
 <li class=fn>int <a href="#key"><b>key</b></a> () const</li>
 <li class=fn>int <a href="#ascii"><b>ascii</b></a> () const</li>
 <li class=fn>ButtonState <a href="#state"><b>state</b></a> () const</li>
-<li class=fn>ButtonState <a href="#stateAfter"><b>stateAfter</b></a> () const</li>
 <li class=fn>bool <a href="#isAccepted"><b>isAccepted</b></a> () const</li>
 <li class=fn>TQString <a href="#text"><b>text</b></a> () const</li>
 <li class=fn>bool <a href="#isAutoRepeat"><b>isAutoRepeat</b></a> () const</li>
@@ -151,17 +150,8 @@ sequence or a keyboard macro, or due to key event compression).
 before the event occurred.
 <p> The returned value is <a href="tqt.html#ButtonState-enum">ShiftButton</a>, <a href="tqt.html#ButtonState-enum">ControlButton</a>, <a href="tqt.html#ButtonState-enum">AltButton</a>
 and <a href="tqt.html#ButtonState-enum">MetaButton</a> OR'ed together.
-<p> <p>See also <a href="#stateAfter">stateAfter</a>().
 
 <p>Example: <a href="fileiconview-example.html#x854">fileiconview/tqfileiconview.cpp</a>.
-<h3 class=fn><a href="tqt.html#ButtonState-enum">ButtonState</a> <a name="stateAfter"></a>TQKeyEvent::stateAfter () const
-</h3>
-
-<p> Returns the keyboard modifier flags that existed immediately after
-the event occurred.
-<p> <b>Warning:</b> This function cannot be trusted.
-<p> <p>See also <a href="#state">state</a>().
-
 <h3 class=fn><a href="tqstring.html">TQString</a> <a name="text"></a>TQKeyEvent::text () const
 </h3>
 

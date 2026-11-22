@@ -3722,7 +3722,6 @@
     <keyword ref="tqkeyevent.html#isAutoRepeat">isAutoRepeat</keyword>
     <keyword ref="tqkeyevent.html#key">key</keyword>
     <keyword ref="tqkeyevent.html#state">state</keyword>
-    <keyword ref="tqkeyevent.html#stateAfter">stateAfter</keyword>
     <keyword ref="tqkeyevent.html#text">text</keyword>
     <section ref="tqkeyevent-members.html" title="List of All Member Functions"/>
     <section ref="tqevent-h.html" title="Header File"/>

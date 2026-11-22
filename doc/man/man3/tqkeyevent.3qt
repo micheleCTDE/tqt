@@ -28,9 +28,6 @@ Inherits TQEvent.
 .BI "ButtonState \fBstate\fR () const"
 .br
 .ti -1c
-.BI "ButtonState \fBstateAfter\fR () const"
-.br
-.ti -1c
 .BI "bool \fBisAccepted\fR () const"
 .br
 .ti -1c
@@ -115,15 +112,7 @@ Returns the keyboard modifier flags that existed immediately before the event oc
 .PP
 The returned value is ShiftButton, ControlButton, AltButton and MetaButton OR'ed together.
 .PP
-See also stateAfter().
-.PP
 Example: fileiconview/tqfileiconview.cpp.
-.SH "ButtonState TQKeyEvent::stateAfter () const"
-Returns the keyboard modifier flags that existed immediately after the event occurred.
-.PP
-\fBWarning:\fR This function cannot be trusted.
-.PP
-See also state().
 .SH "TQString TQKeyEvent::text () const"
 Returns the Unicode text that this key generated. The text returned migth be empty, which is the case when pressing or releasing modifying keys as Shift, Control, Alt and Meta. In these cases key() will contain a valid value.
 .PP
